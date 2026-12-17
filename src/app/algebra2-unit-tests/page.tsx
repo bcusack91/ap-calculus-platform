@@ -6,11 +6,11 @@ import { ALGEBRA_2_UNIT_TESTS_CONFIG } from '@/data/unit-tests/algebra-2'
 export const metadata: Metadata = {
   title: 'Algebra 2 Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any Algebra 2 unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any Algebra 2 unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/algebra2-unit-tests' },
   openGraph: {
     title: 'Algebra 2 Unit Tests',
-    description: 'Focused unit-by-unit assessments for Algebra 2. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for Algebra 2. 4 versions per unit.',
     url: 'https://www.studymondo.com/algebra2-unit-tests',
   },
 }

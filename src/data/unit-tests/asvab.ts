@@ -66,5 +66,4 @@ export const ASVAB_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   units: ASVAB_UNITS,
   pool,
   questionsPerVariantCap: 15,
-  reviewHrefBase: '/asvab',
 }

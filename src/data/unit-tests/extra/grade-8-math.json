@@ -1,0 +1,665 @@
+[
+ {
+  "question": "A point on a number line is between $7.2$ and $7.3$. Which number could it be?",
+  "options": [
+   "$\\sqrt{52}$",
+   "$\\sqrt{55}$",
+   "$\\sqrt{50}$",
+   "$\\sqrt{72}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Square the endpoints: $7.2^2 = 51.84$ and $7.3^2 = 53.29$. The number under the root must be between those, and 52 is. $\\sqrt{72}$ has the digits 7 and 2 in it, but it is about $8.5$.",
+  "domain": "number-system",
+  "topicSlug": "rational-irrational"
+ },
+ {
+  "question": "Which fraction is equal to $0.\\overline{36}$?",
+  "options": [
+   "$\\frac{9}{25}$",
+   "$\\frac{4}{11}$",
+   "$\\frac{11}{30}$",
+   "$\\frac{2}{5}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Let $x = 0.3636...$, so $100x = 36.3636...$. Subtracting gives $99x = 36$, so $x = \\frac{36}{99} = \\frac{4}{11}$. The fraction $\\frac{9}{25}$ equals exactly $0.36$, with no repeating digits.",
+  "domain": "number-system",
+  "topicSlug": "rational-irrational"
+ },
+ {
+  "question": "Which expression has a rational value?",
+  "options": [
+   "$2 \\cdot \\sqrt{10}$",
+   "$\\sqrt{2} + \\sqrt{18}$",
+   "$\\sqrt{2} \\cdot \\sqrt{18}$",
+   "$\\sqrt{9} + \\sqrt{7}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "$\\sqrt{2} \\cdot \\sqrt{18} = \\sqrt{36} = 6$, which is rational. You cannot combine a sum that way: $\\sqrt{2} + \\sqrt{18}$ is not $\\sqrt{20}$; it equals $4\\sqrt{2}$, which is irrational.",
+  "domain": "number-system",
+  "topicSlug": "rational-irrational"
+ },
+ {
+  "question": "Simplify $\\frac{12x^7}{4x^{-2}}$ for $x \\neq 0$.",
+  "options": [
+   "$3x^5$",
+   "$8x^9$",
+   "$3x^{-14}$",
+   "$3x^9$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Divide the coefficients: $12 \\div 4 = 3$. Subtract the exponents: $7 - (-2) = 9$, so the answer is $3x^9$. Treating the $-2$ as a regular 2 gives $x^5$, and subtracting 4 from 12 gives 8.",
+  "domain": "number-system",
+  "topicSlug": "exponents-grade8"
+ },
+ {
+  "question": "A cube has a volume of 343 cubic centimeters. What is the total surface area of the cube, in square centimeters?",
+  "options": [
+   "$196$",
+   "$294$",
+   "$42$",
+   "$49$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The edge length is $\\sqrt[3]{343} = 7$ cm. Each face has area $7^2 = 49$, and a cube has 6 faces, so the total is $6 \\cdot 49 = 294$. Answering $49$ gives just one face, and $196$ counts only four.",
+  "domain": "number-system",
+  "topicSlug": "exponents-grade8"
+ },
+ {
+  "question": "What is $(4 \\times 10^5)(7 \\times 10^3)$ in scientific notation?",
+  "options": [
+   "$2.8 \\times 10^9$",
+   "$2.8 \\times 10^8$",
+   "$2.8 \\times 10^{16}$",
+   "$1.1 \\times 10^9$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Multiply to get $28 \\times 10^8$. Since 28 is not less than 10, rewrite it as $2.8 \\times 10^1$, which raises the exponent by 1: $2.8 \\times 10^9$. Changing 28 to 2.8 without adjusting the power gives $2.8 \\times 10^8$.",
+  "domain": "number-system",
+  "topicSlug": "scientific-notation"
+ },
+ {
+  "question": "What is $(6.2 \\times 10^5) + (3 \\times 10^4)$?",
+  "options": [
+   "$9.2 \\times 10^9$",
+   "$6.5 \\times 10^9$",
+   "$6.5 \\times 10^5$",
+   "$9.2 \\times 10^5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Match the powers first: $3 \\times 10^4 = 0.3 \\times 10^5$. Then $6.2 + 0.3 = 6.5$, so the sum is $6.5 \\times 10^5$. Adding $6.2 + 3$ straight away ignores that the powers are different.",
+  "domain": "number-system",
+  "topicSlug": "scientific-notation"
+ },
+ {
+  "question": "A bacterium is $2 \\times 10^{-6}$ meter long. A grain of sand is $5 \\times 10^{-4}$ meter wide. How many times the length of the bacterium is the width of the grain?",
+  "options": [
+   "$25$",
+   "$0.004$",
+   "$2500$",
+   "$250$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Divide the larger by the smaller: $5 \\div 2 = 2.5$ and $10^{-4} \\div 10^{-6} = 10^{-4-(-6)} = 10^2$. So the answer is $2.5 \\times 100 = 250$. Dividing in the wrong order gives $0.004$.",
+  "domain": "number-system",
+  "topicSlug": "scientific-notation"
+ },
+ {
+  "question": "A satellite travels $7.5 \\times 10^3$ meters each second. How far does it travel in one hour, which is $3.6 \\times 10^3$ seconds?",
+  "options": [
+   "$2.7 \\times 10^7$ meters",
+   "$1.11 \\times 10^4$ meters",
+   "$2.7 \\times 10^6$ meters",
+   "$2.7 \\times 10^9$ meters"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Multiply speed by time: $7.5 \\cdot 3.6 = 27$ and $10^3 \\cdot 10^3 = 10^6$. Then $27 \\times 10^6 = 2.7 \\times 10^7$ meters. Leaving the exponent at 6 forgets to adjust for turning 27 into 2.7, and $1.11 \\times 10^4$ comes from adding instead of multiplying.",
+  "domain": "number-system",
+  "topicSlug": "scientific-notation"
+ },
+ {
+  "question": "For what value of $k$ does the equation $4(x - 3) + k = 4x + 5$ have infinitely many solutions?",
+  "options": [
+   "$-7$",
+   "$8$",
+   "$5$",
+   "$17$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Distribute: $4x - 12 + k = 4x + 5$. The $x$ terms already match, so the constants must match too: $-12 + k = 5$, which gives $k = 17$. Forgetting to multiply the 3 by 4 leads to $-3 + k = 5$ and $k = 8$.",
+  "domain": "expressions-equations",
+  "topicSlug": "linear-equations-grade8"
+ },
+ {
+  "question": "A tank is leaking at a constant rate. The table shows the water left.\n\n| Minutes, $x$ | 4 | 10 | 16 |\n|---|---|---|---|\n| Gallons, $y$ | 52 | 37 | 22 |\n\nWhich equation gives the number of gallons left after $x$ minutes?",
+  "options": [
+   "$y = -15x + 112$",
+   "$y = 2.5x + 42$",
+   "$y = -2.5x + 62$",
+   "$y = -2.5x + 52$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The water drops 15 gallons every 6 minutes, so the slope is $\\frac{-15}{6} = -2.5$. Going back 4 minutes from 52 gallons adds 10, so it started at 62. Using 52 as the intercept is wrong because that reading was taken at 4 minutes, not at 0.",
+  "domain": "expressions-equations",
+  "topicSlug": "slope-grade8"
+ },
+ {
+  "question": "A line passes through $(-6, -1)$ and $(0, 3)$. Which point is also on the line?",
+  "options": [
+   "$(3, 7)$",
+   "$(9, 9)$",
+   "$(2, 6)$",
+   "$(6, 9)$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The slope is $\\frac{3 - (-1)}{0 - (-6)} = \\frac{4}{6} = \\frac{2}{3}$ and the intercept is 3, so $y = \\frac{2}{3}x + 3$. At $x = 9$, $y = 6 + 3 = 9$. The point $(2, 6)$ fits only if you flip the slope to $\\frac{3}{2}$.",
+  "domain": "expressions-equations",
+  "topicSlug": "slope-grade8"
+ },
+ {
+  "question": "What is the solution of the system $3x + 2y = 16$ and $x - y = 2$?",
+  "options": [
+   "$(5, 3)$",
+   "$(6, -1)$",
+   "$(4, 2)$",
+   "$(2, 4)$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "From $x - y = 2$, $x = y + 2$. Substitute: $3(y + 2) + 2y = 16$, so $5y = 10$, $y = 2$ and $x = 4$. The point $(5, 3)$ makes $x - y = 2$ true but gives $3(5) + 2(3) = 21$, so it solves only one equation.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "A school sold 90 tickets to a play for a total of $\\$567$. Student tickets cost $\\$5$ and adult tickets cost $\\$8$. How many adult tickets were sold?",
+  "options": [
+   "$71$",
+   "$51$",
+   "$45$",
+   "$39$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Let $s + a = 90$ and $5s + 8a = 567$. If all 90 were student tickets, the total would be $\\$450$. The extra $\\$117$ comes from adults paying $\\$3$ more each, so $a = 117 \\div 3 = 39$. The value $51$ is the number of student tickets.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "Gym A charges $\\$30$ to join and $\\$15$ per month. Gym B charges $\\$60$ to join and $\\$10$ per month. After how many months is the total cost the same, and which gym costs less for a 10-month membership?",
+  "options": [
+   "6 months; Gym B costs less",
+   "6 months; Gym A costs less",
+   "18 months; Gym B costs less",
+   "18 months; Gym A costs less"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Set $30 + 15m = 60 + 10m$. Then $5m = 30$ and $m = 6$. For 10 months, Gym A costs $30 + 150 = \\$180$ and Gym B costs $60 + 100 = \\$160$. After the costs match, the gym with the lower monthly fee is cheaper. Adding 30 to 60 instead of subtracting leads to 18 months.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "For what value of $k$ does the system $y = kx + 4$ and $6x - 2y = 10$ have no solution?",
+  "options": [
+   "$6$",
+   "$3$",
+   "$-3$",
+   "$\\frac{1}{3}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Solve the other equation for $y$: $-2y = -6x + 10$, so $y = 3x - 5$. No solution means parallel lines: same slope, different intercepts. So $k = 3$, and the intercepts 4 and $-5$ do differ. Reading $6$ as the slope skips the step of isolating $y$.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "If $4x + 3y = 6$ and $2x - 3y = 12$, what is the value of $x + y$?",
+  "options": [
+   "$3$",
+   "$1$",
+   "$-6$",
+   "$5$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Add the equations so the $y$ terms cancel: $6x = 18$, so $x = 3$. Then $12 + 3y = 6$ gives $y = -2$, and $x + y = 3 + (-2) = 1$. Stopping at $3$ gives only $x$, and losing the negative sign on $y$ gives $5$.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "The length of a rectangle is 3 feet more than twice its width. The perimeter is 48 feet. What is the length, in feet?",
+  "options": [
+   "$7$",
+   "$15$",
+   "$33$",
+   "$17$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Write $l = 2w + 3$ and $2l + 2w = 48$, so $l + w = 24$. Substitute: $3w + 3 = 24$, so $w = 7$ and $l = 2(7) + 3 = 17$. The $7$ is the width. Using $l + w = 48$ by forgetting that each side appears twice gives $w = 15$.",
+  "domain": "expressions-equations",
+  "topicSlug": "systems-grade8"
+ },
+ {
+  "question": "A function is shown in the table.\n\n| $x$ | 0 | 2 | 5 | 6 |\n|---|---|---|---|---|\n| $y$ | 3 | 7 | 13 | 15 |\n\nIs the function linear?",
+  "options": [
+   "Yes, because $y$ rises by 2 for each increase of 1 in $x$.",
+   "Yes, because the $y$-values get larger every single time.",
+   "No, because $y$ rises by 4, then by 6, and then by only 2.",
+   "No, because the $x$-values do not go up by equal amounts."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Compare change in $y$ to change in $x$: $\\frac{4}{2}$, $\\frac{6}{3}$ and $\\frac{2}{1}$ all equal 2, so the rate is constant and the function is linear. The $y$ changes of 4, 6 and 2 look uneven only because the $x$ steps are uneven. Always increasing is not enough: $1, 4, 9$ does that too.",
+  "domain": "functions",
+  "topicSlug": "linear-nonlinear"
+ },
+ {
+  "question": "Which equation represents a linear function?",
+  "options": [
+   "$y = x(x + 2)$",
+   "$y = (x + 1)^2$",
+   "$y = 3(x - 4) + x$",
+   "$y = \\frac{4}{x} + 1$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Simplify: $3(x - 4) + x = 3x - 12 + x = 4x - 12$, which has the form $y = mx + b$. Multiplying out $x(x + 2)$ gives $x^2 + 2x$, so there is a hidden squared term and that graph curves.",
+  "domain": "functions",
+  "topicSlug": "linear-nonlinear"
+ },
+ {
+  "question": "Which relationship is nonlinear?",
+  "options": [
+   "The distance driven at 50 miles per hour and the time",
+   "The cost of peaches at $\\$3$ a pound and their weight",
+   "The perimeter of a square and its side length",
+   "The area of a square and its side length"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Area is $A = s^2$, so sides of 1, 2 and 3 give areas 1, 4 and 9, which rise by 3 and then 5. The perimeter is $P = 4s$, which rises by 4 every time, so it is linear. A fixed price or a fixed speed also gives a constant rate.",
+  "domain": "functions",
+  "topicSlug": "linear-nonlinear"
+ },
+ {
+  "question": "A graph shows the water level in a bathtub. It rises at a steady rate for 8 minutes, stays level for 15 minutes, and then falls at a steady rate until the tub is empty. Which statement describes the graph?",
+  "options": [
+   "Only the level part is nonlinear, since its slope is 0.",
+   "Each part is linear, but the graph as a whole is not.",
+   "The graph is not a function, since one level repeats.",
+   "The whole graph is linear, since every part is straight."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Each part has its own constant rate, so each is a straight segment. A linear function needs one constant rate for the whole graph, and here the rate goes from positive to zero to negative. A level part is still linear, with slope 0, and repeated outputs are fine for a function.",
+  "domain": "functions",
+  "topicSlug": "linear-nonlinear"
+ },
+ {
+  "question": "Function $P$ is $y = -3x + 20$. Function $Q$ is linear and is shown in the table.\n\n| $x$ | 0 | 2 | 4 |\n|---|---|---|---|\n| $y$ | 14 | 10 | 6 |\n\nWhich statement is true?",
+  "options": [
+   "$Q$ has the greater initial value and decreases faster.",
+   "$Q$ has the greater initial value, but $P$ decreases faster.",
+   "$P$ has the greater initial value and decreases faster.",
+   "$P$ has the greater initial value, but $Q$ decreases faster."
+  ],
+  "correctAnswer": 2,
+  "explanation": "$P$ starts at 20 and $Q$ starts at 14. $Q$ drops 4 for every 2 steps, so its rate is $-2$, while $P$ has a rate of $-3$. So $P$ decreases faster. Reading the 4 as $Q$'s rate ignores that $x$ goes up by 2 in the table.",
+  "domain": "functions",
+  "topicSlug": "comparing-functions"
+ },
+ {
+  "question": "Tank A holds 120 gallons and drains at 8 gallons per minute. The water in Tank B is given by $y = 90 - 5x$, where $x$ is in minutes. Both start draining at the same time. Which tank is empty first, and by how much?",
+  "options": [
+   "Tank A, by 3 minutes",
+   "Tank A, by 30 minutes",
+   "Tank B, by 30 minutes",
+   "Tank B, by 3 minutes"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Tank A is empty after $120 \\div 8 = 15$ minutes. Tank B is empty when $90 - 5x = 0$, at $x = 18$ minutes. So A finishes 3 minutes sooner, even though it starts with more water. The 30 is the difference in gallons at the start, not in minutes.",
+  "domain": "functions",
+  "topicSlug": "comparing-functions"
+ },
+ {
+  "question": "The graph of function $F$ is a line through $(0, 4)$ and $(3, 19)$. Function $G$ has an initial value of 12 and increases by 3 for each increase of 1 in $x$. For which values of $x$ is $F$ greater than $G$?",
+  "options": [
+   "$x < 4$",
+   "$x > 4$",
+   "$x > 8$",
+   "$x > 1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The slope of $F$ is $\\frac{19 - 4}{3} = 5$, so $F = 5x + 4$ and $G = 3x + 12$. They are equal when $2x = 8$, at $x = 4$. $G$ starts higher, but $F$ grows faster, so $F$ is greater after $x = 4$. Stopping at $2x = 8$ gives the wrong cutoff of 8.",
+  "domain": "functions",
+  "topicSlug": "comparing-functions"
+ },
+ {
+  "question": "Function $h$ is $y = x^2$. Function $j$ is a line through $(0, 1)$ and $(4, 25)$. Which function has the greater average rate of change from $x = 2$ to $x = 5$?",
+  "options": [
+   "$h$, because its rate is 7 and the rate of $j$ is 6",
+   "$h$, because its rate is 21 and the rate of $j$ is 6",
+   "$j$, because its rate is 24 and the rate of $h$ is 21",
+   "$j$, because its rate is 6 and the rate of $h$ is 5"
+  ],
+  "correctAnswer": 0,
+  "explanation": "For $h$, the average rate is $\\frac{25 - 4}{5 - 2} = \\frac{21}{3} = 7$. The line $j$ has slope $\\frac{25 - 1}{4 - 0} = 6$ everywhere. So $h$ is greater, 7 to 6. The numbers 21 and 24 are total changes in $y$; you still have to divide by the change in $x$.",
+  "domain": "functions",
+  "topicSlug": "comparing-functions"
+ },
+ {
+  "question": "Mia and Leo each save a constant amount every week. Leo's savings, in dollars, after $x$ weeks are $y = 18x + 25$. Mia's savings are shown in the table.\n\n| Weeks | 2 | 5 | 9 |\n|---|---|---|---|\n| Savings | \\$70 | \\$115 | \\$175 |\n\nWho started with more money, and how much more?",
+  "options": [
+   "Leo, by $\\$15$",
+   "Mia, by $\\$45$",
+   "Mia, by $\\$15$",
+   "Leo, by $\\$3$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Mia saves $\\frac{115 - 70}{5 - 2} = \\$15$ a week, so two weeks before the $\\$70$ she had $70 - 30 = \\$40$. Leo started with $\\$25$, so Mia had $\\$15$ more. A difference of $\\$45$ compares Leo's start with Mia's amount at week 2, and Leo's extra $\\$3$ is per week.",
+  "domain": "functions",
+  "topicSlug": "comparing-functions"
+ },
+ {
+  "question": "Tara walks 9 blocks east and then 40 blocks north. How many blocks shorter would a straight path from start to finish be?",
+  "options": [
+   "$41$",
+   "$31$",
+   "$49$",
+   "$8$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The straight path is the hypotenuse: $\\sqrt{9^2 + 40^2} = \\sqrt{1681} = 41$ blocks. She walked $9 + 40 = 49$ blocks, so the straight path is $49 - 41 = 8$ shorter. The $41$ is the length of the straight path, not the savings.",
+  "domain": "geometry",
+  "topicSlug": "pythagorean-grade8"
+ },
+ {
+  "question": "A box is 6 inches wide, 8 inches deep and 24 inches tall. What is the length of the longest straight rod that fits inside, from a bottom corner to the opposite top corner?",
+  "options": [
+   "$10$ inches",
+   "$26$ inches",
+   "$38$ inches",
+   "$24$ inches"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Use the theorem twice. The diagonal of the bottom is $\\sqrt{6^2 + 8^2} = 10$. That diagonal and the height are legs of another right triangle: $\\sqrt{10^2 + 24^2} = \\sqrt{676} = 26$ inches. Stopping at $10$ gives a rod lying flat on the bottom.",
+  "domain": "geometry",
+  "topicSlug": "pythagorean-grade8"
+ },
+ {
+  "question": "A triangle has two sides of length 17 and a base of length 16. What is the area of the triangle?",
+  "options": [
+   "$240$",
+   "$136$",
+   "$60$",
+   "$120$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The height cuts the base in half, making a right triangle with leg 8 and hypotenuse 17. The height is $\\sqrt{17^2 - 8^2} = \\sqrt{225} = 15$, so the area is $\\frac{1}{2} \\cdot 16 \\cdot 15 = 120$. Using the slanted side 17 as the height gives $136$.",
+  "domain": "geometry",
+  "topicSlug": "pythagorean-grade8"
+ },
+ {
+  "question": "Point $A(4, -6)$ is reflected over the $y$-axis. The image is then dilated by a scale factor of $\\frac{1}{2}$ with center at the origin. Where does the point end up?",
+  "options": [
+   "$(-8, -12)$",
+   "$(2, 3)$",
+   "$(-2, -3)$",
+   "$(-4, -3)$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Reflecting over the $y$-axis changes the sign of $x$: $(-4, -6)$. The dilation multiplies both coordinates by $\\frac{1}{2}$: $(-2, -3)$. Reflecting over the $x$-axis by mistake leads to $(2, 3)$, and $(-4, -3)$ shrinks only one coordinate.",
+  "domain": "geometry",
+  "topicSlug": "transformations-grade8"
+ },
+ {
+  "question": "An exterior angle of a triangle measures $(5x + 10)°$. Its two remote interior angles measure $(3x)°$ and $50°$. What is the measure of the exterior angle?",
+  "options": [
+   "$110°$",
+   "$70°$",
+   "$60°$",
+   "$20°$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The exterior angle equals the sum of the two remote interior angles: $5x + 10 = 3x + 50$, so $2x = 40$ and $x = 20$. Then $5(20) + 10 = 110$. The value $20$ is only $x$, and $70°$ is the interior angle next to the exterior one.",
+  "domain": "geometry",
+  "topicSlug": "angles-grade8"
+ },
+ {
+  "question": "Two parallel lines are cut by a transversal. A pair of same-side interior angles measure $(2x + 15)°$ and $(3x - 10)°$. What is the measure of the larger angle?",
+  "options": [
+   "$35°$",
+   "$95°$",
+   "$65°$",
+   "$85°$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Same-side interior angles add to $180°$: $5x + 5 = 180$, so $x = 35$. The angles are $2(35) + 15 = 85°$ and $3(35) - 10 = 95°$, and the larger is $95°$. Setting the expressions equal, as if the angles were congruent, gives $65°$.",
+  "domain": "geometry",
+  "topicSlug": "angles-grade8"
+ },
+ {
+  "question": "Triangle $ABC$ has angles of $38°$ and $64°$. Which pair of angles in another triangle would guarantee that it is similar to triangle $ABC$?",
+  "options": [
+   "$52°$ and $64°$",
+   "$64°$ and $76°$",
+   "$64°$ and $78°$",
+   "$38°$ and $74°$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The third angle of triangle $ABC$ is $180° - 38° - 64° = 78°$. A triangle with $64°$ and $78°$ has $38°$ left over, so all three angles match and the triangles are similar. A triangle with $64°$ and $76°$ would have $40°$ as its third angle, not $38°$.",
+  "domain": "geometry",
+  "topicSlug": "angles-grade8"
+ },
+ {
+  "question": "A solid wooden cylinder has a radius of 5 inches and a height of 12 inches. A cone with the same radius and height is carved out of it. What volume of wood is left, in cubic inches?",
+  "options": [
+   "$400\\pi$",
+   "$300\\pi$",
+   "$100\\pi$",
+   "$200\\pi$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The cylinder is $\\pi(5)^2(12) = 300\\pi$, and the cone is one third of that, $100\\pi$. Subtract: $300\\pi - 100\\pi = 200\\pi$. Answering $100\\pi$ gives the part that was removed, not the part that is left.",
+  "domain": "geometry",
+  "topicSlug": "volume-grade8"
+ },
+ {
+  "question": "An ice cream cone has a radius of 3 centimeters and a height of 10 centimeters. It is completely filled, with half of a sphere of ice cream of the same radius on top. What is the total volume of ice cream, in cubic centimeters?",
+  "options": [
+   "$48\\pi$",
+   "$66\\pi$",
+   "$30\\pi$",
+   "$108\\pi$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The cone holds $\\frac{1}{3}\\pi(3)^2(10) = 30\\pi$. A whole sphere is $\\frac{4}{3}\\pi(3)^3 = 36\\pi$, so the half on top is $18\\pi$. The total is $48\\pi$. Adding a whole sphere gives $66\\pi$, and leaving out the $\\frac{1}{3}$ for the cone gives $108\\pi$.",
+  "domain": "geometry",
+  "topicSlug": "volume-grade8"
+ },
+ {
+  "question": "A sphere has a volume of $972\\pi$ cubic inches. What is its radius, in inches?",
+  "options": [
+   "$27$",
+   "$243$",
+   "$18$",
+   "$9$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Set $\\frac{4}{3}\\pi r^3 = 972\\pi$. Multiply by $\\frac{3}{4}$ to get $r^3 = 729$, so $r = \\sqrt[3]{729} = 9$. Taking the square root of 729 gives $27$, and dividing 729 by 3 gives $243$, but neither one undoes cubing.",
+  "domain": "geometry",
+  "topicSlug": "volume-grade8"
+ },
+ {
+  "question": "The radius of a cylinder is tripled and its height is cut in half. The new volume is how many times the original volume?",
+  "options": [
+   "$4.5$",
+   "$9$",
+   "$3$",
+   "$1.5$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In $V = \\pi r^2 h$ the radius is squared, so tripling it multiplies the volume by $3^2 = 9$. Halving the height multiplies it by $\\frac{1}{2}$, so overall the factor is $9 \\cdot \\frac{1}{2} = 4.5$. Forgetting to square the 3 gives $1.5$.",
+  "domain": "geometry",
+  "topicSlug": "volume-grade8"
+ },
+ {
+  "question": "A paper cone with a radius of 6 centimeters and a height of 10 centimeters is full of water. The water is poured into an empty cylinder with a radius of 4 centimeters. How high does the water reach in the cylinder?",
+  "options": [
+   "$30$ cm",
+   "$3.3$ cm",
+   "$7.5$ cm",
+   "$22.5$ cm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The cone holds $\\frac{1}{3}\\pi(6)^2(10) = 120\\pi$. In the cylinder, $\\pi(4)^2 h = 120\\pi$, so $h = 120 \\div 16 = 7.5$ cm. Leaving out the $\\frac{1}{3}$ gives $22.5$ cm. Taking one third of 10 works only when the two radii are equal.",
+  "domain": "geometry",
+  "topicSlug": "volume-grade8"
+ },
+ {
+  "question": "A line of best fit for quiz scores is $y = -1.8x + 64$, where $x$ is the number of hours of video games played that week. Devon played 10 hours and scored 50. What is the residual for Devon, and what does it mean?",
+  "options": [
+   "$-4$; he scored below the prediction",
+   "$4$; he scored above the prediction",
+   "$14$; he scored above the prediction",
+   "$-14$; he scored below the prediction"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The model predicts $-1.8(10) + 64 = 46$. Residual is actual minus predicted: $50 - 46 = 4$, so he did 4 points better than predicted. Subtracting in the other order gives $-4$. Using the intercept 64 as the prediction gives $-14$.",
+  "domain": "statistics",
+  "topicSlug": "scatter-plots-grade8"
+ },
+ {
+  "question": "A survey asked 120 students whether they are in band.\n\n| | Band | Not in band | Total |\n|---|---|---|---|\n| Grade 7 | 18 | 42 | 60 |\n| Grade 8 | 25 | 35 | 60 |\n| Total | 43 | 77 | 120 |\n\nWhat does the number 35 tell you?",
+  "options": [
+   "35 students are in Grade 8 and are not in band.",
+   "35 of the students surveyed are not in band.",
+   "35 more Grade 8 students skip band than join band.",
+   "35 percent of the Grade 8 students are not in band."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The 35 sits where the Grade 8 row meets the \"Not in band\" column, so it counts students who fit both. The total not in band is 77, since it includes both grades. As a percent, $\\frac{35}{60}$ is about 58%, not 35%.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "A survey of 150 students asked about sports. There are 70 seventh graders, and the rest are eighth graders. In all, 90 students play a sport, and 52 of them are eighth graders. How many seventh graders do not play a sport?",
+  "options": [
+   "$38$",
+   "$60$",
+   "$32$",
+   "$28$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "If 52 of the 90 athletes are eighth graders, then $90 - 52 = 38$ are seventh graders. That leaves $70 - 38 = 32$ seventh graders who do not play. The value $38$ is the seventh graders who do play, and $60$ is everyone who does not play, in both grades.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "People were asked where they live and whether they have a pet.\n\n| | Pet | No pet | Total |\n|---|---|---|---|\n| House | 84 | 36 | 120 |\n| Apartment | 32 | 48 | 80 |\n| Total | 116 | 84 | 200 |\n\nWhat percent of the people who live in an apartment have a pet?",
+  "options": [
+   "$28\\%$",
+   "$40\\%$",
+   "$60\\%$",
+   "$16\\%$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "\"Of the people who live in an apartment\" means the denominator is the apartment total, 80: $\\frac{32}{80} = 40\\%$. Dividing by all 200 people gives $16\\%$, and dividing by the 116 pet owners gives about $28\\%$, which answers a different question.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "Students were asked how they get to school.\n\n| | Bus | Walk | Total |\n|---|---|---|---|\n| Grade 6 | 45 | 30 | 75 |\n| Grade 8 | 35 | 40 | 75 |\n| Total | 80 | 70 | 150 |\n\nOf the students who take the bus, what fraction are in Grade 6?",
+  "options": [
+   "$\\frac{3}{10}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{7}{16}$",
+   "$\\frac{9}{16}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The group is bus riders, so divide by the Bus total: $\\frac{45}{80} = \\frac{9}{16}$. Dividing by the 75 sixth graders gives $\\frac{3}{5}$, which is the fraction of sixth graders who ride the bus. That reverses the question.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "A teacher compared students who came to a review session with students who did not.\n\n| | Passed | Did not pass | Total |\n|---|---|---|---|\n| Came to review | 42 | 8 | 50 |\n| Did not come | 60 | 40 | 100 |\n\nWhich conclusion do the data support?",
+  "options": [
+   "Review and passing are not associated, since most of the students in both groups passed the test.",
+   "Review and passing are associated, since 102 of the 150 students passed the test overall.",
+   "Review and passing are not associated, since 60 students passed without it and only 42 with it.",
+   "Review and passing are associated, since 84% of one group passed and 60% of the other did."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The groups are different sizes, so compare percents: $\\frac{42}{50} = 84\\%$ and $\\frac{60}{100} = 60\\%$. Those are quite different, which shows an association. Comparing the counts 60 and 42 is misleading, because twice as many students skipped the review.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "In a survey, 45 of 60 seventh graders like the new lunch menu. There are 80 eighth graders in the survey. How many eighth graders would have to like the menu for there to be no association between grade and liking the menu?",
+  "options": [
+   "$60$",
+   "$40$",
+   "$65$",
+   "$45$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "No association means the percents match in both groups. For seventh graders it is $\\frac{45}{60} = 75\\%$, and $75\\%$ of 80 is 60. Matching the count (45) ignores the different group sizes, and adding 20 to get $65$ compares by adding instead of by ratio.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "In a survey of 250 people, 60% are adults and the rest are teens. Of the adults, 30% prefer texting to calling. Of the teens, 75% prefer texting. How many people in the survey prefer texting?",
+  "options": [
+   "$131$",
+   "$75$",
+   "$120$",
+   "$45$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "There are $0.60 \\cdot 250 = 150$ adults and 100 teens. Texting is preferred by $0.30 \\cdot 150 = 45$ adults and $0.75 \\cdot 100 = 75$ teens, for a total of 120. Averaging the percents to $52.5\\%$ gives about $131$, but the groups are not the same size.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "The table shows relative frequencies for a whole survey group.\n\n| | Coffee | Tea | Total |\n|---|---|---|---|\n| Morning person | 0.28 | 0.12 | 0.40 |\n| Night person | 0.18 | 0.42 | 0.60 |\n| Total | 0.46 | 0.54 | 1.00 |\n\nAmong the morning people only, what is the relative frequency of choosing coffee?",
+  "options": [
+   "$0.40$",
+   "$0.70$",
+   "$0.28$",
+   "$0.61$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Limit yourself to the morning row and divide by its total: $\\frac{0.28}{0.40} = 0.70$. The $0.28$ is the share of the whole survey who are both morning people and coffee drinkers. Dividing by $0.46$ gives about $0.61$, the share of coffee drinkers who are morning people.",
+  "domain": "statistics",
+  "topicSlug": "two-way-tables"
+ },
+ {
+  "question": "Priya has a mean score of 84 on 5 quizzes. What score does she need on the 6th quiz to raise her mean to 86?",
+  "options": [
+   "$98$",
+   "$86$",
+   "$88$",
+   "$96$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Her 5 quizzes total $5 \\cdot 84 = 420$ points. A mean of 86 on 6 quizzes needs $6 \\cdot 86 = 516$ points, so she needs $516 - 420 = 96$. Scoring $88$ looks right because 86 is halfway between 84 and 88, but the 84 counts five times.",
+  "domain": "statistics",
+  "topicSlug": "data-displays-grade8"
+ },
+ {
+  "question": "A bag holds 4 red marbles and 6 blue marbles. You take out one marble, keep it, and then take out another. What is the probability that both are red?",
+  "options": [
+   "$\\frac{2}{15}$",
+   "$\\frac{2}{5}$",
+   "$\\frac{4}{25}$",
+   "$\\frac{11}{15}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The chance of red is $\\frac{4}{10}$ on the first draw. Then 3 red marbles are left out of 9, so multiply: $\\frac{4}{10} \\cdot \\frac{3}{9} = \\frac{12}{90} = \\frac{2}{15}$. The fraction $\\frac{4}{25}$ would be right if you put the marble back, and $\\frac{11}{15}$ comes from adding.",
+  "domain": "statistics",
+  "topicSlug": "probability-grade8"
+ },
+ {
+  "question": "A spinner has 4 equal sections: red, blue, green and yellow. In 80 spins it landed on red 28 times. How many more times did it land on red than the theoretical probability predicts?",
+  "options": [
+   "$24$",
+   "$8$",
+   "$7$",
+   "$20$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The theoretical probability of red is $\\frac{1}{4}$, so you expect $\\frac{1}{4} \\cdot 80 = 20$ reds. The actual count was 28, which is $28 - 20 = 8$ more. The $20$ is the expected number itself, and $24$ comes from subtracting the number of sections from 28.",
+  "domain": "statistics",
+  "topicSlug": "probability-grade8"
+ }
+]

@@ -2239,8 +2239,8 @@ export const apPhysicsCMechQuestionPool: APPhysicsCMechExitQuestion[] = [
     formSet: 'B',
   },
   {
-    question: 'A chain of linear density λ hangs vertically. If it falls under gravity and a length x has fallen, the force on the table below is:',
-    options: ['λxg', '2λxg', '3λxg', 'λxg + $\\lambda v^{2}$'],
+    question: 'A chain of linear density λ hangs vertically with its lower end just touching a table. It is released from rest. When a length x has landed on the table, the force on the table is:',
+    options: ['λxg', '2λxg', '3λxg', '4λxg'],
     correctAnswer: 2,
     explanation: 'The table supports the weight of chain already on it (λxg) plus the impulse force from the arriving links. Using dp/dt = $\\lambda v^{2}$ = λ(2gx). Total = λxg + 2λxg = 3λxg.',
     difficulty: 'hard',

@@ -363,6 +363,9 @@ export function expandMcatSlug(slug: string): string[] {
   return [slug]
 }
 
+/** More than any bank holds. The generators shuffle, then cut: a lower number serves a random part of a big bank. */
+const WHOLE_POOL = 100_000
+
 function pull(areaSlugOrKey: string, count: number, subtopicSlug?: string): McatCompetitiveQuestion[] {
   const key = areaKey(areaSlugOrKey)
   const entry = AREA_BY_SLUG.get(`mcat-area-${key}`)
@@ -373,8 +376,7 @@ function pull(areaSlugOrKey: string, count: number, subtopicSlug?: string): Mcat
   const fn = AREA_SOURCE[key]
   const fromQuiz: McatCompetitiveQuestion[] = []
   if (fn) {
-    // Ask for far more than needed so we get the whole pool, then filter.
-    const raw = fn(500, subtopicSlug)
+    const raw = fn(WHOLE_POOL, subtopicSlug)
     // Only strict-filter when the upstream pool actually carries this tag;
     // the generator already narrowed `raw` to the subtopic (mcatSubtopicPool's
     // classifier), so when no exact tag matches — untagged hand-written items,
@@ -387,7 +389,7 @@ function pull(areaSlugOrKey: string, count: number, subtopicSlug?: string): Mcat
     let source: typeof raw
     if (!subtopicSlug) source = raw
     else if (tagged.length) source = tagged
-    else source = raw.length < fn(500).length ? raw : []
+    else source = raw.length < fn(WHOLE_POOL).length ? raw : []
     for (const [i, q] of source.entries()) {
       fromQuiz.push({
         id: i,

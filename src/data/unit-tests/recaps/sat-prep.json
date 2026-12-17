@@ -1,0 +1,713 @@
+{
+ "sat-skill-linear-equations-one-var": {
+  "title": "Linear equations in one variable",
+  "lessons": [
+   "sat-linear-equations-solving",
+   "sat-linear-models-word-problems"
+  ],
+  "points": [
+   "Distribute, combine like terms, collect the variable on one side, then divide.",
+   "Clear fractions by multiplying **every** term by the common denominator.",
+   "For consecutive integers use $n, n + 1, n + 2$. For consecutive even or odd integers use $n, n + 2, n + 4$.",
+   "To find when two plans cost the same, set their expressions equal.",
+   "Same $x$ terms with different constants means no solution. Both sides identical means infinitely many. To rearrange a formula, treat the other letters as numbers."
+  ],
+  "example": {
+   "problem": "Plan A costs $\\$15$ plus $\\$0.08$ per minute. Plan B costs $\\$0.14$ per minute with no fee. For how many minutes do they cost the same?",
+   "solution": "Let $m$ be the minutes and set the costs equal: $15 + 0.08m = 0.14m$. Subtract $0.08m$: $15 = 0.06m$. Divide: $m = \\frac{15}{0.06} = 250$. Check: Plan A costs $15 + 20 = 35$ dollars, and Plan B costs $0.14 \\cdot 250 = 35$ dollars."
+  },
+  "watchOut": "Reread the last line before you answer. The question may want the largest integer, or $x + 2$, and the plain value of $x$ is usually one of the wrong answers."
+ },
+ "sat-skill-linear-equations-two-var": {
+  "title": "Linear equations in two variables",
+  "lessons": [
+   "sat-lines-slope-forms",
+   "sat-linear-models-word-problems"
+  ],
+  "points": [
+   "In $y = mx + b$, $m$ is the slope and $(0, b)$ is the $y$-intercept.",
+   "From $Ax + By = C$, solve for $y$ first: the slope is $-\\frac{A}{B}$.",
+   "For the $x$-intercept, set $y = 0$. For the $y$-intercept, set $x = 0$.",
+   "Parallel lines have the same slope. Perpendicular slopes multiply to $-1$.",
+   "With a slope and a point, use $y - y_1 = m(x - x_1)$."
+  ],
+  "example": {
+   "problem": "Line $p$ passes through $(4, -1)$ and is perpendicular to $2x - 6y = 5$. What is the equation of line $p$?",
+   "solution": "Solve the given line for $y$: $-6y = -2x + 5$, so $y = \\frac{1}{3}x - \\frac{5}{6}$. Its slope is $\\frac{1}{3}$, so line $p$ has slope $-3$. Use the point: $y + 1 = -3(x - 4)$, which gives $y = -3x + 11$. Check: $-3(4) + 11 = -1$."
+  },
+  "watchOut": "Don't read the slope straight from $2x - 6y = 5$. The slope is the number in front of $x$ only after $y$ is alone."
+ },
+ "sat-skill-linear-functions": {
+  "title": "Linear functions",
+  "lessons": [
+   "sat-linear-models-word-problems",
+   "sat-lines-slope-forms",
+   "sat-functions-notation-composition"
+  ],
+  "points": [
+   "A linear function changes by the same amount for each step in $x$. That rate is the slope.",
+   "In a model, the number multiplying the variable is the rate, with units such as dollars per hour. The constant is the starting value.",
+   "$f(5)$ means put $5$ in for $x$. $f(x) = 13$ means find the input that gives $13$.",
+   "Two values give the slope: $\\frac{f(b) - f(a)}{b - a}$. Work backward from there to $f(0)$.",
+   "A negative slope means the function decreases."
+  ],
+  "example": {
+   "problem": "For the linear function $f$, $f(3) = 20$ and $f(8) = 5$. What is $f(0)$?",
+   "solution": "Slope: $\\frac{5 - 20}{8 - 3} = \\frac{-15}{5} = -3$. So $f(x) = -3x + b$. Use $f(3) = 20$: $-9 + b = 20$, which gives $b = 29$. Since $f(0) = b$, the answer is $29$. Check: $f(8) = -24 + 29 = 5$."
+  },
+  "watchOut": "For $f(x + 3)$, replace every $x$ with $(x + 3)$ in parentheses. Adding $3$ to the final expression is a different function, $f(x) + 3$."
+ },
+ "sat-skill-systems-linear-equations": {
+  "title": "Systems of linear equations",
+  "lessons": [
+   "sat-systems-of-equations",
+   "sat-systems-linear-equations"
+  ],
+  "points": [
+   "Use substitution when a variable is already alone. Use elimination when the coefficients match or can be made to match.",
+   "For $x + y$ or $xy$, first see whether adding or subtracting the equations gives it directly.",
+   "**No solution:** the $x$ and $y$ coefficients are proportional, but the constants are not.",
+   "**Infinitely many:** everything is proportional, including the constants.",
+   "**One solution:** the slopes are different."
+  ],
+  "example": {
+   "problem": "The system $4x - 6y = 10$ and $kx + 9y = 7$ has no solution. What is $k$?",
+   "solution": "For no solution the coefficients must be proportional. From $-6$ to $9$ the factor is $\\frac{9}{-6} = -\\frac{3}{2}$. So $k = 4 \\cdot \\left(-\\frac{3}{2}\\right) = -6$. Check the constants: $10 \\cdot \\left(-\\frac{3}{2}\\right) = -15$, which is not $7$, so the lines are parallel and never meet."
+  },
+  "watchOut": "Matching coefficients alone does not prove there is no solution. Check the constants too, because they tell you whether the lines are parallel or the same."
+ },
+ "sat-skill-linear-inequalities": {
+  "title": "Linear and absolute value inequalities",
+  "lessons": [
+   "sat-linear-inequalities",
+   "sat-linear-inequalities-graphs"
+  ],
+  "points": [
+   "Solve like an equation, but flip the sign when you multiply or divide by a negative.",
+   "\"At most\" and \"no more than\" mean $\\leq$. \"At least\" means $\\geq$.",
+   "On a number line, $\\leq$ and $\\geq$ use a closed circle, and $<$ and $>$ use an open one.",
+   "$|A| \\leq 9$ means $-9 \\leq A \\leq 9$. $|A| \\geq 9$ means $A \\leq -9$ or $A \\geq 9$.",
+   "In word problems about people or items, round to the whole number that still meets the limit."
+  ],
+  "example": {
+   "problem": "What are all solutions to $|2x - 5| < 7$?",
+   "solution": "\"Less than\" means the inside is between the two values: $-7 < 2x - 5 < 7$. Add $5$ to all three parts: $-2 < 2x < 12$. Divide by $2$: $-1 < x < 6$. Test $x = 0$: $|-5| = 5$, which is less than $7$, so $0$ belongs in the solution."
+  },
+  "watchOut": "When you need at least a certain amount, round **up** to a whole number. When you can have at most an amount, round **down**."
+ },
+ "sat-skill-systems-inequalities": {
+  "title": "Systems of linear inequalities",
+  "lessons": [
+   "sat-linear-inequalities",
+   "sat-linear-inequalities-graphs"
+  ],
+  "points": [
+   "A solution must satisfy **every** inequality. Plug the point into each one.",
+   "Solve for $y$ before you graph. $y >$ means shade above the line, and $y <$ means shade below.",
+   "$<$ and $>$ have dashed lines. $\\leq$ and $\\geq$ have solid lines.",
+   "$(0, 0)$ is an easy test point unless the line passes through it.",
+   "In word problems, one inequality usually limits the number of items or hours and the other limits the money. If two regions never overlap, there is no solution."
+  ],
+  "example": {
+   "problem": "Is $(2, 1)$ a solution to the system $2x - 3y > 1$ and $y \\geq x - 1$?",
+   "solution": "Test the first inequality: $2(2) - 3(1) = 1$, and $1 > 1$ is false. The point lies on the boundary line, and the sign is strict, so it is not included. One failure is enough. Even though $1 \\geq 2 - 1$ is true, $(2, 1)$ is not a solution to the system."
+  },
+  "watchOut": "When you rewrite $3x - y < 9$, dividing by $-1$ flips the sign: $y > 3x - 9$. Forgetting the flip shades the wrong side."
+ },
+ "sat-skill-graphing-linear": {
+  "title": "Graphs of linear equations",
+  "lessons": [
+   "sat-lines-slope-forms",
+   "sat-linear-models-word-problems"
+  ],
+  "points": [
+   "Slope is rise over run: $\\frac{y_2 - y_1}{x_2 - x_1}$. Lines that fall from left to right have negative slope.",
+   "From intercepts $(a, 0)$ and $(0, b)$, the slope is $-\\frac{b}{a}$.",
+   "The $y$-intercept is the value at the start, such as a fixed cost. The slope is the cost of each additional unit.",
+   "A point is on a line if its coordinates make the equation true.",
+   "Perpendicular slopes are negative reciprocals."
+  ],
+  "example": {
+   "problem": "The graph of the cost $C$ of renting a kayak for $h$ hours is a line through $(0, 18)$ and $(4, 50)$. What do the slope and the $y$-intercept mean?",
+   "solution": "Slope: $\\frac{50 - 18}{4 - 0} = \\frac{32}{4} = 8$. Each additional hour costs $\\$8$. The $y$-intercept is $18$, the cost at $0$ hours, so there is a fixed fee of $\\$18$. The equation is $C = 8h + 18$."
+  },
+  "watchOut": "Pay attention to the axis. If a line crosses the $x$-axis at $3$, the point is $(3, 0)$, and the $3$ is not the $b$ in $y = mx + b$."
+ },
+ "sat-skill-ratios-rates-units": {
+  "title": "Ratios, rates, and units",
+  "lessons": [
+   "sat-ratios-rates-conversions",
+   "sat-ratios-proportions-percents"
+  ],
+  "points": [
+   "Find the unit rate first (the amount for one), then multiply.",
+   "Set up proportions with matching units in matching places.",
+   "Convert by multiplying by fractions equal to $1$, such as $\\frac{60 \\text{ min}}{1 \\text{ h}}$, so the unit you don't want cancels.",
+   "Density is $\\frac{\\text{mass}}{\\text{volume}}$, so mass is density times volume.",
+   "In a ratio $a:b$, the whole has $a + b$ parts."
+  ],
+  "example": {
+   "problem": "Convert $54$ kilometers per hour to meters per second.",
+   "solution": "Write each conversion as a fraction: $\\frac{54 \\text{ km}}{1 \\text{ h}} \\cdot \\frac{1000 \\text{ m}}{1 \\text{ km}} \\cdot \\frac{1 \\text{ h}}{3600 \\text{ s}}$. The km and the h cancel, which leaves $\\frac{54000}{3600} = 15$ meters per second. It makes sense that the number is smaller, because anything covers far less distance in one second than in one hour."
+  },
+  "watchOut": "Watch for a change in units inside the problem, such as bottles per $8$ minutes but a question about $3$ hours. Convert before you multiply."
+ },
+ "sat-skill-percentages": {
+  "title": "Percentages",
+  "lessons": [
+   "sat-percents-variation-mixtures",
+   "sat-ratios-proportions-percents"
+  ],
+  "points": [
+   "Use multipliers: up $12\\%$ is $\\times 1.12$, and down $12\\%$ is $\\times 0.88$.",
+   "Percent change is $\\frac{\\text{new} - \\text{old}}{\\text{old}}$.",
+   "For several changes in a row, multiply the multipliers. Don't add the percents.",
+   "To get back to the original, divide by the multiplier.",
+   "If tax and tip are both based on the meal price, find each from that price and add them. In mixtures, follow the amount of the pure substance."
+  ],
+  "example": {
+   "problem": "A price rises $40\\%$ and then falls $25\\%$. The final price is $\\$84$. What was the original price, and what was the overall percent change?",
+   "solution": "Multiply the factors: $1.4 \\cdot 0.75 = 1.05$. So $1.05p = 84$, and $p = \\frac{84}{1.05} = 80$. The original price was $\\$80$, and the overall change is an increase of $5\\%$. Subtracting $40 - 25$ would give $15\\%$, which is wrong because the second percent is taken of a larger price."
+  },
+  "watchOut": "To undo a $20\\%$ discount, don't add $20\\%$ back. Divide by $0.80$, because the percent was taken of the original price."
+ },
+ "sat-skill-one-variable-data": {
+  "title": "Center and spread of data",
+  "lessons": [
+   "sat-center-spread",
+   "sat-statistics-data-interpretation"
+  ],
+  "points": [
+   "Mean is the sum divided by the count. Median is the middle value of the **ordered** list.",
+   "Outliers pull the mean toward them. The median and the interquartile range barely change.",
+   "Standard deviation measures distance from the mean. Data close together has a small one.",
+   "Adding a constant to every value shifts the mean and median but not the spread. Multiplying by $3$ multiplies both center and spread by $3$.",
+   "The interquartile range covers the middle $50\\%$."
+  ],
+  "example": {
+   "problem": "A data set is $\\{6, 8, 9, 11, 41\\}$. The $41$ is corrected to $11$. What happens to the mean and the median?",
+   "solution": "Before: the sum is $75$, so the mean is $15$, and the median is $9$. After: the list is $6, 8, 9, 11, 11$, with a sum of $45$ and a mean of $9$. The middle value is still $9$. The mean drops by $6$, and the median does not change."
+  },
+  "watchOut": "Equal means do not imply equal spreads. Two data sets can both have a mean of $50$ while one is packed together and the other is spread out."
+ },
+ "sat-skill-two-variable-data": {
+  "title": "Scatterplots, models, and two-way tables",
+  "lessons": [
+   "sat-scatterplots-best-fit",
+   "sat-scatterplots-line-fit",
+   "sat-exponential-graphs-models"
+  ],
+  "points": [
+   "In a line of best fit, the slope is the **predicted** change in $y$ for each increase of $1$ in $x$. The $y$-intercept is the prediction at $x = 0$.",
+   "If the actual value is greater than the prediction, the point is above the line.",
+   "Adding a constant amount means linear. Multiplying by a constant factor means exponential. Rising and then falling evenly suggests quadratic.",
+   "Points close to a line show a strong association.",
+   "An association does not prove a cause."
+  ],
+  "example": {
+   "problem": "The line $y = 3.5x + 20$ predicts a plant's height in cm after $x$ weeks. At week $6$ the plant is $38$ cm tall. Is its point above or below the line, and by how much?",
+   "solution": "Prediction at $x = 6$: $3.5(6) + 20 = 41$ cm. The actual height is $38$ cm. Since $38 < 41$, the point is below the line by $3$ cm. The slope means that the predicted height grows $3.5$ cm each week, and $20$ cm is the predicted height at the start."
+  },
+  "watchOut": "To tell linear from exponential data, check both the differences and the ratios between $y$-values. Constant differences mean linear, and constant ratios mean exponential."
+ },
+ "sat-skill-probability": {
+  "title": "Probability and conditional probability",
+  "lessons": [
+   "sat-tables-probability",
+   "sat-probability-two-way-tables"
+  ],
+  "points": [
+   "Probability is $\\frac{\\text{outcomes you want}}{\\text{all possible outcomes}}$, and it is always from $0$ to $1$.",
+   "\"Given that\" or \"from the band members\" shrinks the denominator to that group.",
+   "Independent events: multiply. Without replacement, lower the counts after the first draw.",
+   "Not $A$: subtract the probability of $A$ from $1$.",
+   "To compare groups of different sizes, compare proportions, not counts."
+  ],
+  "example": {
+   "problem": "A bag has $4$ green and $6$ white tiles. Two tiles are drawn without replacement. What is the probability that both are green?",
+   "solution": "First draw: $4$ of the $10$ tiles are green, so $\\frac{4}{10}$. One green tile is now gone, which leaves $3$ green tiles out of $9$, so the second draw is $\\frac{3}{9}$. Multiply: $\\frac{4}{10} \\cdot \\frac{3}{9} = \\frac{12}{90} = \\frac{2}{15}$. Using $\\frac{4}{10}$ twice would mean that you put the first tile back."
+  },
+  "watchOut": "\"Dog owners who own cats\" and \"cat owners who own dogs\" have the same top number but different bottoms. Find the group named as the starting group."
+ },
+ "sat-skill-sample-inference": {
+  "title": "Samples and margin of error",
+  "lessons": [
+   "sat-sampling-study-design",
+   "sat-data-statistics"
+  ],
+  "points": [
+   "A random sample lets you generalize, but only to the population it was drawn from.",
+   "The margin of error gives a plausible range: $52\\%$ with a margin of $3\\%$ means $49\\%$ to $55\\%$.",
+   "Larger random samples have smaller margins of error.",
+   "Volunteers, a single location, or one type of user create bias. A larger sample does not fix bias.",
+   "To estimate a total, multiply the sample proportion by the population size."
+  ],
+  "example": {
+   "problem": "A random sample of $400$ of a city's $30{,}000$ households finds that $18\\%$ compost, with a margin of error of $2\\%$. About how many households in the city compost?",
+   "solution": "Plausible range for the percent: $18\\% - 2\\% = 16\\%$ to $18\\% + 2\\% = 20\\%$. Apply it to all households: $0.16 \\cdot 30000 = 4800$ and $0.20 \\cdot 30000 = 6000$. So it is plausible that between $4{,}800$ and $6{,}000$ households compost. The best single estimate is $0.18 \\cdot 30000 = 5400$."
+  },
+  "watchOut": "A margin of error never makes a result certain, and it does not describe individual people. Say \"the true percent is plausibly between,\" and nothing stronger."
+ },
+ "sat-skill-statistical-claims": {
+  "title": "Evaluating statistical claims",
+  "lessons": [
+   "sat-sampling-study-design",
+   "sat-data-statistics"
+  ],
+  "points": [
+   "**Random assignment** to groups supports a claim about cause.",
+   "**Random selection** from a population supports generalizing to that population.",
+   "An observational study, where people choose for themselves, supports only an association.",
+   "A confounding variable affects both things, such as hot weather raising both ice cream sales and swimming.",
+   "A control or placebo group shows what would have happened without the treatment. Tiny samples and leading questions weaken any claim."
+  ],
+  "example": {
+   "problem": "Researchers randomly assign $90$ volunteers to walk daily or not. After $8$ weeks, the walkers sleep longer. What can they conclude?",
+   "solution": "Ask two questions. Were people randomly assigned? Yes, so the walking likely caused the longer sleep. Were they randomly selected from a population? No, they volunteered, so the result may not apply to everyone. Conclusion: daily walking likely caused longer sleep for people like these volunteers."
+  },
+  "watchOut": "Don't mix up the two kinds of random. Assignment tells you about cause, and selection tells you who the result applies to."
+ },
+ "sat-skill-equivalent-expressions": {
+  "title": "Equivalent expressions",
+  "lessons": [
+   "sat-polynomial-operations-factoring",
+   "sat-exponent-rules-scientific-notation",
+   "sat-radicals-rational-exponents"
+  ],
+  "points": [
+   "When you subtract a polynomial, change the sign of every term in it.",
+   "$(a + b)^2 = a^2 + 2ab + b^2$ and $a^2 - b^2 = (a + b)(a - b)$.",
+   "$x^2 + bx + c$ is a perfect square when $c = \\left(\\frac{b}{2}\\right)^2$.",
+   "Exponents: add to multiply, subtract to divide, multiply for a power of a power. $x^{-n} = \\frac{1}{x^n}$ and $8^{2/3} = (\\sqrt[3]{8})^2 = 4$.",
+   "To simplify a fraction, factor first and then cancel whole factors."
+  ],
+  "example": {
+   "problem": "Simplify $\\frac{2x^2 - 18}{x^2 + 5x + 6}$ for $x \\neq -2, -3$.",
+   "solution": "Factor the top: $2(x^2 - 9) = 2(x - 3)(x + 3)$. Factor the bottom: $(x + 2)(x + 3)$. Cancel the shared factor $(x + 3)$: $\\frac{2(x - 3)}{x + 2}$. Check with $x = 0$: the original is $\\frac{-18}{6} = -3$, and the answer is $\\frac{-6}{2} = -3$."
+  },
+  "watchOut": "To test whether two expressions are equivalent, plug in an easy number such as $x = 2$. If the values differ, they are not equivalent."
+ },
+ "sat-skill-nonlinear-equations": {
+  "title": "Nonlinear equations",
+  "lessons": [
+   "sat-quadratics-solving",
+   "sat-exponential-radical-equations",
+   "sat-polynomial-rational-expressions"
+  ],
+  "points": [
+   "Quadratic: set one side to $0$, then factor or use $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+   "Discriminant $b^2 - 4ac$: positive means two real solutions, zero means one, negative means none.",
+   "Rational: multiply by the denominator and reject any value that makes it $0$.",
+   "Radical: square both sides, then check for extra solutions.",
+   "Exponential: use the same base on both sides and match the exponents."
+  ],
+  "example": {
+   "problem": "For what values of $c$ does $3x^2 - 12x + c = 0$ have no real solutions?",
+   "solution": "No real solutions means the discriminant is negative. Here $a = 3$ and $b = -12$, so $b^2 - 4ac = 144 - 12c$. Solve $144 - 12c < 0$: $144 < 12c$, so $c > 12$. Check $c = 13$: $144 - 156 = -12$, which is negative, so there are no real solutions."
+  },
+  "watchOut": "$x^2 = 5x$ has two solutions. Dividing both sides by $x$ loses $x = 0$, so move everything to one side and factor."
+ },
+ "sat-skill-nonlinear-functions": {
+  "title": "Nonlinear functions",
+  "lessons": [
+   "sat-quadratics-graphs",
+   "sat-exponential-growth-decay",
+   "sat-functions-notation-composition"
+  ],
+  "points": [
+   "Factored form $(x - 2)(x + 5)$ shows the $x$-intercepts, $2$ and $-5$.",
+   "Vertex form $(x - h)^2 + k$ shows the vertex $(h, k)$ and the minimum or maximum value $k$.",
+   "For a half-life of $8$ days, count the number of halvings: $\\frac{\\text{time}}{8}$.",
+   "For $f(g(x))$, put all of $g(x)$ in place of $x$ in $f$.",
+   "For $f(x) = b^x$, $\\frac{f(p)}{f(q)} = b^{p - q}$."
+  ],
+  "example": {
+   "problem": "What is the minimum value of $f(x) = x^2 - 8x + 3$?",
+   "solution": "Find the $x$-value of the vertex: $x = -\\frac{b}{2a} = \\frac{8}{2} = 4$. Plug it in: $f(4) = 16 - 32 + 3 = -13$. The parabola opens upward, so the minimum value is $-13$, and it occurs at $x = 4$. Completing the square agrees: $f(x) = (x - 4)^2 - 13$."
+  },
+  "watchOut": "\"Where\" the minimum occurs is an $x$-value. The minimum \"value\" is the $y$-value. Check which of the two the question wants."
+ },
+ "sat-skill-quadratic-equations": {
+  "title": "Quadratic equations",
+  "lessons": [
+   "sat-quadratics-solving",
+   "sat-quadratic-equations",
+   "sat-quadratics-word-problems"
+  ],
+  "points": [
+   "Get $0$ on one side before factoring. If $(x - 3)(x + 5) = 0$, then $x = 3$ or $x = -5$.",
+   "$x^2 = k$ has two solutions when $k > 0$: $\\pm\\sqrt{k}$.",
+   "The roots add to $-\\frac{b}{a}$ and multiply to $\\frac{c}{a}$.",
+   "To complete the square, add $\\left(\\frac{b}{2}\\right)^2$ to both sides.",
+   "The discriminant $b^2 - 4ac$ tells the number of real solutions. Use it when the question gives an unknown such as $k$."
+  ],
+  "example": {
+   "problem": "One solution of $x^2 + kx - 24 = 0$ is $x = 3$. What are $k$ and the other solution?",
+   "solution": "The roots multiply to $-24$, so the other root is $\\frac{-24}{3} = -8$. The roots add to $-k$: $3 + (-8) = -5$, so $k = 5$. Check by plugging in $3$: $9 + 15 - 24 = 0$. The equation is $(x - 3)(x + 8) = 0$."
+  },
+  "watchOut": "The sum of the roots is $-\\frac{b}{a}$, with a negative sign. In $2x^2 - 8x + 6 = 0$, the sum is $\\frac{8}{2} = 4$, not $-4$."
+ },
+ "sat-skill-quadratic-graphs": {
+  "title": "Graphs of quadratics",
+  "lessons": [
+   "sat-quadratics-graphs",
+   "sat-quadratic-equations"
+  ],
+  "points": [
+   "In $y = a(x - h)^2 + k$, the vertex is $(h, k)$. It opens up if $a > 0$ and down if $a < 0$.",
+   "In standard form, the vertex is at $x = -\\frac{b}{2a}$, and the $y$-intercept is $(0, c)$.",
+   "In $y = a(x - p)(x - q)$, the $x$-intercepts are $p$ and $q$, and the vertex is halfway between them.",
+   "The domain is all real numbers. The range starts or ends at $k$.",
+   "Use the vertex and the direction to count $x$-intercepts."
+  ],
+  "example": {
+   "problem": "A parabola crosses the $x$-axis at $-1$ and $7$ and passes through $(0, 14)$. What is its vertex?",
+   "solution": "Start with $y = a(x + 1)(x - 7)$. Plug in $(0, 14)$: $14 = a(1)(-7)$, so $a = -2$. The vertex is halfway between the intercepts: $x = \\frac{-1 + 7}{2} = 3$. Then $y = -2(4)(-4) = 32$. The vertex is $(3, 32)$, and it is a maximum because $a$ is negative."
+  },
+  "watchOut": "In $y = (x - 3)^2 + 5$, the vertex has $x = 3$, not $-3$. The sign inside the parentheses is the opposite of the coordinate."
+ },
+ "sat-skill-exponential-functions": {
+  "title": "Exponential functions",
+  "lessons": [
+   "sat-exponential-growth-decay",
+   "sat-exponential-graphs-models"
+  ],
+  "points": [
+   "In $y = a(b)^x$, $a$ is the value at $x = 0$, and $b$ is the factor for each step.",
+   "The growth **factor** is $1.07$, and the growth **rate** is $7\\%$. For decay, $0.95$ means losing $5\\%$.",
+   "From a table, divide each value by the one before it to get $b$.",
+   "If the factor applies every $6$ hours, the exponent is $\\frac{t}{6}$.",
+   "To change units of time, rewrite the exponent: $10$ years per decade gives $(1.03)^{10d}$."
+  ],
+  "example": {
+   "problem": "A colony has $250$ bacteria and triples every $4$ hours. Write a model for $t$ hours, and find the count after $12$ hours.",
+   "solution": "The starting value is $250$ and the factor is $3$. The tripling takes $4$ hours, so the exponent is $\\frac{t}{4}$: $N = 250(3)^{t/4}$. After $12$ hours the exponent is $3$, so $N = 250 \\cdot 27 = 6750$. Check at $t = 4$: $250 \\cdot 3 = 750$, one tripling."
+  },
+  "watchOut": "Don't mix up $\\frac{t}{6}$ and $6t$. Test your model: plug in one full period, and the amount should change by exactly one factor."
+ },
+ "sat-skill-polynomial-rational": {
+  "title": "Polynomials and rational expressions",
+  "lessons": [
+   "sat-polynomial-division-zeros-graphs",
+   "sat-polynomial-rational-expressions",
+   "sat-polynomial-operations-factoring"
+  ],
+  "points": [
+   "Remainder theorem: dividing $p(x)$ by $x - a$ leaves the remainder $p(a)$. If $p(a) = 0$, then $x - a$ is a factor.",
+   "A squared factor such as $(x - 1)^2$ makes the graph touch the $x$-axis without crossing.",
+   "A fraction is undefined where its denominator is $0$.",
+   "Add fractions with a common denominator, and multiply across for products.",
+   "To solve, multiply every term by the common denominator and check for values that are not allowed."
+  ],
+  "example": {
+   "problem": "If $x + 2$ is a factor of $p(x) = x^3 + kx^2 - 4x + 4$, what is $k$?",
+   "solution": "Since $x + 2 = x - (-2)$, the factor tells you $p(-2) = 0$. Plug in: $(-2)^3 + k(-2)^2 - 4(-2) + 4 = -8 + 4k + 8 + 4 = 4k + 4$. Set it equal to zero: $4k + 4 = 0$, so $k = -1$."
+  },
+  "watchOut": "A fraction equals $0$ only where its top is $0$ **and** its bottom is not. In $\\frac{x^2 - 9}{x - 3}$, $x = 3$ is not allowed."
+ },
+ "sat-skill-radicals-absolute-complex": {
+  "title": "Radicals and absolute value",
+  "lessons": [
+   "sat-radicals-rational-exponents",
+   "sat-exponential-radical-equations",
+   "sat-linear-inequalities"
+  ],
+  "points": [
+   "Pull out the largest perfect square: $\\sqrt{45} = \\sqrt{9 \\cdot 5} = 3\\sqrt{5}$. Combine only like radicals.",
+   "$x^{m/n} = \\sqrt[n]{x^m}$, and a negative exponent means one over.",
+   "For a radical equation, isolate the root, square, and check your answers.",
+   "$|A| = 9$ splits into $A = 9$ or $A = -9$. $|A| = 0$ has one solution, and $|A|$ equal to a negative number has none.",
+   "$|A| < c$ is \"between.\" $|A| > c$ is \"outside.\""
+  ],
+  "example": {
+   "problem": "Solve $|3x - 4| + 2 = 13$.",
+   "solution": "Get the absolute value alone first: $|3x - 4| = 11$. Now split it into two equations. If $3x - 4 = 11$, then $3x = 15$ and $x = 5$. If $3x - 4 = -11$, then $3x = -7$ and $x = -\\frac{7}{3}$. Check $x = 5$: $|11| + 2 = 13$."
+  },
+  "watchOut": "$\\sqrt{16} + \\sqrt{9} = 4 + 3 = 7$, but $\\sqrt{16 + 9} = 5$. You can split a root over multiplication, never over addition."
+ },
+ "sat-skill-function-notation-transformations": {
+  "title": "Function notation and transformations",
+  "lessons": [
+   "sat-functions-notation-composition",
+   "sat-function-transformations-graphs"
+  ],
+  "points": [
+   "$f(2) = 7$ means that the point $(2, 7)$ is on the graph.",
+   "For $f(g(3))$, work from the inside out: find $g(3)$, then put the result into $f$.",
+   "Changes **outside** move the graph up or down: $f(x) + 4$ goes up $4$.",
+   "Changes **inside** move it left or right, in the opposite direction: $f(x + 2)$ goes left $2$.",
+   "$-f(x)$ reflects over the $x$-axis. $f(-x)$ reflects over the $y$-axis. Domain means allowed inputs, and range means outputs."
+  ],
+  "example": {
+   "problem": "The point $(5, -2)$ is on the graph of $y = f(x)$. What point must be on the graph of $y = -f(x - 3) + 1$?",
+   "solution": "Handle the inside first: $x - 3$ moves the graph right $3$, so $x = 5 + 3 = 8$. Then work on the output: $f(5) = -2$, the negative sign makes it $2$, and adding $1$ makes it $3$. The point is $(8, 3)$. Check: at $x = 8$, $-f(5) + 1 = 2 + 1 = 3$."
+  },
+  "watchOut": "$f(g(x))$ and $g(f(x))$ are usually different. The function written closest to $x$ goes first."
+ },
+ "sat-skill-area-volume": {
+  "title": "Area and volume",
+  "lessons": [
+   "sat-area-volume",
+   "sat-geometry-basics"
+  ],
+  "points": [
+   "Area: triangle $\\frac{1}{2}bh$, trapezoid $\\frac{1}{2}(b_1 + b_2)h$, circle $\\pi r^2$, regular polygon $\\frac{1}{2}(\\text{apothem})(\\text{perimeter})$.",
+   "Volume: prism or cylinder is base area times height. Cones and pyramids are $\\frac{1}{3}$ of that. A sphere is $\\frac{4}{3}\\pi r^3$, and a hemisphere is half a sphere.",
+   "Split a combined solid into parts and add.",
+   "Scaling lengths by $k$ scales area by $k^2$ and volume by $k^3$."
+  ],
+  "example": {
+   "problem": "A cone with radius $6$ and height $10$ sits on top of a cylinder with radius $6$ and height $5$. What is the total volume?",
+   "solution": "Cylinder: $\\pi r^2 h = \\pi(36)(5) = 180\\pi$. Cone: $\\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi(36)(10) = 120\\pi$. Add the parts: $180\\pi + 120\\pi = 300\\pi$. The two solids share a circular face, but that does not change the volume."
+  },
+  "watchOut": "Check for diameter versus radius, and for slant height versus height. The volume of a cone uses the straight-up height, not the slanted side."
+ },
+ "sat-skill-lines-angles-triangles": {
+  "title": "Lines, angles, and triangles",
+  "lessons": [
+   "sat-angles-triangles",
+   "sat-lines-slope-forms"
+  ],
+  "points": [
+   "Complementary angles add to $90^\\circ$, and supplementary angles add to $180^\\circ$. Vertical angles are equal.",
+   "A triangle's angles add to $180^\\circ$. A polygon with $n$ sides has an interior sum of $(n - 2) \\cdot 180^\\circ$.",
+   "Similar triangles have proportional sides, so set up matching ratios for shadows and heights.",
+   "Distance is $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. A midpoint averages the coordinates.",
+   "Parallel lines make equal corresponding angles."
+  ],
+  "example": {
+   "problem": "Triangle $ABC$ is similar to triangle $DEF$. $AB = 8$, $BC = 14$, and $DE = 12$. What is $EF$?",
+   "solution": "Match the letters in order: $AB$ goes with $DE$, and $BC$ goes with $EF$. The scale factor is $\\frac{12}{8} = 1.5$. So $EF = 1.5 \\cdot 14 = 21$. Adding the difference, $12 - 8 = 4$, would give $18$, but similar figures grow by multiplying, not by adding."
+  },
+  "watchOut": "After you find $x$, look back at the question. It may ask for the angle itself, so you need to put $x$ back into the expression."
+ },
+ "sat-skill-right-triangles-trig": {
+  "title": "Right triangles and trigonometry",
+  "lessons": [
+   "sat-trigonometry",
+   "sat-geometry-trigonometry"
+  ],
+  "points": [
+   "Pythagorean theorem: $a^2 + b^2 = c^2$, with $c$ across from the right angle.",
+   "$\\sin = \\frac{\\text{opp}}{\\text{hyp}}$, $\\cos = \\frac{\\text{adj}}{\\text{hyp}}$, $\\tan = \\frac{\\text{opp}}{\\text{adj}} = \\frac{\\sin}{\\cos}$.",
+   "$30$-$60$-$90$: the side across from $30^\\circ$ is half the hypotenuse, and the other leg is $\\sqrt{3}$ times it. $45$-$45$-$90$: the hypotenuse is $\\sqrt{2}$ times a leg.",
+   "$\\sin x^\\circ = \\cos(90^\\circ - x^\\circ)$.",
+   "Similar right triangles have the same trig ratios."
+  ],
+  "example": {
+   "problem": "In right triangle $ABC$, angle $C$ is $90^\\circ$, $\\cos A = \\frac{12}{13}$, and $AC = 36$. What is $BC$?",
+   "solution": "Cosine is adjacent over hypotenuse: $\\frac{AC}{AB} = \\frac{12}{13}$. Since $36 = 3 \\cdot 12$, the hypotenuse is $3 \\cdot 13 = 39$. Now use the theorem: $BC = \\sqrt{39^2 - 36^2} = \\sqrt{225} = 15$. This is a 5-12-13 triangle multiplied by $3$."
+  },
+  "watchOut": "Sketch the triangle and label the sides from the angle in the question. The side opposite $A$ is the side next to $B$."
+ },
+ "sat-skill-circles": {
+  "title": "Circles",
+  "lessons": [
+   "sat-circles-coordinate-geometry",
+   "sat-circles",
+   "sat-trigonometry"
+  ],
+  "points": [
+   "$(x - h)^2 + (y - k)^2 = r^2$ has center $(h, k)$. For $x^2 + y^2 - 8x + 6y = 0$, complete the square first.",
+   "In degrees, arc length and sector area are $\\frac{\\theta}{360}$ of the circumference or area. In radians, arc length is $r\\theta$ and sector area is $\\frac{1}{2}r^2\\theta$.",
+   "$180^\\circ = \\pi$ radians.",
+   "An inscribed angle is half of its arc or central angle.",
+   "A tangent is perpendicular to the radius where they touch."
+  ],
+  "example": {
+   "problem": "Find the center and radius of $x^2 + y^2 + 4x - 10y = 20$.",
+   "solution": "Group the terms: $(x^2 + 4x) + (y^2 - 10y) = 20$. Add $4$ and $25$ to both sides: $(x^2 + 4x + 4) + (y^2 - 10y + 25) = 49$. Factor: $(x + 2)^2 + (y - 5)^2 = 49$. The center is $(-2, 5)$ and the radius is $\\sqrt{49} = 7$."
+  },
+  "watchOut": "When you complete the square, add the new numbers to **both** sides. Otherwise the radius will be wrong even if the center is right."
+ },
+ "sat-skill-central-ideas-details": {
+  "title": "Central ideas and details",
+  "lessons": [
+   "sat-central-ideas",
+   "sat-central-ideas-details"
+  ],
+  "points": [
+   "For the main idea, sum up the text in your own words first. The answer should cover the whole text, including any turn after \"but\" or \"yet.\"",
+   "For \"according to the text,\" find the sentence that answers the question. The right answer restates it in different words.",
+   "In a story, ask what the passage shows about the character, not only what happens.",
+   "Cross out answers that are too narrow, too broad, or that add something the text never says."
+  ],
+  "example": {
+   "problem": "A text says: \"Early bicycles had no tires, and riders felt every stone. Rubber tires changed more than comfort: they gripped the road, so riders could go faster and turn safely.\" What is the main idea?",
+   "solution": "The text mentions comfort and then turns: \"changed more than comfort.\" The rest is about grip, speed, and safe turns. So the main idea is that rubber tires improved how bicycles performed, not just how they felt. \"Early bicycles were uncomfortable\" is true, but it covers only the opening."
+  },
+  "watchOut": "An answer that copies words from the text can still be wrong. Check its meaning against the text, not its vocabulary."
+ },
+ "sat-skill-inferences": {
+  "title": "Inferences",
+  "lessons": [
+   "sat-inferences"
+  ],
+  "points": [
+   "When the text ends in a blank, list the facts you are given and ask what they add up to. The right answer uses all of them.",
+   "Keep to the limits of the evidence. A survey taken at one time cannot show which thing came first.",
+   "Look for a general rule followed by a case, then apply the rule to the case.",
+   "Wrong answers often go too far, reverse cause and effect, or repeat a fact without drawing a conclusion."
+  ],
+  "example": {
+   "problem": "\"Copper tools appear at the site only in layers formed after 3000 BCE. A trench at the site exposed a layer with several copper tools. This layer most likely ______\"",
+   "solution": "Rule: copper tools appear only in layers after 3000 BCE. Case: this layer contains copper tools. Put them together: the layer most likely formed after 3000 BCE. You cannot say that the tools were made at the site or that the layer is the oldest with copper, because neither fact tells you that."
+  },
+  "watchOut": "If you need to add \"maybe because...\" to make an answer work, it is not supported. Choose the one that needs no extra story."
+ },
+ "sat-skill-command-of-evidence": {
+  "title": "Command of evidence",
+  "lessons": [
+   "sat-evidence-textual",
+   "sat-evidence-quantitative",
+   "sat-command-evidence"
+  ],
+  "points": [
+   "Underline the claim and break it into parts. The right evidence matches every part.",
+   "To support a hypothesis, ask: if it were true, what result would you expect to see?",
+   "To weaken it, look for a result that should not happen if the claim is true.",
+   "For tables and graphs, check the labels, the units, and the group. Then choose the numbers that make the comparison in the claim.",
+   "For quotations, pick the line that shows the idea itself, not just the same topic."
+  ],
+  "example": {
+   "problem": "Claim: \"Shade, more than watering, helped the seedlings survive.\" Results: shade only, 80 percent survived; water only, 45 percent; neither, 40 percent. Which data best support the claim?",
+   "solution": "The claim compares shade with watering, so you need both numbers. Shade only: 80 percent. Water only: 45 percent. The 40 percent with neither is a useful baseline: water added 5 points, and shade added 40. Quoting only \"80 percent survived with shade\" leaves out the comparison."
+  },
+  "watchOut": "A choice can quote the data correctly and still be wrong. After you check the numbers, ask whether they prove **this** claim."
+ },
+ "sat-skill-words-in-context": {
+  "title": "Words in context",
+  "lessons": [
+   "sat-words-in-context-blanks",
+   "sat-words-in-context-meaning",
+   "sat-vocabulary-context"
+  ],
+  "points": [
+   "Read the whole sentence, cover the choices, and predict your own word for the blank.",
+   "Use the clue. A colon or dash often introduces the definition. \"Though\" and \"but\" signal the opposite of what came before.",
+   "Check whether the word should be positive, negative, or neutral.",
+   "Then test for exact meaning. Two choices may be close, but only one fits the clue.",
+   "Common words can have less common meanings, so try each one in the sentence."
+  ],
+  "example": {
+   "problem": "\"The guide's answers were ______: she replied to every question in five words or fewer.\" Which word fits: friendly, terse, or evasive?",
+   "solution": "The colon introduces the explanation: five words or fewer. So predict \"very short.\" \"Terse\" means brief, so it fits. \"Evasive\" means avoiding the question, but she replied to every one. \"Friendly\" might be true, but nothing in the sentence points to it."
+  },
+  "watchOut": "Don't pick a word because it sounds impressive, and don't skip one because you don't know it. Rule out the words you do know first."
+ },
+ "sat-skill-text-structure-purpose": {
+  "title": "Text structure and purpose",
+  "lessons": [
+   "sat-text-purpose",
+   "sat-text-structure-function"
+  ],
+  "points": [
+   "**Main purpose** is why the whole text was written: to explain, argue, correct, describe, or question.",
+   "**Function** of a sentence is the job it does for the sentences around it: gives an example, shifts the focus, corrects a belief, adds caution, or sets up a later event.",
+   "Read the sentence before and the sentence after. Signal words such as \"yet\" and \"for example\" show the link.",
+   "For structure, describe each part in order and match every step in the answer."
+  ],
+  "example": {
+   "problem": "\"Tomatoes were once feared as poison in parts of Europe. Today they are a basic food there. The change came slowly, as gardeners grew them first for their looks.\" What does the third sentence do?",
+   "solution": "Sentence 1 gives an old belief. Sentence 2 gives the situation now. Sentence 3 fills the gap between them by telling how the change happened. So its function is to explain how opinion shifted. \"It describes why gardeners liked tomatoes\" names one detail and misses its job in the text."
+  },
+  "watchOut": "Every part of the answer must be true. If it says \"lists examples and then rejects them,\" find the examples and the rejection before you choose it."
+ },
+ "sat-skill-cross-text-connections": {
+  "title": "Cross-text connections",
+  "lessons": [
+   "sat-cross-text-positions",
+   "sat-cross-text-agreement"
+  ],
+  "points": [
+   "After each text, write its claim in about six words.",
+   "Then name the link: agrees, disagrees, limits, explains in another way, or gives an example.",
+   "For \"how would the author respond,\" use a point that the responding text actually makes.",
+   "Many authors partly agree. They accept a fact but question the cause, the method, or how far it applies.",
+   "For shared ground, look for a point that both texts support."
+  ],
+  "example": {
+   "problem": "Text 1: Homework raises test scores, so schools should assign more. Text 2: In the studies that show gains, the gains stop after about an hour of homework a night. How would the author of Text 2 respond to Text 1?",
+   "solution": "Text 1's claim: more homework is better. Text 2's point: it helps only up to about an hour. So the author of Text 2 would accept that homework can raise scores but say that adding more and more will not keep raising them. An answer that says homework has no effect goes too far, because Text 2 mentions gains."
+  },
+  "watchOut": "Keep the authors straight. A common trap gives the right idea but assigns it to the wrong text."
+ },
+ "sat-skill-rhetorical-synthesis": {
+  "title": "Rhetorical synthesis",
+  "lessons": [
+   "sat-rhetorical-synthesis",
+   "sat-effective-language-use"
+  ],
+  "points": [
+   "Skip to the goal and underline the key words, such as \"similarity,\" \"unfamiliar audience,\" or \"hypothesis.\"",
+   "Match the goal exactly. A similarity needs both subjects and what they share. A hypothesis is what the researchers **expected**, not what they found.",
+   "For an unfamiliar audience, the sentence must say what the subject is.",
+   "All of the choices are usually accurate, so being true is not enough.",
+   "If the goal limits you to one trait or one year, leave out the rest."
+  ],
+  "example": {
+   "problem": "Notes: (1) The kiwi and the ostrich are flightless birds. (2) The kiwi is the size of a chicken. (3) The ostrich can weigh over 100 kg. (4) The kiwi lives in New Zealand. Goal: emphasize a difference in size.",
+   "solution": "The key words are \"difference\" and \"size,\" so you need a size for each bird: \"While the kiwi is only as big as a chicken, the ostrich can weigh over 100 kg.\" \"Both birds are flightless\" is a similarity. \"The kiwi lives in New Zealand\" is about place. Both are true, but neither one meets the goal."
+  },
+  "watchOut": "Don't choose the sentence that sounds best or says the most. Ask, \"Would this sentence alone do the job in the goal?\""
+ },
+ "sat-skill-transitions": {
+  "title": "Transitions",
+  "lessons": [
+   "sat-transitions",
+   "sat-transitions-organization"
+  ],
+  "points": [
+   "Sum up the sentence before the blank and the sentence after it. Then name how they relate.",
+   "**Result:** consequently, therefore, thus. **Contrast:** however, nonetheless, by contrast.",
+   "**Adding a new point:** additionally, moreover. **Stronger version of the same point:** indeed, in fact.",
+   "**Example:** for instance. **Same kind of case:** likewise. **Order:** subsequently, finally.",
+   "Read past the transition to the end of the sentence, since the key fact may come last."
+  ],
+  "example": {
+   "problem": "\"The new glue dries in seconds. ______ it holds even when it is soaked in water.\" Which fits: \"However,\" \"Moreover,\" or \"For example,\"?",
+   "solution": "Sentence 1 gives one advantage: it dries fast. Sentence 2 gives a different advantage: it holds in water. Both are good points, and the second is not a case of the first. That makes it an added point, so \"Moreover\" fits. \"However\" would need a drawback."
+  },
+  "watchOut": "Two events in order are not always cause and effect. Use \"therefore\" only if the first one is the reason for the second."
+ },
+ "sat-skill-boundaries": {
+  "title": "Sentence boundaries and punctuation",
+  "lessons": [
+   "sat-boundaries-clauses",
+   "sat-boundaries-supplements",
+   "sat-punctuation"
+  ],
+  "points": [
+   "Between two complete sentences, use a period, a semicolon, or a comma plus \"and,\" \"but,\" or \"so.\" A comma alone is an error.",
+   "\"However\" and \"therefore\" are not joining words: write \"it rained; however, we played.\"",
+   "A colon or a single dash follows a complete sentence and introduces a list or an explanation.",
+   "Extra information needs matching marks on both sides.",
+   "Don't separate a subject from its verb, or a verb from its object. Use semicolons in a list whose items contain commas."
+  ],
+  "example": {
+   "problem": "Which is correct: \"The museum closed early, however, the guides stayed\" or \"The museum closed early; however, the guides stayed\"?",
+   "solution": "Check both sides of \"however.\" \"The museum closed early\" is a complete sentence, and so is \"the guides stayed.\" \"However\" cannot join them with commas, so you need a semicolon or a period in front of it and a comma after it. The version with the semicolon is correct."
+  },
+  "watchOut": "If two choices work the same way, such as a period and a semicolon between the same two sentences, neither can be the answer."
+ },
+ "sat-skill-form-structure-sense": {
+  "title": "Agreement, verbs, modifiers, and possessives",
+  "lessons": [
+   "sat-agreement",
+   "sat-verbs-modifiers-parallelism",
+   "sat-subject-verb-agreement"
+  ],
+  "points": [
+   "Cross out the phrases between the subject and the verb. \"The **stack** of papers grows.\"",
+   "\"Each\" is singular. With \"neither...nor,\" match the verb to the nearer subject.",
+   "Pronouns match their nouns: one company is \"its,\" and students are \"their.\"",
+   "An opening phrase must describe the noun right after the comma.",
+   "Owner, then apostrophe: dog's (one), dogs' (several), children's. \"It's\" means \"it is.\" List items share one form."
+  ],
+  "example": {
+   "problem": "Fix the errors: \"Running through the park, the dogs leash broke, and it's owner had to chase them.\" There is one dog.",
+   "solution": "The dog was running, not the leash, so \"the dog\" must follow the comma. The owner belongs to the dog, so use \"its.\" One dog is \"it,\" not \"them.\" Fixed: \"Running through the park, the dog broke its leash, and its owner had to chase it.\""
+  },
+  "watchOut": "Don't pick a verb by the noun next to it. Find who or what is doing the action, even when it is at the start of the sentence."
+ }
+}

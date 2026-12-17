@@ -98,7 +98,7 @@ const RIGHT = ANSWERS.filter((a, i) => a === SHOWN.questions[i].correctAnswer).l
 
 async function takeTest(over: Row = {}) {
   const res = await attemptPOST(post({
-    courseSlug: 'ap-chemistry', unitId: UNIT.id, unitTitle: UNIT.name, variant: 2,
+    courseSlug: 'ap-chemistry', unitId: UNIT.id, unitTitle: UNIT.name, variant: 2, layout: 2,
     // A tampered client count: the server grades it itself.
     correct: SHOWN.questions.length, total: SHOWN.questions.length, timeSpent: 240,
     answers: ANSWERS, stems: SHOWN.questions.map((q) => diagnosticItemKey(q.question)),
@@ -119,7 +119,7 @@ beforeEach(() => {
 describe('POST /api/unit-tests/attempt (AP)', () => {
   it('logs one UNIT_TEST row per question, tagged for review and the mistake log, and stores the server grade', async () => {
     const id = await takeTest()
-    expect(db.attempts[0]).toMatchObject({ courseSlug: 'ap-chemistry', unitId: 'kinetics', variant: 2, correct: RIGHT, total: SHOWN.questions.length })
+    expect(db.attempts[0]).toMatchObject({ courseSlug: 'ap-chemistry', unitId: 'kinetics', variant: 2, layout: 2, correct: RIGHT, total: SHOWN.questions.length })
     const rows = db.activity.filter((r) => r.attemptId === id)
     expect(rows).toHaveLength(SHOWN.questions.length)
     rows.forEach((r, i) => {
@@ -147,6 +147,17 @@ describe('POST /api/unit-tests/attempt (AP)', () => {
     await takeTest({ answers: undefined, stems: undefined, correct: 4, total: SHOWN.questions.length })
     expect(db.activity).toHaveLength(0)
     expect(db.attempts.map((a) => a.correct)).toEqual([3, 4])
+  })
+})
+
+describe('a page opened before versions changed (no layout sent)', () => {
+  it('is graded as the old draw, stored as layout 1, and rebuilds for review', async () => {
+    const old = generateShownUnitTest(AP_CHEMISTRY_UNIT_TESTS_CONFIG, UNIT.id, 2, 1)
+    const id = await takeTest({ layout: undefined, answers: old.questions.map((q) => q.correctAnswer), stems: old.questions.map((q) => diagnosticItemKey(q.question)), total: old.questions.length })
+    expect(db.attempts[0]).toMatchObject({ layout: 1, correct: old.questions.length })
+    const { attempt } = await (await reviewGET(new Request('http://localhost'), { params: Promise.resolve({ kind: 'unit-test', id }) })).json()
+    expect(attempt.items.map((i: Row) => i.question)).toEqual(old.questions.map((q) => q.question))
+    expect(attempt.items.map((i: Row) => i.options)).toEqual(old.questions.map((q) => q.options))
   })
 })
 

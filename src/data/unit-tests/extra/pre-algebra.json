@@ -1,0 +1,860 @@
+[
+ {
+  "question": "At 6 a.m. the temperature in a town was $-11^\\circ\\text{F}$. It rose $3^\\circ$ every hour for 5 hours and then fell $7^\\circ$. What was the temperature after that?",
+  "options": [
+   "$3^\\circ\\text{F}$",
+   "$-3^\\circ\\text{F}$",
+   "$11^\\circ\\text{F}$",
+   "$-15^\\circ\\text{F}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Five hours of rising 3 degrees is $5 \\times 3 = 15$, so $-11 + 15 - 7 = 4 - 7 = -3$. Counting only one hour of rising gives $-11 + 3 - 7 = -15$.",
+  "domain": "integers",
+  "topicSlug": "integers-operations"
+ },
+ {
+  "question": "Suppose $a$ is negative, $b$ is positive, and $|a| > |b|$. Which expression must be positive?",
+  "options": [
+   "$b - a$",
+   "$a + b$",
+   "$a - b$",
+   "$a \\times b$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Subtracting a negative adds, so $b - a$ is a positive plus a positive. Try $a = -5$ and $b = 2$: $2 - (-5) = 7$. The sum $a + b = -3$ is negative because the negative number is farther from zero.",
+  "domain": "integers",
+  "topicSlug": "integers-operations"
+ },
+ {
+  "question": "Evaluate $24 \\div 4 \\times 2 + 1$.",
+  "options": [
+   "$4$",
+   "$18$",
+   "$13$",
+   "$2$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Multiplication and division have equal rank, so work from left to right: $24 \\div 4 = 6$, $6 \\times 2 = 12$, $12 + 1 = 13$. Doing $4 \\times 2$ first gives $24 \\div 8 + 1 = 4$, which breaks the left-to-right rule.",
+  "domain": "integers",
+  "topicSlug": "order-of-operations"
+ },
+ {
+  "question": "Evaluate $-3^2 + 2(7 - 10)$.",
+  "options": [
+   "$3$",
+   "$15$",
+   "$-3$",
+   "$-15$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The exponent applies only to the 3, so $-3^2 = -9$. Then $2(7 - 10) = 2(-3) = -6$, and $-9 + (-6) = -15$. Treating $-3^2$ as $(-3)^2 = 9$ gives $9 - 6 = 3$, the most common mistake.",
+  "domain": "integers",
+  "topicSlug": "order-of-operations"
+ },
+ {
+  "question": "Which expression has a value of $12$?",
+  "options": [
+   "$(6 + 12) \\div 3 - 1 \\times 2$",
+   "$6 + 12 \\div (3 - 1) \\times 2$",
+   "$(6 + 12 \\div 3 - 1) \\times 2$",
+   "$6 + (12 \\div 3 - 1) \\times 2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Inside the parentheses, $12 \\div 3 - 1 = 3$. Then $3 \\times 2 = 6$ and $6 + 6 = 12$. Moving the parentheses changes the value: $(6 + 12) \\div 3 - 1 \\times 2 = 6 - 2 = 4$, and the other two both equal 18.",
+  "domain": "integers",
+  "topicSlug": "order-of-operations"
+ },
+ {
+  "question": "Simplify $\\dfrac{2^7 \\times 2^2}{2^5}$.",
+  "options": [
+   "$2^9$",
+   "$2^{14}$",
+   "$4^4$",
+   "$2^4$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Add exponents when multiplying the same base: $2^7 \\times 2^2 = 2^9$. Subtract when dividing: $2^{9 - 5} = 2^4$. Stopping at $2^9$ leaves out the division, and the base stays 2 the whole time.",
+  "domain": "integers",
+  "topicSlug": "exponents-roots-prealgebra"
+ },
+ {
+  "question": "A square garden has an area of $130$ square feet. The length of one side, in feet, is between which two whole numbers?",
+  "options": [
+   "$10$ and $11$",
+   "$12$ and $13$",
+   "$32$ and $33$",
+   "$11$ and $12$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The side is $\\sqrt{130}$. Since $11^2 = 121$ and $12^2 = 144$, the root is between $11$ and $12$. Dividing 130 by 4 gives 32.5, but that would work only if 130 were the perimeter.",
+  "domain": "integers",
+  "topicSlug": "exponents-roots-prealgebra"
+ },
+ {
+  "question": "What is the value of $2^{-3} + 4^0$?",
+  "options": [
+   "$\\frac{1}{8}$",
+   "$\\frac{9}{8}$",
+   "$-5$",
+   "$-7$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A negative exponent means a reciprocal, so $2^{-3} = \\frac{1}{8}$, and $4^0 = 1$. The sum is $\\frac{1}{8} + 1 = \\frac{9}{8}$. The answer $\\frac{1}{8}$ treats $4^0$ as 0, and $-5$ treats $2^{-3}$ as $2 \\times (-3)$.",
+  "domain": "integers",
+  "topicSlug": "exponents-roots-prealgebra"
+ },
+ {
+  "question": "What is the value of $\\sqrt{6^2 + 8^2}$?",
+  "options": [
+   "$14$",
+   "$28$",
+   "$10$",
+   "$100$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The square root sign groups everything under it, so add first: $36 + 64 = 100$. Then $\\sqrt{100} = 10$. Taking the root of each part separately gives $6 + 8 = 14$, but roots do not split over addition.",
+  "domain": "integers",
+  "topicSlug": "exponents-roots-prealgebra"
+ },
+ {
+  "question": "A red light blinks every $12$ seconds and a blue light blinks every $18$ seconds. They just blinked together. In how many seconds will they next blink together?",
+  "options": [
+   "$6$",
+   "$36$",
+   "$30$",
+   "$216$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "You need the first number that is a multiple of both 12 and 18, the LCM. Multiples of 18 are 18, 36, and $36 = 12 \\times 3$, so it is $36$. The product $216$ works too, but it is not the next time. The number $6$ is the GCF.",
+  "domain": "integers",
+  "topicSlug": "number-properties"
+ },
+ {
+  "question": "A teacher has $42$ pencils and $56$ erasers. She wants to make identical bags with nothing left over. What is the greatest number of bags she can make?",
+  "options": [
+   "$7$",
+   "$98$",
+   "$168$",
+   "$14$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The number of bags must divide both 42 and 56, so find the GCF. $42 = 2 \\times 3 \\times 7$ and $56 = 2^3 \\times 7$ share $2 \\times 7 = 14$. With $7$ bags nothing is left over either, but that is not the greatest number.",
+  "domain": "integers",
+  "topicSlug": "number-properties"
+ },
+ {
+  "question": "The four-digit number $53d4$ has a missing digit $d$ in the tens place. Which digit makes the number divisible by $9$?",
+  "options": [
+   "$0$",
+   "$3$",
+   "$6$",
+   "$5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The digits must add to a multiple of 9. The known digits give $5 + 3 + 4 = 12$, and $12 + 6 = 18$ works. With $0$ or $3$ the sums are 12 and 15, which are divisible by 3 but not by 9.",
+  "domain": "integers",
+  "topicSlug": "number-properties"
+ },
+ {
+  "question": "What is $0.36 \\div 0.9$?",
+  "options": [
+   "$4$",
+   "$0.04$",
+   "$0.4$",
+   "$0.324$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Move both decimal points one place to the right: $3.6 \\div 9 = 0.4$. Check it: $0.4 \\times 0.9 = 0.36$. An answer of $4$ would multiply back to $3.6$, and $0.324$ comes from multiplying instead of dividing.",
+  "domain": "fractions",
+  "topicSlug": "decimals-operations"
+ },
+ {
+  "question": "Gas costs $\\$3.20$ per gallon. How much do $4.5$ gallons cost?",
+  "options": [
+   "$\\$12.80$",
+   "$\\$16.00$",
+   "$\\$14.40$",
+   "$\\$7.70$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Multiply: $3.2 \\times 4.5 = 14.4$, so the cost is $\\$14.40$. Four gallons cost $\\$12.80$, and the half gallon adds $\\$1.60$. Adding $3.20 + 4.50$ gives $\\$7.70$, which is less than three gallons would cost.",
+  "domain": "fractions",
+  "topicSlug": "decimals-operations"
+ },
+ {
+  "question": "A runner wants to finish four laps in exactly $250$ seconds. Her first three laps took $62.4$, $61.85$ and $63.2$ seconds. How many seconds should the fourth lap take?",
+  "options": [
+   "$62.65$",
+   "$63.55$",
+   "$61.55$",
+   "$62.55$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Add the first three with the decimal points lined up: $62.40 + 61.85 + 63.20 = 187.45$. Then $250.00 - 187.45 = 62.55$. Getting $63.55$ means you did not borrow from the ones place when you subtracted.",
+  "domain": "fractions",
+  "topicSlug": "decimals-operations"
+ },
+ {
+  "question": "You know that $36 \\times 24 = 864$. What is $0.36 \\times 2.4$?",
+  "options": [
+   "$8.64$",
+   "$0.864$",
+   "$0.0864$",
+   "$86.4$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The factors have $2 + 1 = 3$ decimal places in total, so the product needs three: $0.864$. Estimate to check: a bit more than a third of $2.4$ is about $0.8$, so $8.64$ is far too large.",
+  "domain": "fractions",
+  "topicSlug": "decimals-operations"
+ },
+ {
+  "question": "Write $\\frac{7}{20}$ as a percent.",
+  "options": [
+   "$35\\%$",
+   "$7\\%$",
+   "$27\\%$",
+   "$70\\%$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Make the denominator 100 by multiplying top and bottom by 5: $\\frac{7}{20} = \\frac{35}{100} = 35\\%$. The answer $70\\%$ would be $\\frac{7}{10}$, which is twice as much.",
+  "domain": "fractions",
+  "topicSlug": "fraction-decimal-percent"
+ },
+ {
+  "question": "Write $0.375$ as a fraction in lowest terms.",
+  "options": [
+   "$\\frac{3}{8}$",
+   "$\\frac{3}{75}$",
+   "$\\frac{37}{100}$",
+   "$\\frac{5}{8}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Three decimal places means thousandths: $\\frac{375}{1000}$. Divide both by 125 to get $\\frac{3}{8}$. The fraction $\\frac{37}{100}$ is $0.37$, which drops the last digit, and $\\frac{5}{8}$ is $0.625$.",
+  "domain": "fractions",
+  "topicSlug": "fraction-decimal-percent"
+ },
+ {
+  "question": "Which list is in order from greatest to least?",
+  "options": [
+   "$\\frac{2}{3},\\ 0.7,\\ 65\\%,\\ \\frac{3}{5}$",
+   "$65\\%,\\ 0.7,\\ \\frac{2}{3},\\ \\frac{3}{5}$",
+   "$0.7,\\ \\frac{2}{3},\\ 65\\%,\\ \\frac{3}{5}$",
+   "$0.7,\\ 65\\%,\\ \\frac{2}{3},\\ \\frac{3}{5}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Change everything to decimals: $0.7$, $\\frac{2}{3} \\approx 0.667$, $65\\% = 0.65$ and $\\frac{3}{5} = 0.6$. That is already greatest to least. The close pair is $\\frac{2}{3}$ and $65\\%$: $0.667$ is slightly larger than $0.65$.",
+  "domain": "fractions",
+  "topicSlug": "fraction-decimal-percent"
+ },
+ {
+  "question": "Four students compare quiz scores. Maya got $17$ out of $20$, Leo got $84\\%$, Ana got $0.845$ of the points, and Sam got $41$ out of $50$. Who had the highest score?",
+  "options": [
+   "Leo",
+   "Maya",
+   "Ana",
+   "Sam"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Turn each score into a percent: Maya $\\frac{17}{20} = 85\\%$, Leo $84\\%$, Ana $84.5\\%$, Sam $\\frac{41}{50} = 82\\%$. Maya is highest. Sam has the most points, but his quiz was also out of more points.",
+  "domain": "fractions",
+  "topicSlug": "fraction-decimal-percent"
+ },
+ {
+  "question": "In a music club, $\\frac{2}{5}$ of the members play strings and $35\\%$ play brass. Everyone else plays drums. What percent of the members play drums?",
+  "options": [
+   "$40\\%$",
+   "$75\\%$",
+   "$25\\%$",
+   "$62.5\\%$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Change the fraction first: $\\frac{2}{5} = 40\\%$. Strings and brass make $40\\% + 35\\% = 75\\%$, so drums are $100\\% - 75\\% = 25\\%$. Reading $\\frac{2}{5}$ as $2.5\\%$ is what leads to $62.5\\%$.",
+  "domain": "fractions",
+  "topicSlug": "fraction-decimal-percent"
+ },
+ {
+  "question": "Light blue paint is made from $3$ parts blue and $5$ parts white. An artist has $12$ cups of blue and $15$ cups of white. What is the greatest amount of light blue paint she can mix?",
+  "options": [
+   "$24$ cups",
+   "$20$ cups",
+   "$27$ cups",
+   "$32$ cups"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Using all 12 cups of blue would need 20 cups of white, and she has only 15. So white runs out first: 15 cups is 5 parts, each part is 3 cups, and the mix is $9 + 15 = 24$ cups. Adding everything she has gives $27$, but that breaks the ratio.",
+  "domain": "ratios-percents",
+  "topicSlug": "ratios-rates-prealgebra"
+ },
+ {
+  "question": "Solve $\\frac{x}{12} = \\frac{7}{4}$.",
+  "options": [
+   "$3$",
+   "$21$",
+   "$15$",
+   "$84$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The denominator 4 was multiplied by 3 to make 12, so $x = 7 \\times 3 = 21$. Adding 8 to both parts gives $15$, but equal ratios come from multiplying. The answer $84$ is $12 \\times 7$ without the division by 4.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Solve $\\frac{15}{x} = \\frac{6}{8}$.",
+  "options": [
+   "$17$",
+   "$120$",
+   "$11.25$",
+   "$20$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Cross-multiply: $6x = 15 \\times 8 = 120$, so $x = 20$. Check: $\\frac{15}{20} = \\frac{3}{4} = \\frac{6}{8}$. Stopping at $120$ skips the division, and $11.25$ comes from multiplying 15 by $\\frac{6}{8}$ instead of dividing.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Five notebooks cost $\\$8.75$. At the same price per notebook, what do eight notebooks cost?",
+  "options": [
+   "$\\$14.00$",
+   "$\\$11.75$",
+   "$\\$12.25$",
+   "$\\$15.75$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "One notebook costs $\\$8.75 \\div 5 = \\$1.75$, and $8 \\times \\$1.75 = \\$14.00$. The answer $\\$11.75$ adds $\\$3$ for the three extra notebooks, as if each cost one dollar.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "A $6$-foot-tall person casts a $4$-foot shadow. At the same time, a tree casts an $18$-foot shadow. How tall is the tree?",
+  "options": [
+   "$27$ feet",
+   "$12$ feet",
+   "$20$ feet",
+   "$24$ feet"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Height to shadow is the same ratio for both: $\\frac{6}{4} = \\frac{h}{18}$, so $4h = 108$ and $h = 27$. The person is taller than the shadow, so the tree must be too. The answer $12$ flips the ratio, and $20$ adds 2 feet instead of scaling.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Each choice lists $(x, y)$ pairs from a table. In which table is $y$ proportional to $x$?",
+  "options": [
+   "$(2, 5),\\ (4, 7),\\ (6, 9)$",
+   "$(2, 5),\\ (4, 10),\\ (6, 15)$",
+   "$(1, 3),\\ (2, 5),\\ (3, 7)$",
+   "$(1, 4),\\ (2, 8),\\ (3, 14)$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In a proportional table, $y \\div x$ is always the same. For $(2, 5), (4, 10), (6, 15)$ it is $2.5$ every time. In $(1, 4), (2, 8), (3, 14)$ the first two pairs give 4, but $14 \\div 3$ does not, so check every pair.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Solve $\\frac{x + 2}{10} = \\frac{3}{5}$.",
+  "options": [
+   "$1$",
+   "$4$",
+   "$6$",
+   "$8$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Multiply the top and bottom of $\\frac{3}{5}$ by 2 to get $\\frac{6}{10}$. So $x + 2 = 6$ and $x = 4$. The answer $6$ is the whole numerator $x + 2$, not $x$.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Biologists tag $40$ fish in a lake and let them go. Later they catch $60$ fish, and $8$ of them have tags. About how many fish are in the lake?",
+  "options": [
+   "$12$",
+   "$320$",
+   "$480$",
+   "$300$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The tagged share of the catch should match the tagged share of the lake: $\\frac{8}{60} = \\frac{40}{N}$. Then $8N = 2400$ and $N = 300$. An answer of $12$ cannot be right, because at least 40 fish are in the lake.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "On a map, $2.5$ centimeters stands for $40$ kilometers. Two towns are $100$ kilometers apart. How far apart are they on the map?",
+  "options": [
+   "$16$ cm",
+   "$6.25$ cm",
+   "$40$ cm",
+   "$62.5$ cm"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Set up $\\frac{2.5}{40} = \\frac{d}{100}$, so $40d = 250$ and $d = 6.25$ cm. 100 km is $2.5$ times 40 km, and $2.5 \\times 2.5 = 6.25$ agrees. The number $16$ is how many kilometers each centimeter stands for.",
+  "domain": "ratios-percents",
+  "topicSlug": "proportions-prealgebra"
+ },
+ {
+  "question": "Solve $x - 13 = -5$.",
+  "options": [
+   "$-8$",
+   "$18$",
+   "$8$",
+   "$-18$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Add 13 to both sides: $x = -5 + 13 = 8$. Check: $8 - 13 = -5$. Subtracting 13 again gives $-18$, which repeats the operation instead of undoing it.",
+  "domain": "expressions-equations",
+  "topicSlug": "one-step-equations"
+ },
+ {
+  "question": "Solve $\\frac{2}{3}x = 18$.",
+  "options": [
+   "$12$",
+   "$27$",
+   "$9$",
+   "$54$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Multiply both sides by the reciprocal $\\frac{3}{2}$: $x = 18 \\times \\frac{3}{2} = 27$. Check: $\\frac{2}{3}$ of 27 is 18. Multiplying 18 by $\\frac{2}{3}$ gives $12$, but $x$ has to be larger than 18.",
+  "domain": "expressions-equations",
+  "topicSlug": "one-step-equations"
+ },
+ {
+  "question": "After spending $\\$14.75$, Rosa has $\\$9.50$ left. Let $m$ be the amount of money she started with. Which equation and solution are correct?",
+  "options": [
+   "$m - 14.75 = 9.50$, so $m = 24.25$",
+   "$m + 14.75 = 9.50$, so $m = -5.25$",
+   "$14.75 - m = 9.50$, so $m = 5.25$",
+   "$9.50m = 14.75$, so $m \\approx 1.55$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Start with $m$, take away what she spent, and 9.50 is left: $m - 14.75 = 9.50$. Adding 14.75 to both sides gives $m = 24.25$. A start of $5.25$ makes no sense, because she could not have spent $\\$14.75$.",
+  "domain": "expressions-equations",
+  "topicSlug": "one-step-equations"
+ },
+ {
+  "question": "Solve $-\\frac{x}{6} = 2.5$.",
+  "options": [
+   "$15$",
+   "$-8.5$",
+   "$-15$",
+   "$3.5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "$x$ is divided by $-6$, so multiply both sides by $-6$: $x = 2.5 \\times (-6) = -15$. Check: $-\\frac{-15}{6} = 2.5$. The answer $15$ loses the negative, and $-8.5$ comes from subtracting 6 instead of multiplying.",
+  "domain": "expressions-equations",
+  "topicSlug": "one-step-equations"
+ },
+ {
+  "question": "If $x + 7 = 3$, what is the value of $2x - 1$?",
+  "options": [
+   "$7$",
+   "$19$",
+   "$-9$",
+   "$-7$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Subtract 7 from both sides to get $x = -4$. Then $2(-4) - 1 = -8 - 1 = -9$. The answer $7$ uses $x = 4$, which loses the sign, and $19$ uses $x = 10$, which adds 7 instead of subtracting.",
+  "domain": "expressions-equations",
+  "topicSlug": "one-step-equations"
+ },
+ {
+  "question": "The length of a rectangle is $5$ cm more than its width. The perimeter is $46$ cm. What is the length?",
+  "options": [
+   "$14$ cm",
+   "$9$ cm",
+   "$18$ cm",
+   "$20.5$ cm"
+  ],
+  "correctAnswer": 0,
+  "explanation": "With width $w$, the perimeter is $2w + 2(w + 5) = 4w + 10 = 46$. So $4w = 36$, $w = 9$, and the length is $9 + 5 = 14$ cm. The number $9$ solves the equation, but it is the width, not the length.",
+  "domain": "expressions-equations",
+  "topicSlug": "two-step-equations"
+ },
+ {
+  "question": "Solve $5 - 2x \\geq 13$.",
+  "options": [
+   "$x \\geq -4$",
+   "$x \\leq -9$",
+   "$x \\leq -4$",
+   "$x \\geq 4$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Subtract 5 from both sides: $-2x \\geq 8$. Dividing by $-2$ flips the sign, so $x \\leq -4$. Test $x = -5$: $5 + 10 = 15$, which is at least 13. Forgetting to flip gives $x \\geq -4$, but $x = 0$ makes the left side only 5.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "An elevator can hold at most $1{,}500$ pounds. The operator weighs $180$ pounds and each box weighs $50$ pounds. What is the greatest number of boxes the operator can take on one trip?",
+  "options": [
+   "$26$",
+   "$27$",
+   "$30$",
+   "$33$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Solve $180 + 50b \\leq 1500$: $50b \\leq 1320$, so $b \\leq 26.4$. Boxes come in whole numbers and the limit cannot be passed, so round down to $26$. With $27$ boxes the total is 1,530 pounds. The answer $30$ forgets the operator.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "A number line has an open circle at $-3$ and shading to the left. Which inequality does it show?",
+  "options": [
+   "$x < -3$",
+   "$x > -3$",
+   "$x \\leq -3$",
+   "$x \\geq -3$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Numbers to the left are smaller, and an open circle means the endpoint is not included, so $x < -3$. A closed circle would be needed for $x \\leq -3$.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "Which value is NOT a solution of $-4x < 20$?",
+  "options": [
+   "$-5$",
+   "$-4$",
+   "$0$",
+   "$6$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Divide by $-4$ and flip the sign: $x > -5$. The number $-5$ itself is not greater than $-5$, and it gives $-4(-5) = 20$, which is not less than 20. The value $-4$ works, since $-4(-4) = 16 < 20$.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "Jin has $\\$60$ and wants to keep at least $\\$15$. Each movie ticket costs $\\$9$. Which inequality shows how many tickets $t$ he can buy?",
+  "options": [
+   "$60 - 9t \\geq 15$",
+   "$60 - 9t \\leq 15$",
+   "$9t - 60 \\geq 15$",
+   "$60 + 9t \\geq 15$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The money left after $t$ tickets is $60 - 9t$, and \"at least 15\" means 15 or more, so $60 - 9t \\geq 15$. The word \"least\" makes $\\leq$ tempting, but that would mean he ends with 15 dollars or less.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "How many whole numbers satisfy both $x + 2 > 5$ and $3x \\leq 24$?",
+  "options": [
+   "$4$",
+   "$6$",
+   "$8$",
+   "$5$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The two inequalities give $x > 3$ and $x \\leq 8$. The whole numbers that fit are 4, 5, 6, 7 and 8, which is $5$ numbers. Counting 3 as well gives $6$, but 3 is not greater than 3. Leaving out 8 gives $4$, but 8 is allowed.",
+  "domain": "expressions-equations",
+  "topicSlug": "inequalities-prealgebra"
+ },
+ {
+  "question": "The circumference of a circle is $18\\pi$ cm. What is its area?",
+  "options": [
+   "$36\\pi \\text{ cm}^2$",
+   "$324\\pi \\text{ cm}^2$",
+   "$9\\pi \\text{ cm}^2$",
+   "$81\\pi \\text{ cm}^2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Find the radius first: $2\\pi r = 18\\pi$, so $r = 9$. Then the area is $\\pi(9)^2 = 81\\pi$. The answer $324\\pi$ squares the diameter, 18, instead of the radius.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "A round pizza has a diameter of $14$ inches. About how many square inches is its area? Use $\\pi \\approx 3.14$.",
+  "options": [
+   "$44$",
+   "$154$",
+   "$88$",
+   "$615$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The radius is half of 14, or 7, so the area is about $3.14 \\times 49 \\approx 154$ square inches. Using 14 as the radius gives about $615$, and $44$ is the circumference.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "A bike wheel has a radius of $13$ inches. About how far does the bike roll when the wheel makes $10$ full turns? Use $\\pi \\approx 3.14$.",
+  "options": [
+   "$130$ inches",
+   "$408$ inches",
+   "$816$ inches",
+   "$5{,}307$ inches"
+  ],
+  "correctAnswer": 2,
+  "explanation": "One full turn moves the bike one circumference: $2 \\times 3.14 \\times 13 = 81.64$ inches. Ten turns is about $816$ inches. The answer $408$ uses $\\pi r$ and forgets the 2, and $5{,}307$ uses the area formula.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "A window is shaped like a half circle with a straight bottom edge $8$ feet long. What is the distance all the way around the window?",
+  "options": [
+   "$4\\pi$ feet",
+   "$4\\pi + 8$ feet",
+   "$8\\pi$ feet",
+   "$8\\pi + 8$ feet"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The straight edge is the diameter, so a full circle would be $8\\pi$ feet around and the curved half is $4\\pi$. Add the bottom edge to get $4\\pi + 8$. Giving $4\\pi$ alone leaves out the straight side.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "A round pond has a radius of $5$ meters. A path $2$ meters wide goes all the way around it. What is the area of the path?",
+  "options": [
+   "$24\\pi \\text{ m}^2$",
+   "$4\\pi \\text{ m}^2$",
+   "$49\\pi \\text{ m}^2$",
+   "$20\\pi \\text{ m}^2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The pond and path together make a circle of radius $5 + 2 = 7$. Subtract the pond from the whole: $49\\pi - 25\\pi = 24\\pi$. Squaring the width of the path gives $4\\pi$, but the path is a ring, not a small circle.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "The area of a circle is $64\\pi$ square inches. What is the diameter of the circle?",
+  "options": [
+   "$16$ inches",
+   "$8$ inches",
+   "$32$ inches",
+   "$64$ inches"
+  ],
+  "correctAnswer": 0,
+  "explanation": "From $\\pi r^2 = 64\\pi$ you get $r^2 = 64$, so $r = 8$. The diameter is twice that, $16$ inches. The answer $8$ is the radius, one step short of what the question asks.",
+  "domain": "geometry-measurement",
+  "topicSlug": "circles-prealgebra"
+ },
+ {
+  "question": "The angles of a triangle are in the ratio $2 : 3 : 4$. What is the measure of the largest angle?",
+  "options": [
+   "$80^\\circ$",
+   "$20^\\circ$",
+   "$60^\\circ$",
+   "$90^\\circ$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "There are $2 + 3 + 4 = 9$ equal parts in $180^\\circ$, so each part is $20^\\circ$. The largest angle has 4 parts: $4 \\times 20 = 80$ degrees. The answer $20^\\circ$ is one part, and $60^\\circ$ is the middle angle.",
+  "domain": "geometry-measurement",
+  "topicSlug": "angles-prealgebra"
+ },
+ {
+  "question": "Two straight lines cross. One angle measures $(4x)^\\circ$, and the angle directly across from it measures $112^\\circ$. What is $x$?",
+  "options": [
+   "$17$",
+   "$68$",
+   "$28$",
+   "$112$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Angles directly across from each other are vertical angles, so they are equal: $4x = 112$ and $x = 28$. The answer $17$ comes from making them add to $180^\\circ$, which is true only for angles next to each other.",
+  "domain": "geometry-measurement",
+  "topicSlug": "angles-prealgebra"
+ },
+ {
+  "question": "Three angles of a four-sided figure measure $95^\\circ$, $80^\\circ$ and $110^\\circ$. What is the measure of the fourth angle?",
+  "options": [
+   "$85^\\circ$",
+   "$105^\\circ$",
+   "$75^\\circ$",
+   "$70^\\circ$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The angles of any four-sided figure add to $360^\\circ$, since a diagonal cuts it into two triangles. $95 + 80 + 110 = 285$, and $360 - 285 = 75$. If you got $85^\\circ$ or $70^\\circ$, the setup was probably fine and an adding or subtracting step slipped, so check that all four angles total 360.",
+  "domain": "geometry-measurement",
+  "topicSlug": "angles-prealgebra"
+ },
+ {
+  "question": "A fish tank is $50$ cm long, $30$ cm wide and $40$ cm tall. It is filled with water to $5$ cm below the top. How many cubic centimeters of water are in it?",
+  "options": [
+   "$52{,}500$",
+   "$60{,}000$",
+   "$45{,}000$",
+   "$7{,}500$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The water is $40 - 5 = 35$ cm deep, so its volume is $50 \\times 30 \\times 35 = 52{,}500$. The answer $60{,}000$ is the full tank, and $7{,}500$ is only the empty space at the top.",
+  "domain": "geometry-measurement",
+  "topicSlug": "volume-surface-area"
+ },
+ {
+  "question": "A soup can is a cylinder with a diameter of $6$ cm and a height of $10$ cm. What is its volume?",
+  "options": [
+   "$60\\pi \\text{ cm}^3$",
+   "$30\\pi \\text{ cm}^3$",
+   "$360\\pi \\text{ cm}^3$",
+   "$90\\pi \\text{ cm}^3$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The radius is half of 6, or 3. Then $V = \\pi r^2 h = \\pi(9)(10) = 90\\pi$. Putting the diameter in for the radius gives $360\\pi$, four times too much.",
+  "domain": "geometry-measurement",
+  "topicSlug": "volume-surface-area"
+ },
+ {
+  "question": "A box with no lid is $10$ inches long, $6$ inches wide and $4$ inches tall. How many square inches of cardboard cover its outside?",
+  "options": [
+   "$128$",
+   "$240$",
+   "$188$",
+   "$248$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The bottom is $10 \\times 6 = 60$, two sides are $10 \\times 4 = 40$ each, and two are $6 \\times 4 = 24$ each: $60 + 80 + 48 = 188$. A box with a lid would need $248$, the four sides alone are $128$, and $240$ is the volume.",
+  "domain": "geometry-measurement",
+  "topicSlug": "volume-surface-area"
+ },
+ {
+  "question": "Priya is $5$ feet $8$ inches tall. What is her height in inches?",
+  "options": [
+   "$58$",
+   "$60$",
+   "$96$",
+   "$68$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Five feet is $5 \\times 12 = 60$ inches, and 8 more makes $68$. The answer $58$ treats a foot as 10 inches. The answer $60$ leaves out the extra 8 inches.",
+  "domain": "geometry-measurement",
+  "topicSlug": "measurement-units"
+ },
+ {
+  "question": "A train moves at $72$ kilometers per hour. What is its speed in meters per second?",
+  "options": [
+   "$2$",
+   "$259.2$",
+   "$1{,}200$",
+   "$20$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "72 km is 72,000 meters and an hour is 3,600 seconds, so the speed is $72{,}000 \\div 3{,}600 = 20$ meters per second. Dividing by only 60 gives $1{,}200$, which is meters per minute.",
+  "domain": "geometry-measurement",
+  "topicSlug": "measurement-units"
+ },
+ {
+  "question": "A rug is $2$ yards wide and $3$ yards long. What is its area in square feet?",
+  "options": [
+   "$6$",
+   "$18$",
+   "$54$",
+   "$30$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Change the lengths first: 2 yards is 6 feet and 3 yards is 9 feet, so the area is $6 \\times 9 = 54$ square feet. Multiplying 6 square yards by 3 gives $18$, but a square yard holds $3 \\times 3 = 9$ square feet. The answer $30$ is the perimeter in feet.",
+  "domain": "geometry-measurement",
+  "topicSlug": "measurement-units"
+ },
+ {
+  "question": "After four quizzes, Dev has a mean score of $82$. What score does he need on the fifth quiz to raise his mean to $85$?",
+  "options": [
+   "$85$",
+   "$88$",
+   "$100$",
+   "$97$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Work with totals. Five quizzes with a mean of 85 need $5 \\times 85 = 425$ points, and he already has $4 \\times 82 = 328$. So he needs $425 - 328 = 97$. A score of $88$ balances 82 only if the two scores count equally, but the 82 stands for four quizzes.",
+  "domain": "data-probability",
+  "topicSlug": "statistics-prealgebra"
+ },
+ {
+  "question": "A bag has $4$ red and $6$ blue marbles. You draw two marbles without putting the first one back. What is the probability that both are red?",
+  "options": [
+   "$\\frac{4}{25}$",
+   "$\\frac{2}{15}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{7}{19}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The first draw is red with probability $\\frac{4}{10}$. That leaves 3 red among 9 marbles, so multiply: $\\frac{4}{10} \\times \\frac{3}{9} = \\frac{12}{90} = \\frac{2}{15}$. The answer $\\frac{4}{25}$ would be right only if the first marble went back in the bag.",
+  "domain": "data-probability",
+  "topicSlug": "probability-prealgebra"
+ },
+ {
+  "question": "A spinner is spun $40$ times. It lands on red $14$ times, blue $18$ times and green $8$ times. Based on these results, about how many times will it land on green in $150$ spins?",
+  "options": [
+   "$32$",
+   "$50$",
+   "$118$",
+   "$30$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Green came up in $\\frac{8}{40} = \\frac{1}{5}$ of the spins, and $\\frac{1}{5}$ of 150 is $30$. The answer $50$ assumes the three colors are equally likely, but the results show green comes up less often.",
+  "domain": "data-probability",
+  "topicSlug": "probability-prealgebra"
+ },
+ {
+  "question": "In a circle graph of how students get to school, the slice for the bus has a central angle of $108^\\circ$. What percent of the students take the bus?",
+  "options": [
+   "$27\\%$",
+   "$30\\%$",
+   "$54\\%$",
+   "$60\\%$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The whole circle is $360^\\circ$, so the bus slice is $\\frac{108}{360} = 0.3 = 30\\%$. Comparing to $180^\\circ$ gives $60\\%$, but that is only half of the circle.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ },
+ {
+  "question": "The table shows the number of books a shop sold each month.\n\n| Month | Jan | Feb | Mar | Apr | May |\n|---|---|---|---|---|---|\n| Books | 40 | 55 | 50 | 70 | 80 |\n\nOn a line graph of these data, which part of the line is steepest?",
+  "options": [
+   "January to February",
+   "March to April",
+   "February to March",
+   "April to May"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The line is steepest where the number changes the most in one month. March to April rises by 20, while the others change by 15, 5 and 10. May has the highest point, but a high point is not the same as a steep line.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ },
+ {
+  "question": "What is the distance between the points $(-3, 4)$ and $(5, 4)$ on a coordinate plane?",
+  "options": [
+   "$2$",
+   "$8$",
+   "$4$",
+   "$15$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The $y$-values match, so the points are on a horizontal line. From $-3$ to 0 is 3 units and from 0 to 5 is 5 more, so the distance is $8$. Computing $5 - 3 = 2$ ignores that the points are on opposite sides of the $y$-axis.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ },
+ {
+  "question": "The stem-and-leaf plot shows ten test scores. (A stem of 6 with a leaf of 2 means 62.)\n\n| Stem | Leaves |\n|---|---|\n| 6 | 2 5 8 |\n| 7 | 0 3 4 9 |\n| 8 | 1 6 |\n| 9 | 3 |\n\nWhat is the median score?",
+  "options": [
+   "$73$",
+   "$74$",
+   "$75.1$",
+   "$73.5$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "With ten scores, the median is the average of the fifth and sixth: 62, 65, 68, 70, **73**, **74**, 79, 81, 86, 93. So it is $\\frac{73 + 74}{2} = 73.5$. The answer $75.1$ is the mean.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ },
+ {
+  "question": "Three corners of a rectangle are at $(-2, 1)$, $(4, 1)$ and $(4, -3)$. What is the area of the rectangle in square units?",
+  "options": [
+   "$8$",
+   "$24$",
+   "$12$",
+   "$20$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The side from $(-2, 1)$ to $(4, 1)$ is $4 - (-2) = 6$ long, and the side from $(4, 1)$ to $(4, -3)$ is $1 - (-3) = 4$ long. The area is $6 \\times 4 = 24$. The answer $20$ is the perimeter, and subtracting without the signs gives sides of 2 and 4 and the answer $8$.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ },
+ {
+  "question": "A bar graph compares two brands. Brand A sold $95$ phones and Brand B sold $100$. The vertical axis starts at $90$, so Brand B's bar is twice as tall. Which statement is correct?",
+  "options": [
+   "Brand B sold about $5\\%$ more phones, so the graph exaggerates the gap.",
+   "Brand B sold twice as many phones, as the heights of the bars show.",
+   "Brand B sold about $50\\%$ more phones, since its bar is so much taller.",
+   "The two brands sold the same number of phones, so the bars are wrong."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The increase is $\\frac{100 - 95}{95} \\approx 5\\%$. The bars show only the part above 90, which is 5 and 10, so the heights look like double. Always read where the axis starts before you compare bars.",
+  "domain": "data-probability",
+  "topicSlug": "graphs-data-prealgebra"
+ }
+]

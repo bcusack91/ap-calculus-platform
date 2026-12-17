@@ -5,11 +5,11 @@ import { AP_US_HISTORY_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-us-history
 
 export const metadata: Metadata = {
   title: 'AP US History Unit Tests | Study Mondo',
-  description: 'Take a focused unit test on any AP US History period. 4 variations per period so you can retake until you master it.',
+  description: 'Take a focused unit test on any AP US History period. 4 versions per period so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-us-history-unit-tests' },
   openGraph: {
     title: 'AP US History Unit Tests',
-    description: 'Focused period-by-period assessments for AP US History. 4 variations per unit.',
+    description: 'Focused period-by-period assessments for AP US History. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-us-history-unit-tests',
   },
 }

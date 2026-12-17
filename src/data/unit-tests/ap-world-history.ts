@@ -1,6 +1,8 @@
 import { worldHistQuestionPool } from '@/data/exit-quizzes/ap-world-history'
 import { AP_WORLD_HISTORY_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-world-history-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-world-history.json'
 
 /**
  * The 9 units of the AP World History: Modern CED. The Americas and Africa
@@ -17,6 +19,24 @@ export const AP_WORLD_HISTORY_UNIT_ASSIGNMENT: UnitAssignment = {
     'wh-newly-independent-states': 'cold-war-decolonization',
     'wh-globalization-tech': 'globalization',
     'wh-challenges-21st-century': 'globalization',
+  },
+  // wh-transoceanic also tags industrial-era transport and communication,
+  // which the CED teaches after 1750.
+  stems: {
+    'Compared with sailing ships, steamships': 'revolutions',
+    '"What hath God wrought"': 'revolutions',
+    'British railways in the mid-1800s': 'revolutions',
+    'A London merchant in 1875': 'revolutions',
+    'By the 1880s, ships fitted with refrigeration': 'consequences',
+    'Between 1850 and 1914, millions of poor Europeans': 'consequences',
+    "In 1875 the British government bought": 'consequences',
+    'A French company abandoned its Panama canal': 'consequences',
+    'By the early 1900s, sugar made up': 'consequences',
+    'In the 1880s, raw cotton grown in Egypt': 'consequences',
+    'From the 1840s to the 1870s, ships carried huge': 'consequences',
+    "Hawaii's Native population fell": 'consequences',
+    "Within hours of Britain's entry into the First": 'global-conflict',
+    "In 1956, Egypt's president Gamal Abdel Nasser": 'cold-war-decolonization',
   },
 }
 
@@ -38,5 +58,5 @@ export const AP_WORLD_HISTORY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP World History',
   unitTestRoute: '/ap-world-history-unit-tests',
   units: AP_WORLD_HISTORY_UNITS,
-  pool: [...assignUnits(worldHistQuestionPool, AP_WORLD_HISTORY_UNIT_ASSIGNMENT), ...AP_WORLD_HISTORY_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(worldHistQuestionPool, AP_WORLD_HISTORY_UNIT_ASSIGNMENT), ...AP_WORLD_HISTORY_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

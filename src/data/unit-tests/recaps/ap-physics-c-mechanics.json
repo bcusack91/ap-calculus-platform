@@ -1,0 +1,268 @@
+{
+ "physics-c-position-velocity-acceleration": {
+  "title": "Position, velocity, and acceleration",
+  "lessons": [
+   "physics-c-position-velocity-acceleration",
+   "physics-c-variable-acceleration"
+  ],
+  "points": [
+   "Differentiate to go from $x$ to $v$ to $a$. Integrate to go back, and add the starting value: $v = v_0 + \\int a\\,dt$, $x = x_0 + \\int v\\,dt$.",
+   "The particle turns around where $v = 0$ and changes sign. Maximum speed occurs where $a = 0$ or at an endpoint.",
+   "Displacement is $\\int v\\,dt$. Distance is $\\int |v|\\,dt$, so split the integral at each turnaround.",
+   "In two dimensions, treat $x$ and $y$ separately, then combine with the Pythagorean theorem.",
+   "Constant-acceleration and projectile equations work only when $a$ is constant."
+  ],
+  "example": {
+   "problem": "A particle has $v(t) = 3t^2 - 6t$ (SI units). Find its displacement and distance from $t=0$ to $t=3\\text{ s}$.",
+   "solution": "$x = t^3 - 3t^2$. Displacement: $27 - 27 = 0$. It turns around where $v = 3t(t-2) = 0$, at $t = 2\\text{ s}$. At that time $x = 8 - 12 = -4\\text{ m}$. So it goes $4\\text{ m}$ backward and $4\\text{ m}$ forward: distance $8\\text{ m}$."
+  },
+  "watchOut": "Before computing a total distance, check whether $v$ changes sign in the interval. One integral straight through gives displacement only."
+ },
+ "physics-c-variable-acceleration": {
+  "title": "Motion with variable acceleration",
+  "lessons": [
+   "physics-c-variable-acceleration",
+   "physics-c-newtons-laws-calculus"
+  ],
+  "points": [
+   "Choose the form of $a$ that matches what you are given. For $a(t)$, integrate $dv = a\\,dt$.",
+   "For $a(v)$, separate variables: $\\frac{dv}{a(v)} = dt$. With $a = -kv$, this gives $v = v_0e^{-kt}$ and a total distance $\\frac{v_0}{k}$.",
+   "For $a(x)$, or when time is not mentioned, use $v\\,dv = a\\,dx$.",
+   "With drag, terminal speed is where $a = 0$. Linear drag: $v_T = \\frac{mg}{b}$, approached as $v_T(1 - e^{-bt/m})$. Quadratic drag: $v_T = \\sqrt{\\frac{mg}{c}}$.",
+   "Put the initial conditions in as limits of integration."
+  ],
+  "example": {
+   "problem": "A particle at $x = 0$ moves at $4\\text{ m/s}$ and has $a = -6x^2$ (SI units). Where does it stop for an instant?",
+   "solution": "The acceleration depends on position, so use $v\\,dv = a\\,dx$. $\\int_4^0 v\\,dv = \\int_0^x -6x^2\\,dx$ gives $-8 = -2x^3$. So $x^3 = 4$ and $x = 1.6\\text{ m}$."
+  },
+  "watchOut": "Never plug a changing acceleration into $v = v_0 + at$. If $a$ depends on $t$, $v$, or $x$, you must integrate."
+ },
+ "physics-c-newtons-laws-calculus": {
+  "title": "Newton's laws with calculus",
+  "lessons": [
+   "physics-c-newtons-laws-calculus",
+   "physics-c-variable-acceleration"
+  ],
+  "points": [
+   "General form: $\\vec{F}_{net} = \\frac{d\\vec{p}}{dt}$, which becomes $m\\frac{dv}{dt}$ for constant mass.",
+   "For $F(t)$, $\\Delta v = \\frac{1}{m}\\int F\\,dt$. For $F(v)$, write $m\\frac{dv}{dt} = F(v)$ and separate variables.",
+   "Falling with drag $bv$: $m\\frac{dv}{dt} = mg - bv$. Set the right side to zero for terminal speed.",
+   "Connected objects: get $a$ from the whole system, then isolate one object for tension or contact force.",
+   "Constant velocity means zero net force. Third-law pairs are equal and act on different objects."
+  ],
+  "example": {
+   "problem": "A $3\\text{ kg}$ object starts from rest under a net force $F(t) = 12 - 4t$ (N). Find its greatest speed while moving forward.",
+   "solution": "Speed peaks when the force reaches zero: $12 - 4t = 0$ at $t = 3\\text{ s}$. Then $v = \\frac{1}{3}\\int_0^3(12 - 4t)\\,dt = \\frac{1}{3}(36 - 18) = 6\\text{ m/s}$. After that the net force is backward and it slows."
+  },
+  "watchOut": "Zero force does not mean zero velocity. At terminal speed or peak speed the acceleration is zero while the object is still moving."
+ },
+ "physics-c-friction-inclines": {
+  "title": "Friction and inclined planes",
+  "lessons": [
+   "physics-c-friction-inclines",
+   "physics-c-newtons-laws-calculus"
+  ],
+  "points": [
+   "Static friction takes whatever value prevents slipping, up to $\\mu_sN$. Kinetic friction is $\\mu_kN$.",
+   "Find $N$ from the perpendicular direction. On an incline $N = mg\\cos\\theta$; pulling upward at an angle on level ground gives $N = mg - F\\sin\\theta$.",
+   "Sliding down: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$. Sliding up: the size is $g(\\sin\\theta + \\mu_k\\cos\\theta)$, directed down the slope.",
+   "Slipping begins at $\\tan\\theta = \\mu_s$. Constant-speed sliding happens at $\\tan\\theta = \\mu_k$.",
+   "For stacked blocks, static friction alone accelerates the passenger block, so its greatest acceleration is $\\mu_sg$."
+  ],
+  "example": {
+   "problem": "A $4\\text{ kg}$ block sits on an $8\\text{ kg}$ block on a frictionless floor, with $\\mu_s = 0.3$ between them. What is the largest force on the lower block that keeps them together? ($g=10\\text{ m/s}^2$)",
+   "solution": "Only friction accelerates the top block: $a_{max} = \\mu_sg = 3\\text{ m/s}^2$. Both blocks share this acceleration, so $F = (4+8)(3) = 36\\text{ N}$. Any larger force makes the top block slide backward relative to the lower one."
+  },
+  "watchOut": "When a block moves up a slope, friction points down it, along with gravity. Set the friction direction from the sliding, not from habit."
+ },
+ "physics-c-circular-motion": {
+  "title": "Circular motion",
+  "lessons": [
+   "physics-c-circular-motion",
+   "physics-c-newtons-laws-calculus"
+  ],
+  "points": [
+   "Radial acceleration: $a_r = \\frac{v^2}{r} = \\omega^2r$, inward. Tangential acceleration: $a_t = \\frac{dv}{dt} = r\\alpha$. Total: $\\sqrt{a_r^2 + a_t^2}$.",
+   "Add the real forces toward the center and set the sum equal to $\\frac{mv^2}{r}$.",
+   "Flat curve: $v_{max} = \\sqrt{\\mu_sgr}$. Frictionless bank: $v = \\sqrt{rg\\tan\\theta}$. Conical pendulum: $T = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$.",
+   "Top of a loop: contact is barely kept when $v = \\sqrt{gR}$. Over a hill, the car leaves the road at that same speed.",
+   "If a central pull shrinks the radius, angular momentum $mvr$ stays constant, so $v$ rises."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ bead at the bottom of a frictionless vertical loop of radius $0.5\\text{ m}$ moves at $6\\text{ m/s}$. Does it reach the top? Find the normal force there. ($g=10\\text{ m/s}^2$)",
+   "solution": "Energy: $v_{top}^2 = 36 - 4gR = 36 - 20 = 16$. The minimum needed is $gR = 5$, so it makes it. At the top $N + mg = \\frac{mv^2}{R} = \\frac{2(16)}{0.5} = 64\\text{ N}$, so $N = 44\\text{ N}$."
+  },
+  "watchOut": "The acceleration points straight at the center only when speed is constant. If the object speeds up or slows down, add the tangential part."
+ },
+ "physics-c-universal-gravitation": {
+  "title": "Gravitation, escape, and orbits",
+  "lessons": [
+   "physics-c-universal-gravitation",
+   "physics-c-conservative-forces"
+  ],
+  "points": [
+   "$F = \\frac{GMm}{r^2}$ outside a sphere. A shell exerts no force on a mass inside it, so inside a uniform planet $g \\propto r$.",
+   "$U = -\\frac{GMm}{r}$, with zero at infinity. Use it instead of $mgh$ when the height is comparable to $R$.",
+   "From energy, escape speed is $\\sqrt{\\frac{2GM}{R}}$, which is $\\sqrt{2}$ times the circular speed at that radius.",
+   "Circular orbits: $v = \\sqrt{\\frac{GM}{r}}$, $T^2 = \\frac{4\\pi^2r^3}{GM}$, $K = -\\frac{U}{2}$, $E = -\\frac{GMm}{2r}$.",
+   "Ellipses: angular momentum is conserved ($r_1v_1 = r_2v_2$ at the ends), and $E = -\\frac{GMm}{2a}$."
+  ],
+  "example": {
+   "problem": "An object falls from rest at $r = 3R$ to the surface of an airless planet of mass $M$ and radius $R$. Find its impact speed.",
+   "solution": "Energy conservation: $-\\frac{GMm}{3R} = \\frac{1}{2}mv^2 - \\frac{GMm}{R}$. So $\\frac{1}{2}v^2 = \\frac{2GM}{3R}$ and $v = \\sqrt{\\frac{4GM}{3R}}$. This is less than the escape speed, as it should be for a fall from a finite distance."
+  },
+  "watchOut": "The potential energy goes as $\\frac{1}{r}$ and the force as $\\frac{1}{r^2}$. Do not mix the powers, and measure $r$ from the planet's center."
+ },
+ "physics-c-work-power": {
+  "title": "Work and power",
+  "lessons": [
+   "physics-c-work-power",
+   "physics-c-conservative-forces"
+  ],
+  "points": [
+   "For a changing force, $W = \\int F\\,dx$, the area under the $F$-$x$ graph. In general $W = \\int\\vec{F}\\cdot d\\vec{r}$.",
+   "Work-energy theorem: the net work equals $\\Delta K$. It is the quickest way from $F(x)$ to $v$.",
+   "Power: $P = \\frac{dW}{dt} = \\vec{F}\\cdot\\vec{v}$, and $W = \\int P\\,dt$. At constant power from rest, $v = \\sqrt{\\frac{2Pt}{m}}$.",
+   "If you are given $x(t)$ or $v(t)$, get $F = m\\frac{dv}{dt}$ first, then multiply by $v$.",
+   "Friction removes mechanical energy $f_kd$."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ object at rest at $x=0$ feels a net force $F = 9x^2$ (N). Find its speed at $x = 2\\text{ m}$ and the power delivered there.",
+   "solution": "$W = \\int_0^2 9x^2\\,dx = 3(8) = 24\\text{ J}$. So $\\frac{1}{2}(2)v^2 = 24$ and $v = 4.9\\text{ m/s}$. At $x=2$, $F = 36\\text{ N}$, so $P = Fv = 36(4.9) \\approx 176\\text{ W}$."
+  },
+  "watchOut": "$W = Fd$ works only for constant force. Using the final value of a changing force times the distance overestimates or underestimates the work."
+ },
+ "physics-c-conservative-forces": {
+  "title": "Conservative forces and potential energy",
+  "lessons": [
+   "physics-c-conservative-forces",
+   "physics-c-work-power"
+  ],
+  "points": [
+   "A conservative force does zero work around any closed path, so its work depends only on the endpoints: $W = -\\Delta U$.",
+   "$F = -\\frac{dU}{dx}$ and $\\Delta U = -\\int F\\,dx$. The force points toward lower $U$.",
+   "Equilibrium is where $\\frac{dU}{dx} = 0$. A minimum ($\\frac{d^2U}{dx^2} > 0$) is stable; a maximum is unstable.",
+   "On an energy graph, $K = E - U(x)$. Turning points are where $U = E$, and motion is possible only where $U \\le E$.",
+   "With friction, $\\Delta E_{mech} = W_{nc}$."
+  ],
+  "example": {
+   "problem": "$U(x) = x^3 - 12x$ (J, with $x$ in m). Find the equilibrium points, classify them, and find the force at $x = 1\\text{ m}$.",
+   "solution": "$\\frac{dU}{dx} = 3x^2 - 12 = 0$ gives $x = \\pm2\\text{ m}$. The second derivative is $6x$: positive at $+2$ (stable) and negative at $-2$ (unstable). At $x=1$, $F = -(3 - 12) = +9\\text{ N}$, pushing toward the stable point."
+  },
+  "watchOut": "Do not lose the minus sign in $F = -\\frac{dU}{dx}$. A quick check: the object should be pushed downhill on the $U$ graph."
+ },
+ "physics-c-momentum-collisions": {
+  "title": "Momentum, impulse, and collisions",
+  "lessons": [
+   "physics-c-momentum-collisions",
+   "physics-c-center-of-mass"
+  ],
+  "points": [
+   "Impulse: $\\vec{J} = \\int\\vec{F}\\,dt = \\Delta\\vec{p}$, the area under the $F$-$t$ graph. Also $F = \\frac{dp}{dt}$.",
+   "With no net external force, each component of total momentum is conserved, whether or not the collision is elastic.",
+   "Elastic, head-on: the relative speed is the same before and after. Equal masses swap velocities.",
+   "If objects stick, the fraction of kinetic energy lost is $\\frac{m_2}{m_1+m_2}$, where $m_1$ is the moving object and $m_2$ is the target at rest.",
+   "Flowing mass: force is $v\\frac{dm}{dt}$ for sand on a belt or water stopping at a wall, and twice that if it rebounds. Rocket thrust is $v_{ex}\\left|\\frac{dm}{dt}\\right|$."
+  ],
+  "example": {
+   "problem": "A $1\\text{ kg}$ cart at $6\\text{ m/s}$ hits a $2\\text{ kg}$ cart at rest elastically and head-on. Find both final velocities.",
+   "solution": "Momentum: $6 = v_1 + 2v_2$. Equal relative speeds: $v_2 - v_1 = 6$. Adding: $12 = 3v_2$, so $v_2 = 4\\text{ m/s}$ and $v_1 = -2\\text{ m/s}$. Energy check: $18\\text{ J}$ before and $2 + 16 = 18\\text{ J}$ after."
+  },
+  "watchOut": "Do not assume kinetic energy is conserved. Use it only when the problem says elastic, and keep signs on every velocity."
+ },
+ "physics-c-center-of-mass": {
+  "title": "Center of mass",
+  "lessons": [
+   "physics-c-center-of-mass",
+   "physics-c-momentum-collisions"
+  ],
+  "points": [
+   "Point masses: $x_{cm} = \\frac{\\sum m_ix_i}{\\sum m_i}$, one coordinate at a time. Continuous: $x_{cm} = \\frac{1}{M}\\int x\\,dm$, with $dm = \\lambda\\,dx$.",
+   "If $\\lambda$ changes, find $M = \\int\\lambda\\,dx$ first.",
+   "For a hole, subtract: treat the missing piece as negative mass.",
+   "$\\vec{v}_{cm} = \\frac{\\vec{p}_{total}}{M}$ and $\\vec{a}_{cm} = \\frac{\\vec{F}_{ext}}{M}$. Internal forces, even explosions, cannot change the motion of the center of mass.",
+   "Kinetic energy of the center of mass, $\\frac{1}{2}Mv_{cm}^2$, cannot be lost in a collision."
+  ],
+  "example": {
+   "problem": "A rod of length $L$ has $\\lambda = \\lambda_0\\frac{x^2}{L^2}$. Find its center of mass.",
+   "solution": "Mass: $M = \\int_0^L\\lambda_0\\frac{x^2}{L^2}dx = \\frac{\\lambda_0L}{3}$. Moment: $\\int_0^Lx\\lambda\\,dx = \\frac{\\lambda_0L^2}{4}$. Divide: $x_{cm} = \\frac{3}{4}L$. That is past the middle, toward the denser end, which makes sense."
+  },
+  "watchOut": "Include the extra factor of $x$ in $\\int x\\,dm$, then divide by the total mass you integrated, not by $\\lambda_0L$."
+ },
+ "physics-c-rotational-kinematics-dynamics": {
+  "title": "Rotational motion, torque, and rolling",
+  "lessons": [
+   "physics-c-rotational-kinematics-dynamics",
+   "physics-c-moment-of-inertia"
+  ],
+  "points": [
+   "$\\omega = \\frac{d\\theta}{dt}$ and $\\alpha = \\frac{d\\omega}{dt}$. Integrate when $\\alpha$ changes. Rim: $v = r\\omega$, $a_t = r\\alpha$.",
+   "$\\vec{\\tau} = \\vec{r}\\times\\vec{F}$, with size $rF\\sin\\theta$. Newton's second law: $\\tau_{net} = I\\alpha$.",
+   "Equilibrium: forces and torques both add to zero. Put the pivot at an unknown force.",
+   "Pulley with mass: the tensions differ. Write one equation per object plus $a = R\\alpha$.",
+   "Rolling: $v = R\\omega$ and $K = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$. Smaller $\\frac{I}{mR^2}$ is faster downhill."
+  ],
+  "example": {
+   "problem": "A $1\\text{ kg}$ block hangs from a string around a solid disk pulley of mass $2\\text{ kg}$. Find the acceleration. ($g=10\\text{ m/s}^2$)",
+   "solution": "Block: $mg - T = ma$. Pulley: $TR = \\frac{1}{2}MR^2\\left(\\frac{a}{R}\\right)$, so $T = \\frac{1}{2}Ma = a$ (in SI units). Then $10 - a = a$, and $a = 5\\text{ m/s}^2$. The tension is $5\\text{ N}$, half the block's weight."
+  },
+  "watchOut": "Do not set the string tension equal to $mg$ while the block accelerates. Solve the block and pulley equations together."
+ },
+ "physics-c-angular-momentum": {
+  "title": "Torque vectors and angular momentum",
+  "lessons": [
+   "physics-c-angular-momentum",
+   "physics-c-rotational-kinematics-dynamics"
+  ],
+  "points": [
+   "$\\vec{\\tau} = \\vec{r}\\times\\vec{F}$ and $\\vec{L} = \\vec{r}\\times\\vec{p}$. In the plane, $\\tau_z = xF_y - yF_x$. Measure $\\vec{r}$ from the chosen point.",
+   "A particle moving past a point has $L = mvr_\\perp$. A rigid body has $L = I\\omega$.",
+   "$\\vec{\\tau}_{net} = \\frac{d\\vec{L}}{dt}$, so $\\Delta L = \\int\\tau\\,dt$.",
+   "No net external torque means $L$ is conserved: skaters, dropped disks, collisions with a pivoted rod, orbits. Kinetic energy may change.",
+   "Rotational work is $\\int\\tau\\,d\\theta$ and power is $\\tau\\omega$."
+  ],
+  "example": {
+   "problem": "A $0.5\\text{ kg}$ ball moving at $8\\text{ m/s}$ hits the end of a resting rod ($M = 3\\text{ kg}$, $L = 1\\text{ m}$, pivoted at its other end) at a right angle and sticks. Find $\\omega$ just after.",
+   "solution": "The pivot force exerts no torque about the pivot, so $L$ is conserved. Before: $mvL = 0.5(8)(1) = 4$. After: $I = \\frac{1}{3}(3)(1)^2 + 0.5(1)^2 = 1.5\\text{ kg·m}^2$. So $\\omega = \\frac{4}{1.5} = 2.7\\text{ rad/s}$."
+  },
+  "watchOut": "For a hit on a pivoted object, use angular momentum, not linear momentum. The pivot pushes on the system during the collision."
+ },
+ "physics-c-moment-of-inertia": {
+  "title": "Moment of inertia",
+  "lessons": [
+   "physics-c-moment-of-inertia",
+   "physics-c-rotational-kinematics-dynamics"
+  ],
+  "points": [
+   "Point masses: $I = \\sum mr^2$. Continuous: $I = \\int r^2\\,dm$, where $r$ is the distance from the **axis**.",
+   "For a rod use $dm = \\lambda\\,dx$. For a disk use rings: $dm = \\sigma(2\\pi r)\\,dr$.",
+   "Parallel axis theorem: $I = I_{cm} + Md^2$, starting from the center of mass. The smallest $I$ is always about the center of mass.",
+   "Know these: hoop $MR^2$, disk $\\frac{1}{2}MR^2$, solid sphere $\\frac{2}{5}MR^2$, rod about its center $\\frac{1}{12}ML^2$, about its end $\\frac{1}{3}ML^2$.",
+   "$I$ values about the same axis add."
+  ],
+  "example": {
+   "problem": "Find $I$ for a uniform rod of mass $M$ and length $L$ about a perpendicular axis $\\frac{L}{3}$ from one end.",
+   "solution": "That axis is $d = \\frac{L}{2} - \\frac{L}{3} = \\frac{L}{6}$ from the center. Parallel axis theorem: $I = \\frac{1}{12}ML^2 + M\\frac{L^2}{36} = \\frac{1}{9}ML^2$. This sits between the center value $\\frac{1}{12}ML^2$ and the end value $\\frac{1}{3}ML^2$."
+  },
+  "watchOut": "The parallel axis theorem must start at the center of mass. You cannot add $Md^2$ to the value about an end."
+ },
+ "physics-c-simple-harmonic-motion": {
+  "title": "Simple harmonic motion",
+  "lessons": [
+   "physics-c-simple-harmonic-motion",
+   "physics-c-conservative-forces"
+  ],
+  "points": [
+   "Any equation of the form $\\frac{d^2x}{dt^2} = -\\omega^2x$ is SHM with $T = \\frac{2\\pi}{\\omega}$. Solution: $x = A\\cos(\\omega t + \\phi)$.",
+   "Spring: $\\omega = \\sqrt{\\frac{k}{m}}$. Parallel springs add; two equal springs in series act as $\\frac{k}{2}$. Gravity only shifts the equilibrium.",
+   "Simple pendulum: $\\omega = \\sqrt{\\frac{g}{L}}$. Physical pendulum: $T = 2\\pi\\sqrt{\\frac{I}{mgd}}$.",
+   "$v_{max} = A\\omega$, $a_{max} = A\\omega^2$, and $v = \\omega\\sqrt{A^2 - x^2}$.",
+   "Energy: $E = \\frac{1}{2}kA^2$. Period does not depend on amplitude."
+  ],
+  "example": {
+   "problem": "A uniform rod of length $0.60\\text{ m}$ swings from a pivot at one end. Find its small-angle period. ($g = 9.8\\text{ m/s}^2$)",
+   "solution": "Use $I = \\frac{1}{3}ML^2$ about the pivot and $d = \\frac{L}{2}$: $T = 2\\pi\\sqrt{\\frac{\\frac{1}{3}ML^2}{Mg\\frac{L}{2}}} = 2\\pi\\sqrt{\\frac{2L}{3g}}$. Numbers: $2\\pi\\sqrt{\\frac{1.2}{29.4}} = 1.27\\text{ s}$. The mass cancels."
+  },
+  "watchOut": "In the physical pendulum formula, $I$ is about the **pivot**, not the center of mass, and $d$ runs from the pivot to the center of mass."
+ }
+}

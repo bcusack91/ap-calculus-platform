@@ -1,0 +1,535 @@
+[
+ {
+  "question": "Noor has 5 hours to study for two exams. Each additional hour raises her chemistry score by 10, 8, 5, 2, and 1 points and her history score by 9, 6, 4, 2, and 1 points. How should she divide the 5 hours to earn the most total points?",
+  "options": [
+   "4 hours on chemistry and 1 on history",
+   "2 hours on chemistry and 3 on history",
+   "3 hours on chemistry and 2 on history",
+   "5 hours on chemistry and 0 on history"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Spend each hour where it adds the most: 10, 9, 8, 6, then 5. That is three chemistry hours and two history hours, for $10 + 8 + 5 + 9 + 6 = 38$ points. Two chemistry hours and three history hours give 37, because the third history hour adds only 4 while a third chemistry hour adds 5.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "Jonah paid a nonrefundable \\$480 for a yearly climbing gym membership. Each visit also costs him \\$6 for parking. He values his 1st through 5th visits in a month at \\$20, \\$14, \\$9, \\$5, and \\$2. How many visits a month should he make?",
+  "options": [
+   "3 visits",
+   "4 visits",
+   "5 visits",
+   "0 visits"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The \\$480 is a sunk cost, so only the \\$6 parking matters for each visit. The 3rd visit is worth \\$9, which is more than \\$6, but the 4th is worth only \\$5. Going 5 times to get his money's worth means paying \\$6 for visits that he values at less than that.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "The last cup of tea Omar bought gave him 20 utils and cost \\$4. The last muffin gave him 20 utils and cost \\$5. He claims that he is maximizing utility because the two marginal utilities are equal. Which response is correct?",
+  "options": [
+   "He should buy more muffins and less tea, since muffins are worth more per unit",
+   "He should buy more tea and fewer muffins, since tea gives more utility per dollar",
+   "He should spend the same number of dollars on tea as he spends on muffins",
+   "He is right, since equal marginal utilities mean that no change can help him"
+  ],
+  "correctAnswer": 1,
+  "explanation": "What counts is marginal utility per dollar: $20 \\div 4 = 5$ for tea and $20 \\div 5 = 4$ for muffins. A dollar moved from muffins to tea gains 5 utils and loses 4. Equal marginal utilities would be the right test only if the two prices were the same.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "An economy is operating at a point on its production possibilities curve. For the last pizza produced, the marginal benefit to consumers is greater than the marginal cost. Which statement is correct?",
+  "options": [
+   "The economy is productively inefficient and should make more pizza",
+   "The economy is allocatively efficient and should not change",
+   "The economy is productively efficient but should make more pizza",
+   "The economy is productively efficient but should make less pizza"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Every point on the curve uses resources fully, so production is efficient. Allocative efficiency also requires the right mix, where marginal benefit equals marginal cost. People value another pizza more than the goods it would replace, so society gains by moving along the curve toward pizza.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "Dina can wash a car in 30 minutes and wax one in 60 minutes. Eli can wash a car in 40 minutes and wax one in 120 minutes. If they specialize according to comparative advantage, who should do which job?",
+  "options": [
+   "Eli should wash, even though Dina washes faster",
+   "Eli should wax, because waxing takes him the longest",
+   "Dina should wash, because she is the faster washer",
+   "Dina should do both jobs, because she is faster at each"
+  ],
+  "correctAnswer": 0,
+  "explanation": "While washing one car, Dina gives up $30 \\div 60 = \\frac{1}{2}$ of a wax job, and Eli gives up $40 \\div 120 = \\frac{1}{3}$ of one. Eli's cost of washing is lower, so he washes and Dina waxes. Dina's speed at both jobs is an absolute advantage, which does not decide who should specialize in what.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "A family owns a spare apartment that it could rent out for \\$900 a month. Instead it lets a cousin live there for \\$300 a month. Ignoring other costs, how much income does the family give up each month by making this choice?",
+  "options": [
+   "\\$900",
+   "\\$0",
+   "\\$300",
+   "\\$600"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The best alternative would bring in \\$900, and the family receives \\$300, so the choice costs it $900 - 300 = 600$ dollars a month. Answering \\$900 would be right only if the cousin lived there for free. The cost is not zero just because the family already owns the apartment.",
+  "domain": "basic-concepts",
+  "topicSlug": "micro-scarcity-marginal-analysis"
+ },
+ {
+  "question": "A shop pays each worker \\$120 a day, and labor is its only variable input. The 3rd worker adds 15 units of output a day, and the 4th adds 12. How does marginal cost change when the shop hires the 4th worker?",
+  "options": [
+   "It rises from \\$8 to \\$10 per unit",
+   "It falls from \\$10 to \\$8 per unit",
+   "It stays at \\$120 per worker hired",
+   "It falls from \\$15 to \\$12 per unit"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Marginal cost is the extra cost divided by the extra output: $120 \\div 15 = 8$ dollars, then $120 \\div 12 = 10$ dollars. Each worker costs the same but the 4th adds less, so every extra unit costs more. This is why marginal cost rises once marginal product starts to fall.",
+  "domain": "production-cost",
+  "topicSlug": "micro-production-costs"
+ },
+ {
+  "question": "A manufacturer doubles all of its inputs. Its total cost rises from \\$40,000 to \\$80,000, and its output rises from 1,000 to 2,500 units. Which statement is correct?",
+  "options": [
+   "It has diseconomies of scale, as total cost rises by \\$40,000",
+   "It has diminishing returns, as average cost falls from \\$40 to \\$32",
+   "It has constant returns to scale, as all inputs rise by the same percent",
+   "It has economies of scale, as average cost falls from \\$40 to \\$32"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Average cost goes from $40{,}000 \\div 1{,}000 = 40$ dollars to $80{,}000 \\div 2{,}500 = 32$ dollars, which is what economies of scale means. Output grew by more than the inputs did. Diminishing returns describes the short run, when at least one input is fixed, and here every input changed.",
+  "domain": "production-cost",
+  "topicSlug": "micro-production-costs"
+ },
+ {
+  "question": "A firm's average total cost is \\$20 when it makes 10 units. Producing an 11th unit raises average total cost to \\$21. What is the marginal cost of the 11th unit?",
+  "options": [
+   "\\$21",
+   "\\$1",
+   "\\$31",
+   "\\$11"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Total cost is $10 \\times 20 = 200$ dollars at 10 units and $11 \\times 21 = 231$ dollars at 11 units, so the 11th unit costs \\$31. An average rises by \\$1 only if the new unit costs well above the old average. The \\$1 is the change in average cost, not the marginal cost.",
+  "domain": "production-cost",
+  "topicSlug": "micro-production-costs"
+ },
+ {
+  "question": "A perfectly competitive firm has a fixed cost of \\$40. The marginal costs of its 1st through 6th units are \\$10, \\$6, \\$8, \\$12, \\$16, and \\$22. If the market price is \\$7, how many units should it produce in the short run?",
+  "options": [
+   "1 unit",
+   "0 units",
+   "2 units",
+   "3 units"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The lowest average variable cost is \\$8, at 2 units ($16 \\div 2$) and at 3 units ($24 \\div 3$). A \\$7 price never covers it, so the firm shuts down and loses only its \\$40 fixed cost. Two units looks right because the 2nd unit's \\$6 cost is below the price, but selling 2 brings in \\$14 against \\$16 of variable cost.",
+  "domain": "production-cost",
+  "topicSlug": "micro-perfect-competition"
+ },
+ {
+  "question": "A constant-cost, perfectly competitive taxi industry is in long-run equilibrium. The city then charges every taxi firm a new yearly license fee that does not depend on the number of rides. Compared with before the fee, what is true after all long-run adjustments?",
+  "options": [
+   "There are fewer firms, and each gives fewer rides at the same price",
+   "The number of firms is the same, and each raises its price by the fee",
+   "The number of firms is the same, and each earns less economic profit",
+   "There are fewer firms, and each gives more rides at a higher price"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The fee is a fixed cost, so it leaves marginal cost alone but raises average total cost and creates losses. Firms leave until the price rises to the new, higher minimum of average total cost. That minimum lies farther along the same marginal cost curve, so each firm that stays gives more rides.",
+  "domain": "production-cost",
+  "topicSlug": "micro-perfect-competition"
+ },
+ {
+  "question": "One lettuce farm in a perfectly competitive market is the first to adopt a new machine that lowers its costs. Nothing stops other farms from buying the same machine. What happens to the first farm's economic profit?",
+  "options": [
+   "It is zero at first, because one farm cannot change the market price of lettuce",
+   "It stays positive, because the farm can now set a lower price than its rivals",
+   "It is negative at first, then rises to zero as other farms leave the market",
+   "It is positive at first, then falls to zero as other farms adopt the machine"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The market price does not move when one small farm cuts its costs, so the farm earns a profit at the old price. As others adopt the machine and new farms enter, supply grows and the price falls to the new minimum average cost. The farm has no reason to charge less, since it can sell all it wants at the market price.",
+  "domain": "production-cost",
+  "topicSlug": "micro-perfect-competition"
+ },
+ {
+  "question": "A perfectly competitive firm sells 60 units at \\$25 each. Its total fixed cost is \\$300, and its average variable cost is \\$17. What is its economic profit?",
+  "options": [
+   "\\$1,200",
+   "\\$480",
+   "\\$300",
+   "\\$180"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Revenue is $60 \\times 25 = 1{,}500$ dollars and variable cost is $60 \\times 17 = 1{,}020$ dollars. Subtracting fixed cost as well gives $1{,}500 - 1{,}020 - 300 = 180$ dollars. The \\$480 figure leaves out fixed cost, which still has to be paid.",
+  "domain": "production-cost",
+  "topicSlug": "micro-perfect-competition"
+ },
+ {
+  "question": "A perfectly competitive firm is in long-run equilibrium, and the market price is \\$30. Which of the following must also equal \\$30 at the firm's output?",
+  "options": [
+   "Average total cost and economic profit per unit",
+   "Marginal cost and the minimum of average total cost",
+   "Average fixed cost and marginal cost",
+   "Marginal revenue and average variable cost"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The firm sets marginal cost equal to price to maximize profit, and entry and exit push price to the lowest point of average total cost. Average variable cost has to be lower than \\$30 for any firm with fixed costs. Economic profit per unit is zero, since price equals average total cost.",
+  "domain": "production-cost",
+  "topicSlug": "micro-perfect-competition"
+ },
+ {
+  "question": "A monopolist's straight-line demand curve meets the price axis at \\$60 and the quantity axis at 30 units. Marginal cost is constant at \\$12, and there are no fixed costs. What is the deadweight loss at the profit-maximizing output?",
+  "options": [
+   "\\$72",
+   "\\$144",
+   "\\$576",
+   "\\$288"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Demand falls \\$2 per unit, so marginal revenue falls \\$4 per unit: $60 - 4Q = 12$ gives 12 units and a price of $60 - 2(12) = 36$ dollars. The efficient output, where price is \\$12, is 24 units. Deadweight loss is $\\frac{1}{2} \\times (24 - 12) \\times (36 - 12) = 144$ dollars. The \\$288 figure is the monopolist's profit.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopoly"
+ },
+ {
+  "question": "A natural monopoly has average total cost that falls over the whole range of market demand. Which list ranks its output from smallest to largest under three options: no regulation, a price equal to average total cost, and a price equal to marginal cost?",
+  "options": [
+   "No regulation, price equal to average total cost, price equal to marginal cost",
+   "No regulation, price equal to marginal cost, price equal to average total cost",
+   "Price equal to average total cost, no regulation, price equal to marginal cost",
+   "Price equal to marginal cost, price equal to average total cost, no regulation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "With no regulation, the firm holds output down to keep the price high. When average total cost is falling, marginal cost lies below it, so marginal-cost pricing sets the lowest price and leads to the most output. Average-cost pricing falls in between and lets the firm break even.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopoly"
+ },
+ {
+  "question": "At the output where marginal revenue equals marginal cost, a monopolist sells 100 units at \\$18 each. Its average total cost is \\$21, and its average variable cost is \\$15. What should it do in the short run?",
+  "options": [
+   "Keep operating, because a monopolist always earns economic profit",
+   "Keep operating, because a \\$300 loss is smaller than its fixed cost",
+   "Shut down, because a firm should not operate when it makes a loss",
+   "Raise its price to \\$21, because that would cover average total cost"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The loss is $(21 - 18) \\times 100 = 300$ dollars, while shutting down would lose the whole fixed cost of $(21 - 15) \\times 100 = 600$ dollars. Price covers average variable cost, so operating is better. Charging \\$21 would move the firm away from its best output and make the loss larger. Monopoly power does not guarantee a profit if demand is weak.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopoly"
+ },
+ {
+  "question": "Two airlines each choose an Early or a Late departure. Payoffs in thousands of dollars (Airline A, Airline B) are: both Early (50, 60); A Early and B Late (90, 80); A Late and B Early (80, 95); both Late (40, 45). Which statement about this game is correct?",
+  "options": [
+   "There is one Nash equilibrium, in which both of the airlines choose Early",
+   "There is one Nash equilibrium, and Early is the dominant strategy for A",
+   "There is no Nash equilibrium, because neither airline has a dominant strategy",
+   "There are two Nash equilibria, and neither airline has a dominant strategy"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Each airline does best by choosing the opposite of its rival: A prefers Late (80 over 50) if B is Early, and Early (90 over 40) if B is Late, and the same pattern holds for B. So Early for one and Late for the other is stable in both directions. A game can have a Nash equilibrium without any dominant strategy.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "In long-run equilibrium, a monopolistically competitive bakery sells 80 cakes a week at a price of \\$15. Its average total cost reaches its minimum of \\$12 at 110 cakes a week. Which statement is correct?",
+  "options": [
+   "It has no excess capacity, because it has already reached the long run",
+   "It should expand to 110 cakes, because that output maximizes its profit",
+   "It has excess capacity of 30 cakes and earns \\$240 in economic profit",
+   "It has excess capacity of 30 cakes and earns zero economic profit"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Excess capacity is the gap between actual output and the output with the lowest average total cost: $110 - 80 = 30$ cakes. In the long run price equals average total cost, so average cost at 80 cakes is \\$15 and profit is zero. The \\$240 mistake uses the minimum cost of \\$12, which applies only at 110 cakes.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "Two firms are the only sellers of a product, and each chooses its output without any agreement. Compared with the outcomes under monopoly and under perfect competition, the total output of the two firms will most likely be",
+  "options": [
+   "less than the monopoly output, because each firm restricts its sales",
+   "equal to the competitive output, because the two firms are rivals",
+   "greater than the monopoly output but less than the competitive output",
+   "equal to the monopoly output, because the two firms control the market"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each firm gains by selling a bit more than a cartel would allow, since the fall in price is partly paid for by its rival, so output rises above the monopoly level. With only two firms, though, each still has enough market power to keep price above marginal cost. Matching the monopoly output would require an agreement that both firms keep.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "A city has hundreds of independent food trucks, each with its own menu. Which change would move this market closest to oligopoly?",
+  "options": [
+   "The trucks begin to sell the same standard menu at the going price",
+   "New trucks enter every month because permits are cheap and easy to get",
+   "The city caps permits, and three companies buy up nearly all of them",
+   "Customers start to see each truck's food as different from all the others"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Oligopoly means a few large firms protected by barriers to entry, which is what a permit cap and three big owners create. Identical menus with many sellers would move the market toward perfect competition. Easy entry and distinct products are the features of monopolistic competition, which the market already has.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "A monopolistically competitive candle shop finds that marginal revenue equals marginal cost at 90 candles, where marginal cost is \\$7 and average total cost is \\$13. At 90 candles, the demand curve shows a price of \\$16. What are its price and economic profit in the short run?",
+  "options": [
+   "A price of \\$16 and a profit of \\$810",
+   "A price of \\$7 and a loss of \\$540",
+   "A price of \\$16 and a profit of \\$270",
+   "A price of \\$13 and a profit of \\$0"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The shop charges what buyers will pay for 90 candles, which is \\$16 on the demand curve. Profit is $(16 - 13) \\times 90 = 270$ dollars. Using marginal cost in place of average total cost gives \\$810. Zero profit comes only in the long run, after new shops enter.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "Two soft drink companies dominate a country's market and spend heavily on television ads. The government bans soft drink advertising, total sales barely change, and both companies' profits rise. Which explanation fits best?",
+  "options": [
+   "The ban gave each firm a dominant strategy of cutting its price below the rival's",
+   "Advertising was each firm's dominant strategy, though both gained if neither did it",
+   "The ban made entry easier, so new rivals raised the total demand for soft drinks",
+   "Advertising had let both firms earn more than they could have earned by cooperating"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Each firm advertised to avoid losing customers to its rival, but when both did so the ads mostly canceled out and only the cost was left. The ban forced the result the firms could not trust each other to reach. Easier entry would lower the profits of the existing firms, not raise them.",
+  "domain": "imperfect-competition",
+  "topicSlug": "micro-monopolistic-oligopoly"
+ },
+ {
+  "question": "In two cities, 600 workers earn the competitive wage of \\$14 an hour. Each city sets a minimum wage of \\$16. Employment falls to 580 in City A and to 480 in City B. What happens to the total hourly pay of workers as a group?",
+  "options": [
+   "It rises in A and falls in B, where labor demand is more elastic",
+   "It falls in A and rises in B, where labor demand is less elastic",
+   "It rises in both cities, because the hourly wage is higher in each",
+   "It falls in both cities, because some workers in each lose their jobs"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Total pay starts at $600 \\times 14 = 8{,}400$ dollars an hour. It becomes $580 \\times 16 = 9{,}280$ in A and $480 \\times 16 = 7{,}680$ in B. Employers in B cut jobs by a larger percentage than the wage rose, so demand there is elastic. A higher wage raises total pay only when job losses are small.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "An apple orchard in competitive markets pays workers \\$26 an hour. The marginal products of its 3rd through 6th workers are 14, 12, 9, and 7 bushels an hour. If the price of apples rises from \\$2 to \\$3 a bushel, how does the number of workers hired change?",
+  "options": [
+   "From 4 to 5 workers",
+   "From 3 to 4 workers",
+   "From 4 to 6 workers",
+   "From 3 to 5 workers"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At \\$2 the 3rd worker brings in \\$28 and the 4th only \\$24, so the orchard hires 3. At \\$3 the 4th brings in \\$36, the 5th \\$27, and the 6th \\$21, so it hires 5. The 5th worker just clears the \\$26 wage, so multiply out each worker's marginal revenue product before you stop.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "The price of delivery vans falls. Each driver needs a van, and no one has found a way to use vans without drivers. In the competitive labor market for delivery drivers, what happens?",
+  "options": [
+   "Demand for drivers falls, lowering wages and employment",
+   "Demand for drivers rises, raising wages and employment",
+   "Supply of drivers rises, lowering wages and raising employment",
+   "Supply of drivers falls, raising wages and lowering employment"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Vans and drivers are used together, so they are complements. Cheaper vans lead firms to run more routes, and that takes more drivers at every wage. Demand would fall only if the equipment replaced workers, as robots that do a worker's tasks can.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "New child care subsidies lead many parents to enter the labor market for retail jobs. What happens to the hiring of a typical store in this competitive labor market?",
+  "options": [
+   "It faces a lower wage and hires more workers along its labor demand curve",
+   "It faces a higher wage because its labor demand curve has shifted to the right",
+   "It faces a lower wage because its labor demand curve has shifted to the left",
+   "It faces the same wage and hires more workers because each is more productive"
+  ],
+  "correctAnswer": 0,
+  "explanation": "More people looking for retail jobs shifts market labor supply to the right, which lowers the wage. The store's demand curve stays put, since neither worker productivity nor the price of its goods has changed. At the lower wage, workers with a smaller marginal revenue product become worth hiring.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "Child care workers provide a service that families and society depend on, yet they earn far less than professional basketball stars. In the competitive labor market model, which explanation fits best?",
+  "options": [
+   "Basketball teams ignore marginal revenue product when they decide on salaries",
+   "Wages reflect how much total value a service provides to society as a whole",
+   "The supply of child care workers is smaller than the supply of basketball stars",
+   "Few people can do what stars do, and each star adds a great deal of revenue"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Wages depend on marginal revenue product and on how scarce the skill is. One star can sell many more tickets and broadcasts, and very few people could replace that star. If pay followed total value to society, child care would rank much higher, so total value cannot be the explanation.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "In a competitive labor market, the quantity of labor demanded is $200 - 5W$ and the quantity supplied is $3W$, where $W$ is the hourly wage in dollars. The government sets a minimum wage of \\$30. How many people who want to work at that wage cannot find jobs?",
+  "options": [
+   "40",
+   "25",
+   "50",
+   "90"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At \\$30 firms demand $200 - 5(30) = 50$ workers while $3(30) = 90$ people want jobs, so 40 are unemployed. The equilibrium wage is \\$25 with 75 workers, so employment falls by 25. Unemployment is larger than 25 because the higher wage also draws 15 more people into the market.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-labor-markets"
+ },
+ {
+  "question": "A monopsonist hires 30 workers at \\$14 an hour. Labor supply is such that 40 people will work at \\$17, and the 40th worker's marginal revenue product is \\$17. If the government sets a minimum wage of \\$17, how many workers will the firm hire?",
+  "options": [
+   "40, because each worker up to the 40th now costs the firm \\$17",
+   "Fewer than 30, because a minimum wage always reduces employment",
+   "More than 40, because the wage is above the competitive level",
+   "30, because the firm was already at its profit-maximizing level"
+  ],
+  "correctAnswer": 0,
+  "explanation": "With a wage floor, the firm no longer has to raise everyone's pay to hire one more person, so marginal factor cost is a flat \\$17 up to 40 workers. It hires until marginal revenue product falls to \\$17, which is at the 40th worker. A minimum wage cuts jobs in a competitive market, but it can add them when one employer has been holding wages down.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-factor-markets"
+ },
+ {
+  "question": "The amount of farmland in a valley is fixed. Demand for the valley's wine grapes rises sharply. What happens in the market for this farmland?",
+  "options": [
+   "Rent stays the same, while the amount of land used rises",
+   "Rent rises, and the amount of land used rises as well",
+   "Rent falls, because each acre now produces more revenue",
+   "Rent rises, while the amount of land used stays the same"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Demand for land is derived from demand for grapes, so it shifts right when grapes become more valuable. Supply is vertical because no more land can be made, so the whole effect shows up in the rent. Both price and quantity would rise only if landowners could supply more acres.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-factor-markets"
+ },
+ {
+  "question": "A monopolist with 4 workers makes 40 units a day and sells them at \\$10 each. With a 5th worker it makes 48 units, but it must lower the price to \\$9 to sell them all. What is the marginal revenue product of the 5th worker?",
+  "options": [
+   "\\$72",
+   "\\$32",
+   "\\$48",
+   "\\$80"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Total revenue goes from $40 \\times 10 = 400$ dollars to $48 \\times 9 = 432$ dollars, so the 5th worker adds \\$32. Multiplying the 8 extra units by the \\$9 price gives \\$72, but that ignores the \\$1 price cut on the first 40 units. A firm with market power must count that loss.",
+  "domain": "factor-markets",
+  "topicSlug": "micro-factor-markets"
+ },
+ {
+  "question": "Two factories each emit 60 tons of pollution. The government gives each one permits for 40 tons and lets them trade. Cutting a ton costs Factory A \\$10 and Factory B \\$30, and these costs are constant. After trading, what is the total cost of cutting pollution, and how does it compare with making each factory cut 20 tons?",
+  "options": [
+   "\\$400, compared with \\$800 without trading",
+   "\\$600, compared with \\$1,200 without trading",
+   "\\$1,200, compared with \\$800 without trading",
+   "\\$800, the same amount as without trading"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Pollution has to fall by 40 tons in total. Factory A can cut all 40 at \\$10 each, for \\$400, and sell its 20 extra permits to B at a price between \\$10 and \\$30. Without trading the cost is $20 \\times 10 + 20 \\times 30 = 800$ dollars. The pollution is the same either way, but trading gives the work to the factory that can do it cheaply.",
+  "domain": "market-failure",
+  "topicSlug": "micro-externalities-public-goods"
+ },
+ {
+  "question": "Runoff from a brewery costs a nearby fish farm \\$900 a month. A filter that stops the runoff would cost the brewery \\$600 a month. The brewery has the legal right to release the runoff, and bargaining is free. What is the most likely result?",
+  "options": [
+   "The fish farm pays the brewery between \\$600 and \\$900 to use the filter",
+   "The fish farm pays the brewery more than \\$900 to stop releasing the runoff",
+   "The brewery pays the fish farm \\$900 a month and goes on releasing the runoff",
+   "The runoff continues, because the law gives the brewery the right to release it"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The filter costs less than the damage it prevents, so both sides can gain from a deal. Any payment above \\$600 pleases the brewery, and any payment below \\$900 leaves the fish farm better off than before. The legal right decides who pays, but it does not stop the efficient result when bargaining is easy.",
+  "domain": "market-failure",
+  "topicSlug": "micro-externalities-public-goods"
+ },
+ {
+  "question": "For units 1 through 5 of a good, marginal benefit is \\$20, \\$17, \\$14, \\$11, and \\$8, and marginal private cost is \\$4, \\$6, \\$8, \\$10, and \\$12. Each unit also imposes a \\$4 cost on outsiders. How do the market output and the socially efficient output compare?",
+  "options": [
+   "The market makes 4 units, and 5 units is efficient",
+   "The market makes 3 units, and 4 units is efficient",
+   "The market makes 4 units, and 3 units is efficient",
+   "The market makes 5 units, and 4 units is efficient"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Buyers and sellers trade while benefit covers private cost, which holds through the 4th unit (\\$11 against \\$10). Adding the \\$4 external cost makes marginal social cost \\$8, \\$10, \\$12, \\$14, and \\$16. The 3rd unit still passes (\\$14 against \\$12), but the 4th costs society \\$14 and is worth only \\$11.",
+  "domain": "market-failure",
+  "topicSlug": "micro-externalities-public-goods"
+ },
+ {
+  "question": "A downtown street has no toll and is open to everyone. At rush hour, each additional car slows all the others. At rush hour, the street is best described as",
+  "options": [
+   "rival and excludable, so private markets can supply it",
+   "rival and nonexcludable, so it tends to be overused",
+   "nonrival and excludable, so it works like a private club",
+   "nonrival and nonexcludable, so it is a pure public good"
+  ],
+  "correctAnswer": 1,
+  "explanation": "One driver's use takes away from others when the road is crowded, so it is rival, and nobody is kept out, so it is nonexcludable. That makes it a common resource, and drivers ignore the delay they cause for others. The same street at 3 a.m. is close to a public good, because an extra car then slows no one.",
+  "domain": "market-failure",
+  "topicSlug": "micro-externalities-public-goods"
+ },
+ {
+  "question": "The table shows the cumulative share of total income received by the poorest households in two countries.\n\n| Poorest share of households | Country A | Country B |\n|---|---|---|\n| 20% | 8% | 4% |\n| 40% | 20% | 12% |\n| 60% | 37% | 25% |\n| 80% | 60% | 45% |\n\nWhich conclusion is correct?",
+  "options": [
+   "Country B's Lorenz curve is closer to the line of perfect equality",
+   "Country B has the higher Gini coefficient and more unequal incomes",
+   "The richest fifth receives 60 percent of total income in Country A",
+   "Country A has the higher Gini coefficient and more unequal incomes"
+  ],
+  "correctAnswer": 1,
+  "explanation": "At every point B's poorer households hold a smaller share, so its Lorenz curve bows farther from the equality line, which means a higher Gini coefficient. The numbers are running totals, so the richest fifth in A receives $100 - 60 = 40$ percent, while in B it receives 55 percent.",
+  "domain": "market-failure",
+  "topicSlug": "micro-market-failure"
+ },
+ {
+  "question": "A country taxes nothing on the first \\$20,000 of a household's income and takes 25 percent of all income above that. Comparing a household that earns \\$40,000 with one that earns \\$100,000, the tax is",
+  "options": [
+   "regressive, since both households receive the same exemption",
+   "proportional, since both households face the same 25 percent rate",
+   "progressive, since average tax rates are 12.5 and 20 percent",
+   "progressive, since the tax bills are \\$10,000 and \\$25,000"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The first household pays $0.25 \\times 20{,}000 = 5{,}000$ dollars, or 12.5 percent of its income. The second pays $0.25 \\times 80{,}000 = 20{,}000$ dollars, or 20 percent. The share of income paid rises with income, so the tax is progressive. A single rate on income above an exemption is not the same as one rate on all income.",
+  "domain": "market-failure",
+  "topicSlug": "micro-market-failure"
+ },
+ {
+  "question": "A monopolist produces 200 units, while price would equal marginal private cost at 300 units. The product also pollutes, and when that harm is counted, the socially efficient output is 200 units. What would a per-unit pollution tax on this firm do?",
+  "options": [
+   "Improve efficiency, because every polluting firm makes too much output",
+   "Have no effect on output, because a monopolist does not respond to taxes",
+   "Improve efficiency, because output would move from 300 to 200 units",
+   "Create a deadweight loss, because output would fall below 200 units"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The monopolist already holds output down to the efficient level for its own reasons, so the two market failures happen to cancel. A per-unit tax raises its marginal cost and cuts output further, which loses units worth more to society than they cost. A tax set by looking only at pollution assumes a competitive market that would have made 300 units.",
+  "domain": "market-failure",
+  "topicSlug": "micro-market-failure"
+ },
+ {
+  "question": "A \\$3 per-unit tax in a competitive market cuts output from 900 to 700 units. Each unit produced causes exactly \\$3 of harm to outsiders. Assuming straight-line curves, how does the tax change total economic surplus, counting the outside harm and the tax revenue?",
+  "options": [
+   "It rises by \\$2,100",
+   "It falls by \\$300",
+   "It rises by \\$300",
+   "It does not change"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The tax equals the external cost, so it removes 200 units that cost society more than they were worth. The gain is the triangle $\\frac{1}{2} \\times 3 \\times 200 = 300$ dollars. With no external harm, the same triangle would be a \\$300 loss. The \\$2,100 is tax revenue, which moves money around but is not a net gain.",
+  "domain": "market-failure",
+  "topicSlug": "micro-market-failure"
+ },
+ {
+  "question": "A government raises its top income tax rate from 40 percent to 85 percent and uses the money for cash payments to poor households. Which trade-off do economists most often point to?",
+  "options": [
+   "Less inequality, but weaker incentives to work and invest",
+   "More inequality, but stronger incentives to work and invest",
+   "Less inequality, but a Lorenz curve that bows farther out",
+   "More inequality, but a Gini coefficient that falls to zero"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Moving income from high earners to low earners narrows the gap, so the Lorenz curve moves toward the equality line. Keeping only 15 cents of each extra dollar gives top earners less reason to earn it, which can shrink total output. This is the equity and efficiency trade-off.",
+  "domain": "market-failure",
+  "topicSlug": "micro-market-failure"
+ }
+]

@@ -1,0 +1,1393 @@
+{
+ "mcat-general-chemistry-stoichiometry-mcat": {
+  "title": "Stoichiometry and moles",
+  "lessons": [
+   "mcat-general-chemistry-stoichiometry-mcat",
+   "mcat-general-chemistry-solutions-gases-mcat"
+  ],
+  "points": [
+   "Turn everything into moles first: grams $\\div$ molar mass, or molarity $\\times$ liters. Then use the ratio of coefficients in the balanced equation.",
+   "The limiting reagent makes the least product, which is not always the one with fewer moles. Percent yield = actual $\\div$ theoretical $\\times\\ 100$.",
+   "Empirical formula: treat percents as grams, convert to moles, divide by the smallest.",
+   "Gases: $PV = nRT$ with $T$ in kelvin. One mole fills 22.4 L at STP ($0^\\circ\\text{C}$, 1 atm).",
+   "Dilution: $M_1V_1 = M_2V_2$. Colligative effects count particles, so $\\text{CaCl}_2$ ($i = 3$) beats NaCl ($i = 2$) at equal molality."
+  ],
+  "example": {
+   "problem": "For $2\\text{Al} + 3\\text{Cl}_2 \\rightarrow 2\\text{AlCl}_3$, you mix 5.4 g Al (27 g/mol) with 14.2 g $\\text{Cl}_2$ (71 g/mol). What mass of $\\text{AlCl}_3$ (133.5 g/mol) can form?",
+   "solution": "Moles: $5.4/27 = 0.20$ mol Al and $14.2/71 = 0.20$ mol $\\text{Cl}_2$. Product each could make: Al gives $0.20$ mol, $\\text{Cl}_2$ gives $0.20 \\times \\frac{2}{3} = 0.133$ mol. $\\text{Cl}_2$ makes less, so it limits. Mass: $0.133 \\times 133.5 \\approx 17.8$ g."
+  },
+  "watchOut": "Do not pick the limiting reagent by comparing grams or raw moles. Work out how much product each reactant could make and take the smaller amount."
+ },
+ "mcat-general-chemistry-kinetics-mcat": {
+  "title": "Rate laws, half-life and activation energy",
+  "lessons": [
+   "mcat-general-chemistry-kinetics-mcat",
+   "mcat-general-chemistry-energy-mechanisms-mcat"
+  ],
+  "points": [
+   "Find orders from data, not from the overall equation. Doubling [A]: rate unchanged means zero order, $\\times 2$ first, $\\times 4$ second.",
+   "In a mechanism, the slow step sets the rate law, using that step's coefficients.",
+   "First order: $t_{1/2} = 0.693/k$, constant, and $\\ln[A]$ vs. $t$ is a line with slope $-k$. Zero order: [A] vs. $t$ is the line.",
+   "Units of $k$: zero order $\\text{M/s}$, first $\\text{s}^{-1}$, second $\\text{M}^{-1}\\text{s}^{-1}$.",
+   "Arrhenius: $k = Ae^{-E_a/RT}$. Heat or a catalyst raises $k$; changing concentration never does. A catalyst lowers $E_a$ but leaves $\\Delta G$ and $K$ alone."
+  ],
+  "example": {
+   "problem": "Initial rates (M/s): with [A] = 0.10 M and [B] = 0.10 M, $2.0\\times10^{-3}$. Doubling only [A] gives $8.0\\times10^{-3}$. Doubling only [B] gives $4.0\\times10^{-3}$. Find the rate law and $k$.",
+   "solution": "Doubling [A] multiplies the rate by 4, so A is second order. Doubling [B] multiplies it by 2, so B is first order. Rate $= k[A]^2[B]$. Solve with the starting trial: $k = \\dfrac{2.0\\times10^{-3}}{(0.10)^2(0.10)} = 2.0\\ \\text{M}^{-2}\\text{s}^{-1}$."
+  },
+  "watchOut": "An intermediate is made and then used up; a catalyst goes in early and comes back out. Check which happens first before you label a species."
+ },
+ "mcat-general-chemistry-atomic-structure-mcat": {
+  "title": "Atomic structure and periodic trends",
+  "lessons": [
+   "mcat-general-chemistry-atomic-structure-mcat",
+   "mcat-general-chemistry-spectra-nuclear-mcat"
+  ],
+  "points": [
+   "Going right across a period, effective nuclear charge rises: radius shrinks, ionization energy and electronegativity rise. Going down a group, the reverse.",
+   "Ions with the same electron count: more protons means smaller. Cations are smaller than their atoms, anions larger.",
+   "Quantum numbers: $l$ runs from 0 to $n-1$ and gives shape; $m_l$ runs from $-l$ to $l$. Shell $n$ holds $2n^2$ electrons.",
+   "Transition metals lose $s$ electrons before $d$. Cr and Cu take one electron from $4s$ to get $3d^5$ and $3d^{10}$.",
+   "Exceptions and jumps: O ionizes more easily than N (paired $2p$ electrons repel), and pulling an electron from a filled core costs far more energy."
+  ],
+  "example": {
+   "problem": "Rank from largest to smallest radius: $\\text{K}^+$, $\\text{S}^{2-}$, $\\text{Ca}^{2+}$, $\\text{Cl}^-$.",
+   "solution": "Count electrons: all four have 18, so shielding is the same. Count protons: S 16, Cl 17, K 19, Ca 20. More protons pull the same 18 electrons in tighter. Order: $\\text{S}^{2-} > \\text{Cl}^- > \\text{K}^+ > \\text{Ca}^{2+}$."
+  },
+  "watchOut": "When you write an ion like $\\text{Fe}^{2+}$, remove the $4s$ electrons first. The answer is $[\\text{Ar}]3d^6$, not $[\\text{Ar}]4s^2 3d^4$."
+ },
+ "mcat-general-chemistry-thermodynamics-mcat": {
+  "title": "Thermodynamics and spontaneity",
+  "lessons": [
+   "mcat-general-chemistry-thermodynamics-mcat"
+  ],
+  "points": [
+   "$\\Delta G = \\Delta H - T\\Delta S$. Negative $\\Delta G$ means spontaneous; zero means equilibrium. The crossover temperature is $T = \\Delta H/\\Delta S$.",
+   "Signs: $\\Delta H < 0$ with $\\Delta S > 0$ is spontaneous at every temperature; the opposite pair never is. Both positive needs high $T$; both negative needs low $T$.",
+   "$\\Delta G^\\circ = -RT\\ln K$, so positive $\\Delta G^\\circ$ means $K < 1$.",
+   "$\\Delta S$ rises when gas forms. $q = mc\\Delta T$ applies between phase changes; during one, temperature stays flat.",
+   "Enthalpy from bond energies = bonds broken minus bonds formed. Spontaneous says nothing about speed."
+  ],
+  "example": {
+   "problem": "A reaction has $\\Delta H = +40\\ \\text{kJ/mol}$ and $\\Delta S = +125\\ \\text{J/(mol K)}$. At what temperatures is it spontaneous?",
+   "solution": "Match units: $\\Delta H = 40{,}000$ J/mol. Set $\\Delta G = 0$: $T = \\dfrac{40{,}000}{125} = 320$ K. Both signs are positive, so the $T\\Delta S$ term must win, which takes a high temperature. The reaction is spontaneous above 320 K."
+  },
+  "watchOut": "$\\Delta H$ is usually in kJ and $\\Delta S$ in J. Convert one before dividing, or your temperature will be off by a factor of 1000."
+ },
+ "mcat-general-chemistry-solubility-ions-mcat": {
+  "title": "Solubility, precipitation and ions",
+  "lessons": [
+   "mcat-general-chemistry-titrations-equilibrium-mcat",
+   "mcat-general-chemistry-solutions-gases-mcat"
+  ],
+  "points": [
+   "$K_{sp}$ multiplies ion concentrations, each raised to its coefficient. Solids are left out. Salt AB: $K_{sp} = s^2$. Salt $\\text{AB}_2$: $K_{sp} = 4s^3$.",
+   "Compare $Q$ with $K_{sp}$: if $Q > K_{sp}$, a precipitate forms.",
+   "A common ion lowers solubility but does not change $K_{sp}$. Only temperature changes $K_{sp}$.",
+   "Acid dissolves salts whose anion is basic, such as carbonate, fluoride and hydroxide. Ligands that form complex ions also pull a salt into solution.",
+   "Always soluble: alkali metal, ammonium and nitrate salts. Gas solubility follows its partial pressure (Henry) and drops with heat."
+  ],
+  "example": {
+   "problem": "A salt $\\text{MX}_2$ has $K_{sp} = 3.2\\times10^{-11}$. Find its molar solubility in pure water, then in 0.10 M NaX.",
+   "solution": "Pure water: $4s^3 = 3.2\\times10^{-11}$, so $s^3 = 8.0\\times10^{-12}$ and $s = 2.0\\times10^{-4}$ M. With 0.10 M $\\text{X}^-$ already there: $K_{sp} = s(0.10)^2$, so $s = \\dfrac{3.2\\times10^{-11}}{0.010} = 3.2\\times10^{-9}$ M. The common ion cut solubility enormously."
+  },
+  "watchOut": "Do not rank solubility by $K_{sp}$ alone when the formulas differ. An $\\text{AB}_2$ salt can be more soluble than an AB salt with the same $K_{sp}$, so solve for $s$."
+ },
+ "mcat-general-chemistry-acid-base-equilibrium-mcat": {
+  "title": "Acids, bases, buffers and equilibrium",
+  "lessons": [
+   "mcat-general-chemistry-acid-base-equilibrium-mcat",
+   "mcat-general-chemistry-titrations-equilibrium-mcat"
+  ],
+  "points": [
+   "$\\text{pH} = -\\log[\\text{H}^+]$, and $\\text{pH} + \\text{pOH} = 14$ at $25^\\circ\\text{C}$. One pH unit is a factor of 10.",
+   "Buffer: $\\text{pH} = \\text{p}K_a + \\log\\dfrac{[\\text{A}^-]}{[\\text{HA}]}$. At the half-equivalence point, $\\text{pH} = \\text{p}K_a$.",
+   "Equivalence pH: 7 for strong with strong, above 7 for weak acid with strong base, below 7 for weak base with strong acid.",
+   "A lower $\\text{p}K_a$ means a stronger acid with a weaker conjugate base.",
+   "$Q < K$ shifts toward products. Reversing a reaction gives $1/K$; doubling coefficients gives $K^2$. A catalyst never shifts equilibrium."
+  ],
+  "example": {
+   "problem": "A 0.10 M weak acid has $\\text{p}K_a = 5.0$. Estimate its pH. Then estimate the pH after half of it is neutralized with NaOH.",
+   "solution": "$K_a = 1.0\\times10^{-5}$. For a weak acid, $[\\text{H}^+] \\approx \\sqrt{K_a C} = \\sqrt{(10^{-5})(0.10)} = 10^{-3}$ M, so pH is about 3.0. After half is neutralized, $[\\text{HA}] = [\\text{A}^-]$, the log term is zero, and $\\text{pH} = \\text{p}K_a = 5.0$."
+  },
+  "watchOut": "Students flip the buffer ratio. Base goes on top. Check yourself: more conjugate base than acid must put the pH above the $\\text{p}K_a$."
+ },
+ "mcat-organic-chemistry-functional-groups-mcat": {
+  "title": "Functional groups and their properties",
+  "lessons": [
+   "mcat-organic-chemistry-functional-groups-mcat",
+   "mcat-organic-chemistry-mcat"
+  ],
+  "points": [
+   "Acidity: carboxylic acid > phenol > alcohol, because resonance spreads out the negative charge.",
+   "Reactivity toward nucleophilic acyl substitution: acid chloride > anhydride > ester > amide. Amides are least reactive, and barely basic, because nitrogen shares its lone pair with the carbonyl.",
+   "Boiling point at similar size: carboxylic acid > alcohol > ether > alkane. Charged groups raise water solubility the most.",
+   "Products to know: acid + amine makes an amide, acid + alcohol an ester, aldehyde + one alcohol a hemiacetal, carbonyl + primary amine an imine.",
+   "Degrees of unsaturation: $\\dfrac{2C + 2 + N - H - X}{2}$."
+  ],
+  "example": {
+   "problem": "A compound has the formula $\\text{C}_8\\text{H}_9\\text{NO}$. How many degrees of unsaturation does it have, and is a benzene ring plus an amide possible?",
+   "solution": "Use the formula and ignore oxygen: $\\dfrac{2(8) + 2 + 1 - 9}{2} = \\dfrac{10}{2} = 5$. A benzene ring uses 4 (one ring, three pi bonds). An amide carbonyl uses 1. Total 5, so yes, a ring plus an amide fits."
+  },
+  "watchOut": "An amide has nitrogen next to a carbonyl; an amine does not. Only the amine is a good base. Look for the $\\text{C}=\\text{O}$ beside N before you call something basic."
+ },
+ "mcat-organic-chemistry-stereochemistry-mcat": {
+  "title": "Stereochemistry",
+  "lessons": [
+   "mcat-organic-chemistry-stereochemistry-mcat"
+  ],
+  "points": [
+   "Enantiomers are mirror images that do not overlap: every stereocenter is flipped. They share melting point and solubility in achiral solvents, and rotate light equally in opposite directions.",
+   "Diastereomers differ at some but not all centers and have different physical properties. Epimers differ at one center; anomers are epimers at the anomeric carbon.",
+   "At most $2^n$ stereoisomers. A meso compound has stereocenters but an internal mirror plane, so it is achiral.",
+   "CIP: rank by atomic number at the first difference. With the lowest group pointing away, clockwise is R.",
+   "E/Z: high-priority groups on the same side is Z."
+  ],
+  "example": {
+   "problem": "A carbon carries $-\\text{OH}$, $-\\text{COOH}$, $-\\text{CH}_3$ and $-\\text{H}$. The H points toward you, and tracing OH, then COOH, then $\\text{CH}_3$ goes clockwise. Is it R or S?",
+   "solution": "Rank: OH is highest (O beats C). COOH beats $\\text{CH}_3$ because its carbon is bonded to oxygens. H is lowest. The trace looks clockwise, which suggests R. But H points toward you, so you are viewing from the wrong side. Reverse it: the center is S."
+  },
+  "watchOut": "R/S does not tell you which way light rotates. (+) and (−) come from a measurement, so never convert R to (+) automatically."
+ },
+ "mcat-lab-separations-mcat": {
+  "title": "Lab separations and purification",
+  "lessons": [
+   "mcat-lab-methods-mcat",
+   "mcat-lab-methods-spectroscopy-assays-mcat"
+  ],
+  "points": [
+   "Silica is polar, so nonpolar compounds elute first and have a higher $R_f$. A more polar solvent raises every $R_f$. Reverse phase flips this: polar elutes first.",
+   "Size exclusion: largest leave first. Ion exchange sorts by charge, affinity by specific binding.",
+   "SDS-PAGE separates by mass alone. Native PAGE depends on charge, size and shape. Isoelectric focusing stops each protein at its pI.",
+   "Extraction: base makes a carboxylic acid charged and moves it to water; acid does the same to an amine. Several small extractions beat one large one.",
+   "Distillation uses boiling point; choose fractional when they are close."
+  ],
+  "example": {
+   "problem": "An ether solution holds benzoic acid, aniline (an amine) and naphthalene (neutral). How can extraction separate all three?",
+   "solution": "Shake with dilute HCl: aniline is protonated, becomes charged and moves to the water layer. Drain it. Shake the ether with dilute NaOH: benzoic acid loses a proton, becomes benzoate and moves to water. Naphthalene never becomes charged, so it stays in the ether. Adjust each water layer back to neutral form to recover the compound."
+  },
+  "watchOut": "Gels and size-exclusion columns run opposite ways. Small molecules travel farthest in a gel, but they come out of a size-exclusion column last because they enter the beads."
+ },
+ "mcat-organic-chemistry-carbonyls-mcat": {
+  "title": "Carbonyl chemistry",
+  "lessons": [
+   "mcat-organic-chemistry-carbonyls-mcat"
+  ],
+  "points": [
+   "The carbonyl carbon is electrophilic. Aldehydes react faster than ketones because they are less crowded and less stabilized.",
+   "Reductions: $\\text{NaBH}_4$ handles aldehydes and ketones only. $\\text{LiAlH}_4$ also reduces esters and acids to alcohols, and amides to amines.",
+   "Oxidation of a primary alcohol: PCC stops at the aldehyde; $\\text{KMnO}_4$ goes to the acid.",
+   "Grignards add carbon: a ketone gives a tertiary alcohol, $\\text{CO}_2$ gives an acid. Water destroys them.",
+   "Alpha hydrogens are acidic because the enolate is resonance stabilized. Amines: primary gives an imine, secondary an enamine."
+  ],
+  "example": {
+   "problem": "Two molecules of acetaldehyde ($\\text{CH}_3\\text{CHO}$) react in NaOH and are then heated. Name the two products in order.",
+   "solution": "Base removes an alpha hydrogen, making an enolate. Its alpha carbon attacks the carbonyl of the other acetaldehyde. Protonation gives a beta-hydroxy aldehyde, 3-hydroxybutanal. Heating removes water to form a double bond conjugated with the carbonyl: but-2-enal."
+  },
+  "watchOut": "Do not use $\\text{NaBH}_4$ on an ester and expect an alcohol. It is too mild. Esters, acids and amides need $\\text{LiAlH}_4$."
+ },
+ "mcat-organic-chemistry-spectroscopy-mcat": {
+  "title": "Spectroscopy: IR, NMR, mass spec and UV-Vis",
+  "lessons": [
+   "mcat-organic-chemistry-spectroscopy-mcat",
+   "mcat-lab-methods-spectroscopy-assays-mcat"
+  ],
+  "points": [
+   "IR (in $\\text{cm}^{-1}$): $\\text{C}=\\text{O}$ strong near 1700, alcohol O-H broad 3200 to 3600, nitrile or alkyne near 2250. A vibration must change the dipole to show up.",
+   "Proton NMR: number of signals = number of proton environments; integration = how many protons; $n$ neighbors split a signal into $n+1$ peaks.",
+   "Electronegative neighbors push a signal downfield. Aldehyde H sits near 9 to 10 ppm, TMS at 0.",
+   "Mass spec: $\\text{M}^+$ gives molar mass; losing 15 means $\\text{CH}_3$; equal M and M+2 means Br.",
+   "Conjugation shifts UV-Vis absorption to longer wavelengths. A compound shows the complement of the color it absorbs."
+  ],
+  "example": {
+   "problem": "$\\text{C}_3\\text{H}_6\\text{O}_2$ has a strong IR peak at $1740\\ \\text{cm}^{-1}$ and no broad O-H. Its proton NMR shows two singlets, 3H at 3.7 ppm and 3H at 2.1 ppm. What is it?",
+   "solution": "Degrees of unsaturation: $(2\\cdot3 + 2 - 6)/2 = 1$, which the $\\text{C}=\\text{O}$ uses. No O-H rules out an acid, so think ester. The 3.7 ppm singlet is $\\text{OCH}_3$ and the 2.1 ppm singlet is $\\text{CH}_3$ next to $\\text{C}=\\text{O}$. Neither has neighboring H. It is methyl acetate, $\\text{CH}_3\\text{CO}_2\\text{CH}_3$."
+  },
+  "watchOut": "The splitting of a signal counts the neighbors' protons, not its own. A $\\text{CH}_3$ beside a $\\text{CH}_2$ is a triplet, not a quartet."
+ },
+ "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat": {
+  "title": "Substitution and elimination",
+  "lessons": [
+   "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat"
+  ],
+  "points": [
+   "SN2: one step, rate depends on substrate and nucleophile, inverts the center. Best with methyl or primary carbons and polar aprotic solvent.",
+   "SN1 and E1: form a carbocation, rate depends on substrate only. Favored by tertiary, allylic or benzylic carbons, weak nucleophiles and protic solvent. SN1 gives mostly racemic product.",
+   "E2: one step, needs a strong base and an anti-periplanar H. On cyclohexane, both H and the leaving group are axial.",
+   "Heat favors elimination. The more substituted alkene wins (Zaitsev), unless the base is bulky.",
+   "Good leaving groups are weak bases: $\\text{I}^-$, tosylate."
+  ],
+  "example": {
+   "problem": "2-Bromo-2-methylbutane is heated with sodium ethoxide. Name the mechanism and the major product. What changes if potassium tert-butoxide is used?",
+   "solution": "The carbon is tertiary, so SN2 is blocked. Ethoxide is a strong base, so E2 wins. The small base removes the H that gives the more substituted alkene: 2-methyl-2-butene. Bulky tert-butoxide reaches the less crowded $\\text{CH}_3$ hydrogens more easily, so the major product becomes 2-methyl-1-butene."
+  },
+  "watchOut": "Doubling the nucleophile doubles an SN2 rate but does nothing to SN1. When a question gives rate data, use it to identify the mechanism before thinking about products."
+ },
+ "mcat-physics-mechanics-fluids-waves-mcat": {
+  "title": "Fluids, waves and sound",
+  "lessons": [
+   "mcat-physics-mechanics-fluid-dynamics-mcat",
+   "mcat-physics-mechanics-buoyancy-mcat",
+   "mcat-physics-waves-sound-mcat"
+  ],
+  "points": [
+   "Static fluid: $P = P_0 + \\rho g h$. Buoyant force is the weight of displaced fluid; the fraction submerged is $\\rho_{\\text{object}}/\\rho_{\\text{fluid}}$.",
+   "Flow: $A_1v_1 = A_2v_2$. At equal height, faster fluid has lower pressure. Laminar flow at fixed pressure follows $r^4$ (Poiseuille). Efflux speed is $\\sqrt{2gh}$.",
+   "Waves: $v = f\\lambda$. The medium sets speed; the source sets frequency.",
+   "Strings and open pipes have every harmonic; a pipe closed at one end has only odd ones, with $\\lambda_1 = 4L$.",
+   "Sound: 10 dB means $\\times 10$ intensity. Approaching raises pitch."
+  ],
+  "example": {
+   "problem": "Plaque halves the radius of one stretch of an artery. (a) If the same volume flows each second, how does blood speed there change? (b) If instead the pressure difference is fixed, how does the flow rate change?",
+   "solution": "(a) Area goes as $r^2$, so it falls to $\\frac{1}{4}$. Continuity keeps $Av$ constant, so speed rises by a factor of 4. (b) Poiseuille flow goes as $r^4$: $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$ of the original flow. The wording tells you which law to use: fixed flow or fixed pressure."
+  },
+  "watchOut": "Decibels do not add. Two 70 dB machines give about 73 dB, not 140 dB, because doubling intensity adds only about 3 dB."
+ },
+ "mcat-physics-mechanics-forces-newton-laws-mcat": {
+  "title": "Forces, Newton's laws and torque",
+  "lessons": [
+   "mcat-physics-mechanics-forces-newton-laws-mcat"
+  ],
+  "points": [
+   "$\\Sigma F = ma$. Constant velocity or rest means zero net force.",
+   "On an incline, gravity splits into $mg\\sin\\theta$ along the surface and $mg\\cos\\theta$ into it. A block starts to slip when $\\tan\\theta = \\mu_s$.",
+   "Kinetic friction is $\\mu_k N$. Static friction is only as large as needed, up to $\\mu_s N$. Contact area does not matter.",
+   "Apparent weight is the normal force: $m(g + a)$ accelerating up, $m(g - a)$ down, zero in free fall.",
+   "Circular motion needs net force $mv^2/r$ toward the center. Torque is $rF\\sin\\theta$; equilibrium needs zero net force and zero net torque."
+  ],
+  "example": {
+   "problem": "A 4.0 kg box on a level floor is pulled by a horizontal 20 N force. The coefficient of kinetic friction is 0.25. Find its acceleration ($g = 10\\ \\text{m/s}^2$).",
+   "solution": "Vertical: no acceleration, so $N = mg = 40$ N. Friction: $f = \\mu_k N = 0.25 \\times 40 = 10$ N, opposing motion. Net force: $20 - 10 = 10$ N. Acceleration: $a = 10/4.0 = 2.5\\ \\text{m/s}^2$."
+  },
+  "watchOut": "Action and reaction pairs act on different objects. A book's weight pairs with its pull on the Earth, not with the normal force from the table."
+ },
+ "mcat-physics-mechanics-work-energy-power-mcat": {
+  "title": "Work, energy and power",
+  "lessons": [
+   "mcat-physics-mechanics-work-energy-power-mcat"
+  ],
+  "points": [
+   "$W = Fd\\cos\\theta$. A force perpendicular to the motion does zero work, so gravity does none on a satellite in circular orbit.",
+   "Net work equals the change in $\\frac{1}{2}mv^2$. Doubling speed quadruples kinetic energy.",
+   "Without friction, $mgh + \\frac{1}{2}mv^2 + \\frac{1}{2}kx^2$ stays constant. With friction, subtract $f_k d$.",
+   "A falling or swinging object reaches $v = \\sqrt{2gh}$, whatever its mass.",
+   "Power is work over time. Simple machines trade force for distance: a mechanical advantage of 4 means pulling 4 times as far. Efficiency is useful output over input."
+  ],
+  "example": {
+   "problem": "A 2.0 kg block slides from rest down a frictionless ramp 1.8 m high, then across a rough floor with $\\mu_k = 0.30$. How far does it slide on the floor?",
+   "solution": "All of the starting potential energy ends up lost to friction: $mgh = \\mu_k mg\\,d$. Mass and $g$ cancel: $d = \\dfrac{h}{\\mu_k} = \\dfrac{1.8}{0.30} = 6.0$ m. You never need the speed at the bottom."
+  },
+  "watchOut": "Climbing faster does not take more work against gravity. The work $mgh$ is the same; only the power goes up."
+ },
+ "mcat-physics-mechanics-kinematics-mcat": {
+  "title": "Motion and projectiles",
+  "lessons": [
+   "mcat-physics-mechanics-kinematics-mcat"
+  ],
+  "points": [
+   "With constant acceleration: $v = v_0 + at$, $d = v_0t + \\frac{1}{2}at^2$, and $v^2 = v_0^2 + 2ad$ when time is missing.",
+   "Graphs: slope of position is velocity, slope of velocity is acceleration, and area under velocity is displacement.",
+   "Projectiles: horizontal velocity stays constant, vertical acceleration is always $g$ downward, even at the top. A dropped ball and one thrown sideways land together.",
+   "On level ground, range is greatest at $45^\\circ$ and grows with $v^2$.",
+   "An object slows down when velocity and acceleration have opposite signs. Average speed is total distance over total time."
+  ],
+  "example": {
+   "problem": "A ball rolls off a 20 m cliff horizontally at 15 m/s. Find the time to land, the horizontal distance and the landing speed ($g = 10\\ \\text{m/s}^2$).",
+   "solution": "Vertical starts at zero: $20 = \\frac{1}{2}(10)t^2$, so $t = 2.0$ s. Horizontal: $15 \\times 2.0 = 30$ m. Landing: vertical speed is $gt = 20$ m/s and horizontal is still 15 m/s, so $v = \\sqrt{15^2 + 20^2} = 25$ m/s."
+  },
+  "watchOut": "Negative acceleration does not always mean slowing down. If velocity is negative too, the object is speeding up. Compare the signs."
+ },
+ "mcat-physics-mechanics-momentum-collisions-mcat": {
+  "title": "Momentum, collisions and rotation",
+  "lessons": [
+   "mcat-physics-mechanics-momentum-collisions-mcat"
+  ],
+  "points": [
+   "$p = mv$ is a vector. With no net external force, total momentum is conserved in every collision and explosion.",
+   "Elastic collisions also conserve kinetic energy. When objects stick together (perfectly inelastic), the most kinetic energy is lost.",
+   "Impulse $F\\Delta t$ equals the change in momentum and the area under a force vs. time graph. A longer stopping time means a smaller force.",
+   "Equal masses in a head-on elastic collision trade velocities.",
+   "Rotation: $L = I\\omega$ is conserved without external torque. Pulling mass toward the axis lowers $I$, so $\\omega$ rises."
+  ],
+  "example": {
+   "problem": "A 1500 kg car moving at 20 m/s hits a parked 1000 kg car and they lock together. Find the final speed and the kinetic energy lost.",
+   "solution": "Momentum: $1500 \\times 20 = 2500\\,v$, so $v = 12$ m/s. Kinetic energy before: $\\frac{1}{2}(1500)(20)^2 = 300$ kJ. After: $\\frac{1}{2}(2500)(12)^2 = 180$ kJ. Lost: 120 kJ, to heat and bent metal."
+  },
+  "watchOut": "On a rebound, velocity changes sign. A ball arriving at 10 m/s and leaving at 8 m/s changes velocity by 18 m/s, not 2 m/s."
+ },
+ "mcat-physics-electricity-optics-mcat": {
+  "title": "Light, lenses and mirrors",
+  "lessons": [
+   "mcat-physics-electricity-optics-mcat"
+  ],
+  "points": [
+   "$\\frac{1}{f} = \\frac{1}{d_o} + \\frac{1}{d_i}$ and $m = -\\frac{d_i}{d_o}$. Positive $d_i$: real and inverted. Negative $d_i$: virtual and upright.",
+   "Converging lenses and concave mirrors have positive $f$. Diverging lenses and convex mirrors always make virtual, upright, smaller images.",
+   "Snell: $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$, with $n = c/v$. Light bends toward the normal in a denser medium. Total internal reflection needs dense to less dense, past the critical angle.",
+   "Power $= 1/f$ in meters. Nearsighted eyes need a diverging lens.",
+   "Photon energy is $hf = hc/\\lambda$."
+  ],
+  "example": {
+   "problem": "An object stands 18 cm from a converging lens with $f = 12$ cm. Where is the image, and what does it look like?",
+   "solution": "$\\frac{1}{d_i} = \\frac{1}{12} - \\frac{1}{18} = \\frac{3 - 2}{36} = \\frac{1}{36}$, so $d_i = 36$ cm. Positive means real, on the far side of the lens. $m = -\\frac{36}{18} = -2$: inverted and twice as tall."
+  },
+  "watchOut": "After solving $\\frac{1}{d_i}$, flip the fraction. And convert focal length to meters before finding diopters: 40 cm gives 2.5 D, not 0.025 D."
+ },
+ "mcat-physics-atomic-nuclear-mcat": {
+  "title": "Atomic and nuclear physics",
+  "lessons": [
+   "mcat-general-chemistry-spectra-nuclear-mcat",
+   "mcat-general-chemistry-atomic-structure-mcat"
+  ],
+  "points": [
+   "Alpha decay: $Z-2$, $A-4$. Beta-minus: $Z+1$. Positron emission or electron capture: $Z-1$. Gamma: no change. Penetration rises from alpha to beta to gamma.",
+   "After $n$ half-lives, $\\left(\\frac{1}{2}\\right)^n$ remains. Heat and chemistry do not change a half-life.",
+   "Hydrogen levels: $E_n = -13.6/n^2$ eV. A photon carries the gap between two levels, so lines are sharp.",
+   "Photoelectric effect: $K_{max} = hf - W$. Below threshold frequency nothing is ejected. Above it, brighter light ejects more electrons, not faster ones.",
+   "Binding energy is the mass defect as energy and, per nucleon, peaks near iron."
+  ],
+  "example": {
+   "problem": "An electron in hydrogen drops from $n = 3$ to $n = 2$. Find the photon energy and wavelength. Use $hc = 1240\\ \\text{eV}\\cdot\\text{nm}$.",
+   "solution": "$E_3 = -13.6/9 = -1.51$ eV and $E_2 = -13.6/4 = -3.40$ eV. The photon carries the difference: $3.40 - 1.51 = 1.89$ eV. Wavelength: $\\lambda = hc/E = 1240/1.89 \\approx 656$ nm, which is red light."
+  },
+  "watchOut": "If a question says a sample has decayed by 7/8, then 1/8 remains. That is three half-lives. Always work with the fraction remaining."
+ },
+ "mcat-physics-electricity-circuits-mcat": {
+  "title": "Circuits",
+  "lessons": [
+   "mcat-physics-electricity-dc-circuits-mcat",
+   "mcat-physics-electricity-kirchhoff-power-mcat",
+   "mcat-physics-electricity-emf-capacitors-mcat"
+  ],
+  "points": [
+   "$V = IR$ and $P = IV = I^2R = V^2/R$.",
+   "Series: same current, resistances add. Parallel: same voltage, total is smaller than any branch. Adding a parallel branch lowers total resistance and raises battery current.",
+   "$R = \\rho L/A$, so doubling the diameter cuts resistance to $\\frac{1}{4}$.",
+   "Kirchhoff: the junction rule conserves charge; the loop rule conserves energy. Terminal voltage is $\\mathcal{E} - Ir$.",
+   "Capacitors add in parallel. An uncharged one acts like a wire, a full one like a gap; one time constant $\\tau = RC$ reaches about 63%."
+  ],
+  "example": {
+   "problem": "A 12 V battery feeds a 2 Ω resistor in series with a parallel pair, 6 Ω and 3 Ω. Find the current in each resistor.",
+   "solution": "Parallel pair: $\\dfrac{6 \\times 3}{6 + 3} = 2$ Ω. Total: $2 + 2 = 4$ Ω. Battery current: $12/4 = 3$ A, all through the 2 Ω resistor. That uses 6 V, leaving 6 V across the pair. The 6 Ω resistor carries $6/6 = 1$ A, the 3 Ω carries $6/3 = 2$ A. They add to 3 A."
+  },
+  "watchOut": "Capacitors combine the opposite way from resistors. Parallel capacitors add directly; series capacitors give a total smaller than the smallest."
+ },
+ "mcat-physics-electricity-electrochemistry-mcat": {
+  "title": "Electrochemical cells",
+  "lessons": [
+   "mcat-physics-electricity-electrochemistry-mcat"
+  ],
+  "points": [
+   "Oxidation happens at the anode and reduction at the cathode, in every cell. Electrons flow from anode to cathode through the wire, and the cathode gains metal.",
+   "$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$, using reduction potentials. Positive means spontaneous: $\\Delta G^\\circ = -nFE^\\circ$.",
+   "Galvanic: spontaneous, anode negative. Electrolytic: needs a power source, anode positive.",
+   "Nernst at $25^\\circ\\text{C}$: $E = E^\\circ - \\frac{0.0592}{n}\\log Q$. More product lowers $E$; a dead battery is at equilibrium.",
+   "Electrolysis: moles of electrons $= It/F$, with $F \\approx 96{,}500$ C/mol."
+  ],
+  "example": {
+   "problem": "A cell pairs $\\text{Zn}^{2+}/\\text{Zn}$ ($-0.76$ V) with $\\text{Ag}^+/\\text{Ag}$ ($+0.80$ V). Find $E^\\circ_{cell}$ and $\\Delta G^\\circ$.",
+   "solution": "Silver has the higher reduction potential, so it is the cathode. $E^\\circ = 0.80 - (-0.76) = 1.56$ V. Zinc gives up 2 electrons, so two $\\text{Ag}^+$ react and $n = 2$. $\\Delta G^\\circ = -2(96{,}500)(1.56) \\approx -301{,}000$ J, or about $-301$ kJ."
+  },
+  "watchOut": "Never multiply $E^\\circ$ by a coefficient. You may double the silver half-reaction to balance electrons, but its potential stays $+0.80$ V."
+ },
+ "mcat-physics-electricity-magnetism-mcat": {
+  "title": "Magnetic fields and forces",
+  "lessons": [
+   "mcat-physics-electricity-magnetism-mcat",
+   "mcat-physics-electricity-induction-mcat"
+  ],
+  "points": [
+   "Force on a charge: $F = qvB\\sin\\theta$, and on a wire: $F = BIL\\sin\\theta$. Motion parallel to the field feels nothing. Use the right-hand rule, then reverse it for electrons.",
+   "The force is always perpendicular to velocity, so it does no work: speed and kinetic energy stay constant.",
+   "The path is a circle with $r = \\dfrac{mv}{qB}$. The period does not depend on speed.",
+   "A straight wire's field circles it and falls as $1/r$. Parallel currents in the same direction attract.",
+   "Changing flux $BA\\cos\\theta$ induces an EMF that opposes the change (Lenz)."
+  ],
+  "example": {
+   "problem": "A proton ($1.67\\times10^{-27}$ kg, $1.6\\times10^{-19}$ C) moves at $2.0\\times10^6$ m/s perpendicular to a 0.50 T field. Find the force and the radius of its path.",
+   "solution": "$F = qvB = (1.6\\times10^{-19})(2.0\\times10^6)(0.50) = 1.6\\times10^{-13}$ N. $r = \\dfrac{mv}{qB} = \\dfrac{(1.67\\times10^{-27})(2.0\\times10^6)}{(1.6\\times10^{-19})(0.50)} \\approx 0.042$ m, about 4 cm."
+  },
+  "watchOut": "A steady field through a still loop induces nothing, however strong it is. Look for something changing: field, area or angle."
+ },
+ "mcat-physics-electricity-electrostatics-mcat": {
+  "title": "Electric force, field and potential",
+  "lessons": [
+   "mcat-physics-electricity-electrostatics-mcat",
+   "mcat-physics-electricity-electric-fields-mcat",
+   "mcat-physics-electricity-electric-potential-mcat"
+  ],
+  "points": [
+   "Force: $F = \\dfrac{kq_1q_2}{r^2}$. Field: $E = \\dfrac{kq}{r^2}$, a vector pointing away from positive charge. Potential: $V = \\dfrac{kq}{r}$, a scalar.",
+   "Positive charges move toward lower potential on their own. Work to move a charge is $q\\Delta V$, which is zero along an equipotential.",
+   "In a conductor at equilibrium, $E = 0$ inside and excess charge sits on the surface.",
+   "Parallel plates: uniform field, $E = V/d$.",
+   "Capacitors: $C = Q/V$, energy $\\frac{1}{2}CV^2$. A dielectric raises $C$. Series capacitors total less than the smallest."
+  ],
+  "example": {
+   "problem": "At 0.20 m from a $+4.0$ nC charge, find the field and the potential. What happens to each at 0.40 m? ($k = 9\\times10^9$)",
+   "solution": "$kq = (9\\times10^9)(4.0\\times10^{-9}) = 36$. At 0.20 m: $E = 36/0.04 = 900$ N/C and $V = 36/0.20 = 180$ V. Doubling the distance cuts $E$ to $\\frac{1}{4}$, 225 N/C, and $V$ to $\\frac{1}{2}$, 90 V."
+  },
+  "watchOut": "Keep $1/r^2$ and $1/r$ apart: force and field use $r^2$, potential and potential energy use $r$. At the midpoint of two equal positive charges, $E$ is zero but $V$ is not."
+ },
+ "mcat-research-methods-biostats-mcat": {
+  "title": "Study design and statistics",
+  "lessons": [
+   "mcat-research-methods-mcat",
+   "mcat-biostatistics-mcat"
+  ],
+  "points": [
+   "Only a randomized controlled experiment shows causation. Cohort studies follow exposed and unexposed groups forward; case-control studies start from disease and suit rare diseases.",
+   "Type I error: false positive. Type II: missed real effect. Power rises with sample size, and confidence intervals narrow.",
+   "A p-value is the chance of data this extreme if the null were true. A 95% interval for a difference that includes 0 is not significant.",
+   "Sensitivity = true positives / all with disease. Specificity = true negatives / all without it.",
+   "Reliability is consistency; validity is measuring the right thing. Skew pulls the mean toward the tail."
+  ],
+  "example": {
+   "problem": "A test has 90% sensitivity and 95% specificity. In 10,000 people, 1% have the disease. If someone tests positive, what is the chance they have it?",
+   "solution": "Sick: 100 people, and $0.90 \\times 100 = 90$ test positive. Healthy: 9,900 people, and 5% of them, 495, test positive by mistake. Positive predictive value: $\\dfrac{90}{90 + 495} = \\dfrac{90}{585} \\approx 15\\%$. Most positives are false because the disease is rare."
+  },
+  "watchOut": "A p-value of 0.03 is not a 3% chance that the null is true, and it does not measure how big or important an effect is."
+ },
+ "mcat-biochemistry-lipid-metabolism-mcat": {
+  "title": "Lipid metabolism",
+  "lessons": [
+   "mcat-biochemistry-lipid-metabolism-mcat"
+  ],
+  "points": [
+   "Beta-oxidation happens in the mitochondrial matrix. Carnitine carries the fatty acid in. Each round makes 1 acetyl-CoA, 1 NADH and 1 $\\text{FADH}_2$, about 4 ATP before the acetyl-CoA is burned.",
+   "Synthesis happens in the cytoplasm, uses NADPH, and is limited by acetyl-CoA carboxylase. Its product, malonyl-CoA, blocks carnitine entry, so both do not run at once.",
+   "Ketone bodies form in liver mitochondria during fasting and feed the brain.",
+   "Chylomicrons carry dietary fat, LDL brings cholesterol to tissues, HDL returns it.",
+   "Statins block HMG-CoA reductase. Insulin stores fat; epinephrine and glucagon release it."
+  ],
+  "example": {
+   "problem": "About how many ATP come from fully oxidizing myristate, a saturated 14-carbon fatty acid? Count 2.5 ATP per NADH, 1.5 per $\\text{FADH}_2$ and 10 per acetyl-CoA.",
+   "solution": "Rounds: $14/2 - 1 = 6$. Acetyl-CoA: $14/2 = 7$. From the rounds: $6 \\times (2.5 + 1.5) = 24$ ATP. From acetyl-CoA: $7 \\times 10 = 70$ ATP. Subtract 2 for activating the fatty acid: $24 + 70 - 2 = 92$ ATP."
+  },
+  "watchOut": "Count one fewer round than acetyl-CoA. The last cut splits a 4-carbon piece into two acetyl-CoA, so palmitate (C16) takes 7 rounds and gives 8."
+ },
+ "mcat-biochemistry-amino-acids-proteins-mcat": {
+  "title": "Amino acids and protein structure",
+  "lessons": [
+   "mcat-biochemistry-amino-acids-proteins-mcat"
+  ],
+  "points": [
+   "At pH 7, Asp and Glu are negative; Lys and Arg are positive. Histidine has the side-chain $\\text{p}K_a$ closest to 7 (about 6), so it often shuttles protons.",
+   "Special cases: glycine is achiral, proline breaks helices, cysteine makes disulfide bonds. Ser, Thr and Tyr get phosphorylated.",
+   "Secondary structure is held by backbone hydrogen bonds. Tertiary depends on side chains, with hydrophobic ones buried. Denaturing spares only primary structure.",
+   "pI is the pH with zero net charge: average the two $\\text{p}K_a$ values on either side of the neutral form.",
+   "Hemoglobin binds cooperatively (sigmoidal); myoglobin has one subunit (hyperbolic)."
+  ],
+  "example": {
+   "problem": "Lysine has $\\text{p}K_a$ values of about 2.2 (carboxyl), 9.0 (amino) and 10.5 (side chain). Find its pI and its net charge at pH 7.",
+   "solution": "Fully protonated charge is $+2$. Losing the carboxyl proton gives $+1$, losing the amino proton gives 0, losing the side-chain proton gives $-1$. The neutral form sits between 9.0 and 10.5: $\\text{pI} = (9.0 + 10.5)/2 = 9.75$. At pH 7, only the carboxyl has lost its proton, so the charge is $+1$."
+  },
+  "watchOut": "Below its pI a protein is positive; above it, negative. Students often reverse this. Low pH means many protons, so think positive."
+ },
+ "mcat-biochemistry-bioenergetics-mcat": {
+  "title": "Citric acid cycle, electron transport and ATP",
+  "lessons": [
+   "mcat-biochemistry-bioenergetics-mcat"
+  ],
+  "points": [
+   "The citric acid cycle runs in the matrix. Each turn gives 2 $\\text{CO}_2$, 3 NADH, 1 $\\text{FADH}_2$ and 1 GTP.",
+   "NADH enters at complex I; $\\text{FADH}_2$ enters at complex II, which pumps nothing. Complexes I, III and IV pump protons into the intermembrane space. $\\text{O}_2$ is the final acceptor.",
+   "Protons flowing back through ATP synthase make ATP: about 2.5 per NADH, 30 to 32 per glucose.",
+   "Rotenone blocks complex I, cyanide complex IV, oligomycin ATP synthase.",
+   "Uncouplers such as DNP and UCP1 leak protons: oxygen use rises, ATP falls, heat is released."
+  ],
+  "example": {
+   "problem": "Mitochondria are using oxygen and making ATP. Oligomycin is added, then DNP. What happens to oxygen use at each step?",
+   "solution": "Oligomycin blocks ATP synthase, so protons cannot flow back. The gradient builds until pumping stalls, and oxygen use drops. DNP then carries protons across the membrane, removing the gradient. Electrons flow freely again, so oxygen use jumps. ATP production stays off because the synthase is still blocked."
+  },
+  "watchOut": "An uncoupler does not stop electron transport; it speeds it up. Blocking a complex slows both oxygen use and ATP, while uncoupling raises one and lowers the other."
+ },
+ "mcat-biochemistry-carbohydrate-metabolism-mcat": {
+  "title": "Carbohydrate metabolism",
+  "lessons": [
+   "mcat-biochemistry-carbohydrate-metabolism-mcat"
+  ],
+  "points": [
+   "Glycolysis is in the cytoplasm: 2 ATP net and 2 NADH per glucose. Its irreversible enzymes are hexokinase, PFK-1 and pyruvate kinase.",
+   "PFK-1 sets the pace. AMP and fructose-2,6-bisphosphate turn it on; ATP and citrate turn it off.",
+   "Gluconeogenesis, mostly in liver, bypasses those three steps, using enzymes such as pyruvate carboxylase and fructose-1,6-bisphosphatase. Muscle lacks glucose-6-phosphatase, so it cannot release glucose.",
+   "Insulin builds glycogen; glucagon and epinephrine break it down.",
+   "Without oxygen, making lactate regenerates $\\text{NAD}^+$. The pentose phosphate pathway makes NADPH and ribose-5-phosphate."
+  ],
+  "example": {
+   "problem": "One glucose is fully oxidized, and its two cytosolic NADH enter by the glycerol phosphate shuttle, which yields 1.5 ATP each. Estimate total ATP.",
+   "solution": "Glycolysis: 2 ATP net, plus 2 NADH through the shuttle: $2 \\times 1.5 = 3$. Pyruvate dehydrogenase: 2 NADH $\\times$ 2.5 = 5. Citric acid cycle: 2 turns $\\times$ 10 = 20. Total: $2 + 3 + 5 + 20 = 30$ ATP. The malate-aspartate shuttle gives 2.5 per cytosolic NADH, so it would total 32."
+  },
+  "watchOut": "Humans cannot turn acetyl-CoA from even-chain fat into net glucose, because the pyruvate dehydrogenase step runs one way. Glycerol, lactate and alanine can be used."
+ },
+ "mcat-biochemistry-enzymes-kinetics-mcat": {
+  "title": "Enzymes and inhibition",
+  "lessons": [
+   "mcat-biochemistry-enzymes-kinetics-mcat"
+  ],
+  "points": [
+   "Enzymes stabilize the transition state. They lower activation energy but never change $\\Delta G$ or the equilibrium.",
+   "$v = \\dfrac{V_{max}[S]}{K_m + [S]}$. $K_m$ is the [S] that gives half of $V_{max}$; a low $K_m$ means high affinity. Adding enzyme raises $V_{max}$ only.",
+   "Competitive: $K_m$ rises, $V_{max}$ the same; more substrate beats it. Noncompetitive: $V_{max}$ falls, $K_m$ the same. Uncompetitive: both fall.",
+   "Lineweaver-Burk: x-intercept $-1/K_m$, y-intercept $1/V_{max}$.",
+   "Cooperative enzymes give a sigmoidal curve. Zymogens are activated by cutting. End products usually inhibit the first committed step."
+  ],
+  "example": {
+   "problem": "An enzyme has $V_{max} = 100$ µmol/min and $K_m = 2$ mM. Find the rate at 6 mM substrate. A competitive inhibitor then triples the apparent $K_m$. Find the new rate.",
+   "solution": "Without inhibitor: $v = \\dfrac{100 \\times 6}{2 + 6} = 75$ µmol/min. With inhibitor, $K_m$ looks like 6 mM and $V_{max}$ is unchanged: $v = \\dfrac{100 \\times 6}{6 + 6} = 50$ µmol/min. With far more substrate, the rate would still approach 100."
+  },
+  "watchOut": "On a double reciprocal plot, a line crossing farther from the origin on the y-axis means a smaller $V_{max}$, not a larger one. You are reading reciprocals."
+ },
+ "mcat-cell-biology-organelles-mcat": {
+  "title": "Cell structure and transport",
+  "lessons": [
+   "mcat-cell-biology-organelles-mcat",
+   "mcat-cell-biology-membrane-transport-mcat"
+  ],
+  "points": [
+   "Secretory path: rough ER, Golgi, vesicle, membrane. Smooth ER makes lipids and detoxifies drugs. Lysosomes digest at about pH 5; proteasomes destroy ubiquitin-tagged proteins; peroxisomes break down very long fatty acids.",
+   "Microtubules (tubulin) move chromosomes and cargo. Actin pinches cells in two.",
+   "Small nonpolar molecules diffuse straight through. Ions and glucose need proteins. Primary active transport uses ATP; secondary uses an ion gradient.",
+   "$\\text{Na}^+/\\text{K}^+$ ATPase: 3 sodium out, 2 potassium in.",
+   "Hypotonic surroundings make a cell swell. Tight junctions seal; gap junctions let ions through."
+  ],
+  "example": {
+   "problem": "Red blood cells have an internal osmolarity near 300 mOsm. They are placed in 300 mOsm urea, which crosses the membrane easily. What happens?",
+   "solution": "The solution is isosmotic at the start. But urea moves into the cells until its concentrations match, adding solute inside. Water follows it in. Only solutes that cannot cross count toward tonicity, and here there are none outside, so the solution is hypotonic. The cells swell and may burst."
+  },
+  "watchOut": "Osmolarity counts every solute; tonicity counts only those that cannot cross the membrane. Ask whether the solute can enter before predicting swelling."
+ },
+ "mcat-cell-biology-cell-cycle-mcat": {
+  "title": "Cell cycle, meiosis and apoptosis",
+  "lessons": [
+   "mcat-cell-biology-cell-cycle-mcat"
+  ],
+  "points": [
+   "DNA is copied in S. Cyclins switch on CDKs. The G1 checkpoint checks size and DNA; the spindle checkpoint waits until every chromosome is attached.",
+   "Mitosis makes 2 identical diploid cells. Meiosis makes 4 different haploid cells.",
+   "Meiosis I separates homologs (the reductional step); meiosis II separates sister chromatids. Crossing over is in prophase I, independent assortment at metaphase I.",
+   "p53 stops damaged cells or triggers apoptosis. Tumor suppressors are lost in cancer; oncogenes gain function.",
+   "Apoptosis uses caspases, makes blebs and causes no inflammation. Necrosis does inflame."
+  ],
+  "example": {
+   "problem": "A cell has $2n = 6$. Give the number of chromosomes and DNA molecules in G1, in G2, after meiosis I and after meiosis II (per cell).",
+   "solution": "Count centromeres for chromosomes and chromatids for DNA molecules. G1: 6 chromosomes, 6 DNA molecules. G2: still 6 chromosomes, but 12 DNA molecules. After meiosis I: homologs are split, so 3 chromosomes, 6 DNA molecules. After meiosis II: 3 chromosomes, 3 DNA molecules."
+  },
+  "watchOut": "Copying DNA in S phase doubles the DNA, not the chromosome number. Two sister chromatids joined at one centromere count as one chromosome."
+ },
+ "mcat-biology-molecular-biology-mcat": {
+  "title": "DNA, RNA, protein and gene regulation",
+  "lessons": [
+   "mcat-molecular-biology-transcription-mcat",
+   "mcat-molecular-biology-translation-mcat",
+   "mcat-molecular-biology-dna-replication-mcat"
+  ],
+  "points": [
+   "Polymerases build only $5' \\rightarrow 3'$. The lagging strand is made in Okazaki fragments, joined by ligase. Topoisomerase relieves supercoils.",
+   "Eukaryotic mRNA gets a 5' cap, a poly-A tail and splicing. Alternative splicing gives several proteins from one gene. Prokaryotes couple transcription to translation.",
+   "Nonsense makes an early stop; missense swaps an amino acid; a frameshift does most damage early in the gene.",
+   "The lac operon is highly active only with lactose present and glucose low.",
+   "Acetylated histones open chromatin. Methylated CpG sites silence genes."
+  ],
+  "example": {
+   "problem": "A template DNA strand reads 3'-TAC GGA ATC-5'. What mRNA and what peptide does it give? (AUG = Met, CCU = Pro, UAG = stop)",
+   "solution": "mRNA is complementary and antiparallel to the template, with U in place of T: 5'-AUG CCU UAG-3'. Read codons from the 5' end: AUG is Met, CCU is Pro, UAG is stop. The peptide is Met-Pro. A stop codon adds no amino acid."
+  },
+  "watchOut": "Check which strand you were given. The coding strand looks like the mRNA with T for U; the template strand is its complement. Mixing them up gives the wrong codons."
+ },
+ "mcat-biology-microbiology-mcat": {
+  "title": "Bacteria, viruses, fungi and prions",
+  "lessons": [
+   "mcat-microbiology-bacteria-mcat",
+   "mcat-microbiology-viruses-mcat",
+   "mcat-microbiology-mcat"
+  ],
+  "points": [
+   "Bacteria: no nucleus, 70S ribosomes, one circular chromosome. Gram-positive cells have a thick peptidoglycan wall and stain purple; gram-negative outer membranes carry LPS (endotoxin).",
+   "Growth: lag (adjusting), log (exponential), stationary, death. Obligate anaerobes die in oxygen; facultative ones switch to fermentation.",
+   "Lytic viruses burst the host. Lysogenic ones integrate first. Retroviruses use reverse transcriptase, then integrase.",
+   "Negative-sense RNA viruses must carry their own polymerase.",
+   "Shift is reassortment of genome segments; drift is small mutations. Prions are misfolded proteins. Fungi are eukaryotes with chitin walls."
+  ],
+  "example": {
+   "problem": "You add 1,000 bacteria to fresh broth. The lag phase lasts 30 minutes, then they double every 20 minutes. How many are there 2.5 hours after you started?",
+   "solution": "Total time is 150 minutes. Subtract the 30-minute lag: 120 minutes of growth. Doublings: $120/20 = 6$. Count: $1{,}000 \\times 2^6 = 64{,}000$ cells."
+  },
+  "watchOut": "Do not assume every RNA virus is a retrovirus. Only retroviruses make DNA from RNA. Influenza and other RNA viruses copy RNA into RNA."
+ },
+ "mcat-microbiology-antimicrobials-mcat": {
+  "title": "Antimicrobials and resistance",
+  "lessons": [
+   "mcat-microbiology-antimicrobials-mcat"
+  ],
+  "points": [
+   "Good drugs hit something the pathogen has and you do not: peptidoglycan, 70S ribosomes, folate synthesis, or ergosterol in fungi.",
+   "Cell wall: beta-lactams block cross-linking; vancomycin binds D-Ala-D-Ala and cannot get through the gram-negative outer membrane.",
+   "Ribosome: aminoglycosides and tetracyclines bind 30S; macrolides bind 50S.",
+   "Fluoroquinolones block DNA gyrase, rifampin blocks RNA polymerase, sulfonamides and trimethoprim block folate synthesis.",
+   "Resistance: beta-lactamase, an altered target (MRSA has PBP2a), or efflux. Spread across species within months points to plasmids."
+  ],
+  "example": {
+   "problem": "A staph strain needs 64 µg/mL of a beta-lactam to stop growing. Adding a beta-lactamase inhibitor changes nothing. What is the likely mechanism, and what class could still work?",
+   "solution": "If an enzyme were destroying the drug, blocking that enzyme would restore the effect. It did not, so enzyme destruction is unlikely. An altered target fits: a penicillin-binding protein with low affinity, such as PBP2a. Choose a drug with a different target, for example vancomycin, which binds the wall precursor itself."
+  },
+  "watchOut": "Antibiotics do not cause the resistance mutation. Resistant cells already exist or pick up a gene, and the drug then selects them."
+ },
+ "mcat-biology": {
+  "title": "Core cell and molecular biology",
+  "lessons": [
+   "mcat-cell-biology-mcat",
+   "mcat-molecular-biology-mcat",
+   "mcat-cell-biology-cell-cycle-mcat"
+  ],
+  "points": [
+   "Information flows from DNA to RNA (transcription) to protein (translation). tRNA brings amino acids to the ribosome.",
+   "There are 61 sense codons but fewer tRNAs, because the third codon position can pair loosely (wobble).",
+   "Mutations: silent keeps the amino acid, missense changes it, nonsense creates a stop codon (UAA, UAG, UGA).",
+   "DNA is copied in S phase. Crossing over happens in prophase I. p53 halts the cycle when DNA is damaged.",
+   "Rough ER makes secreted proteins; the Golgi sorts them. Mitochondria descend from aerobic bacteria, and oxygen is their final electron acceptor."
+  ],
+  "example": {
+   "problem": "A gene has 300 codons. One mutation changes codon 12 from UAU (Tyr) to UAC (Tyr). Another changes codon 12 from UAU to UAA. Compare the effects.",
+   "solution": "UAU to UAC: both code for tyrosine, so the mutation is silent and the protein is unchanged. UAU to UAA: UAA is a stop codon, so this is a nonsense mutation. Translation ends after 11 amino acids instead of about 300, and the protein almost certainly does not work."
+  },
+  "watchOut": "The lac operon has two controls. Lactose removes the repressor, but strong transcription also needs low glucose so that CAP-cAMP can bind."
+ },
+ "mcat-microbiology-genetics-mcat": {
+  "title": "Bacterial genetics and gene transfer",
+  "lessons": [
+   "mcat-microbiology-genetics-mcat",
+   "mcat-microbiology-genetics-regulation-mcat"
+  ],
+  "points": [
+   "Transformation: a cell takes up free DNA. Conjugation: DNA passes through direct contact. Transduction: a phage carries it.",
+   "$\\text{F}^+ \\times \\text{F}^-$ makes the recipient $\\text{F}^+$. Hfr $\\times\\ \\text{F}^-$ sends chromosomal genes, and the recipient usually stays $\\text{F}^-$.",
+   "Generalized transduction moves any gene, during lytic growth. Specialized moves only genes next to the prophage.",
+   "Transposons jump without sequence homology. Point mutations in the chromosome spread mainly by cell division.",
+   "Tryptophan is a corepressor: it turns the trp operon off. Resistance mutations arise before exposure (Luria-Delbrück)."
+  ],
+  "example": {
+   "problem": "In an Hfr cross, gene $leu$ enters the recipient at 5 minutes, $gal$ at 17 and $trp$ at 27. You break the cells apart at 20 minutes. What can recipients gain, and are they $\\text{F}^+$?",
+   "solution": "DNA enters in a line from the origin, so only genes with entry times under 20 minutes get in: $leu$ and $gal$, not $trp$. The rest of the F factor enters last, after the whole chromosome (about 100 minutes), so these recipients remain $\\text{F}^-$."
+  },
+  "watchOut": "Test for the mechanism: if a filter that blocks contact stops transfer, it is conjugation. If DNase stops it, it is transformation. If neither does, suspect a phage."
+ },
+ "mcat-genetics-evolution-mendelian-mcat": {
+  "title": "Inheritance patterns and crosses",
+  "lessons": [
+   "mcat-genetics-evolution-mendelian-mcat"
+  ],
+  "points": [
+   "Aa $\\times$ Aa gives genotypes 1:2:1 and phenotypes 3:1. AaBb $\\times$ AaBb gives 9:3:3:1. Aa $\\times$ aa gives 1:1.",
+   "Independent events: multiply the probabilities.",
+   "Pedigrees: affected children of unaffected parents means recessive. Affected in every generation suggests dominant. X-linked recessive hits mostly males and never passes from father to son. Mitochondrial traits come only from the mother.",
+   "Penetrance is the fraction of carriers who show the trait; expressivity is how strongly they show it.",
+   "Recombination of 1% is 1 cM; 50% means unlinked."
+  ],
+  "example": {
+   "problem": "A healthy woman's brother has cystic fibrosis (autosomal recessive); her parents are unaffected. Her partner is a known carrier. What is the chance their first child is affected?",
+   "solution": "Both her parents must be Aa. Their children are 1 AA : 2 Aa : 1 aa. She is healthy, so drop aa: her chance of being a carrier is $\\frac{2}{3}$. If both parents are carriers, the child is affected with probability $\\frac{1}{4}$. Multiply: $\\frac{2}{3} \\times \\frac{1}{4} = \\frac{1}{6}$."
+  },
+  "watchOut": "Codominant means both phenotypes show fully (AB blood). Incomplete dominance means a blend (pink flowers). Ask whether you see both or something in between."
+ },
+ "mcat-genetics-evolution-mcat": {
+  "title": "Evolution and population genetics",
+  "lessons": [
+   "mcat-genetics-evolution-mcat",
+   "mcat-genetics-evolution-population-genetics-mcat",
+   "mcat-genetics-evolution-natural-selection-mcat"
+  ],
+  "points": [
+   "Hardy-Weinberg: $p + q = 1$ and $p^2 + 2pq + q^2 = 1$. Start from affected recessives ($q^2$), take the square root, then find carriers ($2pq$).",
+   "It requires no mutation, migration, selection, drift or nonrandom mating.",
+   "Drift is random and strongest in small populations: bottlenecks and founder effects. Only mutation creates new alleles.",
+   "Disruptive selection favors both extremes, stabilizing favors the middle, directional favors one end.",
+   "Homologous structures share ancestry; analogous ones come from convergent evolution. Fitness means reproductive success. Sympatric speciation needs no geographic barrier."
+  ],
+  "example": {
+   "problem": "An autosomal recessive disease affects 1 in 2,500 people in a population at Hardy-Weinberg equilibrium. About what fraction are carriers?",
+   "solution": "Affected people are $q^2 = 1/2{,}500 = 0.0004$. So $q = 0.02$ and $p = 0.98$. Carriers: $2pq = 2(0.98)(0.02) = 0.039$, or about 1 in 25. There are roughly 100 carriers for every affected person, which is why selection removes the allele so slowly."
+  },
+  "watchOut": "If a question gives the percent of people with the recessive trait, that is $q^2$, not $q$. Take the square root before doing anything else."
+ },
+ "mcat-genetics-evolution": {
+  "title": "Genetics and evolution basics",
+  "lessons": [
+   "mcat-genetics-evolution-mendelian-mcat",
+   "mcat-genetics-evolution-population-genetics-mcat",
+   "mcat-genetics-evolution-natural-selection-mcat"
+  ],
+  "points": [
+   "A test cross mates an unknown with a homozygous recessive. Any recessive offspring prove the unknown is heterozygous.",
+   "Linked genes sit close together and recombine rarely. Recombination frequency rises with distance, up to 50%.",
+   "X-linked recessive: an affected son got the allele from his mother.",
+   "Nondisjunction gives gametes with an extra or missing chromosome. Epigenetic changes affect expression without altering the sequence.",
+   "Genetic drift is random; selection is not. Disruptive selection favors both extremes. The sickle cell allele persists because carriers resist malaria. Under Hardy-Weinberg, heterozygotes are $2pq$."
+  ],
+  "example": {
+   "problem": "An AaBb plant is crossed with aabb. Of 1,000 offspring: 430 AaBb, 420 aabb, 80 Aabb, 70 aaBb. Are the genes linked? How far apart are they?",
+   "solution": "Unlinked genes would give about 250 of each type. Two classes are far more common, so the genes are linked, with A and B on the same chromosome. The rare classes are recombinants: $80 + 70 = 150$. Frequency: $150/1{,}000 = 15\\%$, which is 15 cM."
+  },
+  "watchOut": "A recombination frequency can never exceed 50%. A value of 50% does not prove two genes are on different chromosomes; they may just be far apart on the same one."
+ },
+ "mcat-genetics-molecular-mcat": {
+  "title": "Mutations, chromosomes and DNA technology",
+  "lessons": [
+   "mcat-molecular-biology-biotechnology-mcat",
+   "mcat-molecular-biology-mcat"
+  ],
+  "points": [
+   "Frameshift: insertion or deletion not divisible by 3. Missense: sickle cell. Three-base deletion: the common cystic fibrosis allele. Repeat expansion: Huntington, fragile X.",
+   "UV light makes thymine dimers; ionizing radiation breaks both strands.",
+   "A karyotype shows whole chromosomes and large changes (45,X is Turner), not single bases.",
+   "Southern detects DNA, Northern RNA, Western protein. Gels sort DNA by size. qPCR measures amount in real time. cDNA has no introns, so bacteria can express it.",
+   "Proto-oncogenes need one activating hit; tumor suppressors must lose both copies."
+  ],
+  "example": {
+   "problem": "In qPCR, a gene crosses the detection threshold at cycle 25 in control cells and cycle 22 in treated cells. How much more starting mRNA did treated cells have, assuming perfect doubling?",
+   "solution": "Each cycle doubles the product, so a sample that starts with more crosses sooner. The difference is $25 - 22 = 3$ cycles. Fold difference: $2^3 = 8$. Treated cells had about 8 times as much. (In practice you first correct for a reference gene.)"
+  },
+  "watchOut": "In qPCR, a lower cycle number means more starting template. It runs backward from what most students expect."
+ },
+ "mcat-organ-systems-embryology-mcat": {
+  "title": "Embryology and development",
+  "lessons": [
+   "mcat-anatomy-physiology-embryology-mcat",
+   "mcat-anatomy-physiology-organogenesis-mcat"
+  ],
+  "points": [
+   "Order: zygote, cleavage, morula, blastocyst, implantation (days 6 to 9), gastrulation, neurulation. Cleavage divides cells without growth.",
+   "Ectoderm makes nervous system and epidermis. Mesoderm makes muscle, bone and blood. Endoderm makes the gut lining, liver and lungs. Neural crest makes peripheral nerves and melanocytes.",
+   "Totipotent cells can also make placenta; pluripotent cells make any body cell; multipotent cells make a family.",
+   "The notochord induces the neural plate. Teratogens do most harm in weeks 3 to 8.",
+   "Fetal shunts: foramen ovale and ductus arteriosus skip the lungs; ductus venosus skips the liver."
+  ],
+  "example": {
+   "problem": "A newborn's ductus arteriosus stays open. Which way does blood now flow through it, and why is that different from before birth?",
+   "solution": "Before birth the lungs are full of fluid and resist flow, so pulmonary pressure is higher and blood goes from pulmonary artery to aorta. After the first breaths, lung resistance falls and aortic pressure becomes higher. Blood now flows from aorta to pulmonary artery, sending extra blood through the lungs."
+  },
+  "watchOut": "Determination comes before differentiation. A determined cell is committed to a fate but still looks unspecialized, so do not judge commitment by appearance."
+ },
+ "mcat-organ-systems-reproductive-mcat": {
+  "title": "Reproductive system",
+  "lessons": [
+   "mcat-anatomy-physiology-reproductive-mcat"
+  ],
+  "points": [
+   "Leydig cells respond to LH and make testosterone. Sertoli cells respond to FSH, support sperm and release inhibin, which lowers FSH.",
+   "Follicular phase: estrogen. High, sustained estrogen flips to positive feedback and triggers the LH surge; ovulation follows around day 14. Luteal phase: progesterone from the corpus luteum.",
+   "hCG from the embryo keeps the corpus luteum alive. Without it, hormones fall and the functional layer sheds.",
+   "Oocytes wait in prophase I from before birth, then in metaphase II until fertilization.",
+   "Fertilization is in the ampulla. SRY makes testes."
+  ],
+  "example": {
+   "problem": "In week 5 of pregnancy, a drug blocks hCG receptors. Predict what happens to the corpus luteum, progesterone and the uterine lining.",
+   "solution": "hCG acts like LH on the corpus luteum, and the mother's own LH is low at this point. With hCG blocked, the corpus luteum breaks down and progesterone falls. The lining depends on progesterone, so it sheds and the pregnancy is lost. After about week 10, the placenta makes its own progesterone, so the same drug would matter much less."
+  },
+  "watchOut": "The umbilical vein carries oxygen-rich blood to the fetus. Vein means toward the heart, not low in oxygen. The same trap applies to pulmonary veins."
+ },
+ "mcat-organ-systems-endocrine-mcat": {
+  "title": "Hormones and the endocrine system",
+  "lessons": [
+   "mcat-organ-systems-endocrine-nervous-mcat"
+  ],
+  "points": [
+   "Peptide hormones bind surface receptors and act fast through second messengers. Steroids cross the membrane, bind receptors inside the cell and change transcription; they last longer and travel on carrier proteins.",
+   "Posterior pituitary releases ADH (water retention) and oxytocin. Anterior makes the tropic hormones.",
+   "Aldosterone saves sodium and dumps potassium. Cortisol raises glucose. Epinephrine comes from the adrenal medulla.",
+   "PTH raises blood calcium; calcitonin lowers it. Beta cells make insulin, alpha cells glucagon.",
+   "Negative feedback: cortisol shuts down CRH and ACTH. Exceptions are oxytocin in labor and the LH surge."
+  ],
+  "example": {
+   "problem": "Patient 1 has low $T_4$ and high TSH. Patient 2 has low $T_4$ and low TSH. Where is the problem in each?",
+   "solution": "Low $T_4$ should remove negative feedback, so a healthy pituitary raises TSH. Patient 1: TSH is high, so the pituitary works and the thyroid is failing (primary hypothyroidism). Patient 2: TSH should be high but is low, so the problem is upstream, in the pituitary or hypothalamus."
+  },
+  "watchOut": "Do not read one hormone level alone. Always compare the gland's hormone with the pituitary hormone that controls it to find which level is broken."
+ },
+ "mcat-organ-systems-nervous-mcat": {
+  "title": "Nervous system",
+  "lessons": [
+   "mcat-organ-systems-endocrine-nervous-mcat",
+   "mcat-biological-basis-behavior-mcat"
+  ],
+  "points": [
+   "Rest is about $-70$ mV, with high $\\text{K}^+$ inside. $\\text{Na}^+$ rushing in depolarizes; $\\text{K}^+$ leaving repolarizes.",
+   "Action potentials are all or none. Absolute refractory: sodium channels are inactivated. Relative: only a stronger stimulus works.",
+   "Wide, myelinated axons conduct fastest. Oligodendrocytes myelinate the CNS, Schwann cells the PNS.",
+   "$\\text{Ca}^{2+}$ entry releases neurotransmitter. GABA inhibits; acetylcholine drives muscle.",
+   "Sympathetic: fight or flight, norepinephrine. Parasympathetic: rest, acetylcholine, vagus. Cerebellum handles coordination, medulla breathing, thalamus sensory relay."
+  ],
+  "example": {
+   "problem": "Outside $\\text{K}^+$ rises from 5 to 20 mM while inside stays at 140 mM. Use $E_K = 61\\log\\dfrac{[\\text{K}^+]_{out}}{[\\text{K}^+]_{in}}$ mV. What happens to the resting potential?",
+   "solution": "Before: $61\\log(5/140) \\approx -88$ mV. After: $61\\log(20/140) \\approx -52$ mV. The resting membrane is mostly permeable to $\\text{K}^+$, so its potential moves toward the new, less negative $E_K$. The cell depolarizes, and sodium channels may open or become stuck inactivated."
+  },
+  "watchOut": "A stronger stimulus does not make a bigger action potential. It makes them more frequent. Only graded potentials vary in size."
+ },
+ "mcat-organ-systems-immune-musculoskeletal-mcat": {
+  "title": "Immune system, muscle and bone",
+  "lessons": [
+   "mcat-genetics-evolution-immunology-mcat",
+   "mcat-anatomy-physiology-musculoskeletal-mcat"
+  ],
+  "points": [
+   "Innate immunity is fast and nonspecific (neutrophils, macrophages, complement). Adaptive immunity is specific and remembers.",
+   "B cells make antibodies: IgM first, then IgG; IgA in mucus, IgE in allergy. Cytotoxic T cells read MHC I; helper T cells read MHC II and activate the others.",
+   "Contraction: the sarcoplasmic reticulum releases $\\text{Ca}^{2+}$, which binds troponin. Myosin pulls actin. ATP lets myosin let go.",
+   "Cardiac muscle cannot undergo tetanus. Smooth muscle uses calmodulin.",
+   "Osteoblasts build bone; osteoclasts break it down."
+  ],
+  "example": {
+   "problem": "A sarcomere is 2.4 µm long at rest, with thick filaments 1.6 µm long. It shortens to 2.0 µm. How do the A band and the total I band length change?",
+   "solution": "The A band equals the thick filament length, which never changes: 1.6 µm before and after. The I band is the rest of the sarcomere: $2.4 - 1.6 = 0.8$ µm at rest, then $2.0 - 1.6 = 0.4$ µm. The filaments slid past each other; neither got shorter."
+  },
+  "watchOut": "ATP is needed to release myosin from actin, not to cause the pull itself. That is why muscles lock up (rigor mortis) when ATP runs out."
+ },
+ "mcat-anatomy-physiology-sensory-mcat": {
+  "title": "Sensory systems",
+  "lessons": [
+   "mcat-anatomy-physiology-sensory-mcat",
+   "mcat-psychology-behavior-sensation-perception-mcat"
+  ],
+  "points": [
+   "Light turns photoreceptors off: in the dark, cGMP keeps channels open and glutamate flows. Rods are sensitive, cones are sharp and see color.",
+   "Sound path: eardrum, ossicles, oval window, cochlear fluid, hair cells. High pitch peaks at the base of the cochlea, low pitch at the apex.",
+   "Semicircular canals sense rotation; the utricle and saccule sense linear acceleration and tilt.",
+   "Salty and sour use ion channels; sweet, bitter and umami use GPCRs. Smell skips the thalamus.",
+   "Intensity is coded by firing rate. Phasic receptors answer only to change."
+  ],
+  "example": {
+   "problem": "A stroke destroys the right optic tract, behind the chiasm. Which part of vision is lost?",
+   "solution": "At the chiasm, fibers from the nasal half of each retina cross. After it, the right tract carries the right half of both retinas: temporal fibers from the right eye and nasal fibers from the left eye. The lens flips the image, so the right halves see the left side of the world. The patient loses the left visual field in both eyes."
+  },
+  "watchOut": "In conductive hearing loss, bone conduction beats air conduction in that ear. In sensorineural loss, air still beats bone but both are reduced."
+ },
+ "mcat-organ-systems-digestive-renal-mcat": {
+  "title": "Digestion and the kidney",
+  "lessons": [
+   "mcat-organ-systems-renal-mcat",
+   "mcat-organ-systems-mcat"
+  ],
+  "points": [
+   "Glomerular pressure filters plasma; large proteins and cells stay behind. The proximal tubule reabsorbs about two thirds, including all glucose normally.",
+   "The descending loop passes water only; the ascending loop passes salt only. Together they build the salty medulla.",
+   "ADH adds aquaporins to the collecting duct. Low pressure releases renin, which leads to angiotensin II and aldosterone.",
+   "Parietal cells make acid. Pepsin likes low pH. Enteropeptidase activates trypsin.",
+   "Bile, made in the liver, emulsifies fat and has no enzymes. CCK contracts the gallbladder; secretin releases bicarbonate. Fats enter lacteals."
+  ],
+  "example": {
+   "problem": "GFR is 125 mL/min and plasma glucose is 400 mg/dL. The tubules can reabsorb at most 375 mg/min. How much glucose enters the urine each minute?",
+   "solution": "Convert: 400 mg/dL = 4 mg/mL. Filtered load: $125 \\times 4 = 500$ mg/min. The transporters are saturated at 375 mg/min, so the rest is excreted: $500 - 375 = 125$ mg/min. That extra solute also holds water in the tubule, which is why untreated diabetes causes heavy urination."
+  },
+  "watchOut": "ADH changes water alone; aldosterone moves sodium, and water follows. So ADH dilutes the blood, while aldosterone raises volume with little change in osmolarity."
+ },
+ "mcat-organ-systems-cardio-resp-mcat": {
+  "title": "Heart, circulation and breathing",
+  "lessons": [
+   "mcat-organ-systems-cardiovascular-mcat",
+   "mcat-organ-systems-respiratory-mcat"
+  ],
+  "points": [
+   "Cardiac output = heart rate $\\times$ stroke volume. More venous return stretches the ventricle and strengthens the beat (Frank-Starling).",
+   "The SA node sets the pace. The P wave is atrial depolarization. The \"lub\" is the AV valves closing.",
+   "Arterioles control pressure. Capillaries have the largest total area, so flow is slowest there.",
+   "High $\\text{CO}_2$, acid, heat and 2,3-BPG shift the hemoglobin curve right: more oxygen unloads.",
+   "Most $\\text{CO}_2$ travels as bicarbonate. $\\text{CO}_2$ and pH drive breathing. Hyperventilating causes alkalosis. Surfactant lowers surface tension."
+  ],
+  "example": {
+   "problem": "A heart beats 70 times per minute. Its ventricle holds 120 mL when full and 50 mL after contracting. Find cardiac output and ejection fraction.",
+   "solution": "Stroke volume: $120 - 50 = 70$ mL per beat. Cardiac output: $70 \\times 70 = 4{,}900$ mL/min, or 4.9 L/min. Ejection fraction: stroke volume over the full volume, $70/120 \\approx 58\\%$, a normal value."
+  },
+  "watchOut": "A right shift means lower affinity, which helps tissues get oxygen. It does not mean hemoglobin carries more oxygen. Think \"right releases.\""
+ },
+ "mcat-organ-systems": {
+  "title": "Organ system essentials",
+  "lessons": [
+   "mcat-organ-systems-mcat",
+   "mcat-organ-systems-endocrine-nervous-mcat",
+   "mcat-organ-systems-renal-mcat"
+  ],
+  "points": [
+   "Lungs: type I cells exchange gas; type II cells make surfactant, which lowers surface tension.",
+   "Blood: hemoglobin binds oxygen cooperatively, so its curve is sigmoidal. The SA node in the right atrium sets the beat.",
+   "Kidney: capillary pressure drives filtration; the loop of Henle makes the medulla salty; ADH lets the collecting duct pull water back.",
+   "Digestion: the liver makes bile, the gallbladder stores it; acid activates pepsin; the large intestine absorbs water.",
+   "Nerve and muscle: Schwann cells myelinate peripheral nerves, the cerebellum coordinates movement, $\\text{Ca}^{2+}$ starts contraction. IgM comes first in an infection."
+  ],
+  "example": {
+   "problem": "A runner finishes a hot race badly dehydrated. Trace what happens to ADH, the collecting duct and the urine.",
+   "solution": "Losing water makes the blood more concentrated. Receptors in the hypothalamus sense this, and the posterior pituitary releases more ADH. ADH puts aquaporins into collecting duct cells. Water moves out into the salty medulla and back to the blood. The urine is small in volume and dark."
+  },
+  "watchOut": "The loop of Henle sets up the gradient, but ADH decides whether the body uses it. Without ADH, urine stays dilute even though the medulla is salty."
+ },
+ "mcat-sociology-structure-stratification-mcat": {
+  "title": "Social structure, deviance and inequality",
+  "lessons": [
+   "mcat-sociology-structure-stratification-mcat",
+   "mcat-sociology-mcat"
+  ],
+  "points": [
+   "Functionalism: parts of society work together (manifest functions are intended, latent ones are not). Conflict theory: groups compete for power. Symbolic interactionism: meaning comes from everyday interaction.",
+   "Deviance: strain theory blames a gap between goals and legitimate means; differential association says it is learned; labeling theory says the label creates it.",
+   "Role strain is within one role; role conflict is between two. A master status overshadows the rest.",
+   "Intergenerational mobility compares parents with children. Class systems allow achieved status; caste is ascribed.",
+   "Demographic transition: death rates fall first, then birth rates."
+  ],
+  "example": {
+   "problem": "A nurse manager must discipline her staff and also be their supportive mentor. On Fridays, her shift also clashes with her child's school events. Name each conflict.",
+   "solution": "Discipline versus mentoring: both demands come from the same role, nurse manager, so this is role strain. Work shift versus school events: the demands come from two roles, manager and parent, so this is role conflict. The test is to count the roles involved."
+  },
+  "watchOut": "A subculture is simply different; a counterculture opposes the main values. Do not call a group a counterculture just because its customs are unusual."
+ },
+ "mcat-psychology-behavior-learning-memory-mcat": {
+  "title": "Learning and memory",
+  "lessons": [
+   "mcat-psychology-behavior-learning-memory-mcat"
+  ],
+  "points": [
+   "Classical conditioning links two stimuli. Operant conditioning links behavior to consequences: positive adds, negative removes; reinforcement increases behavior, punishment decreases it.",
+   "Extinction: the conditioned stimulus appears without the unconditioned one. The response can return after rest (spontaneous recovery).",
+   "Fixed interval schedules give a scallop: responses rise just before the reward. Shaping rewards closer and closer steps.",
+   "The hippocampus forms new declarative memories; procedural skills are separate (patient H.M.).",
+   "Proactive interference: old blocks new. Retroactive: new blocks old. Spacing, self-testing and sleep help."
+  ],
+  "example": {
+   "problem": "A car beeps until the driver buckles up, and drivers start buckling sooner. A teen loses phone time for missing curfew, and stops missing it. Name each type of conditioning.",
+   "solution": "Car: the behavior (buckling) increases, so it is reinforcement. An unpleasant sound is taken away, so it is negative. Negative reinforcement. Teen: the behavior (missing curfew) decreases, so it is punishment. Something desirable is taken away, so it is negative. Negative punishment."
+  },
+  "watchOut": "Negative does not mean bad, and negative reinforcement is not punishment. First ask whether the behavior goes up or down, then whether something was added or removed."
+ },
+ "mcat-psych-motivation-emotion-personality-mcat": {
+  "title": "Motivation, emotion, stress and personality",
+  "lessons": [
+   "mcat-psychology-behavior-development-mcat",
+   "mcat-biological-basis-behavior-mcat",
+   "mcat-psychology-behavior-mcat"
+  ],
+  "points": [
+   "Emotion: James-Lange says the body reacts first and you feel that reaction. Cannon-Bard says both happen together. Schachter-Singer needs arousal plus a label. Lazarus puts appraisal first.",
+   "Motivation: drive reduction restores balance, incentives pull from outside. Rewards can undermine intrinsic interest (overjustification). Hard tasks need lower arousal (Yerkes-Dodson).",
+   "Stress: alarm, resistance, exhaustion; the HPA axis releases cortisol.",
+   "Big Five: openness, conscientiousness, extraversion, agreeableness, neuroticism.",
+   "Defenses: projection puts your impulse on others; reaction formation shows its opposite. Leptin suppresses appetite, ghrelin raises it."
+  ],
+  "example": {
+   "problem": "After two coffees, Dana's heart is pounding. She sees a coworker frown, decides she must be anxious about work, and feels anxious. Which theory of emotion fits best?",
+   "solution": "Arousal came first, from caffeine, with no emotion attached. Dana then used the situation to label it, and the label decided the feeling. Arousal plus a cognitive label is Schachter-Singer. James-Lange would not fit: in that theory, a specific body pattern produces the emotion with no labeling step."
+  },
+  "watchOut": "James-Lange and Schachter-Singer both start with arousal. If the person interprets the situation to explain the arousal, it is Schachter-Singer."
+ },
+ "mcat-psych-consciousness-sleep-mcat": {
+  "title": "Sleep, consciousness and drugs",
+  "lessons": [
+   "mcat-biological-basis-behavior-mcat",
+   "mcat-psychology-behavior-mcat"
+  ],
+  "points": [
+   "Waves: beta when alert, alpha when relaxed, theta in stage 1, spindles and K-complexes in stage 2, delta in stage 3. REM looks awake on EEG, but muscles are paralyzed.",
+   "A cycle lasts about 90 minutes. Sleepwalking and night terrors occur in stage 3; vivid dreams in REM. Missed REM rebounds.",
+   "The suprachiasmatic nucleus keeps the clock, light resets it, and darkness raises melatonin.",
+   "Alcohol and benzodiazepines boost GABA. Stimulants raise dopamine and norepinephrine. LSD acts on serotonin. Caffeine blocks adenosine.",
+   "Tolerance means needing more; dependence shows as withdrawal."
+  ],
+  "example": {
+   "problem": "A sleeper's EEG shows fast, low-voltage waves. The eyes dart around, and chin muscle activity is almost zero. What stage is this? What if chin activity were normal?",
+   "solution": "Fast, low-voltage waves occur in both wakefulness and REM, so EEG alone cannot decide. Rapid eye movements plus near-zero muscle tone point to REM sleep. With normal chin activity, the person is most likely awake. That is why sleep labs record EEG, eye movements and muscle activity together."
+  },
+  "watchOut": "Sleepwalking is not acting out a dream. It happens in deep non-REM sleep, because REM paralysis would prevent walking."
+ },
+ "mcat-psychology-behavior-disorders-mcat": {
+  "title": "Psychological disorders",
+  "lessons": [
+   "mcat-psychology-behavior-disorders-mcat"
+  ],
+  "points": [
+   "Bipolar I needs one manic episode; bipolar II needs hypomania plus a major depressive episode. Major depression needs 2 weeks; generalized anxiety needs 6 months.",
+   "Trauma symptoms: up to 1 month is acute stress disorder, longer is PTSD.",
+   "Schizophrenia: positive symptoms are added experiences (hallucinations, delusions); negative ones are losses (flat affect, low motivation).",
+   "Personality clusters: A odd, B dramatic, C anxious. Avoidant people want closeness; schizoid people do not.",
+   "Treatments: SSRIs block serotonin reuptake, typical antipsychotics block $D_2$, benzodiazepines boost GABA, exposure treats phobias."
+  ],
+  "example": {
+   "problem": "For three months, a man has heard voices and held a fixed false belief that he is being tracked, and he can no longer work. Mood is normal and he uses no drugs. Which diagnosis fits now?",
+   "solution": "Hallucinations and delusions are psychotic symptoms. With no mood episode or drugs, sort by duration: under 1 month is brief psychotic disorder, 1 to 6 months is schizophreniform disorder, and 6 months or more is schizophrenia. Three months fits schizophreniform disorder. If signs continue past six months, the diagnosis changes."
+  },
+  "watchOut": "Obsessions are thoughts; compulsions are acts that relieve the anxiety. And check the time limit in every disorder question, since it often decides between two close answers."
+ },
+ "mcat-quantitative-skills-mcat": {
+  "title": "Percent change, ratios and dilution",
+  "lessons": [
+   "mcat-quantitative-skills-mcat"
+  ],
+  "points": [
+   "Percent change = (new minus old) $\\div$ old $\\times\\ 100$. Always divide by the starting value.",
+   "Fold and percent differ by one step: a 3-fold level is a 200% increase, and 2.5-fold is a 150% increase.",
+   "Percentage points subtract; percents compare. Going from 40% to 30% is a drop of 10 points but a 25% relative decrease.",
+   "Part to total is not part to part: 300 of 1,500 cells is 1 in 5 of the total, but a 1:4 ratio to the other 1,200.",
+   "Dilution factor is starting concentration over final. With half-lives, the fraction left is $\\left(\\frac{1}{2}\\right)^n$."
+  ],
+  "example": {
+   "problem": "An inhibitor lowers an enzyme's rate from 50 to 20 µmol/min. Give the percent decrease and the fold decrease. What percent increase brings it back to 50?",
+   "solution": "Decrease: $(50 - 20)/50 = 60\\%$. Fold: $50/20 = 2.5$-fold lower. Coming back, the starting value is now 20: $(50 - 20)/20 = 150\\%$. The change is 30 both times, but the base is different, so the percents are different."
+  },
+  "watchOut": "Equal percents down and up do not cancel. A 25% drop followed by a 25% rise leaves you below the start, because the second percent uses a smaller base."
+ },
+ "mcat-psychology-behavior-sensation-perception-mcat": {
+  "title": "Sensation and perception",
+  "lessons": [
+   "mcat-psychology-behavior-sensation-perception-mcat",
+   "mcat-anatomy-physiology-sensory-mcat"
+  ],
+  "points": [
+   "Absolute threshold: detected 50% of the time. Weber's law: the just-noticeable difference is a constant fraction of the stimulus.",
+   "Signal detection separates sensitivity from response bias.",
+   "Rods see dim light; cones in the fovea give color and detail. Three cone types explain receptors; opponent processes explain afterimages.",
+   "Hair cells in the cochlea turn sound into signals. Place theory covers high pitch. Two ears locate sounds by timing and loudness.",
+   "Top-down processing uses expectations; bottom-up starts from the data. Closure fills gaps. Linear perspective needs one eye; retinal disparity needs two."
+  ],
+  "example": {
+   "problem": "A person can just tell 40 g from 42 g. How heavy must an object be before they notice it is heavier than a 200 g one?",
+   "solution": "Weber fraction: $\\Delta I / I = 2/40 = 0.05$. Apply the same fraction to 200 g: $0.05 \\times 200 = 10$ g. They would notice at about 210 g. Adding only 2 g to 200 g would go unnoticed."
+  },
+  "watchOut": "Sensory adaptation happens in receptors (you stop feeling your watch). Habituation is a drop in behavioral response, a form of learning. Check which one the question describes."
+ },
+ "mcat-psych-demographics-social-change-mcat": {
+  "title": "Population and social change",
+  "lessons": [
+   "mcat-sociology-structure-stratification-mcat",
+   "mcat-sociology-culture-socialization-mcat",
+   "mcat-sociology-mcat"
+  ],
+  "points": [
+   "Demographic transition: in stage 2 death rates fall while births stay high, so growth is fastest. Later, births fall as child mortality drops and women gain education.",
+   "Total fertility rate near 2.1 replaces the population. Momentum keeps it growing for a while after that.",
+   "A narrow pyramid base means an aging population. The dependency ratio compares non-working ages with working ages.",
+   "Push factors drive people out (war, poverty); pull factors attract them.",
+   "Relative deprivation stresses feeling unfairly behind; resource mobilization stresses money and organization. Cultural lag: norms trail technology."
+  ],
+  "example": {
+   "problem": "Per 1,000 people each year, a country has 30 births, 10 deaths, 3 immigrants and 8 emigrants. Find its growth rate. Which stage of the transition is it likely in?",
+   "solution": "Natural increase: $30 - 10 = 20$ per 1,000. Net migration: $3 - 8 = -5$ per 1,000. Total: $15$ per 1,000, or 1.5% per year. Births are high while deaths are already low, which fits stage 2, possibly moving into stage 3."
+  },
+  "watchOut": "Malthus said population grows geometrically and food arithmetically. Students often swap them. Population is the one that multiplies."
+ },
+ "mcat-psychology-sociology": {
+  "title": "Key psychology and sociology ideas",
+  "lessons": [
+   "mcat-psychology-behavior-mcat",
+   "mcat-sociology-mcat",
+   "mcat-social-psychology-mcat"
+  ],
+  "points": [
+   "Negative reinforcement increases behavior by removing something unpleasant.",
+   "Fundamental attribution error: blaming personality and ignoring the situation when judging others. Just-world belief leads to blaming victims.",
+   "Bystander effect: more people present, less personal responsibility felt.",
+   "Piaget: object permanence develops in the sensorimotor stage. Erikson: adolescence is identity vs. role confusion.",
+   "Conflict theory stresses economic power; symbolic interactionism stresses shared meaning; the looking-glass self is how you think others see you. Dopamine drives reward, and excess is tied to schizophrenia. Broca's area produces speech."
+  ],
+  "example": {
+   "problem": "A driver cuts you off and you think, \"What a selfish person.\" Last week you cut someone off because you were late for an exam. Name the bias, then explain the difference.",
+   "solution": "You explained the stranger's action by personality and overlooked possible pressures, such as an emergency. That is the fundamental attribution error. You explained your own action by the situation (the exam). Using the situation for yourself and character for others is called the actor-observer bias."
+  },
+  "watchOut": "Match the theory to the level: symbolic interactionism looks at small face-to-face exchanges, while functionalism and conflict theory look at society as a whole."
+ },
+ "mcat-psychology-behavior-cognition-language-mcat": {
+  "title": "Cognition, language and intelligence",
+  "lessons": [
+   "mcat-psychology-behavior-cognition-language-mcat"
+  ],
+  "points": [
+   "Heuristics are fast but fallible. Availability uses easy examples; anchoring sticks to the first number; representativeness matches a stereotype. Algorithms are slow but guaranteed.",
+   "Confirmation bias seeks agreeing evidence. Belief perseverance keeps a belief after its evidence is gone. Functional fixedness sees only an object's usual use.",
+   "Piaget: sensorimotor (object permanence), preoperational (egocentric, no conservation), concrete, formal.",
+   "Phonemes are sounds, morphemes are units of meaning, syntax is word order. Chomsky: innate grammar. Whorf: language shapes thought.",
+   "Fluid intelligence is reasoning; crystallized is knowledge, which lasts with age."
+  ],
+  "example": {
+   "problem": "After a stroke, one patient speaks in short, effortful phrases but follows instructions well. Another speaks smoothly, but the sentences make no sense and she misunderstands questions. Where is each lesion?",
+   "solution": "Patient 1 understands but cannot produce fluent speech: Broca's area, in the left frontal lobe. Patient 2 is fluent but empty, with poor comprehension: Wernicke's area, in the left temporal lobe. Ask two questions each time: is speech fluent, and is comprehension intact?"
+  },
+  "watchOut": "Assimilation fits new information into a schema you already have. Accommodation changes the schema. Calling a zebra a horse is assimilation; creating a zebra category is accommodation."
+ },
+ "mcat-social-psychology-mcat": {
+  "title": "Social psychology",
+  "lessons": [
+   "mcat-social-psychology-mcat",
+   "mcat-sociology-groups-interaction-mcat"
+  ],
+  "points": [
+   "Asch showed conformity; one ally cuts it sharply. Milgram showed obedience; distance from the authority reduces it.",
+   "In groups: social loafing (less effort), facilitation (audiences help easy tasks, hurt hard ones), polarization (views get stronger), groupthink (harmony over judgment), deindividuation (loss of self-awareness).",
+   "Cognitive dissonance: behavior and belief clash, so one changes, especially with little outside reward.",
+   "Persuasion: the central route weighs arguments; the peripheral route uses surface cues.",
+   "Prejudice is an attitude, a stereotype a belief, discrimination a behavior. Equal-status cooperation reduces prejudice."
+  ],
+  "example": {
+   "problem": "Two groups tell a stranger that a dull task was fun. One group is paid \\$2, the other \\$50. Later, who rates the task as more enjoyable, and why?",
+   "solution": "The \\$50 group has an outside reason for the lie: the money. They feel little dissonance and still call the task dull. The \\$2 group has no good excuse, so \"I said it was fun\" clashes with \"it was dull.\" They cannot undo the statement, so they change the attitude and rate the task higher."
+  },
+  "watchOut": "Normative influence is conforming to fit in; informational influence is conforming because you think others are right. Look for private belief: it changes only with informational influence."
+ },
+ "mcat-sociology-health-disparities-mcat": {
+  "title": "Health disparities",
+  "lessons": [
+   "mcat-sociology-health-disparities-mcat"
+  ],
+  "points": [
+   "Social gradient: health improves at every step up in socioeconomic status (income, education, occupation), not just out of poverty.",
+   "Fundamental cause theory: money, knowledge and connections protect against whatever threat exists, so gaps persist as diseases change. New technology can widen gaps because advantaged groups get it first.",
+   "Structural causes include segregation, food deserts, hazard siting and insurance gaps. Policies can discriminate without anyone intending it.",
+   "Equality gives everyone the same; equity gives according to need.",
+   "Wealth is assets minus debts; income is yearly flow. Absolute poverty means basic needs go unmet; relative poverty compares with others."
+  ],
+  "example": {
+   "problem": "A city adds one new clinic to every district. Later, the gap in health between rich and poor districts is unchanged. Was the plan equal or equitable? What would fundamental cause theory predict?",
+   "solution": "Each district got the same resource regardless of need, so the plan was equal, not equitable. Fundamental cause theory predicts the gap persists: wealthier residents still have better housing, time and information to use any service. Closing it calls for placing more resources where need is greatest and improving root conditions such as income and housing."
+  },
+  "watchOut": "When a question asks for a structural explanation, reject answers about personal habits or genes. Look for policies, neighborhoods, institutions and access."
+ },
+ "mcat-psych-identity-self-concept-mcat": {
+  "title": "Identity and self-concept",
+  "lessons": [
+   "mcat-psychology-behavior-development-mcat",
+   "mcat-sociology-culture-socialization-mcat",
+   "mcat-social-psychology-mcat"
+  ],
+  "points": [
+   "Self-concept is everything you believe about yourself. Self-esteem is how you value yourself. Self-efficacy is confidence at a specific task, built best by mastery.",
+   "Cooley: the looking-glass self reflects how you imagine others see you. Mead: the \"me\" holds society's attitudes, the \"I\" responds. Goffman: front stage is performance.",
+   "Erikson: adolescence is identity vs. role confusion, young adulthood intimacy, middle adulthood generativity. Foreclosure is commitment without exploring.",
+   "Self-discrepancy: falling short of the ideal self brings sadness; of the ought self, anxiety.",
+   "Ascribed status is given; achieved status is earned."
+  ],
+  "example": {
+   "problem": "Four students talk about careers. Ana never thinks about it. Ben is trying out several fields. Cai chose law because her parents did and never looked elsewhere. Dee explored, then chose nursing. Name each identity status.",
+   "solution": "Ask two questions: has the person explored, and have they committed? Ana: neither, so diffusion. Ben: exploring without commitment, so moratorium. Cai: committed without exploring, so foreclosure. Dee: explored and committed, so identity achievement."
+  },
+  "watchOut": "Someone can have high self-esteem and low self-efficacy for math. If the belief is tied to one task, choose self-efficacy."
+ },
+ "mcat-research-methods-mcat": {
+  "title": "Research design and validity",
+  "lessons": [
+   "mcat-research-methods-mcat",
+   "mcat-biostatistics-mcat"
+  ],
+  "points": [
+   "The independent variable is what researchers change; the dependent variable is what they measure.",
+   "Random assignment allows causal claims. Random sampling allows generalizing (external validity).",
+   "A confounder is linked to both the supposed cause and the outcome. Blinding protects against placebo effects and rater bias.",
+   "Threats over time: maturation (natural change), regression to the mean (extreme scores drift back), attrition. A control group exposes them.",
+   "A small study with no significant result may be underpowered; it does not prove there is no effect. Ethics: informed consent."
+  ],
+  "example": {
+   "problem": "Volunteers with the worst headaches this month take a new vitamin. Next month their headaches are milder. The company claims success. Give two other explanations and one fix.",
+   "solution": "They were picked at an extreme, so headaches would likely ease anyway: regression to the mean. They also expected relief: a placebo effect. Both disappear as explanations if you randomly assign similar patients to the vitamin or an identical placebo, keep everyone blinded, and compare the two groups."
+  },
+  "watchOut": "Random assignment and random sampling are different. A lab experiment on volunteers can show cause and still not apply to everyone."
+ },
+ "mcat-science-passage-strategy-mcat": {
+  "title": "Science passage strategy",
+  "lessons": [
+   "mcat-science-passage-strategy-mcat",
+   "mcat-science-passage-strategy-figures-mcat",
+   "mcat-science-passage-strategy-experimental-design-mcat"
+  ],
+  "points": [
+   "Find the independent variable, the dependent variable and the controls first. A control antibody or vehicle shows that the effect is specific.",
+   "Read axes and units before the trend. The steep part of a dose-response curve holds the $IC_{50}$.",
+   "Choose the conclusion that stays inside the data: correlation is not cause, and a small but significant effect may not matter clinically.",
+   "If the passage does not cover a question, answer it from your own knowledge.",
+   "To test a mechanism, change that one step and hold everything else fixed. Skim dense pathways, mark them, and return if asked."
+  ],
+  "example": {
+   "problem": "A passage says drug D lowers blood pressure by blocking receptor R. Mice without R also show lower pressure when given D. What does this result mean for the claim?",
+   "solution": "If D worked only through R, it should do nothing in mice that lack R. It still works, so at least part of its effect comes from another route. The claim is weakened. The result does not show that R is unimportant, only that blocking R cannot be the whole explanation."
+  },
+  "watchOut": "Do not choose an answer because it is true in real life. It must follow from this experiment. Ask which figure or sentence supports it."
+ },
+ "mcat-psych-social-psychology-mcat": {
+  "title": "Attraction, obedience and persuasion",
+  "lessons": [
+   "mcat-social-psychology-mcat",
+   "mcat-sociology-groups-interaction-mcat"
+  ],
+  "points": [
+   "Attraction grows with proximity, similarity and physical attractiveness. Similar people attract more reliably than opposites.",
+   "Milgram: ordinary people obeyed a legitimate authority, even when it seemed harmful. Asch is the conformity study, where pressure came from peers.",
+   "Foot in the door: a small request first, then a larger one. Door in the face: a large request is refused, then a smaller one looks reasonable.",
+   "Contagion: feelings and behavior spread fast through a crowd, helped by anonymity."
+  ],
+  "example": {
+   "problem": "A charity asks you to wear a ribbon. A week later it asks for a weekend of volunteering, and you agree. Which technique is this? How would the other version look?",
+   "solution": "A small yes came before a bigger request, so this is foot in the door. Agreeing once makes you see yourself as a supporter, and you stay consistent. In door in the face, the charity would first ask for a year of weekends, expect a no, and then ask for just one."
+  },
+  "watchOut": "Obedience answers to an authority giving orders. Conformity answers to a group of equals. Look for who applies the pressure before choosing Milgram or Asch."
+ },
+ "mcat-psych-cognition-language-mcat": {
+  "title": "Language development and decision errors",
+  "lessons": [
+   "mcat-psychology-behavior-cognition-language-mcat",
+   "mcat-psychology-behavior-development-mcat"
+  ],
+  "points": [
+   "Critical period: language is learned far more easily before puberty. Children deprived of language early rarely catch up.",
+   "Vygotsky's zone of proximal development covers tasks a learner can do with help but not alone. Support that fades as skill grows is scaffolding.",
+   "Broca's area: broken speech, good comprehension. Wernicke's area: fluent nonsense, poor comprehension. Arcuate fasciculus: both fine, but repetition fails.",
+   "Sunk cost: continuing because of what you already spent. A rational choice weighs only future costs and benefits. Loss aversion: losses hurt more than equal gains please."
+  ],
+  "example": {
+   "problem": "You paid \\$60 for a concert ticket you cannot resell. On the night, you feel sick and would rather stay home, but you go \"so the money is not wasted.\" What error is this, and what is the better reasoning?",
+   "solution": "The \\$60 is gone whether you go or stay, so it should not affect the choice. Letting it decide is the sunk cost fallacy. Compare only what happens next: an evening feeling sick at a concert, or an evening resting. If resting is better, stay home."
+  },
+  "watchOut": "For aphasia, test three things in order: fluency, comprehension, repetition. If only repetition is broken, the connection between the areas is damaged, not the areas themselves."
+ },
+ "mcat-psych-social-inequality-mcat": {
+  "title": "Stress, inequality and health",
+  "lessons": [
+   "mcat-sociology-health-disparities-mcat",
+   "mcat-sociology-structure-stratification-mcat"
+  ],
+  "points": [
+   "Allostatic load is wear on the body from long-term stress: high cortisol, blood pressure and inflammation that never fully settle.",
+   "Weathering hypothesis: constant stress from discrimination and hardship ages the body early, so chronic disease appears sooner in marginalized groups.",
+   "Conflict theory explains health gaps by unequal power and resources. Functionalism asks how parts of society keep the whole stable. Symbolic interactionism looks at face-to-face meaning, such as how patients and doctors talk."
+  ],
+  "example": {
+   "problem": "At age 45, two groups have the same genes, diet and income on average. One has faced decades of discrimination and has higher blood pressure and cortisol. Which ideas explain this?",
+   "solution": "Diet, income and genes are matched, so they cannot explain the gap. Long-term stress can. Repeated activation of the stress response raises allostatic load, seen here in cortisol and blood pressure. When that stress comes from discrimination and health declines early, it is the weathering hypothesis."
+  },
+  "watchOut": "Allostatic load builds over years. One frightening event that passes is the normal acute stress response, not allostatic load."
+ },
+ "mcat-psych-disorders-mcat": {
+  "title": "Biology of psychological disorders",
+  "lessons": [
+   "mcat-psychology-behavior-disorders-mcat",
+   "mcat-biological-basis-behavior-mcat"
+  ],
+  "points": [
+   "Long-term stress keeps cortisol (a glucocorticoid) high. Cortisol damages hippocampal neurons, so the hippocampus can shrink in chronic PTSD and depression.",
+   "Dopamine pathways: too much mesolimbic activity goes with hallucinations and delusions; too little mesocortical activity with negative symptoms; loss in the nigrostriatal path causes the movement problems of Parkinson's.",
+   "Drugs act on every pathway they reach, which explains side effects.",
+   "Diathesis-stress: a disorder appears when a vulnerability, such as a gene variant, meets enough stress. Identical twins often differ, so genes are not the whole story."
+  ],
+  "example": {
+   "problem": "A patient takes a drug that blocks $D_2$ receptors. The voices fade, but tremor and stiffness appear. Explain both effects.",
+   "solution": "The voices are a positive symptom linked to excess dopamine in the mesolimbic pathway. Blocking $D_2$ receptors there helps. The same receptors sit in the nigrostriatal pathway, which controls movement. Blocking them there imitates the dopamine loss of Parkinson's disease, so tremor and stiffness follow."
+  },
+  "watchOut": "More dopamine is not always better or worse. Name the pathway first, then predict the symptom: thought, motivation or movement."
+ },
+ "mcat-psych-sensation-perception-mcat": {
+  "title": "How the brain builds perception",
+  "lessons": [
+   "mcat-psychology-behavior-sensation-perception-mcat",
+   "mcat-anatomy-physiology-sensory-mcat"
+  ],
+  "points": [
+   "Bottom-up processing starts with raw sensory data. Top-down processing uses expectations and context.",
+   "Signal detection: the criterion is how much evidence you need before saying \"yes.\" A lenient criterion raises both hits and false alarms. Sensitivity is a separate thing: how well you tell signal from noise.",
+   "Parallel processing handles color, motion, form and depth at once.",
+   "Perceptual constancy keeps size, shape and color stable as the image on the retina changes.",
+   "Synesthesia: one sense triggers another, such as seeing colors with music."
+  ],
+  "example": {
+   "problem": "Two radiologists read the same 100 scans, 50 with tumors. One reports 45 hits and 25 false alarms, the other 30 hits and 5 false alarms. Who has the more lenient criterion? Can you say the first has better eyes?",
+   "solution": "The first says \"tumor\" far more often: 70 times versus 35. Both hits and false alarms are higher, which is the mark of a lenient criterion. Catching more tumors does not prove better sensitivity, because the gain came with many more false alarms."
+  },
+  "watchOut": "Constancy is not adaptation. Constancy means the object looks the same though the input changes. Adaptation means the response fades though the input stays the same."
+ },
+ "mcat-psych-learning-memory-mcat": {
+  "title": "Serial position and reinforcement schedules",
+  "lessons": [
+   "mcat-psychology-behavior-learning-memory-mcat"
+  ],
+  "points": [
+   "Serial position effect: you remember the start and end of a list best. Early items get rehearsed into long-term memory (primacy). Late items are still in working memory (recency).",
+   "A distracting delay before recall wipes out recency but leaves primacy.",
+   "Ratio schedules count responses; interval schedules count time. Ratio schedules give faster responding.",
+   "Variable schedules resist extinction because a missing reward is not surprising. Variable ratio is fastest and most persistent, as with slot machines. Fixed ratio shows a pause after each reward."
+  ],
+  "example": {
+   "problem": "Name the schedule: (a) a coffee card gives a free drink after every 10 cups; (b) you check your phone for texts that come at random times; (c) a salesperson wins a sale after an unpredictable number of calls.",
+   "solution": "(a) The reward depends on a set number of responses: fixed ratio. (b) It depends on time passing, and the time varies: variable interval. Checking more often does not bring texts sooner. (c) It depends on responses, and the number varies: variable ratio, which keeps the salesperson calling."
+  },
+  "watchOut": "Ask whether more responses would bring the reward sooner. If yes, it is a ratio schedule. If only waiting helps, it is an interval schedule."
+ },
+ "mcat-cars-reasoning-within-text-mcat": {
+  "title": "CARS: reasoning within the text",
+  "lessons": [
+   "mcat-cars-strategy-main-idea-inference-mcat",
+   "mcat-cars-reasoning-argument-structure-mcat",
+   "mcat-cars-strategy-elimination-mcat"
+  ],
+  "points": [
+   "Ask what each part does, not only what it says. An example supports a claim, a limitation qualifies it, an opposing view is usually set up to be answered.",
+   "Signal words: \"however\" turns, \"admittedly\" and \"to be sure\" concede, \"notwithstanding\" means despite, \"consequently\" shows effect.",
+   "Tone hides in small words: \"merely\" dismisses, \"ostensibly\" and scare quotes doubt, \"may\" hedges.",
+   "Predict an answer before reading the choices. Reject ones that are too strong, reversed, or true but never supported by the passage."
+  ],
+  "example": {
+   "problem": "\"To be sure, the new bus lanes shortened commutes. But the planners who praise them rarely mention the corner shops that closed along the route.\" What is the job of the opening sentence, and what is the author's attitude?",
+   "solution": "\"To be sure\" marks a concession: the author admits a real benefit. \"But\" brings the actual point, that supporters leave out a cost. The opening sentence makes the author look fair before the criticism. The attitude is critical of one-sided praise. \"Opposed to bus lanes\" goes too far, since a benefit is granted."
+  },
+  "watchOut": "Do not mistake a view the author describes for the view the author holds. Look for \"critics say\" or \"some argue,\" then read on to see whether the author agrees."
+ },
+ "mcat-cars": {
+  "title": "CARS: tone, purpose and argument",
+  "lessons": [
+   "mcat-cars-strategy-mcat",
+   "mcat-cars-reasoning-mcat",
+   "mcat-cars-strategy-main-idea-inference-mcat"
+  ],
+  "points": [
+   "Judge tone from the author's own word choices. \"Simplistic\" and \"reductive\" are dismissive; \"while... suggests\" is cautious support.",
+   "\"Some critics argue\" followed by counterevidence means the author is refuting them.",
+   "The thesis must cover the whole passage. A contrast (human values against pure function) often holds it.",
+   "To weaken a causal claim, look for strong evidence that the effect is missing, such as a large review finding no benefit.",
+   "Spot weak reasoning: \"we have always done it\" is an appeal to tradition; \"the truth must lie in the middle\" is an appeal to moderation."
+  ],
+  "example": {
+   "problem": "\"Small schools are praised for their warmth, and the praise is deserved. Yet warmth does not teach calculus, and a school that cannot offer it has narrowed its students' futures.\" What is the author's main point?",
+   "solution": "The opening grants a strength. \"Yet\" introduces the point that matters: limited courses harm students. The main point is that small schools, though warm, can limit students through what they cannot teach. \"Small schools are bad\" is too strong. \"Small schools are warm\" covers only the concession."
+  },
+  "watchOut": "An answer can match a sentence in the passage and still be wrong. For a main idea question, ask whether it covers the whole passage or just one paragraph."
+ },
+ "mcat-cars-foundations-comprehension-mcat": {
+  "title": "CARS: foundations of comprehension",
+  "lessons": [
+   "mcat-cars-strategy-active-reading-mcat",
+   "mcat-cars-strategy-main-idea-inference-mcat",
+   "mcat-cars-strategy-mcat"
+  ],
+  "points": [
+   "After each paragraph, restate its point in a few plain words. After the passage, say the main idea before you open the questions.",
+   "The main idea is the claim the whole passage supports. An answer that fits one paragraph is too narrow.",
+   "For word meaning, use the sentence around it or the definition the author gives, not the usual dictionary sense.",
+   "Contrast: however, whereas. Conclusion: therefore. Example: for instance.",
+   "Keep the author's claims apart from views the author reports. \"According to the passage\" answers must trace back to specific lines."
+  ],
+  "example": {
+   "problem": "\"A museum label, for these curators, is a kind of silence: it tells visitors what to see and so stops them from looking.\" What does \"silence\" mean here?",
+   "solution": "Read what follows the colon, since it explains the word. The label tells people what to see, which stops them from looking for themselves. So \"silence\" means shutting down the visitor's own response. It does not mean a quiet room or a blank label. Put your plain version back into the sentence to check that it fits."
+  },
+  "watchOut": "Answers that repeat the passage's exact words are often traps that twist the meaning. Match the idea, not the vocabulary."
+ },
+ "mcat-cars-reasoning-beyond-text-mcat": {
+  "title": "CARS: reasoning beyond the text",
+  "lessons": [
+   "mcat-cars-reasoning-strengthen-weaken-mcat",
+   "mcat-cars-reasoning-assumptions-mcat",
+   "mcat-cars-reasoning-mcat"
+  ],
+  "points": [
+   "For \"if true\" questions, accept the new fact, then ask what it does to the author's argument.",
+   "Strengthen: support an assumption or remove another explanation. Weaken: attack an assumption, often with a third variable or reversed cause.",
+   "Find an assumption by negating it. If the argument falls apart, it was needed.",
+   "For applications and analogies, state the principle in general terms, then match the structure, not the topic.",
+   "Authors agree with what follows from their claims, and reject what clashes with them."
+  ],
+  "example": {
+   "problem": "An author argues that cities with more public benches have friendlier residents, so adding benches makes people friendlier. What assumption does this need, and what finding would weaken it?",
+   "solution": "The argument moves from a link to a cause, so it assumes the benches came first and nothing else explains the link. Negate it: if friendly towns simply choose to install more benches, the conclusion fails. A finding that friendliness was already high before the benches were built would weaken it most."
+  },
+  "watchOut": "A true statement that never touches the link between evidence and conclusion neither strengthens nor weakens. Reject it, even if it is on topic."
+ }
+}

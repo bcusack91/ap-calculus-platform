@@ -278,7 +278,7 @@ async function build(kind: ReviewKind, id: string, userId: string): Promise<Omit
 
 /**
  * An AP per-unit test (UnitTestAttempt). Its questions aren't stored: the
- * attempt keeps unit and variant, the answer log keeps each question's key and
+ * attempt keeps unit, variant and layout, the answer log keeps each question's key and
  * choice, and the source re-derives the shown questions from the pool.
  * Attempts from before answer logging (no rows) don't resolve.
  */
@@ -294,7 +294,7 @@ async function apUnitAttempt(id: string, userId: string): Promise<Omit<ResolvedA
   })
   if (!rows.length) return null
   const course = await loading
-  const items = apUnitTestReviewItems(course, { unitId: a.unitId, variant: a.variant }, rows)
+  const items = apUnitTestReviewItems(course, { unitId: a.unitId, variant: a.variant, layout: a.layout }, rows)
   return {
     kind: 'unit-test', id, course: course.courseSlug, takenAt: iso(a.completedAt),
     title: `${course.config.courseTitle} unit test · ${a.unitTitle}${a.variant > 1 ? ` (version ${a.variant})` : ''}`,

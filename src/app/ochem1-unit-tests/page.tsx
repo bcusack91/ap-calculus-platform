@@ -6,11 +6,11 @@ import { OCHEM_1_UNIT_TESTS_CONFIG } from '@/data/unit-tests/organic-chemistry-1
 export const metadata: Metadata = {
   title: 'Organic Chemistry 1 Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any Organic Chemistry 1 unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any Organic Chemistry 1 unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ochem1-unit-tests' },
   openGraph: {
     title: 'Organic Chemistry 1 Unit Tests',
-    description: 'Focused unit-by-unit assessments for Organic Chemistry 1. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for Organic Chemistry 1. 4 versions per unit.',
     url: 'https://www.studymondo.com/ochem1-unit-tests',
   },
 }

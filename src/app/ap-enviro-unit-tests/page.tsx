@@ -5,11 +5,11 @@ import { AP_ENVIRO_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-environmental-
 
 export const metadata: Metadata = {
   title: 'AP Environmental Science Unit Tests | Study Mondo',
-  description: 'Take a focused unit test on any AP Environmental Science unit. 4 variations per unit so you can retake until you master it.',
+  description: 'Take a focused unit test on any AP Environmental Science unit. 4 versions per unit so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-enviro-unit-tests' },
   openGraph: {
     title: 'AP Environmental Science Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP Environmental Science. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP Environmental Science. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-enviro-unit-tests',
   },
 }

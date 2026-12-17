@@ -1,5 +1,7 @@
 import { calcABQuestionPool } from '@/data/exit-quizzes/ap-calculus-ab'
 import { assignUnits, isDroppedByAssignment, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-calculus-ab.json'
 
 /**
  * The 8 units of the AP Calculus AB CED.
@@ -125,5 +127,5 @@ export const AP_CALCULUS_AB_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Calculus AB',
   unitTestRoute: '/ap-calcab-unit-tests',
   units: AP_CALCULUS_AB_UNITS,
-  pool: assignUnits(calcABQuestionPool, CALC_AB_UNIT_ASSIGNMENT),
+  pool: [...assignUnits(calcABQuestionPool, CALC_AB_UNIT_ASSIGNMENT), ...asAdded(added)],
 }

@@ -2014,6 +2014,10 @@ model UnitTestAttempt {
   unitId      String // which unit within the course
   unitTitle   String
   variant     Int      @default(1) // which of the unit's test variations
+  // How the unit's questions were split into versions (src/lib/unit-tests/engine.ts): needed to rebuild the test.
+  layout      Int      @default(1)
+  // The questions served (stem fingerprints), so a repeat is recognized even after a pool is edited. Empty before Dec 2026.
+  stems       String[] @default([])
   correct     Int
   total       Int
   percentage  Int

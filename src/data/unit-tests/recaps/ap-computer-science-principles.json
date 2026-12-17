@@ -1,0 +1,274 @@
+{
+ "csp-creative-development": {
+  "title": "Program development and types of errors",
+  "lessons": [
+   "csp-collaboration-development",
+   "csp-variables-control"
+  ],
+  "points": [
+   "Purpose is why the program exists. Function is what it does when it runs. Input comes in (a tap, text, a sensor) and output goes out (a screen, a sound, a vibration).",
+   "Iterative development repeats design, test and revise, using feedback from users. Incremental development adds one tested piece at a time.",
+   "A syntax error breaks the language rules, so the code cannot run. A runtime error stops the program partway. A logic error runs but gives a wrong result. An overflow error means a number needs more bits than it has.",
+   "Comments help people. They never change how the code runs."
+  ],
+  "example": {
+   "problem": "This should display how many values in nums are negative.\ncount ← 0\nFOR EACH n IN nums {\nIF (n < 0) {\ncount ← 1\n}\n}\nDISPLAY(count)\nWhat does it display for nums ← [−3, 5, −1, −8], and what kind of error is it?",
+   "solution": "1. −3 is negative, so count becomes 1.\n2. 5 is skipped.\n3. −1 and −8 each set count to 1 again.\n4. It displays 1, but the correct count is 3.\n5. It ran to the end with a wrong answer, so this is a logic error. The fix is count ← count + 1."
+  },
+  "watchOut": "A program that finishes can still be wrong. Work out the expected answer by hand first, then compare it with what the code gives."
+ },
+ "csp-collaboration-development": {
+  "title": "Collaboration, testing and debugging",
+  "lessons": [
+   "csp-collaboration-development"
+  ],
+  "points": [
+   "Teams with different backgrounds notice needs and problems that one person would miss. Ask the people who will actually use the program.",
+   "In pair programming, the driver types and the navigator checks. Partners should switch roles.",
+   "Write down decisions, document what each procedure takes and returns, and keep code where everyone can see it.",
+   "Test boundaries: values just inside and just outside each limit. After a fix, run every test again.",
+   "To find a bug, display variables along the way, or check the part you added most recently."
+  ],
+  "example": {
+   "problem": "A procedure should accept ages 13 through 17 and reject all others. Choose four inputs that test it well, and say why 15 is less useful.",
+   "solution": "1. Lower limit: 12 should be rejected and 13 accepted.\n2. Upper limit: 17 should be accepted and 18 rejected.\n3. So test 12, 13, 17 and 18.\n4. 15 passes even if someone wrote > 13 instead of ≥ 13, so it cannot reveal that mistake."
+  },
+  "watchOut": "Passing a few ordinary tests does not prove code is right. Try the edges and odd cases, such as an empty list."
+ },
+ "csp-binary-data": {
+  "title": "Binary numbers and bits",
+  "lessons": [
+   "csp-binary-data"
+  ],
+  "points": [
+   "From right to left, binary places are worth 1, 2, 4, 8, 16, 32 and so on. Add the places that hold a 1.",
+   "n bits make $2^n$ different patterns. Counting from 0, the largest value is $2^n - 1$. Each extra bit doubles the number of patterns.",
+   "Going past the largest value causes an overflow error.",
+   "8 bits make 1 byte. Image size is width × height × bits per pixel. Sound size is samples per second × bits per sample × seconds.",
+   "The same bits can mean a number, a letter or a color. It depends on how the program reads them."
+  ],
+  "example": {
+   "problem": "A club gives each of its 90 members a binary ID, all the same length. How many bits are needed, and what is 1011010 in decimal?",
+   "solution": "1. $2^6 = 64$ is too few for 90 members, and $2^7 = 128$ is enough. So 7 bits.\n2. The places for 1011010 are 64, 32, 16, 8, 4, 2, 1.\n3. The 1s are at 64, 16, 8 and 2.\n4. 64 + 16 + 8 + 2 = 90."
+  },
+  "watchOut": "Watch bits against bytes. File sizes are usually asked for in bytes, so divide the number of bits by 8."
+ },
+ "csp-data-compression-analysis": {
+  "title": "Lossless and lossy compression",
+  "lessons": [
+   "csp-data-compression-analysis"
+  ],
+  "points": [
+   "Lossless compression rebuilds the original exactly. Use it for text, code, records and anything that must be perfect.",
+   "Lossy compression throws away detail for good, so files are usually smaller. Use it for photos, music and video when small losses are fine.",
+   "Run-length encoding stores a count and a symbol, so AAAB becomes 3A1B. It works well on long runs and poorly on short ones.",
+   "How much a file shrinks depends on its repetition. Random or encrypted data hardly shrinks, so compress first and encrypt second.",
+   "Two things rising together does not prove one causes the other."
+  ],
+  "example": {
+   "problem": "Run-length encode PPPPPPQRRR, then compare its length with the original.",
+   "solution": "1. The runs are six P, one Q and three R.\n2. Write a count before each symbol: 6P1Q3R.\n3. The original has 10 characters and the encoding has 6, so it saves 4.\n4. The single Q became longer (1Q), but the long runs more than made up for it."
+  },
+  "watchOut": "Do not assume compression always shrinks a file. Count the characters before and after, because short runs can make it longer."
+ },
+ "csp-data": {
+  "title": "Collecting, cleaning and using data",
+  "lessons": [
+   "csp-data-compression-analysis",
+   "csp-safe-computing"
+  ],
+  "points": [
+   "Metadata is data about data, such as a photo's date or location. It can reveal a lot even when the content stays private.",
+   "Clean data before using it: make formats match, remove duplicates, and check impossible values against the source.",
+   "Filtering keeps the rows you want. Grouping splits rows by category so you can count or average each group.",
+   "A correlation shows that two values move together. It does not show that one causes the other.",
+   "Biased or incomplete data gives biased results. Collecting more of the same kind does not fix that. Keep only the personal data you need."
+  ],
+  "example": {
+   "problem": "A table of club dues has rows (Ana, Jazz, 10), (Ben, Chess, 6), (Cy, Jazz, 14), (Ben, Chess, 6) and (Di, Chess, 8). Ben's form was sent twice. Find the average dues for Chess.",
+   "solution": "1. Clean first: the second Ben row is a duplicate, so remove it.\n2. Filter to Chess: Ben 6 and Di 8.\n3. Average: (6 + 8) / 2 = 7.\n4. With the duplicate left in, you would get 20 / 3, about 6.67, which is wrong."
+  },
+  "watchOut": "When two things rise together, look for a third cause, such as population, before you accept that one causes the other."
+ },
+ "csp-algorithms": {
+  "title": "Algorithms: search, efficiency and tracing",
+  "lessons": [
+   "csp-algorithms"
+  ],
+  "points": [
+   "Linear search checks items one by one and works on any list. Binary search needs a sorted list and cuts it in half each time, so doubling the list adds only one step.",
+   "Steps that grow like n, n² or n³ are reasonable. Steps that grow like $2^n$ are not. A heuristic gives a good enough answer when the exact one takes too long.",
+   "An undecidable problem has no algorithm that is right for every input.",
+   "NOT (a AND b) equals (NOT a) OR (NOT b).",
+   "Start a sum at 0, a product at 1, and a smallest or largest value at the first list item."
+  ],
+  "example": {
+   "problem": "A sorted list has 1,000 numbers. In the worst case, about how many does binary search check? What about 4,000 numbers?",
+   "solution": "1. Each check cuts the list in half: 1,000, 500, 250, 125, 62, 31, 15, 7, 3, 1.\n2. That is 10 numbers checked.\n3. 4,000 is 1,000 doubled twice, so add 2 checks.\n4. Binary search needs about 12 checks, while linear search could need all 4,000."
+  },
+  "watchOut": "Binary search gives wrong results on an unsorted list. Check for the word sorted before you choose it."
+ },
+ "csp-algorithms-programming": {
+  "title": "Procedures, simulations and abstraction",
+  "lessons": [
+   "csp-procedures-lists",
+   "csp-algorithms"
+  ],
+  "points": [
+   "RETURN hands a value back to the caller. DISPLAY only shows it. A procedure with no RETURN gives you nothing to store.",
+   "For numbers, a parameter is a copy, so changing it inside the procedure does not change the caller's variable.",
+   "Procedural abstraction means using a procedure by knowing what it does, not how. One shared procedure also means one place to fix.",
+   "RANDOM(a, b) includes both a and b.",
+   "A simulation is cheaper or safer than the real thing, but it rests on simplified assumptions."
+  ],
+  "example": {
+   "problem": "What is displayed?\nPROCEDURE check(nums) {\nFOR EACH n IN nums {\nIF (n > 10) {\nRETURN(false)\n}\n}\nRETURN(true)\n}\nDISPLAY(check([4, 12, 7]))",
+   "solution": "1. n = 4: 4 > 10 is false, so keep going.\n2. n = 12: 12 > 10 is true, so the procedure returns false and stops. It never looks at 7.\n3. It displays false.\n4. The procedure tests whether every number is 10 or less."
+  },
+  "watchOut": "Look at where each RETURN sits. Inside the loop it can end everything on the first item. After the loop it runs only if nothing returned earlier."
+ },
+ "csp-variables-control": {
+  "title": "Variables, conditions and loops",
+  "lessons": [
+   "csp-variables-control"
+  ],
+  "points": [
+   "← stores the value on the right into the name on the left. Later changes to one variable do not update another that was copied from it.",
+   "REPEAT UNTIL (condition) stops when the condition is true. It tests before each pass, so it may run zero times.",
+   "Separate IF statements are all tested, so a later one can overwrite an earlier result. With IF and ELSE, only one side runs.",
+   "To swap two variables you need a temporary one.",
+   "AND needs both parts true. OR needs at least one."
+  ],
+  "example": {
+   "problem": "What is displayed?\na ← 2\nn ← 0\nREPEAT UNTIL (a ≥ 30) {\na ← a * 2 + 1\nn ← n + 1\n}\nDISPLAY(a)\nDISPLAY(n)",
+   "solution": "1. Start: a = 2, n = 0.\n2. Pass 1: a = 5, n = 1.\n3. Pass 2: a = 11, n = 2.\n4. Pass 3: a = 23, n = 3.\n5. Pass 4: a = 47, n = 4.\n6. Now 47 ≥ 30, so it stops. It displays 47 4."
+  },
+  "watchOut": "UNTIL gives the stopping condition, not the condition to keep going. If the test uses =, check that the value can land on it exactly."
+ },
+ "csp-procedures-lists": {
+  "title": "Lists and procedures",
+  "lessons": [
+   "csp-procedures-lists"
+  ],
+  "points": [
+   "List indexes start at 1. list[0] and any index past LENGTH(list) cause an error.",
+   "INSERT(list, i, x) pushes later items right. REMOVE(list, i) pulls later items left. APPEND adds to the end. list[i] ← x replaces one item.",
+   "In FOR EACH, the loop variable is a copy, so changing it does not change the list.",
+   "A parameter is the name in the definition. An argument is the actual value you pass.",
+   "Turn repeated code into one procedure with a parameter for the part that differs."
+  ],
+  "example": {
+   "problem": "What is displayed?\nlist ← [5, 9, 2, 7]\nREMOVE(list, 1)\nINSERT(list, 3, 4)\nlist[1] ← list[2] + list[4]\nDISPLAY(list)",
+   "solution": "1. REMOVE(list, 1) takes out the 5: [9, 2, 7].\n2. INSERT(list, 3, 4) puts 4 at position 3: [9, 2, 4, 7].\n3. list[2] is 2 and list[4] is 7, so list[1] becomes 9.\n4. It displays [9, 2, 4, 7]. The first item was already 9."
+  },
+  "watchOut": "Rewrite the list after every INSERT or REMOVE. Using the old positions is the most common way to miss these."
+ },
+ "csp-computing-systems-networks": {
+  "title": "Networks and parallel computing",
+  "lessons": [
+   "csp-internet-protocols",
+   "csp-fault-tolerance-security"
+  ],
+  "points": [
+   "Messages are split into packets that can take different routes and arrive out of order. If a router fails, packets go another way.",
+   "Bandwidth is the most data a connection can send per second. Change bytes to bits (times 8) before you divide.",
+   "Parallel time is the part that must run in order plus the longest processor's share of the rest. Steps that depend on each other gain nothing.",
+   "Speedup is the sequential time divided by the parallel time.",
+   "The digital divide is unequal access caused by cost, place, age or disability."
+  ],
+  "example": {
+   "problem": "A program has a 10-second step that must run first, then independent tasks of 12, 9 and 7 seconds. With two processors, what are the least time and the speedup?",
+   "solution": "1. Split 12, 9, 7 as evenly as possible: one processor takes 12, the other takes 9 + 7 = 16.\n2. The parallel part takes 16 seconds.\n3. Total: 10 + 16 = 26 seconds.\n4. In sequence it is 10 + 28 = 38.\n5. Speedup is 38 / 26, about 1.46."
+  },
+  "watchOut": "Two processors do not always cut the time in half. The step that runs alone, and an uneven split, both limit you."
+ },
+ "csp-internet-protocols": {
+  "title": "Internet protocols: IP, TCP, UDP, HTTPS",
+  "lessons": [
+   "csp-internet-protocols"
+  ],
+  "points": [
+   "IP addresses packets and passes them along, but it does not promise delivery. Routers use the destination address.",
+   "TCP puts packets in order and resends lost ones. UDP skips that, so it is faster and suits live games and calls.",
+   "HTTP is how browsers ask servers for pages. HTTPS adds encryption.",
+   "A certificate authority confirms that a site's key belongs to that site. It does not say the site is honest.",
+   "Open protocols let devices from any maker connect, which is why the Internet can grow so large."
+  ],
+  "example": {
+   "problem": "A school sends a live video of a game and also emails out a permission form. Should each use TCP or UDP?",
+   "solution": "1. Ask what a lost packet would do.\n2. Video: a lost packet is a tiny glitch, and waiting to resend it would cause a delay. UDP fits.\n3. Form: a missing piece would break the file, and a short wait does not matter. TCP fits."
+  },
+  "watchOut": "The padlock means the connection is encrypted. It does not mean you are on the real site, so check the domain name too."
+ },
+ "csp-fault-tolerance-security": {
+  "title": "Fault tolerance and encryption",
+  "lessons": [
+   "csp-fault-tolerance-security"
+  ],
+  "points": [
+   "A system is fault tolerant if it keeps working when a part fails. Extra routes and extra servers provide this, at a higher cost.",
+   "To test a network, cross out the failed link and look for any other path.",
+   "A live copy is not a backup. Mistakes are copied too, so keep older saved versions.",
+   "Symmetric encryption uses one shared key. In public key encryption you lock with the receiver's public key, and only their private key opens it.",
+   "Multifactor login, software updates and strong passwords each block a different attack."
+  ],
+  "example": {
+   "problem": "The direct links are PQ, PR, QS, RS and ST. Links PQ and RS both fail. Can P still reach T?",
+   "solution": "1. Cross out PQ and RS. What is left is PR, QS and ST.\n2. From P you can go only to R.\n3. From R the only other link was RS, which failed.\n4. P cannot reach T. With only one of those two failures, a path would still exist."
+  },
+  "watchOut": "Do not encrypt with your own key when you want only the receiver to read it. Use the receiver's public key."
+ },
+ "csp-impact-of-computing": {
+  "title": "Benefits, harms and unintended effects",
+  "lessons": [
+   "csp-social-ethical-impacts"
+  ],
+  "points": [
+   "Most innovations help some people and harm others. The best answer usually names both.",
+   "An unintended effect is one the designers did not plan, such as extra traffic from a ride app.",
+   "A program trained on biased past decisions repeats the bias.",
+   "Crowdsourcing gathers data from many people, but it misses those without the device or access.",
+   "Removing names is not enough. ZIP code, birth date and gender together can point to one person. Publishing group totals is safer."
+  ],
+  "example": {
+   "problem": "A city app lets residents report broken streetlights. Reports come mostly from wealthy areas. What should the city conclude?",
+   "solution": "1. Ask who can report: people with a smartphone, time and knowledge of the app.\n2. Areas with fewer phones send fewer reports, even if they have just as many broken lights.\n3. So the data shows where reports come from, not where the problems are.\n4. The city should add other ways to report, such as phone calls or street checks."
+  },
+  "watchOut": "Legal does not mean ethical, and popular does not mean harmless. Be careful with answers that say always, only or never."
+ },
+ "csp-safe-computing": {
+  "title": "Protecting accounts and personal data",
+  "lessons": [
+   "csp-safe-computing"
+  ],
+  "points": [
+   "Multifactor login needs two different kinds of proof: something you know, something you have, or something you are. Two passwords do not count.",
+   "Phishing tricks you into giving up information, often by rushing you. Go to the real site yourself, and never share a login code.",
+   "Keyloggers record typing. A rogue access point is a fake network that captures traffic. Malware often hides in downloads.",
+   "Cookies can track you across sites.",
+   "Use a different strong password for every account, and install updates quickly. Anything you post can be copied before you delete it."
+  ],
+  "example": {
+   "problem": "Sort these logins: a PIN and a security question; a password and a code sent to your phone; a fingerprint and a face scan. Which is multifactor?",
+   "solution": "1. PIN and security question: both are things you know. One factor.\n2. Password and phone code: something you know and something you have. Two factors.\n3. Fingerprint and face scan: both are things you are. One factor.\n4. Only the password with the phone code is multifactor."
+  },
+  "watchOut": "Count kinds of proof, not steps. Two steps that use the same kind are still one factor."
+ },
+ "csp-social-ethical-impacts": {
+  "title": "Bias, licenses and the digital divide",
+  "lessons": [
+   "csp-social-ethical-impacts"
+  ],
+  "points": [
+   "Bias can enter through training data even when nobody intends it. Test accuracy separately for each group, because a good overall number can hide a bad one.",
+   "Work online belongs to its creator unless a license says otherwise. Creative Commons lets others reuse work under its stated terms, such as giving credit. Open source code can be viewed and changed.",
+   "The digital divide means some people lack devices, Internet or skills. Offer offline choices.",
+   "Innovations bring benefits and harms at once, and they affect people who never use them."
+  ],
+  "example": {
+   "problem": "A voice tool is 95% accurate on 900 clips from adults and 60% accurate on 100 clips from children. What is its overall accuracy, and why is that misleading?",
+   "solution": "1. Adults: 0.95 × 900 = 855 correct.\n2. Children: 0.60 × 100 = 60 correct.\n3. Overall: 915 out of 1,000, which is 91.5%.\n4. That looks strong, but children get a wrong result 40% of the time. Adults are most of the data, so they hide it."
+  },
+  "watchOut": "Giving credit does not replace permission. Check that the license allows your use, then follow all of its terms."
+ }
+}

@@ -1,5 +1,8 @@
 import { geometryQuestionBank } from '@/data/competitive-questions/geometry-bank'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/geometry.json'
+import explanations from '@/data/unit-tests/explanations/geometry.json'
 
 /**
  * Geometry unit tests.
@@ -48,5 +51,5 @@ export const GEOMETRY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Geometry',
   unitTestRoute: '/geometry-unit-tests',
   units: GEOMETRY_UNITS,
-  pool,
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

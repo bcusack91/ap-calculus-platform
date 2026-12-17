@@ -1,0 +1,337 @@
+{
+ "bonding-hybridization": {
+  "title": "Bonding, hybridization and shape",
+  "lessons": [
+   "atomic-structure-bonding-ochem",
+   "molecular-representations"
+  ],
+  "points": [
+   "Count electron groups (sigma bonds plus lone pairs). Four groups is $sp^3$ (about $109.5^\\circ$), three is $sp^2$ (about $120^\\circ$), two is $sp$ ($180^\\circ$, linear).",
+   "A single bond is one sigma. A double bond is one sigma plus one pi. A triple bond is one sigma plus two pi. Pi bonds come from side-by-side p orbitals and block rotation.",
+   "More s character means shorter, stronger bonds, so a triple bond is shorter than a double, which is shorter than a single.",
+   "O-H and N-H groups hydrogen bond, which raises boiling points. Constitutional isomers share a formula but connect atoms differently."
+  ],
+  "example": {
+   "problem": "Give the hybridization of each carbon, left to right, in CH$_3$-CH=CH-C≡N, and count its pi bonds.",
+   "solution": "The CH$_3$ carbon has four sigma bonds: $sp^3$. Each C=C carbon has three sigma bonds and no lone pair: $sp^2$. The nitrile carbon has two sigma bonds: $sp$. Pi bonds: one in C=C and two in C≡N, so three in total."
+  },
+  "watchOut": "Don't count bonds, count groups. A double or triple bond is only one group. Also include lone pairs, which is why the oxygen in water is $sp^3$."
+ },
+ "resonance-formal-charge": {
+  "title": "Resonance and formal charge",
+  "lessons": [
+   "atomic-structure-bonding-ochem",
+   "molecular-representations"
+  ],
+  "points": [
+   "Formal charge = valence electrons − lone pair electrons − number of bonds. Nitrogen with four bonds is $+1$. Oxygen with one bond and three lone pairs is $-1$.",
+   "Resonance structures move only pi electrons and lone pairs. Atoms stay put. The real molecule is one blend, not a mixture flipping back and forth.",
+   "The best contributor has full octets, then the least charge separation, then negative charge on the more electronegative atom.",
+   "Delocalization stabilizes ions. Carbocation stability runs tertiary > secondary > primary > methyl, and resonance or a neighboring lone pair helps even more."
+  ],
+  "example": {
+   "problem": "The enolate of acetone has contributors CH$_2$=C(CH$_3$)-O$^-$ and $^-$CH$_2$-C(CH$_3$)=O. Which one contributes more?",
+   "solution": "Check octets: both have full octets. Check charge: both carry one negative charge. Check location: one puts the charge on oxygen, the other on carbon. Oxygen is more electronegative, so the structure with the charge on oxygen contributes more."
+  },
+  "watchOut": "Don't rank by charge location until you have checked octets. A structure with $+1$ on oxygen and full octets beats one with $+1$ on a carbon that has only six electrons."
+ },
+ "acids-bases-ochem": {
+  "title": "Acids, bases, nucleophiles and electrophiles",
+  "lessons": [
+   "acids-bases-organic"
+  ],
+  "points": [
+   "Lower $pK_a$ means stronger acid, and a stronger acid has a more stable, weaker conjugate base. Equilibrium favors the side with the weaker acid.",
+   "Judge an acid by its conjugate base: which atom holds the charge (size down a group, electronegativity across a row), resonance, nearby electron-withdrawing groups, then orbital ($sp$ beats $sp^2$ beats $sp^3$).",
+   "Lewis acids and electrophiles accept an electron pair. Lewis bases and nucleophiles donate one.",
+   "Protic solvents have O-H or N-H. Good leaving groups are weak bases."
+  ],
+  "example": {
+   "problem": "Will sodium acetate deprotonate ethanol to a useful extent? Acetic acid has $pK_a = 4.8$ and ethanol has $pK_a = 16$.",
+   "solution": "Write it: ethanol + acetate gives ethoxide + acetic acid. The acid on the left is ethanol (16). The acid on the right is acetic acid (4.8), which is far stronger. Equilibrium sits with the weaker acid, on the left, with $K = 10^{4.8-16} = 10^{-11.2}$. So no."
+  },
+  "watchOut": "Students mix up \"strong acid\" with \"strong conjugate base\". They are opposites: the stronger the acid, the weaker and more stable its conjugate base."
+ },
+ "functional-groups-ochem": {
+  "title": "Functional groups and degrees of unsaturation",
+  "lessons": [
+   "molecular-representations"
+  ],
+  "points": [
+   "C=O families: aldehyde (has an H on the carbonyl, always at a chain end), ketone (carbon on both sides), carboxylic acid (OH), ester (OR), amide (N).",
+   "Others: alcohol R-OH, ether R-O-R, amine (N on carbon with no C=O next to it), nitrile C≡N.",
+   "Alcohols are classified by the carbon holding the OH. Amines are classified by how many carbons are on the nitrogen.",
+   "Degrees of unsaturation: $\\frac{2C+2+N-H-X}{2}$. Ignore oxygen. Each ring or pi bond counts as one, so a benzene ring is four."
+  ],
+  "example": {
+   "problem": "Find the degrees of unsaturation of $C_8H_9NO$ and suggest what they could be.",
+   "solution": "$\\frac{2(8)+2+1-9}{2} = \\frac{10}{2} = 5$. Four of them fit a benzene ring (one ring plus three pi bonds). One is left for a C=O. N-Phenylacetamide, with a benzene ring and an amide, fits."
+  },
+  "watchOut": "An N or O next to a C=O changes the name: that is an amide or ester, not an amine, ether or ketone. Look at the neighbors before naming."
+ },
+ "chirality-basics": {
+  "title": "Chirality and types of stereoisomers",
+  "lessons": [
+   "stereochemistry-chirality"
+  ],
+  "points": [
+   "A chiral center is a carbon with four different groups. Compare whole groups, not just the first atom.",
+   "Enantiomers are mirror images that do not superimpose. They share melting point, density and boiling point, but differ with chiral things such as enzymes and polarized light.",
+   "Diastereomers are stereoisomers that are not mirror images, and their physical properties differ.",
+   "$n$ stereocenters allow at most $2^n$ stereoisomers. An internal mirror plane makes a compound meso: it has stereocenters but is achiral, so the count drops.",
+   "A racemic mixture is 50:50 enantiomers and does not rotate light."
+  ],
+  "example": {
+   "problem": "How many stereoisomers does 2,3-dibromopentane have?",
+   "solution": "C2 has H, Br, CH$_3$ and the rest of the chain: a stereocenter. C3 has H, Br, CH$_2$CH$_3$ and C2: a stereocenter. The two ends differ (methyl versus ethyl), so no mirror plane is possible and there is no meso form. The count is $2^2 = 4$: two pairs of enantiomers."
+  },
+  "watchOut": "$2^n$ is a maximum. Before using it, check whether the two halves match. If they do, look for a meso form and subtract the duplicate."
+ },
+ "rs-configuration": {
+  "title": "R/S and E/Z with CIP priorities",
+  "lessons": [
+   "stereochemistry-chirality"
+  ],
+  "points": [
+   "Rank groups by atomic number at the first point of difference. If the first atoms tie, compare their attached sets, highest atom first: (O,H,H) beats (C,C,C).",
+   "Count a double bond twice and a triple bond three times, so COOH is (O,O,O).",
+   "Point the lowest priority away. Clockwise 1 to 2 to 3 is R, counterclockwise is S. If the lowest points at you, reverse your answer.",
+   "Swapping any two groups flips R and S.",
+   "For alkenes, rank the two groups on each carbon. Higher groups on the same side is Z, on opposite sides is E."
+  ],
+  "example": {
+   "problem": "A stereocenter holds OCH$_3$, CHO, CH$_3$ and H. With H pointing toward you, OCH$_3$ to CHO to CH$_3$ runs clockwise. Is it R or S?",
+   "solution": "Priorities: OCH$_3$ (O) is 1. CHO has (O,O,H), so it is 2. CH$_3$ has (H,H,H), so it is 3. H is 4. The path looks clockwise, which would be R. But H points at you, so reverse it. The center is S."
+  },
+  "watchOut": "Don't add up atomic numbers or pick the bigger group. The first point of difference decides, so CH$_2$Cl outranks C(CH$_3$)$_3$."
+ },
+ "optical-activity": {
+  "title": "Optical activity and enantiomeric excess",
+  "lessons": [
+   "stereochemistry-chirality"
+  ],
+  "points": [
+   "A polarimeter measures how far a chiral sample turns plane-polarized light: $(+)$ is clockwise, $(-)$ is counterclockwise. The sign must be measured. R and S don't predict it.",
+   "Specific rotation corrects for tube length and concentration: $[\\alpha] = \\frac{\\alpha_{obs}}{l\\,c}$, with $l$ in dm and $c$ in g/mL.",
+   "Enantiomers rotate equally in opposite directions, so a racemic mixture reads zero. So does any achiral or meso compound.",
+   "$ee = |\\%\\text{major} - \\%\\text{minor}| = \\frac{[\\alpha]_{mix}}{[\\alpha]_{pure}} \\times 100\\%$. An $ee$ of 50% is a 75:25 mixture."
+  ],
+  "example": {
+   "problem": "A pure enantiomer has $[\\alpha] = +50^\\circ$. A mixture of it with its mirror image has $[\\alpha] = +30^\\circ$. What is in the mixture?",
+   "solution": "$ee = 30/50 = 60\\%$. So 60% is extra $(+)$ and the other 40% is racemic, split 20 and 20. The $(+)$ form is $60 + 20 = 80\\%$ and the $(-)$ form is 20%. Check: $80 - 20 = 60$."
+  },
+  "watchOut": "$ee$ is not the percent of the major enantiomer. Convert with major $= 50 + \\frac{ee}{2}$, so 60% $ee$ means 80% major."
+ },
+ "conformations": {
+  "title": "Conformations and cyclohexane chairs",
+  "lessons": [
+   "alkanes-cycloalkanes"
+  ],
+  "points": [
+   "Newman projections look down a C-C bond. Staggered beats eclipsed because eclipsing causes torsional strain. For butane, anti is best, then gauche, then eclipsed.",
+   "The chair is the most stable cyclohexane shape: chair < twist-boat < boat < half-chair in energy.",
+   "A ring flip swaps every axial and equatorial position. It never changes cis to trans or R to S.",
+   "Bulky groups prefer equatorial, which avoids 1,3-diaxial steric strain.",
+   "Cis-1,2, trans-1,3 and cis-1,4 have one axial and one equatorial group. Trans-1,2, cis-1,3 and trans-1,4 can be diequatorial."
+  ],
+  "example": {
+   "problem": "What is the best chair of cis-1-tert-butyl-4-methylcyclohexane?",
+   "solution": "Cis-1,4 means one group is axial and the other equatorial, in either chair. So the question is which group goes equatorial. Tert-butyl is far bulkier than methyl, so it takes the equatorial spot. The best chair has tert-butyl equatorial and methyl axial."
+  },
+  "watchOut": "Don't assume both groups can be equatorial. Work out from cis or trans and the positions whether the pair is ax/eq first, then give the bigger group the equatorial spot."
+ },
+ "sn1-sn2": {
+  "title": "SN1 versus SN2",
+  "lessons": [
+   "nucleophilic-substitution"
+  ],
+  "points": [
+   "SN2 is one step with backside attack at $180^\\circ$, so configuration inverts. Rate $= k[\\text{substrate}][\\text{nucleophile}]$. Sterics decide: methyl > primary > secondary, and tertiary doesn't react.",
+   "SN1 goes through a carbocation in the slow step. Rate $= k[\\text{substrate}]$. Cation stability decides: tertiary, allylic and benzylic are fast.",
+   "SN1 gives mostly racemic product, with slight extra inversion because the leaving group shields one face. Hydride or alkyl shifts are possible.",
+   "Strong nucleophile and polar aprotic solvent favor SN2. Weak nucleophile and polar protic solvent favor SN1. Vinyl and aryl halides do neither."
+  ],
+  "example": {
+   "problem": "(S)-2-Bromobutane reacts with NaSCH$_3$ in DMF. Give the mechanism and product.",
+   "solution": "The substrate is secondary. CH$_3$S$^-$ is a strong nucleophile and a weak base, and DMF is polar aprotic. That is SN2. Backside attack inverts the center. The priorities keep the same order (S replaces Br at the top, then ethyl, then methyl), so the product is (R)-2-(methylthio)butane."
+  },
+  "watchOut": "Students let the nucleophile decide everything. Check the substrate first: a tertiary halide never does SN2, however strong the nucleophile. A strong base there gives E2."
+ },
+ "e1-e2": {
+  "title": "E1 and E2 eliminations",
+  "lessons": [
+   "elimination-reactions",
+   "nucleophilic-substitution"
+  ],
+  "points": [
+   "E2 is one step: base takes the beta H while the leaving group leaves. Rate $= k[\\text{substrate}][\\text{base}]$. The H and leaving group must be anti-periplanar ($180^\\circ$).",
+   "E1 goes through the same carbocation as SN1, so the two compete. Weak base plus tertiary halide gives both.",
+   "Zaitsev: a small base gives the more substituted alkene. A bulky base such as tert-butoxide gives the less substituted (Hofmann) alkene.",
+   "Strong bulky base pushes secondary halides to E2 over SN2. Heat favors elimination."
+  ],
+  "example": {
+   "problem": "2-Bromo-2-methylbutane is treated with NaOCH$_2$CH$_3$ in ethanol, then separately with KOC(CH$_3$)$_3$. What is the main alkene each time?",
+   "solution": "Tertiary halide plus strong base is E2 both times. Ethoxide is small and takes an H from C3, giving 2-methyl-2-butene (trisubstituted, Zaitsev). Tert-butoxide is bulky and takes the easier H from a CH$_3$ group, giving mostly 2-methyl-1-butene (Hofmann)."
+  },
+  "watchOut": "Don't apply Zaitsev automatically on a ring. In a cyclohexane E2 the leaving group and the H must both be axial. If the Zaitsev H can't be, another alkene forms."
+ },
+ "nucleophiles-leaving-groups": {
+  "title": "Nucleophiles, solvents and leaving groups",
+  "lessons": [
+   "nucleophilic-substitution"
+  ],
+  "points": [
+   "A good leaving group is a weak base, the conjugate base of a strong acid: I$^-$ > Br$^-$ > Cl$^-$ > F$^-$. Tosylate and mesylate are excellent. OH$^-$ is terrible.",
+   "To replace an OH, turn it into a tosylate or mesylate first, or protonate it so water leaves.",
+   "In polar aprotic solvents (acetone, DMSO, DMF) nucleophile strength follows basicity, so F$^-$ beats I$^-$.",
+   "In protic solvents, hydrogen bonds cage small anions, so strength rises down a group: I$^-$ beats F$^-$.",
+   "I$^-$ and RS$^-$ are good nucleophiles but weak bases, so they favor SN2 over E2."
+  ],
+  "example": {
+   "problem": "How could you turn 1-butanol into 1-iodobutane without strong acid?",
+   "solution": "OH$^-$ is a strong base, so it won't leave. Step 1: treat the alcohol with TsCl and pyridine to make butyl tosylate. Step 2: add NaI in acetone. I$^-$ is a good nucleophile, tosylate is a weak base and leaves easily, and the carbon is primary, so SN2 is fast."
+  },
+  "watchOut": "A strong nucleophile and a good leaving group are separate ideas. OH$^-$ is a fine nucleophile but a poor leaving group. Use base strength to judge leaving groups."
+ },
+ "alkene-addition": {
+  "title": "Addition reactions of alkenes",
+  "lessons": [
+   "alkenes-reactions"
+  ],
+  "points": [
+   "HX and H$_2$O/H$^+$ add through a carbocation: Markovnikov, X or OH on the more substituted carbon, rearrangement possible. HBr with peroxides is radical and anti-Markovnikov.",
+   "Markovnikov alcohol, no rearrangement: oxymercuration-demercuration. Anti-Markovnikov alcohol, syn: BH$_3$ then H$_2$O$_2$/NaOH.",
+   "Syn additions: H$_2$/Pd, OsO$_4$ (diol), mCPBA (epoxide). Anti additions: Br$_2$, and Br$_2$/H$_2$O, which puts OH on the more substituted carbon.",
+   "Ozone then Zn or (CH$_3$)$_2$S splits C=C into aldehydes and ketones."
+  ],
+  "example": {
+   "problem": "Predict the product of 1-methylcyclohexene with (a) H$_3$O$^+$ and (b) BH$_3$, then H$_2$O$_2$/NaOH.",
+   "solution": "(a) Protonation gives the tertiary cation, and water adds there: 1-methylcyclohexanol. (b) Boron goes to the less crowded carbon, and H adds to the same face. Oxidation swaps B for OH with retention. H and OH are cis, so OH and CH$_3$ are trans: trans-2-methylcyclohexanol (racemic)."
+  },
+  "watchOut": "\"Anti-Markovnikov\" and \"anti addition\" are different things. One is about which carbon, the other about which face. Hydroboration is anti-Markovnikov but syn."
+ },
+ "alkene-stability": {
+  "title": "Alkene stability and unsaturation",
+  "lessons": [
+   "alkenes-reactions",
+   "elimination-reactions"
+  ],
+  "points": [
+   "More alkyl groups on the C=C means more stable: tetra > tri > di > mono. C-H sigma bonds donate into the pi system (hyperconjugation).",
+   "Trans beats cis because the larger groups are apart. Conjugated dienes beat isolated ones because the pi electrons are delocalized.",
+   "Heat of hydrogenation measures stability. A more stable alkene releases less heat. Only compare alkenes that give the same alkane.",
+   "The pi bond is weaker than the sigma bond, so it is the one that reacts.",
+   "Degrees of unsaturation $= \\frac{2C+2-H}{2}$ for hydrocarbons. Rings and pi bonds each count as one."
+  ],
+  "example": {
+   "problem": "cis-2-Butene gives off 120 kJ/mol on hydrogenation and trans-2-butene gives off 116 kJ/mol. Which is more stable, and by how much?",
+   "solution": "Both give butane, so the end point is the same. The one that releases less heat started lower in energy. That is the trans isomer, lower by $120 - 116 = 4$ kJ/mol. Its methyl groups are on opposite sides, so they don't crowd each other."
+  },
+  "watchOut": "A larger heat of hydrogenation means a less stable alkene, not a more stable one. Extra heat comes out because it started higher in energy."
+ },
+ "alkyne-chemistry": {
+  "title": "Alkyne reactions and acetylides",
+  "lessons": [
+   "alkynes-synthesis"
+  ],
+  "points": [
+   "Terminal alkynes have $pK_a \\approx 25$ because the $sp$ orbital holds the lone pair close to the nucleus. NaNH$_2$ removes the H, but NaOH can't.",
+   "The acetylide attacks primary halides by SN2 and makes a C-C bond. With secondary or tertiary halides it causes E2.",
+   "H$_2$/Lindlar gives the cis alkene, Na/NH$_3$ gives the trans alkene, H$_2$ over Pd/C gives the alkane.",
+   "Water with HgSO$_4$/H$_2$SO$_4$ is Markovnikov: a terminal alkyne gives a methyl ketone. A bulky borane then H$_2$O$_2$/NaOH gives the aldehyde. Both pass through an enol that tautomerizes."
+  ],
+  "example": {
+   "problem": "Which terminal alkyne and reagents give 2-pentanone? Which reagents would turn the same alkyne into pentanal?",
+   "solution": "Use 1-pentyne. With H$_2$O, HgSO$_4$ and H$_2$SO$_4$, OH adds to the internal alkyne carbon. The enol becomes CH$_3$C(=O)CH$_2$CH$_2$CH$_3$, which is 2-pentanone. With a bulky borane, then H$_2$O$_2$/NaOH, OH ends up on the terminal carbon and the enol becomes pentanal."
+  },
+  "watchOut": "Lindlar is cis and sodium in ammonia is trans. Students also call the hydration product an enol or alcohol, but the enol turns into the C=O compound right away."
+ },
+ "radicals-ochem": {
+  "title": "Radical reactions",
+  "lessons": [
+   "radical-reactions"
+  ],
+  "points": [
+   "A radical has an unpaired electron. Stability: allylic and benzylic (resonance) > tertiary > secondary > primary > methyl.",
+   "Initiation (heat or light) makes radicals. Propagation uses one radical and makes another, so the chain continues. Termination joins two radicals.",
+   "Cl$\\cdot$ is reactive and unselective, so it gives mixtures. Br$\\cdot$ is selective because its H-abstraction step is endothermic with a late, radical-like transition state.",
+   "NBS with light or peroxide brominates the allylic or benzylic position. HBr with peroxides puts Br on the less substituted carbon."
+  ],
+  "example": {
+   "problem": "What is the major product when methylcyclohexane reacts with Br$_2$ under light?",
+   "solution": "Light splits Br$_2$ into Br$\\cdot$. Bromine is selective, so it takes the H that gives the most stable radical. The ring carbon holding the CH$_3$ gives a tertiary radical. That radical takes Br from Br$_2$, so the major product is 1-bromo-1-methylcyclohexane."
+  },
+  "watchOut": "To sort steps, count radicals on each side. Zero to two is initiation, one to one is propagation, two to zero is termination."
+ },
+ "alcohols-reactions": {
+  "title": "Reactions of alcohols and Grignards",
+  "lessons": [
+   "alcohols-ethers",
+   "aldehydes-ketones-reactions"
+  ],
+  "points": [
+   "Oxidation: a primary alcohol gives an aldehyde with PCC or a carboxylic acid with chromic acid. Secondary gives a ketone. Tertiary has no H on that carbon, so no reaction.",
+   "Hot concentrated H$_2$SO$_4$ gives alkenes, fastest for tertiary. SOCl$_2$ (with pyridine) gives RCl and PBr$_3$ gives RBr, both with inversion.",
+   "NaBH$_4$ reduces aldehydes and ketones. LiAlH$_4$ also reduces esters and acids.",
+   "Grignards: formaldehyde gives a primary alcohol, other aldehydes secondary, ketones tertiary. Any O-H destroys them."
+  ],
+  "example": {
+   "problem": "Make 2-phenyl-2-propanol from a ketone and a Grignard reagent.",
+   "solution": "The target has the OH carbon bonded to phenyl and two CH$_3$ groups. One carbon group comes from the Grignard and the rest is the ketone. Use acetophenone plus CH$_3$MgBr in dry ether, then H$_3$O$^+$. Acetone plus PhMgBr also works."
+  },
+  "watchOut": "PCC stops at the aldehyde, chromic acid doesn't. Read the reagent before you name the product of a primary alcohol."
+ },
+ "ethers-epoxides": {
+  "title": "Ethers and epoxides",
+  "lessons": [
+   "alcohols-ethers"
+  ],
+  "points": [
+   "Williamson: alkoxide plus a methyl or primary halide, by SN2. If one side is bulky, make it the alkoxide, because tertiary halides eliminate.",
+   "Ethers are unreactive, aprotic solvents. HBr or HI with heat cleaves them. Stored ethers can form explosive peroxides with air.",
+   "Epoxides (oxiranes) are strained, so they open easily. In acid, the nucleophile attacks the more substituted carbon. With a strong nucleophile or base, it attacks the less substituted one.",
+   "Both openings are backside, so the groups end up anti. A Grignard opens an epoxide to an alcohol with a new C-C bond."
+  ],
+  "example": {
+   "problem": "Ethylene oxide is treated with PhMgBr, then H$_3$O$^+$. What forms?",
+   "solution": "The phenyl group acts as a strong carbon nucleophile. It attacks one CH$_2$ of the epoxide, and the strained C-O bond breaks to give an alkoxide. Acid workup protonates it. The product is PhCH$_2$CH$_2$OH, 2-phenylethanol, two carbons longer than the Grignard."
+  },
+  "watchOut": "Check acid or base before picking the carbon. Acid means more substituted, because it carries more positive charge. Base means less substituted, because of sterics."
+ },
+ "ir-spectroscopy": {
+  "title": "Reading IR spectra",
+  "lessons": [
+   "infrared-mass-spectrometry"
+  ],
+  "points": [
+   "IR shows bond vibrations, so it tells you functional groups.",
+   "Near 3300 $\\text{cm}^{-1}$: broad is alcohol O-H, sharper is N-H (two peaks for NH$_2$), sharp and strong can be a terminal alkyne C-H. Acid O-H is very broad, 2500 to 3300.",
+   "C-H just above 3000 is on $sp^2$ carbon, just below is $sp^3$. Near 2100 to 2260 is C≡C or C≡N.",
+   "Strong near 1700 is C=O: esters about 1740, ketones 1715, conjugated 1685, amides 1650. An aldehyde adds weak peaks near 2720 and 2820. No peak here means no C=O.",
+   "Below 1500 is the fingerprint region."
+  ],
+  "example": {
+   "problem": "$C_3H_6O$ shows a strong peak at 1730 $\\text{cm}^{-1}$ and weak peaks at 2720 and 2820. Which compound is it?",
+   "solution": "One degree of unsaturation: $\\frac{2(3)+2-6}{2} = 1$. The strong 1730 peak is a C=O, so that uses it up. Candidates are acetone and propanal. The pair at 2720 and 2820 is an aldehyde C-H, so it is propanal."
+  },
+  "watchOut": "Don't call every peak near 3300 an alcohol. Check the shape, and if there is also a strong C=O with a very broad O-H, it is a carboxylic acid."
+ },
+ "mass-spec-nmr-intro": {
+  "title": "Mass spec and first NMR rules",
+  "lessons": [
+   "nmr-spectroscopy",
+   "infrared-mass-spectrometry"
+  ],
+  "points": [
+   "The molecular ion M$^+$ gives the molecular weight. An M+2 peak of equal height means Br. One about a third as tall means Cl.",
+   "$^1$H NMR: number of signals = different H environments, integration = relative number of H, chemical shift (ppm) = how deshielded the H is.",
+   "The $n+1$ rule: $n$ equivalent neighboring H give $n+1$ peaks. No neighbors is a singlet, two is a triplet, three is a quartet.",
+   "Electronegative atoms shift signals downfield (higher ppm). TMS is 0 ppm. $^{13}$C NMR signals count different carbons."
+  ],
+  "example": {
+   "problem": "Predict the $^1$H NMR of 1,1-dichloroethane, CH$_3$CHCl$_2$.",
+   "solution": "There are two environments, so two signals. The CH$_3$ has one neighboring H: doublet, 3H, near 2 ppm. The CH has three neighboring H: quartet, 1H, near 5.9 ppm because two chlorines pull electron density away."
+  },
+  "watchOut": "Splitting tells you about the neighbors, not the signal itself. A triplet means two neighboring H. Use integration for how many H make the signal."
+ }
+}

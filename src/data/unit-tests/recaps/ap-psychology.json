@@ -1,0 +1,439 @@
+{
+ "history-approaches-psychology": {
+  "title": "Research methods, statistics and perspectives",
+  "lessons": [
+   "history-approaches-psychology"
+  ],
+  "points": [
+   "Only an experiment shows cause. The IV is what you change, the DV is what you measure, and the operational definition says exactly how.",
+   "Random sampling lets you generalize. Random assignment makes the groups equal.",
+   "Correlation: the sign shows direction, and distance from 0 shows strength. A third variable may explain it.",
+   "An outlier pulls the mean, so use the median. \"Significant\" means unlikely to be chance, not important.",
+   "Normal curve: 68% within 1 SD, 95% within 2. Ethics: informed consent, review board, debriefing."
+  ],
+  "example": {
+   "problem": "Researchers randomly choose 300 students from a whole district. Students who already use flashcards score higher than those who do not. What can they conclude?",
+   "solution": "The sample was random, so the pattern likely holds for the district. But the students chose whether to use flashcards, so there was no random assignment. Something else, such as motivation, could explain the scores. They can report a relationship, not a cause."
+  },
+  "watchOut": "Do not mix up the two kinds of \"random.\" Sampling is who gets into the study. Assignment is which group they end up in."
+ },
+ "biological-bases-brain": {
+  "title": "Neurons, brain and nervous system",
+  "lessons": [
+   "biological-bases-brain",
+   "sensation-sensory-processing"
+  ],
+  "points": [
+   "Frontal lobe: planning, movement, Broca (making speech). Temporal: hearing, Wernicke (understanding). Occipital: vision. Cerebellum: balance.",
+   "Amygdala: fear. Hippocampus: new memories. Hypothalamus: hunger, thirst, temperature. Thalamus: sensory relay, except smell.",
+   "Sympathetic speeds you up and stops digestion. Parasympathetic calms.",
+   "A neuron fires fully or not at all. Myelin makes signals faster.",
+   "Acetylcholine: muscles. Dopamine: reward and movement. Serotonin: mood. GABA: calming."
+  ],
+  "example": {
+   "problem": "A split-brain patient sees KEY flashed to the right visual field. Can she say the word?",
+   "solution": "Yes. The right visual field goes to the left hemisphere. For most people the left hemisphere controls speech, so she can name it. If the word were flashed to the left visual field, it would go to the right hemisphere, and she could only point to a key with her left hand."
+  },
+  "watchOut": "Broca is broken speech. Wernicke is fluent speech that makes no sense. Remember which one loses production and which one loses meaning."
+ },
+ "genetics-behavior": {
+  "title": "Heredity, environment and evolution",
+  "lessons": [
+   "genetics-behavior",
+   "biological-bases-brain"
+  ],
+  "points": [
+   "Twin studies: if identical twins (nearly all genes shared) are more alike than fraternal twins (about half), genes matter. Identical twins raised apart are the clearest evidence.",
+   "Adoption studies: similar to biological parents points to genes, and similar to adoptive parents points to environment.",
+   "Heritability is about differences within a group, not one person, and not gaps between groups. It rises when everyone has a similar environment.",
+   "Most traits involve many genes, and genes and environment work together.",
+   "Evolutionary explanations: traits that helped ancestors survive or reproduce."
+  ],
+  "example": {
+   "problem": "The heritability of a trait is 0.60 in one town. Does that mean 60% of Ana's trait comes from her genes?",
+   "solution": "No. The 0.60 says that about 60% of the differences among people in that town are linked to genetic differences. It says nothing about one person. In a town with more varied environments, the same trait could have a lower heritability."
+  },
+  "watchOut": "A family pattern does not prove genes, because relatives also share homes. Look for twin or adoption data that separate the two."
+ },
+ "sensation-sensory-processing": {
+  "title": "Sensation",
+  "lessons": [
+   "sensation-sensory-processing",
+   "perception-attention"
+  ],
+  "points": [
+   "Absolute threshold: weakest stimulus you detect half the time. Difference threshold: smallest change you notice. Weber's law: that change is a constant proportion of the original.",
+   "Transduction turns energy into neural signals. Adaptation means you stop noticing a constant stimulus.",
+   "Rods: dim light. Cones: color and detail. Three cone types (trichromatic), then opposing pairs (opponent-process).",
+   "Pitch: place theory for high sounds, frequency theory for low.",
+   "Conduction hearing loss: eardrum or middle ear. Sensorineural: cochlea or nerve. Vestibular: balance."
+  ],
+  "example": {
+   "problem": "A cook just notices when 6 g of salt is added to 120 g. How much must be added to 300 g to notice?",
+   "solution": "Find the proportion: $\\frac{6}{120} = 0.05$. Weber's law keeps it the same. $0.05 \\times 300 = 15$ g. The bigger the starting amount, the bigger the change you need."
+  },
+  "watchOut": "In Weber's law, keep the proportion constant, not the amount. If 1 pound is noticeable at 10, it is not enough at 50."
+ },
+ "perception-attention": {
+  "title": "Perception and attention",
+  "lessons": [
+   "perception-attention",
+   "sensation-sensory-processing"
+  ],
+  "points": [
+   "Bottom-up starts with the raw stimulus. Top-down uses experience and expectations. Perceptual set is being ready to see one thing.",
+   "Selective attention: one input gets through. Inattentional blindness: missing something while focused elsewhere. Change blindness: missing that something changed.",
+   "Two-eye cue: retinal disparity, best up close. One-eye cues: linear perspective, interposition, relative size.",
+   "Gestalt: figure-ground, closure, grouping.",
+   "Constancy: objects seem the same as the view changes. Phi: lights that seem to move."
+  ],
+  "example": {
+   "problem": "You read a messy handwritten note easily because you know who wrote it and why. Top-down or bottom-up?",
+   "solution": "The marks on the page are unclear, so the raw input alone is not enough. You use context and what you expect the note to say to fill in the letters. That is top-down processing."
+  },
+  "watchOut": "Inattentional blindness and change blindness are easy to swap. Ask: did they fail to see a thing at all, or fail to notice that a thing was different?"
+ },
+ "memory-encoding-storage": {
+  "title": "Encoding and storing memories",
+  "lessons": [
+   "memory-encoding-storage",
+   "retrieval-forgetting"
+  ],
+  "points": [
+   "Sensory memory (iconic for sight, echoic for sound), then short-term (about 7 items), then long-term. Working memory actively uses information.",
+   "Explicit: episodic (events) and semantic (facts), and needs the hippocampus. Implicit: skills, such as riding a bike.",
+   "Deep processing (meaning) beats shallow (how a word looks or sounds).",
+   "Helpful tools: chunking, linking to what you know, the method of loci, and spacing study over days.",
+   "Flashbulb memories are vivid, but can still be wrong."
+  ],
+  "example": {
+   "problem": "Group 1 counts the vowels in each word. Group 2 says whether each word describes them. Which group recalls more words later, and why?",
+   "solution": "Group 2. Deciding whether a word describes you makes you think about its meaning and tie it to what you already know. That is deep processing. Counting vowels uses only how the word looks, which is shallow and leaves a weaker memory."
+  },
+  "watchOut": "Short-term memory just holds items. Working memory does something with them, like adding two numbers in your head."
+ },
+ "retrieval-forgetting": {
+  "title": "Retrieving and forgetting",
+  "lessons": [
+   "retrieval-forgetting",
+   "memory-encoding-storage"
+  ],
+  "points": [
+   "Recall has no cues. Recognition does, so it is easier. Relearning faster shows that something was stored.",
+   "Proactive interference: old blocks new. Retroactive: new blocks old.",
+   "We recall the first and last items best (serial position). Most forgetting happens soon after learning. Testing yourself beats rereading.",
+   "Context, body state and mood at retrieval help when they match the time of learning.",
+   "Memory is rebuilt: misleading details, imagining an event, and losing the source can all change it."
+  ],
+  "example": {
+   "problem": "After learning Spanish, Kim keeps saying Spanish words when she tries to recall the French she learned earlier. Which type of interference is it?",
+   "solution": "Find what is being blocked. She is trying to recall the older material, French. The newer material, Spanish, is getting in the way. New blocks old, so it is retroactive interference."
+  },
+  "watchOut": "Name interference by what is doing the blocking. Retroactive reaches back: the new memory hurts the old one."
+ },
+ "thinking-problem-solving": {
+  "title": "Thinking, decisions and biases",
+  "lessons": [
+   "thinking-problem-solving",
+   "language-intelligence"
+  ],
+  "points": [
+   "An algorithm tries every step and always works. A heuristic is fast but can fail.",
+   "Availability: judging by what comes to mind easily. Representativeness: judging by how well it fits a type, ignoring base rates.",
+   "Mental set: reusing an old strategy. Functional fixedness: seeing only the usual use of an object.",
+   "Sunk cost: continuing because you already paid. Gambler's fallacy: thinking a random result is \"due.\" Framing: wording changes choices.",
+   "A prototype is the best example of a category. Divergent thinking makes many ideas. Insight comes suddenly."
+  ],
+  "example": {
+   "problem": "A man keeps watching a movie he hates because he paid for the ticket. Which error is this, and what would a better decision look at?",
+   "solution": "This is the sunk-cost fallacy. The money is gone whether he stays or leaves, so it should not count. A better decision compares only what comes next: two more hours of a bad movie, or two hours doing something else."
+  },
+  "watchOut": "Availability is about easy-to-recall examples. Representativeness is about matching a stereotype. If the story describes a person and asks for a job, think representativeness."
+ },
+ "language-intelligence": {
+  "title": "Language and intelligence",
+  "lessons": [
+   "language-intelligence",
+   "thinking-problem-solving"
+  ],
+  "points": [
+   "Phonemes are sounds. Morphemes are the smallest units with meaning. Order: babbling, one word, then telegraphic speech like \"want juice.\" \"Goed\" shows a grammar rule used too widely.",
+   "General intelligence (g): one ability behind many skills. Other theories propose separate abilities.",
+   "Fluid: solving new problems, and it drops with age. Crystallized: stored knowledge, and it lasts.",
+   "Reliable means consistent. Valid means it measures or predicts what it should.",
+   "IQ averages 100. Scores rose over generations (Flynn effect)."
+  ],
+  "example": {
+   "problem": "A bathroom scale always reads 5 pounds too high. Is it reliable? Is it valid?",
+   "solution": "It gives the same reading every time, so it is reliable. The reading is wrong, so it is not valid. Tests work the same way: a quiz can give steady scores and still not measure what it claims to measure."
+  },
+  "watchOut": "A test can be reliable without being valid. It cannot be valid if its scores jump around at random."
+ },
+ "classical-conditioning": {
+  "title": "Classical conditioning",
+  "lessons": [
+   "classical-conditioning",
+   "operant-conditioning"
+  ],
+  "points": [
+   "US naturally causes UR. Pair a neutral stimulus with the US, and it becomes the CS, which causes the CR.",
+   "The fastest learning comes when the CS starts just before the US.",
+   "Extinction: CS without the US. Spontaneous recovery: the CR returns after a rest. Relearning is quick, so the link was not erased.",
+   "Generalization: similar stimuli also work. Discrimination: only the CS works. Second-order: a new cue is paired with the old CS.",
+   "Taste aversion can form in one trial, even with a long delay. We are prepared to fear some things."
+  ],
+  "example": {
+   "problem": "A child gets a shot from a nurse in blue and cries. Later he cries whenever he sees blue clothes. Label the parts.",
+   "solution": "The shot is the US, because pain causes crying with no learning. Crying at the shot is the UR. Blue clothes were neutral and are now the CS. Crying at blue clothes is the CR. If he cries at green scrubs too, that is generalization."
+  },
+  "watchOut": "The UR and CR can look the same. Ask what caused it. If learning was needed, it is the CR."
+ },
+ "operant-conditioning": {
+  "title": "Operant conditioning",
+  "lessons": [
+   "operant-conditioning",
+   "classical-conditioning",
+   "observational-learning-cognition"
+  ],
+  "points": [
+   "Reinforcement makes a behavior more likely. Punishment makes it less likely. Positive adds something, and negative takes something away.",
+   "Ratio schedules count responses. Interval schedules depend on time. Fixed is predictable, and variable is not.",
+   "Variable ratio, such as slot machines, gives high, steady responding. Behavior rewarded only sometimes is harder to extinguish.",
+   "Shaping rewards closer and closer steps. Tokens are secondary reinforcers.",
+   "Instinctive drift: animals slip back to natural behavior."
+  ],
+  "example": {
+   "problem": "A car beeps until you buckle your seat belt. Now you buckle up right away. Name the process.",
+   "solution": "Step 1: did the behavior go up or down? Buckling went up, so it is reinforcement. Step 2: was something added or removed? The annoying beep was removed, so it is negative. Answer: negative reinforcement."
+  },
+  "watchOut": "Negative does not mean bad. Negative reinforcement is not punishment. If the behavior increases, it is reinforcement, every time."
+ },
+ "observational-learning-cognition": {
+  "title": "Observational learning and cognition in learning",
+  "lessons": [
+   "observational-learning-cognition",
+   "operant-conditioning"
+  ],
+  "points": [
+   "We learn by watching models. We copy models who are similar to us, respected, or rewarded (vicarious reinforcement).",
+   "Learning and performing are different. Children who saw a punished model had learned the act but did not show it until there was a reward.",
+   "Latent learning stays hidden until there is a reason to use it. Cognitive maps are mental layouts.",
+   "Insight is a sudden solution, not gradual trial and error.",
+   "Learned helplessness: giving up after events you cannot control. Self-efficacy: believing you can do it."
+  ],
+  "example": {
+   "problem": "A rat explores a maze for days with no food. When food is added, it runs to it with few errors on the next trial. What does this show?",
+   "solution": "If learning needed a reward, the rat would start from zero when the food appeared. Instead its errors drop at once. It had already learned the layout while exploring. That is latent learning, and the mental layout is a cognitive map."
+  },
+  "watchOut": "Not doing a behavior does not mean it was not learned. Check whether a reward would bring it out."
+ },
+ "prenatal-childhood-development": {
+  "title": "Child development",
+  "lessons": [
+   "prenatal-childhood-development",
+   "adolescence-adulthood"
+  ],
+  "points": [
+   "Piaget: sensorimotor (0 to 2, object permanence), preoperational (egocentrism, no conservation), concrete operational (conservation), formal operational (abstract ideas).",
+   "Assimilation fits new things into an old schema. Accommodation changes the schema.",
+   "Vygotsky: the zone of proximal development is what a child can do with help.",
+   "Attachment: secure babies are upset, then soothed. Harlow: comfort mattered more than food.",
+   "Authoritative parents are warm and set limits. Teratogens harm before birth. Language is easiest to learn early."
+  ],
+  "example": {
+   "problem": "A girl calls every four-legged animal \"dog.\" After being corrected, she makes a new group called \"horse.\" Which Piaget terms fit each part?",
+   "solution": "Calling a horse \"dog\" puts it in a schema she already has, so it is assimilation. Making the new group changes her schemas to fit the new information, so it is accommodation."
+  },
+  "watchOut": "Authoritative and authoritarian look alike. Authoritative has high rules and high warmth. Authoritarian has high rules and low warmth."
+ },
+ "adolescence-adulthood": {
+  "title": "Adolescence, adulthood and aging",
+  "lessons": [
+   "adolescence-adulthood",
+   "prenatal-childhood-development"
+  ],
+  "points": [
+   "Erikson: adolescence is identity, young adulthood intimacy, middle adulthood generativity, late adulthood integrity.",
+   "Teens: the reward system matures before the frontal lobes, so risk goes up, especially with friends. Pruning makes the brain more efficient.",
+   "Emerging adulthood: exploring before settling down.",
+   "Aging: fluid reasoning, speed and free recall decline. Vocabulary and recognition hold up. Getting lost on familiar routes is not normal aging.",
+   "Cross-sectional studies can confuse age with cohort. Longitudinal studies follow the same people."
+  ],
+  "example": {
+   "problem": "A study compares 25-year-olds and 75-year-olds on a computer task today, and the older group does worse. Why is \"aging lowers ability\" not proven?",
+   "solution": "These are different people who grew up in different times. The younger group used computers all their lives. The gap could come from that cohort difference. Testing the same people as they age would separate the two."
+  },
+  "watchOut": "For Erikson questions, use the person's age first, then check the worry: \"Who am I?\", \"Who will I be close to?\", \"What have I contributed?\", or \"Was it worth it?\""
+ },
+ "motivation-theories": {
+  "title": "Motivation",
+  "lessons": [
+   "motivation-theories",
+   "emotion-stress"
+  ],
+  "points": [
+   "Drive-reduction: needs push us to restore balance. Incentive: outside rewards pull us. Arousal: we seek a level that feels right.",
+   "Yerkes-Dodson: performance peaks at moderate arousal. Hard tasks need less, and easy tasks can take more.",
+   "Intrinsic: for its own sake. Extrinsic: for a reward. Self-determination: autonomy, competence, relatedness.",
+   "Conflicts: approach-approach (two goods), avoidance-avoidance (two bads), approach-avoidance (one choice, good and bad).",
+   "Ghrelin signals hunger. Leptin signals fullness."
+  ],
+  "example": {
+   "problem": "Omar must either do a dull report or clean the garage, and he hates both. Which conflict is it? How would it change if the choice were one job with good pay and long hours?",
+   "solution": "Both options are unpleasant, so it is avoidance-avoidance. One job with a good side and a bad side is a single goal that both attracts and repels him, so that is approach-avoidance."
+  },
+  "watchOut": "Count the options first. Approach-avoidance is about one option with mixed feelings, not one good option and one bad one."
+ },
+ "emotion-stress": {
+  "title": "Emotion, stress and coping",
+  "lessons": [
+   "emotion-stress",
+   "motivation-theories"
+  ],
+  "points": [
+   "Emotion theories differ on order: body first, then feeling. Or arousal plus a label taken from the situation. Facial feedback: expressions affect feelings. Display rules are cultural.",
+   "General adaptation syndrome: alarm, resistance, exhaustion. Illness is most likely in exhaustion, because long stress weakens immunity.",
+   "Eustress motivates, and distress harms. Tend-and-befriend: protect others and seek support.",
+   "Problem-focused coping changes the stressor. Emotion-focused coping changes your feelings about it.",
+   "After big events, happiness tends to drift back toward its usual level."
+  ],
+  "example": {
+   "problem": "Two friends fail a driving test. Ben books extra lessons. Cal goes for a run to calm down. Name each kind of coping.",
+   "solution": "Ben acts on the cause of the stress by getting better at driving. That is problem-focused. Cal does not change the test or his driving, but he lowers how upset he feels. That is emotion-focused."
+  },
+  "watchOut": "Resistance is not \"refusing.\" It is the middle stage, when the body is still fighting with high hormone levels. The breakdown comes in exhaustion."
+ },
+ "personality-theories": {
+  "title": "Personality",
+  "lessons": [
+   "personality-theories",
+   "motivation-theories"
+  ],
+  "points": [
+   "Freud: id wants now, superego is conscience, ego balances them. Defense mechanisms are unconscious.",
+   "Displacement: safer target. Projection: your impulse seen in others. Reaction formation: acting the opposite. Sublimation: useful outlet. Rationalization: excuses. Regression: younger behavior.",
+   "Humanistic (Rogers): unconditional positive regard.",
+   "Bandura: behavior, person and environment affect each other. Self-efficacy is belief that you can do a task.",
+   "Big Five (OCEAN) came from factor analysis. MMPI is a self-report. Rorschach is projective."
+  ],
+  "example": {
+   "problem": "Tia is furious with her coach but says nothing. At home she yells at her little brother. Which defense mechanism is this? What if she accused the coach of being angry at her?",
+   "solution": "She moves her anger from the coach to someone safer, so it is displacement. If she said the coach was the angry one, she would be putting her own feeling onto another person, which is projection."
+  },
+  "watchOut": "Barnum effect questions describe vague statements that fit everyone. Do not confuse them with projective tests, which use vague images."
+ },
+ "social-influence-conformity": {
+  "title": "Conformity, obedience and attribution",
+  "lessons": [
+   "social-influence-conformity",
+   "group-behavior-prejudice"
+  ],
+  "points": [
+   "Asch: conformity rises up to about three people, then levels off. One ally cuts it sharply.",
+   "Normative influence: to be liked, so you may not believe it. Informational: you think they know better.",
+   "Milgram: most obeyed fully. Obedience falls when the learner is near, the authority is far or less official, or others refuse.",
+   "Attribution: dispositional blames the person, and situational blames circumstances. Actor-observer: we excuse ourselves with the situation but blame others' character.",
+   "Conformity follows a group. Obedience follows an order."
+  ],
+  "example": {
+   "problem": "At a fancy dinner, Lee is not sure which fork to use, so he copies his neighbor. Is it normative or informational?",
+   "solution": "He does not know the right answer and thinks his neighbor does. He uses the neighbor as a source of facts, so it is informational. If he knew which fork was right but used the wrong one to fit in, it would be normative."
+  },
+  "watchOut": "Ask whether the person changes their private opinion. Going along in public while disagreeing in private points to normative influence."
+ },
+ "attitudes-persuasion": {
+  "title": "Attitudes and persuasion",
+  "lessons": [
+   "attitudes-persuasion",
+   "social-influence-conformity"
+  ],
+  "points": [
+   "Central route: strong arguments, careful thought, lasting change. Peripheral: music, looks, fame, and it fades.",
+   "Foot-in-the-door: small request, then big. Door-in-the-face: big request refused, then small.",
+   "Cognitive dissonance: when actions and beliefs clash, we often change the belief. Small rewards cause more change than large ones.",
+   "Fundamental attribution error: blaming personality and ignoring the situation.",
+   "Mere exposure: familiar becomes liked. Halo effect: one good trait colors the rest. Self-fulfilling prophecy: expectations help make it happen."
+  ],
+  "example": {
+   "problem": "Students write an essay for a rule they dislike. One group gets \\$1 and the other gets \\$50. Which group comes to like the rule more?",
+   "solution": "The \\$50 group has an easy excuse: \"I did it for the money.\" The \\$1 group has no good outside reason, so writing it clashes with their view. To ease that discomfort, they change their attitude. The \\$1 group likes the rule more."
+  },
+  "watchOut": "People expect bigger rewards to change attitudes more. Dissonance predicts the opposite, because a big reward gives you a reason that protects your old belief."
+ },
+ "group-behavior-prejudice": {
+  "title": "Groups, prejudice and helping",
+  "lessons": [
+   "group-behavior-prejudice",
+   "social-influence-conformity"
+  ],
+  "points": [
+   "Bystander effect: more people, less help, because responsibility spreads out.",
+   "Social facilitation: an audience helps easy or practiced tasks and hurts new ones. Social loafing: less effort in a group.",
+   "Group polarization: views get stronger after like-minded talk. Groupthink: harmony beats good judgment. Deindividuation: losing yourself in a crowd.",
+   "Stereotype is a belief, prejudice is an attitude, discrimination is an action.",
+   "Shared goals that need both groups reduce conflict. Just-world belief leads to blaming victims."
+  ],
+  "example": {
+   "problem": "A club mildly dislikes a new rule. After an hour of talk, every member strongly opposes it. Is it groupthink or group polarization?",
+   "solution": "The opinion started on one side and became more extreme on that same side, which is polarization. Groupthink would be members hiding doubts and making a poor decision to keep the peace."
+  },
+  "watchOut": "Social loafing happens when individual effort is hidden in a group. Social facilitation happens when someone is watching you perform."
+ },
+ "psychological-disorders-overview": {
+  "title": "Anxiety, OCD, trauma and eating disorders",
+  "lessons": [
+   "psychological-disorders-overview",
+   "mood-psychotic-disorders"
+  ],
+  "points": [
+   "A disorder involves distress or trouble functioning, not just being unusual. The DSM-5-TR classifies disorders and does not explain causes.",
+   "GAD: constant worry about many things for 6 months or more. Panic disorder: sudden attacks plus fear of more. Social anxiety: fear of judgment. Agoraphobia: places that are hard to escape. Phobia: one object or situation.",
+   "OCD: obsessions (thoughts) and compulsions (acts). PTSD: follows trauma.",
+   "Anorexia restricts food. Bulimia binges, then compensates.",
+   "Diathesis-stress: vulnerability plus stress."
+  ],
+  "example": {
+   "problem": "Two siblings both inherit a risk for an anxiety disorder. Only the one who lived through a house fire develops it. Which model explains this?",
+   "solution": "Both have the vulnerability (the diathesis). Only one faced a severe stressor. The disorder appeared when the two came together. That is the diathesis-stress model."
+  },
+  "watchOut": "Obsessions are thoughts that will not go away. Compulsions are actions done to calm them. Washing hands is the compulsion, and fear of germs is the obsession."
+ },
+ "mood-psychotic-disorders": {
+  "title": "Mood disorders and schizophrenia",
+  "lessons": [
+   "mood-psychotic-disorders",
+   "psychological-disorders-overview",
+   "treatment-therapy"
+  ],
+  "points": [
+   "Major depression: at least 2 weeks and impaired functioning. Persistent depressive disorder: milder, 2 years or more.",
+   "Bipolar I has full mania. Bipolar II has hypomania plus depression.",
+   "Schizophrenia: positive symptoms are added (hallucinations, delusions), and negative symptoms are missing (flat emotion, little speech). It usually starts between the late teens and early 30s.",
+   "Dopamine hypothesis: too much dopamine activity in some pathways.",
+   "Beck: negative views of self, world and future. Rumination keeps depression going."
+  ],
+  "example": {
+   "problem": "A man hears voices that insult him and believes his neighbors control his thoughts. Which symptom is which, and are they positive or negative?",
+   "solution": "Hearing voices is a false perception, so it is a hallucination. The belief about his neighbors is a false belief, so it is a delusion. Both are added to normal experience, so both are positive symptoms."
+  },
+  "watchOut": "Positive does not mean good, and negative does not mean worse. Positive means something is added. Negative means something is missing."
+ },
+ "treatment-therapy": {
+  "title": "Treatment",
+  "lessons": [
+   "treatment-therapy",
+   "mood-psychotic-disorders"
+  ],
+  "points": [
+   "Psychoanalysis: free association, dreams. Humanistic: empathy, unconditional positive regard. CBT: change thoughts and behavior. REBT challenges irrational beliefs directly.",
+   "Exposure: systematic desensitization is gradual with relaxation, and flooding is all at once. Aversive conditioning pairs a habit with something unpleasant.",
+   "SSRIs block serotonin reuptake. Lithium steadies bipolar mood. Benzodiazepines boost GABA. Antipsychotics block dopamine. ECT is for severe depression that resists other treatment.",
+   "A good client-therapist relationship predicts success. Combining drugs and therapy often works best."
+  ],
+  "example": {
+   "problem": "A client afraid of flying learns to relax, then looks at plane photos, visits an airport, and finally takes a short flight. Name the treatment and its basis.",
+   "solution": "The steps go from least to most scary, with relaxation at each one. That is systematic desensitization. It is based on classical conditioning: the plane becomes linked with calm instead of fear."
+  },
+  "watchOut": "Flooding and systematic desensitization both use exposure. The difference is pace: a gradual ladder with relaxation, or the full fear right away."
+ }
+}

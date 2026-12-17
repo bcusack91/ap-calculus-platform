@@ -6,11 +6,11 @@ import { SAT_UNIT_TESTS_CONFIG } from '@/data/unit-tests/sat'
 export const metadata: Metadata = {
   title: 'SAT Unit Tests | Study Mondo',
   description:
-    'Drill any SAT domain — Algebra, Advanced Math, Problem-Solving, Geometry, or any Reading &amp; Writing domain on its own. Each has 4 different test variations so you can retake until you master it.',
+    'Drill any SAT domain — Algebra, Advanced Math, Problem-Solving, Geometry, or any Reading &amp; Writing domain on its own. Each has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/sat-unit-tests' },
   openGraph: {
     title: 'SAT Unit Tests',
-    description: 'Focused, section-by-section SAT practice. 4 variations each.',
+    description: 'Focused, section-by-section SAT practice. 4 versions each.',
     url: 'https://www.studymondo.com/sat-unit-tests',
   },
 }

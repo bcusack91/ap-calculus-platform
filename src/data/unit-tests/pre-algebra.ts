@@ -1,4 +1,7 @@
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/pre-algebra.json'
+import explanations from '@/data/unit-tests/explanations/pre-algebra.json'
 
 /**
  * Pre-Algebra unit tests.
@@ -84,8 +87,8 @@ const pool: UnitPoolQuestion[] = [
   fractions('fractions-operations', 'What is $\\frac{3}{5} \\times 20$?', ['$12$', '$15$', '$60$', '$4$'], '$\\frac{60}{5} = 12$.'),
   fractions('fractions-operations', 'What is $\\frac{2}{3} + \\frac{1}{6}$?', ['$\\frac{5}{6}$', '$\\frac{3}{9}$', '$\\frac{1}{2}$', '$\\frac{3}{6}$'], '$\\frac{4}{6} + \\frac{1}{6}$.'),
   fractions('fractions-operations', 'Which fraction is largest?', ['$\\frac{3}{4}$', '$\\frac{2}{3}$', '$\\frac{5}{8}$', '$\\frac{1}{2}$'], '$0.75$ exceeds $0.667$, $0.625$, and $0.5$.'),
-  fractions('fractions-operations', 'What is $\\frac{4}{9} \\div 2$?', ['$\\frac{2}{9}$', '$\\frac{8}{9}$', '$\\frac{4}{18}$ only', '$\\frac{9}{8}$'], 'Dividing by 2 halves the fraction.'),
-  fractions('decimals-operations', 'What is $0.25 + 0.4$?', ['$0.65$', '$0.29$', '$0.65$ only if aligned', '$2.9$'], 'Align decimal points: $0.25 + 0.40 = 0.65$.'),
+  fractions('fractions-operations', 'What is $\\frac{4}{9} \\div 2$?', ['$\\frac{2}{9}$', '$\\frac{8}{9}$', '$\\frac{2}{7}$', '$\\frac{9}{8}$'], 'Dividing by 2 halves the fraction.'),
+  fractions('decimals-operations', 'What is $0.25 + 0.4$?', ['$0.65$', '$0.29$', '$0.69$', '$2.9$'], 'Align decimal points: $0.25 + 0.40 = 0.65$.'),
   fractions('decimals-operations', 'What is $3.6 \\times 10$?', ['$36$', '$3.60$', '$0.36$', '$360$'], 'Multiplying by 10 shifts the decimal one place right.'),
   fractions('decimals-operations', 'What is $0.8 \\div 0.2$?', ['$4$', '$0.4$', '$1.6$', '$0.16$'], 'Both scale by 10: $8 \\div 2 = 4$.'),
   fractions('decimals-operations', 'What is $1.5 \\times 0.2$?', ['$0.3$', '$3.0$', '$0.03$', '$30$'], 'Two decimal places total in the factors.'),
@@ -120,7 +123,7 @@ const pool: UnitPoolQuestion[] = [
   fractions('fractions-operations', 'What is $1 - \\frac{3}{8}$?', ['$\\frac{5}{8}$', '$\\frac{3}{8}$', '$\\frac{8}{5}$', '$\\frac{1}{8}$'], '$\\frac{8}{8} - \\frac{3}{8}$.'),
   fractions('decimals-operations', 'What is $0.6 \\times 0.5$?', ['$0.3$', '$3.0$', '$0.11$', '$0.03$'], 'Two decimal places in the product.'),
   fractions('fraction-decimal-percent', 'Which is the smallest?', ['$0.09$', '$0.1$', '$\\frac{1}{9}$', '$11\\%$'], '$0.09 < 0.1 < 0.111$.'),
-  fractions('fractions-operations', 'What is $\\frac{5}{6} \\times \\frac{3}{10}$?', ['$\\frac{1}{4}$', '$\\frac{8}{16}$', '$\\frac{15}{60}$ unreduced', '$\\frac{1}{2}$'], '$\\frac{15}{60}$ reduces to $\\frac{1}{4}$.'),
+  fractions('fractions-operations', 'What is $\\frac{5}{6} \\times \\frac{3}{10}$?', ['$\\frac{1}{4}$', '$\\frac{8}{16}$', '$\\frac{15}{16}$', '$\\frac{1}{2}$'], '$\\frac{15}{60}$ reduces to $\\frac{1}{4}$.'),
 
   // ══════════════ UNIT 3: Ratios, Rates & Percents ══════════════
   ratios('ratios-rates-prealgebra', 'A recipe uses 2 cups flour to 3 cups sugar. What is the ratio of flour to sugar?', ['$2:3$', '$3:2$', '$2:5$', '$5:3$'], 'Order matters — flour first.'),
@@ -168,7 +171,7 @@ const pool: UnitPoolQuestion[] = [
   ratios('percents-prealgebra', 'After a $50\\%$ increase then a $50\\%$ decrease, $\\$100$ becomes:', ['$\\$75$', '$\\$100$', '$\\$125$', '$\\$50$'], '$100 \\times 1.5 \\times 0.5 = 75$.'),
   ratios('ratios-rates-prealgebra', 'Convert $\\$18$ per 3 hours to an hourly rate.', ['$\\$6$/hr', '$\\$54$/hr', '$\\$21$/hr', '$\\$3$/hr'], 'Divide by 3.'),
   ratios('percents-prealgebra', '$45$ is $75\\%$ of what number?', ['$60$', '$33.75$', '$120$', '$90$'], '$0.75n = 45$.'),
-  ratios('proportions-prealgebra', 'Two similar triangles have sides $3$ and $9$. The scale factor is:', ['$3$', '$6$', '$\\frac{1}{3}$', '$27$'], '$9 \\div 3$.'),
+  ratios('proportions-prealgebra', 'A triangle with a side of $3$ is enlarged to a similar triangle whose matching side is $9$. What is the scale factor?', ['$3$', '$6$', '$\\frac{1}{3}$', '$27$'], '$9 \\div 3$.'),
   ratios('percents-prealgebra', 'What is $1\\%$ of $500$?', ['$5$', '$50$', '$0.5$', '$1$'], 'Divide by 100.'),
   ratios('ratios-rates-prealgebra', 'Which ratio is equivalent to $4:10$?', ['$2:5$', '$5:2$', '$4:5$', '$8:15$'], 'Divide both by 2.'),
 
@@ -338,6 +341,5 @@ export const PRE_ALGEBRA_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Pre-Algebra',
   unitTestRoute: '/prealgebra-unit-tests',
   units: PRE_ALGEBRA_UNITS,
-  pool,
-  reviewHrefBase: '/courses/pre-algebra',
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

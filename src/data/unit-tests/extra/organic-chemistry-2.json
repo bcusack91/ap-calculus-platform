@@ -1,0 +1,821 @@
+[
+ {
+  "question": "Assume each of these rings is planar. Which one is aromatic?",
+  "options": [
+   "Cyclopropenyl anion, $C_3H_3^-$",
+   "Cyclobutadiene, $C_4H_4$",
+   "Cyclopropenyl cation, $C_3H_3^+$",
+   "Cyclopentadienyl cation, $C_5H_5^+$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The cyclopropenyl cation has one C=C and an empty p orbital, so it has 2 pi electrons, which fits $4n+2$ with $n = 0$. The other three each have 4 pi electrons, which is $4n$, so they would be antiaromatic. Two is easy to overlook because most examples have six.",
+  "domain": "aromatics",
+  "topicSlug": "aromaticity"
+ },
+ {
+  "question": "Benzene reacts with 1-chloro-2-methylpropane and AlCl$_3$. What is the main monoalkylated product?",
+  "options": [
+   "tert-Butylbenzene",
+   "Isobutylbenzene",
+   "sec-Butylbenzene",
+   "Butylbenzene"
+  ],
+  "correctAnswer": 0,
+  "explanation": "As chloride is pulled off, a hydride shifts from the neighboring CH, so the electrophile becomes the tertiary (CH$_3$)$_3$C$^+$ cation. The ring attacks that and gives tert-butylbenzene. Isobutylbenzene is what you would get with no rearrangement, so it is the tempting answer.",
+  "domain": "aromatics",
+  "topicSlug": "eas-reactions"
+ },
+ {
+  "question": "Which sequence is the best way to make butylbenzene from benzene without a mixture of isomers?",
+  "options": [
+   "1-Chlorobutane and AlCl$_3$, then Zn(Hg) and HCl",
+   "Butanoyl chloride and AlCl$_3$, then Zn(Hg) and HCl",
+   "Butanoyl chloride and AlCl$_3$, then NaBH$_4$ in methanol",
+   "2-Chlorobutane and AlCl$_3$, then H$_2$ over Pd/C"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The acylium ion does not rearrange, so acylation puts on a straight four-carbon chain. The Clemmensen reduction then turns C=O into CH$_2$. Direct alkylation with 1-chlorobutane gives mostly sec-butylbenzene, and NaBH$_4$ would stop at an alcohol.",
+  "domain": "aromatics",
+  "topicSlug": "eas-reactions"
+ },
+ {
+  "question": "Benzene and fully deuterated benzene, $C_6D_6$, are nitrated at nearly the same rate. What does this show about the mechanism?",
+  "options": [
+   "Losing the ring H (or D) happens during the slow step",
+   "The slow step is making H$_2$SO$_4$ from HNO$_3$",
+   "The nitro group replaces H (or D) in one single step",
+   "Losing the ring H (or D) happens after the slow step"
+  ],
+  "correctAnswer": 3,
+  "explanation": "C-D bonds are harder to break than C-H bonds. If that bond broke in the slow step, $C_6D_6$ would react noticeably more slowly. It doesn't, so the slow step is attack on NO$_2^+$ to form the arenium ion, and the proton leaves quickly afterward. A one-step swap would also show a rate difference.",
+  "domain": "aromatics",
+  "topicSlug": "eas-reactions"
+ },
+ {
+  "question": "4-Methylanisole (CH$_3$O and CH$_3$ para to each other on a benzene ring) is treated with one equivalent of Br$_2$ and FeBr$_3$. Where does Br end up?",
+  "options": [
+   "On the carbon next to the one bearing OCH$_3$",
+   "On the carbon next to the one bearing CH$_3$",
+   "On the CH$_3$ carbon outside the ring",
+   "On the OCH$_3$ carbon outside the ring"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Both groups direct ortho/para, and both para positions are taken. OCH$_3$ is a much stronger activator than CH$_3$, so the position ortho to OCH$_3$ reacts, giving 2-bromo-4-methylanisole. Bromine goes on the CH$_3$ carbon only under radical conditions such as light, not with FeBr$_3$.",
+  "domain": "aromatics",
+  "topicSlug": "substituent-effects"
+ },
+ {
+  "question": "Which sequence is best for making 1-bromo-4-nitrobenzene from benzene?",
+  "options": [
+   "HNO$_3$ and H$_2$SO$_4$, then Br$_2$ and FeBr$_3$, then separate the para isomer",
+   "HNO$_3$ and H$_2$SO$_4$, then NBS and light, then separate the ortho isomer",
+   "Br$_2$ and light, then HNO$_3$ and H$_2$SO$_4$, then separate the para isomer",
+   "Br$_2$ and FeBr$_3$, then HNO$_3$ and H$_2$SO$_4$, then separate the para isomer"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The groups are para, so the ortho/para director, Br, must be on the ring before the nitro group arrives. Nitration of bromobenzene gives ortho and para, and para is the larger share. Nitrating first puts a meta director on the ring, which leads to 1-bromo-3-nitrobenzene.",
+  "domain": "aromatics",
+  "topicSlug": "substituent-effects"
+ },
+ {
+  "question": "N,N-Dimethylaniline has a strongly activating group, yet nitrating it in a large excess of concentrated H$_2$SO$_4$ gives mostly the meta product. Why?",
+  "options": [
+   "The methyl groups block both ortho positions, so only the meta position is open",
+   "The nitrogen lone pair pushes electron density mainly to the meta positions",
+   "The nitrogen is protonated, and -NH(CH$_3$)$_2^+$ is an electron-withdrawing group",
+   "The nitro group adds para first and then moves to the more stable meta position"
+  ],
+  "correctAnswer": 2,
+  "explanation": "In strong acid nearly all the amine carries a proton, so its lone pair is gone and the positive nitrogen pulls electrons away. That makes it a meta director. Crowding at ortho would still leave para open, and a free nitrogen lone pair helps ortho and para, not meta.",
+  "domain": "aromatics",
+  "topicSlug": "substituent-effects"
+ },
+ {
+  "question": "1-Ethyl-4-tert-butylbenzene is heated with excess aqueous KMnO$_4$, and the mixture is then acidified. What is the product?",
+  "options": [
+   "Benzene-1,4-dicarboxylic acid",
+   "4-tert-Butylbenzoic acid",
+   "4-Ethylbenzoic acid",
+   "2-(4-tert-Butylphenyl)acetic acid"
+  ],
+  "correctAnswer": 1,
+  "explanation": "KMnO$_4$ attacks alkyl groups that have a benzylic H. The ethyl group does, and it is cut down to a single COOH carbon no matter how long it is. Tert-butyl has no benzylic H, so it survives. Keeping both ethyl carbons, as in 2-(4-tert-butylphenyl)acetic acid, is the common mistake.",
+  "domain": "aromatics",
+  "topicSlug": "aromatic-transformations"
+ },
+ {
+  "question": "How can 4-methylaniline be turned into 4-methylbenzonitrile?",
+  "options": [
+   "NaCN in DMSO with heating, then dilute acid",
+   "KMnO$_4$ with heating, then CuCN",
+   "NaNO$_2$ and HCl at 0 to 5 °C, then CuCN",
+   "CH$_3$Cl and AlCl$_3$, then NaCN"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The NH$_2$ group becomes a diazonium group, and CuCN replaces N$_2$ with CN in a Sandmeyer reaction. Cyanide alone can't push out NH$_2$, because amide is a terrible leaving group and the ring has no strong withdrawing groups. KMnO$_4$ would attack the methyl group.",
+  "domain": "aromatics",
+  "topicSlug": "aromatic-transformations"
+ },
+ {
+  "question": "Which sequence turns aniline into 1,3,5-tribromobenzene?",
+  "options": [
+   "Br$_2$ in water, then NaNO$_2$ and HCl at 0 to 5 °C, then CuBr",
+   "NaNO$_2$ and HCl at 0 to 5 °C, then H$_3$PO$_2$, then Br$_2$ and FeBr$_3$",
+   "HNO$_3$ and H$_2$SO$_4$, then Br$_2$ and FeBr$_3$, then Fe and HCl",
+   "Br$_2$ in water, then NaNO$_2$ and HCl at 0 to 5 °C, then H$_3$PO$_2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "NH$_2$ is so activating that bromine water puts Br on both ortho positions and the para position. The amine has then done its job, and diazotization followed by H$_3$PO$_2$ replaces it with H. Using CuBr would add a fourth bromine. Removing nitrogen first leaves benzene, which gives no 1,3,5 pattern.",
+  "domain": "aromatics",
+  "topicSlug": "aromatic-transformations"
+ },
+ {
+  "question": "An aryl ketone also contains an acetal on its side chain. You need to turn the C=O into CH$_2$ and keep the acetal. Which method should you use?",
+  "options": [
+   "Wolff-Kishner: hydrazine, KOH and heat",
+   "Clemmensen: Zn(Hg) and concentrated HCl",
+   "NaBH$_4$ in methanol, then aqueous acid",
+   "LiAlH$_4$ in ether, then aqueous acid"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Acetals fall apart in aqueous acid but stand up to base, so the basic Wolff-Kishner conditions are safe. The Clemmensen reduction makes the same change to the ketone, but its hot HCl would destroy the acetal. The hydrides would give an alcohol, not a CH$_2$.",
+  "domain": "aromatics",
+  "topicSlug": "aromatic-transformations"
+ },
+ {
+  "question": "In nucleophilic aromatic substitution, 1-fluoro-2,4-dinitrobenzene reacts with methoxide much faster than the chloro compound does. Fluoride is a poorer leaving group than chloride, so why?",
+  "options": [
+   "Losing the halide is the slow step, and the C-F bond is the weaker of the two bonds",
+   "Adding methoxide to the ring is the slow step, and fluorine makes that carbon more positive",
+   "The reaction is SN2 on the ring, and fluorine is small enough to allow backside attack",
+   "The reaction goes through an aryl cation, and fluorine's lone pairs help to stabilize it"
+  ],
+  "correctAnswer": 1,
+  "explanation": "This reaction adds first and eliminates second. The slow step breaks the ring's aromaticity, and the electronegative fluorine speeds it up by pulling electron density from the carbon under attack. The halide leaves later, in a fast step, so leaving group ability hardly matters. C-F is actually the stronger bond.",
+  "domain": "aromatics",
+  "topicSlug": "aromatic-transformations"
+ },
+ {
+  "question": "Acid hydrolysis of 2,2-dimethyl-1,3-dioxolane (a five-membered ring with two oxygens, and two methyl groups on the carbon between them) gives which products?",
+  "options": [
+   "Acetone and two molecules of methanol",
+   "Acetone and ethylene glycol",
+   "Acetaldehyde and 1,3-propanediol",
+   "Formaldehyde and 2,3-butanediol"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The carbon between the two oxygens is the old C=O carbon. It carries two methyl groups, so it becomes acetone. The oxygens are joined by CH$_2$CH$_2$, which comes off as ethylene glycol. Methanol would need two separate OCH$_3$ groups in place of the ring.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "acetals-protection"
+ },
+ {
+  "question": "In solution, 5-hydroxypentanal exists mostly as which structure?",
+  "options": [
+   "A cyclic hemiacetal with a six-membered ring",
+   "An open chain with a free aldehyde group",
+   "A cyclic acetal with a five-membered ring",
+   "A lactone (cyclic ester) with a six-membered ring"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The OH on C5 reaches around and adds to the C=O at C1. Five carbons and one oxygen make an almost strain-free six-membered ring, with one OR and one OH on C1: a hemiacetal. An acetal would need a second alcohol, and a lactone would need an oxidation.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "acetals-protection"
+ },
+ {
+  "question": "You want to convert methyl 4-oxopentanoate into 5-hydroxy-2-pentanone, reducing the ester but keeping the ketone. Which plan works?",
+  "options": [
+   "NaBH$_4$ in methanol, then ethylene glycol and acid",
+   "LiAlH$_4$ in ether, then ethylene glycol and acid",
+   "Ethylene glycol and acid, then LiAlH$_4$, then aqueous acid",
+   "Ethylene glycol and acid, then NaBH$_4$, then aqueous base"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The ketone is more reactive than the ester, so it must be hidden as a cyclic acetal before LiAlH$_4$ is added. Aqueous acid then works up the reduction and brings the ketone back. Using NaBH$_4$ first reduces the wrong group, and NaBH$_4$ on the protected compound would leave the ester alone.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "acetals-protection"
+ },
+ {
+  "question": "A hemiacetal turns into an acetal with an alcohol and acid, but not with an alcohol and base. Why?",
+  "options": [
+   "The base removes the alcohol's proton, so no nucleophile is present",
+   "The base attacks the acetal as soon as it forms and breaks it apart",
+   "The hemiacetal has no OH group for a base to interact with",
+   "The OH of the hemiacetal leaves only after acid turns it into water"
+  ],
+  "correctAnswer": 3,
+  "explanation": "To form an acetal, the hemiacetal has to lose its OH and make an oxocarbenium ion. Hydroxide is a poor leaving group, but protonated OH leaves as water. Alkoxide is actually a better nucleophile than the alcohol, and acetals are stable to base, so those explanations have it backward.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "acetals-protection"
+ },
+ {
+  "question": "Which amine reacts with cyclohexanone and a trace of acid to give an enamine instead of an imine?",
+  "options": [
+   "Aniline, C$_6$H$_5$NH$_2$",
+   "Butylamine, C$_4$H$_9$NH$_2$",
+   "Hydroxylamine, NH$_2$OH",
+   "Pyrrolidine, $(CH_2)_4NH$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pyrrolidine is a secondary amine. After water leaves, its nitrogen has no H left to lose, so an alpha H is lost from carbon and a C=C forms. Aniline and butylamine have two H on nitrogen and give imines, and hydroxylamine gives an oxime.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "imines-enamines"
+ },
+ {
+  "question": "Imine formation slows down sharply when the pH drops from 5 to 1. What is the main reason?",
+  "options": [
+   "The carbonyl oxygen is protonated, so its carbon is no longer electrophilic",
+   "Most of the amine is protonated, so it has no free lone pair to attack with",
+   "The OH of the intermediate can't be protonated, so water is unable to leave",
+   "The imine forms faster, but strong acid then reduces it back to the amine"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The amine must attack the C=O with its lone pair, and at pH 1 nearly all of it is RNH$_3^+$. Protonating the carbonyl oxygen makes its carbon more electrophilic, not less. Trouble losing water is the problem at high pH, where there is too little acid.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "imines-enamines"
+ },
+ {
+  "question": "Which combination, with NaBH$_3$CN at about pH 5, gives N-ethylbenzylamine, C$_6$H$_5$CH$_2$NHCH$_2$CH$_3$?",
+  "options": [
+   "Benzaldehyde and ethylamine",
+   "Benzoic acid and ethylamine",
+   "Acetone and benzylamine",
+   "Acetophenone and ethylamine"
+  ],
+  "correctAnswer": 0,
+  "explanation": "One carbon on nitrogen must come from a C=O carbon. Taking the benzyl carbon from benzaldehyde, the C=N forms with ethylamine and is reduced to CH$_2$-NH. Acetone would put an isopropyl group on nitrogen, acetophenone would add an extra methyl group, and benzoic acid just forms a salt with the amine.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "imines-enamines"
+ },
+ {
+  "question": "Cyclohexanone is converted to its enamine with pyrrolidine. The enamine is treated with CH$_2$=CHCH$_2$Br and then with aqueous acid. What is the product?",
+  "options": [
+   "3-(2-Propenyl)cyclohexanone",
+   "1-(2-Propenyl)cyclohexanol",
+   "2-(2-Propenyl)cyclohexanone",
+   "N-(2-Propenyl)pyrrolidine and cyclohexanol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The enamine's nucleophilic carbon is the old alpha carbon, C2. It displaces bromide by SN2, and aqueous acid turns the iminium ion back into the C=O. The 1-substituted alcohol is what a Grignard reagent would give, since that attacks the C=O carbon.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "imines-enamines"
+ },
+ {
+  "question": "What does warm aqueous acid form from the imine CH$_3$CH$_2$C(CH$_3$)=NCH$_2$CH$_3$?",
+  "options": [
+   "Butanoic acid and ethylammonium ion",
+   "2-Butanone and ethylammonium ion",
+   "2-Butanol and ethylammonium ion",
+   "2-Butanone and diethylamine"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Hydrolysis is imine formation in reverse: water adds to the C=N carbon and the amine leaves. The C=N carbon carries methyl and ethyl, so it becomes the C=O of 2-butanone. The nitrogen keeps its one ethyl group and is protonated in acid. No reduction or oxidation occurs, so no alcohol or acid forms.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "imines-enamines"
+ },
+ {
+  "question": "5-Oxohexanal, CH$_3$C(=O)CH$_2$CH$_2$CH$_2$CHO, is treated with Tollens' reagent and then acidified. What is the organic product?",
+  "options": [
+   "5-Oxohexanoic acid",
+   "5-Hydroxyhexanoic acid",
+   "Hexanedioic acid",
+   "5-Hydroxyhexanal"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Tollens' reagent oxidizes the aldehyde to a carboxylic acid and leaves the ketone alone, because the ketone carbon has no H. It is an oxidant, so it never turns the ketone into an OH. Hexanedioic acid would need the CH$_3$ end to be oxidized too.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "carbonyl-oxidation"
+ },
+ {
+  "question": "Chromic acid in water takes 1-octanol all the way to octanoic acid, but PCC in dry CH$_2$Cl$_2$ stops at octanal. What role does water play?",
+  "options": [
+   "It adds to the alcohol, giving an ether that chromium is able to oxidize to an acid",
+   "It removes the H on the aldehyde carbon, giving an anion that takes up oxygen",
+   "It reduces the chromium, giving a stronger oxidant that can attack the aldehyde",
+   "It adds to the aldehyde, giving a hydrate with an O-H carbon that can be oxidized again"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The aldehyde hydrate, RCH(OH)$_2$, has an OH and an H on the same carbon, just like an alcohol, so chromium can oxidize it to the acid. With no water there is no hydrate, and PCC stops. An aldehyde C-H is not acidic enough for water to remove.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "carbonyl-oxidation"
+ },
+ {
+  "question": "2-Methylcyclopentanone reacts with mCPBA. Which description fits the major product?",
+  "options": [
+   "A six-membered cyclic ester with CH$_3$ on the carbon next to the C=O",
+   "A five-membered cyclic ester with CH$_3$ on the carbon bonded to the ring oxygen",
+   "A six-membered cyclic ester with CH$_3$ on the carbon bonded to the ring oxygen",
+   "An open-chain carboxylic acid with CH$_3$ on the carbon next to the COOH"
+  ],
+  "correctAnswer": 2,
+  "explanation": "This is a Baeyer-Villiger oxidation. An oxygen goes in between the C=O and the more substituted neighbor, the CH that carries the methyl group, so the five-membered ring grows to six. Putting oxygen on the CH$_2$ side would leave CH$_3$ next to the C=O, which goes against the migration order.",
+  "domain": "aldehydes-ketones",
+  "topicSlug": "carbonyl-oxidation"
+ },
+ {
+  "question": "Which reaction will NOT take place to a useful extent?",
+  "options": [
+   "Acetamide + NaCl to give acetyl chloride",
+   "Acetyl chloride + CH$_3$CO$_2$Na to give acetic anhydride",
+   "Acetic anhydride + ethanol to give ethyl acetate",
+   "Ethyl acetate + NH$_3$ to give acetamide"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Derivatives go easily from more reactive to less reactive. The anhydride, ester and amide formations all go down the list. Turning an amide into an acid chloride goes up, and the intermediate would push out Cl$^-$, a far better leaving group than NH$_2^-$, so it just returns to the amide.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-derivatives-reactivity"
+ },
+ {
+  "question": "Methyl benzoate is treated with excess CH$_3$MgBr, then aqueous acid. What is the major product?",
+  "options": [
+   "1-Phenylethanol",
+   "Acetophenone",
+   "2-Phenyl-2-propanol",
+   "Benzyl alcohol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The first CH$_3$MgBr replaces OCH$_3$ and gives acetophenone. A ketone is more reactive than an ester, so a second one adds right away, and acid gives a tertiary alcohol with two methyl groups. Acetophenone is tempting, but it doesn't survive in the presence of the Grignard.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-derivatives-reactivity"
+ },
+ {
+  "question": "The C=O stretch is about 1800 $\\text{cm}^{-1}$ for an acid chloride, 1740 for an ester and 1650 for an amide. Which explanation fits this trend?",
+  "options": [
+   "A better leaving group weakens the C=O bond and lowers its frequency",
+   "A heavier atom on the carbonyl carbon always raises the frequency",
+   "More hydrogen atoms in the molecule make the C=O bond vibrate faster",
+   "More lone pair donation into the C=O gives it more single-bond character"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nitrogen donates its lone pair strongly, so an amide C=O is partly single and absorbs lowest. Oxygen donates less, and chlorine hardly donates at all while pulling electrons away, so the acid chloride bond is strongest. The same donation explains why amides react slowest.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-derivatives-reactivity"
+ },
+ {
+  "question": "Hydroxide converts an ester to a carboxylate, but it does not turn acetone into acetate and methane. What is the key difference?",
+  "options": [
+   "Hydroxide can't add to the carbonyl carbon of acetone, because ketones aren't electrophilic",
+   "Breaking down the acetone intermediate would mean expelling CH$_3^-$, a terrible leaving group",
+   "The acetone intermediate loses water instead, which forms a stable carbocation",
+   "The carbonyl carbon of acetone is more crowded than the carbonyl carbon of any ester"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Hydroxide does add to acetone, but the tetrahedral intermediate has only OH$^-$ or CH$_3^-$ to expel. Methane's $pK_a$ is about 50, so CH$_3^-$ never leaves and hydroxide comes back off. An ester can push out an alkoxide, whose conjugate acid has $pK_a$ near 16.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-derivatives-reactivity"
+ },
+ {
+  "question": "Propanoic acid is heated with ethanol whose oxygen is labeled $^{18}$O, plus a trace of H$_2$SO$_4$. Where is the label in the products?",
+  "options": [
+   "In the C=O oxygen of the ester",
+   "In the single-bonded oxygen of the ester",
+   "In the water that forms",
+   "Split evenly between the ester and the water"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The alcohol's oxygen attacks the C=O carbon of the acid and stays attached to its ethyl group, so it becomes the OR oxygen. The water comes from an OH of the acid. The label would end up in water only if the alcohol's C-O bond broke, as in an SN1 or SN2 reaction, and it doesn't.",
+  "domain": "acids-derivatives",
+  "topicSlug": "esterification-hydrolysis"
+ },
+ {
+  "question": "For a Fischer esterification, $K = 4.0$. If $1.0\\ \\text{mol}$ of acid and $1.0\\ \\text{mol}$ of alcohol react to equilibrium, about what percent of the acid becomes ester?",
+  "options": [
+   "$50\\%$",
+   "$80\\%$",
+   "$67\\%$",
+   "$90\\%$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Let $x$ be the moles of ester and of water. Then $\\frac{x^2}{(1.0-x)^2} = 4.0$, so $\\frac{x}{1.0-x} = 2.0$ and $x = 0.67$. Reading $K = 4.0$ as a 4:1 split gives 80%, which skips the square root. Extra alcohol would push the yield higher.",
+  "domain": "acids-derivatives",
+  "topicSlug": "esterification-hydrolysis"
+ },
+ {
+  "question": "A tert-butyl ester is cleaved quickly by trifluoroacetic acid with no water present, but a methyl ester is not. What best explains this?",
+  "options": [
+   "The protonated tert-butyl ester loses a tertiary carbocation, leaving the acid",
+   "The tert-butyl ester has the more open C=O carbon, so acid attacks it faster",
+   "The tert-butyl group is removed by backside attack of trifluoroacetate (SN2)",
+   "The tert-butyl ester has a C=O that is less basic, so it avoids protonation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Once the C=O oxygen is protonated, the bond from oxygen to the tert-butyl carbon can break to give a fairly stable tertiary cation, which then loses a proton to form 2-methylpropene. A methyl cation is far too unstable for that path. SN2 can't occur at a tertiary carbon, and tert-butyl makes the C=O more crowded, not less.",
+  "domain": "acids-derivatives",
+  "topicSlug": "esterification-hydrolysis"
+ },
+ {
+  "question": "An ether solution contains benzoic acid, phenol and naphthalene. It is shaken first with aqueous NaHCO$_3$, then with aqueous NaOH. What does each water layer remove?",
+  "options": [
+   "NaHCO$_3$ removes phenol, then NaOH removes benzoic acid",
+   "NaHCO$_3$ removes both acids, then NaOH removes naphthalene",
+   "NaHCO$_3$ removes naphthalene, then NaOH removes both acids",
+   "NaHCO$_3$ removes benzoic acid, then NaOH removes phenol"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Carbonic acid has $pK_a$ 6.4, so bicarbonate can deprotonate benzoic acid (4.2) but not phenol (10). Hydroxide is strong enough for phenol. Naphthalene has no acidic H and stays in the ether the whole time. The order matters: NaOH first would take out both acids together.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-reactions"
+ },
+ {
+  "question": "What ketone forms when 2-methyl-3-oxopentanoic acid is warmed and gives off CO$_2$?",
+  "options": [
+   "2-Pentanone",
+   "2-Butanone",
+   "3-Methyl-2-butanone",
+   "3-Pentanone"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The acid is CH$_3$CH$_2$C(=O)CH(CH$_3$)COOH. Take off the COOH and put an H in its place: CH$_3$CH$_2$C(=O)CH$_2$CH$_3$, which is 3-pentanone. The methyl branch on C2 becomes part of the main chain, and forgetting it gives 2-butanone.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-reactions"
+ },
+ {
+  "question": "Rank these from most acidic to least acidic: butanoic acid, 2-chlorobutanoic acid, 3-chlorobutanoic acid, 4-chlorobutanoic acid.",
+  "options": [
+   "2-chloro > 3-chloro > 4-chloro > butanoic acid",
+   "4-chloro > 3-chloro > 2-chloro > butanoic acid",
+   "butanoic acid > 4-chloro > 3-chloro > 2-chloro",
+   "2-chloro > butanoic acid > 3-chloro > 4-chloro"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Chlorine pulls electron density through the sigma bonds and steadies the carboxylate. The effect drops quickly with each extra bond, so the $pK_a$ rises from about 2.9 (2-chloro) to 4.1, 4.5 and 4.8 with no chlorine. Even a distant chlorine helps slightly, so butanoic acid is the weakest.",
+  "domain": "acids-derivatives",
+  "topicSlug": "acid-reactions"
+ },
+ {
+  "question": "Which route is best for turning 2-bromo-2-methylpropane into 2,2-dimethylpropanoic acid?",
+  "options": [
+   "NaCN in DMSO, then aqueous acid and heat",
+   "NaOH in water, then chromic acid",
+   "Mg in dry ether, then CO$_2$, then aqueous acid",
+   "NaNH$_2$, then CO$_2$, then aqueous acid"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The halide is tertiary, so cyanide can't do SN2. It acts as a base and gives 2-methylpropene instead. The Grignard route avoids that problem: (CH$_3$)$_3$CMgBr attacks CO$_2$, and acid gives (CH$_3$)$_3$CCOOH. The nitrile route adds the same one carbon but works only for unhindered halides.",
+  "domain": "acids-derivatives",
+  "topicSlug": "nitriles-amides"
+ },
+ {
+  "question": "3-Methylbutanamide, (CH$_3$)$_2$CHCH$_2$CONH$_2$, is treated with Br$_2$ and aqueous NaOH. What is the organic product?",
+  "options": [
+   "3-Methyl-1-butanamine",
+   "2-Methyl-1-propanamine",
+   "3-Methylbutanoic acid",
+   "2-Bromo-3-methylbutanamide"
+  ],
+  "correctAnswer": 1,
+  "explanation": "This is the Hofmann rearrangement. The alkyl group moves from the C=O carbon to nitrogen, and the C=O carbon is lost as carbonate, so the amine has one carbon fewer: (CH$_3$)$_2$CHCH$_2$NH$_2$. Keeping all five carbons, as in 3-methyl-1-butanamine, is what LiAlH$_4$ would do.",
+  "domain": "acids-derivatives",
+  "topicSlug": "nitriles-amides"
+ },
+ {
+  "question": "Optically pure (S)-2-methyl-1-phenyl-1-butanone, C$_6$H$_5$C(=O)CH(CH$_3$)CH$_2$CH$_3$, slowly loses its optical activity in ethanol with a little sodium ethoxide. The compound recovered has the same formula and connectivity. Why?",
+  "options": [
+   "The stereocenter becomes flat in the enolate and is protonated from either face",
+   "Ethoxide attacks the stereocenter by SN2, which inverts half of the molecules",
+   "Ethoxide adds to the C=O, which makes the carbonyl carbon a second stereocenter",
+   "The ketone changes into an enol with no C=C, which can't rotate polarized light"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The stereocenter is the alpha carbon, and it holds an acidic H. Removing it gives a planar enolate, and a proton can come back to either side, so the sample becomes racemic. There is no leaving group on that carbon, so SN2 is impossible.",
+  "domain": "enols-condensations",
+  "topicSlug": "enols-tautomers"
+ },
+ {
+  "question": "3-Hydroxy-2-methylpentanal is made by an aldol reaction of a single aldehyde. Which one?",
+  "options": [
+   "Butanal",
+   "Ethanal",
+   "Propanal",
+   "2-Methylpropanal"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cut the bond between C2 (alpha) and C3 (the carbon with the OH). C3, C4 and C5 came from one three-carbon aldehyde. C1, C2 and the methyl on C2 came from the other. Both are propanal, so the product has six carbons, while butanal would give eight.",
+  "domain": "enols-condensations",
+  "topicSlug": "aldol"
+ },
+ {
+  "question": "4-Methoxybenzaldehyde is warmed with acetophenone and NaOH in ethanol. Which product forms? (Ar = 4-methoxyphenyl, Ph = phenyl)",
+  "options": [
+   "Ar-C(=O)-CH=CH-Ph",
+   "Ar-CH=C(Ph)-CHO",
+   "Ar-CH(OH)-C(=O)-Ph",
+   "Ar-CH=CH-C(=O)-Ph"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Only acetophenone has alpha H atoms, so its CH$_3$ becomes the enolate. That carbon attacks the aldehyde C=O, and loss of water gives the conjugated enone. So the CH attached to Ar was the aldehyde carbon, and the C=O stays next to Ph. Swapping the two rings reverses the roles of the partners.",
+  "domain": "enols-condensations",
+  "topicSlug": "aldol"
+ },
+ {
+  "question": "2,6-Heptanedione, CH$_3$C(=O)CH$_2$CH$_2$CH$_2$C(=O)CH$_3$, is heated with aqueous NaOH. What is the major organic product?",
+  "options": [
+   "2-Acetylcyclopentanone",
+   "3-Methyl-2-cyclohexenone",
+   "A cyclobutene with an acetyl group",
+   "4-Methyl-2-cyclohexenone"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The enolate at C1 attacks the C=O at C6, which closes a six-membered ring. The old C6 keeps its methyl group, and loss of water gives the enone with CH$_3$ on the beta carbon, C3. An enolate at C3 would close a strained four-membered ring, so that path loses.",
+  "domain": "enols-condensations",
+  "topicSlug": "aldol"
+ },
+ {
+  "question": "Ethyl propanoate is treated with one equivalent of sodium ethoxide, then dilute acid. What is the product?",
+  "options": [
+   "Ethyl 3-oxohexanoate",
+   "Ethyl 3-hydroxy-2-methylpentanoate",
+   "Ethyl 2-methyl-3-oxopentanoate",
+   "Ethyl 4-methyl-3-oxopentanoate"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The alpha CH$_2$ of one ester attacks the C=O of the other and ethoxide leaves: CH$_3$CH$_2$C(=O)CH(CH$_3$)CO$_2$CH$_2$CH$_3$. The straight-chain ester would need attack from the end CH$_3$, which has no acidic H. An OH would remain in an aldol, but here the leaving group lets the C=O re-form.",
+  "domain": "enols-condensations",
+  "topicSlug": "claisen"
+ },
+ {
+  "question": "Diethyl heptanedioate, EtO$_2$C(CH$_2$)$_5$CO$_2$Et, is treated with sodium ethoxide, then dilute acid. What forms?",
+  "options": [
+   "A five-membered ring ketone with an ester group on the alpha carbon",
+   "A six-membered ring ketone with an ester group on the alpha carbon",
+   "A seven-membered ring ketone with an ester group on the alpha carbon",
+   "A six-membered ring with an OH group and an ester group on it"
+  ],
+  "correctAnswer": 1,
+  "explanation": "This is a Dieckmann condensation. The alpha carbon C2 attacks the ester carbon C7, so the ring contains C2 through C7, which is six atoms. Ethyl 2-oxocyclohexanecarboxylate results. The six-carbon diester is the one that closes to a five-membered ring.",
+  "domain": "enols-condensations",
+  "topicSlug": "claisen"
+ },
+ {
+  "question": "Ethyl 2-methylpropanoate gives almost no Claisen product with sodium ethoxide, even though it has an alpha H. Why?",
+  "options": [
+   "The product would have no H between its two C=O groups for the base to remove",
+   "The ester has no leaving group, so the tetrahedral intermediate can't collapse",
+   "Ethoxide removes the methyl H atoms first, which gives the wrong enolate",
+   "Ethoxide hydrolyzes the ester to a carboxylate before an enolate can form"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Claisen steps are reversible and slightly uphill. They are pulled forward only when base removes the acidic H between the two C=O groups. Here that carbon carries two methyl groups and no H, so the equilibrium stays with starting ester. The starting ester has only one alpha H, and it is used up making the C-C bond.",
+  "domain": "enols-condensations",
+  "topicSlug": "claisen"
+ },
+ {
+  "question": "Ethyl benzoate is mixed with sodium ethoxide, and ethyl acetate is added slowly. Dilute acid is added at the end. What is the main product?",
+  "options": [
+   "Ethyl 3-hydroxy-3-phenylpropanoate",
+   "Ethyl 2-oxo-2-phenylethanoate",
+   "Ethyl 4-oxo-4-phenylbutanoate",
+   "Ethyl 3-oxo-3-phenylpropanoate"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ethyl benzoate has no alpha H, so only ethyl acetate makes an enolate. It attacks the benzoate C=O and ethoxide leaves: C$_6$H$_5$C(=O)CH$_2$CO$_2$Et. Adding ethyl acetate slowly keeps it from reacting with itself. The hydroxy ester would come from benzaldehyde, not from an ester.",
+  "domain": "enols-condensations",
+  "topicSlug": "claisen"
+ },
+ {
+  "question": "Diethyl malonate is treated with sodium ethoxide, then 1-bromobutane, then hot aqueous acid. What is the final product?",
+  "options": [
+   "Hexanoic acid",
+   "Pentanoic acid",
+   "Butanoic acid",
+   "2-Hexanone"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The enolate displaces bromide to give EtO$_2$CCH(C$_4$H$_9$)CO$_2$Et. Hot acid hydrolyzes both esters, and one COOH leaves as CO$_2$, which gives C$_4$H$_9$CH$_2$COOH. That is four carbons from the halide plus two from malonate. The acetoacetic ester synthesis would give the methyl ketone with seven carbons, not a six-carbon one.",
+  "domain": "enols-condensations",
+  "topicSlug": "alpha-substitution"
+ },
+ {
+  "question": "2-Methylcyclohexanone is added to LDA at $-78$ °C, and then benzyl bromide is added. What is the major product?",
+  "options": [
+   "2-Benzyl-2-methylcyclohexanone",
+   "1-Benzyl-2-methylcyclohexanol",
+   "2-Benzyl-6-methylcyclohexanone",
+   "3-Benzyl-2-methylcyclohexanone"
+  ],
+  "correctAnswer": 2,
+  "explanation": "LDA is bulky, and at low temperature it removes the easiest H to reach, from C6. The kinetic enolate then displaces bromide by SN2 at C6. Alkylation at C2 needs the thermodynamic enolate, which forms with a weaker base at higher temperature. The alcohol would come from attack on the C=O.",
+  "domain": "enols-condensations",
+  "topicSlug": "alpha-substitution"
+ },
+ {
+  "question": "Which ketone can NOT be made well by an acetoacetic ester synthesis (alkylation with RX, then hydrolysis and loss of CO$_2$)?",
+  "options": [
+   "4-Phenyl-2-butanone",
+   "4,4-Dimethyl-2-pentanone",
+   "5-Methyl-2-hexanone",
+   "2-Hexanone"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The product is always CH$_3$C(=O)CH$_2$-R, and R comes from RX by SN2. 4,4-Dimethyl-2-pentanone needs R = tert-butyl, and a tertiary halide undergoes elimination instead. The others need benzyl, isobutyl and propyl halides, which all have an open carbon that can react.",
+  "domain": "enols-condensations",
+  "topicSlug": "alpha-substitution"
+ },
+ {
+  "question": "3-Penten-2-one, CH$_3$CH=CHC(=O)CH$_3$, reacts with CH$_3$SH and a trace of base. What is the product?",
+  "options": [
+   "3-(Methylthio)-2-pentanone",
+   "5-(Methylthio)-2-pentanone",
+   "2-(Methylthio)-3-penten-2-ol",
+   "4-(Methylthio)-2-pentanone"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The thiolate is a good Michael donor. It adds to the beta carbon, which is C4 here, and the alpha carbon C3 picks up H. The C=O stays in the product. Adding at C3 would put the negative charge on C4, where the C=O can't stabilize it.",
+  "domain": "enols-condensations",
+  "topicSlug": "michael-addition"
+ },
+ {
+  "question": "2-Cyclohexenone reacts with (CH$_3$)$_2$CuLi, then aqueous acid. What is the major product?",
+  "options": [
+   "2-Methylcyclohexanone",
+   "3-Methylcyclohexanone",
+   "1-Methyl-2-cyclohexen-1-ol",
+   "3-Methyl-2-cyclohexenone"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Cuprates add CH$_3$ to the beta carbon, C3. Acid then puts H on the alpha carbon, so the C=C is gone and the C=O remains. CH$_3$Li or CH$_3$MgBr would attack the C=O mainly and give the allylic alcohol, 1-methyl-2-cyclohexen-1-ol.",
+  "domain": "enols-condensations",
+  "topicSlug": "michael-addition"
+ },
+ {
+  "question": "Methyl vinyl ketone, CH$_2$=CHC(=O)CH$_3$, reacts with diethyl malonate and a catalytic amount of sodium ethoxide. What is the product?",
+  "options": [
+   "(EtO$_2$C)$_2$CHCH$_2$CH$_2$C(=O)CH$_3$",
+   "(EtO$_2$C)$_2$CHCH(CH$_3$)C(=O)CH$_3$",
+   "(EtO$_2$C)$_2$CHC(OH)(CH$_3$)CH=CH$_2$",
+   "(EtO$_2$C)$_2$C=CHCH$_2$C(=O)CH$_3$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Malonate's middle carbon is the nucleophile, and it bonds to the CH$_2$ end of the C=C, the beta carbon. That leaves two CH$_2$ groups between the malonate carbon and the C=O. Attack at the alpha carbon would give the branched product, and attack at the C=O, which is reversible, would give the alcohol.",
+  "domain": "enols-condensations",
+  "topicSlug": "michael-addition"
+ },
+ {
+  "question": "Which pair of compounds gives 4,4-dimethyl-2-cyclohexenone in a Robinson annulation?",
+  "options": [
+   "Propanal and methyl vinyl ketone",
+   "Acetone and methyl vinyl ketone",
+   "2-Methylpropanal and methyl vinyl ketone",
+   "2-Methylpropanal and propenal"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The alpha carbon of 2-methylpropanal holds the two methyl groups and adds to the beta carbon of methyl vinyl ketone. Then the ketone's CH$_3$ attacks the aldehyde, and losing water makes the ring C=C. So C4, with its two methyl groups, is the old alpha carbon. Propanal would leave only one methyl there.",
+  "domain": "enols-condensations",
+  "topicSlug": "michael-addition"
+ },
+ {
+  "question": "The conjugate acid of piperidine (a six-membered ring with one NH) has $pK_a = 11.1$. For morpholine, the same ring with an oxygen across from the nitrogen, the value is 8.4. Why?",
+  "options": [
+   "The oxygen shares a lone pair with nitrogen by resonance, so nitrogen can't be protonated",
+   "The oxygen makes morpholine aromatic, so the nitrogen lone pair is part of the pi system",
+   "The oxygen is the more basic atom, so it takes up the proton in place of the nitrogen",
+   "The oxygen pulls electron density away from nitrogen, so its lone pair is less available"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Oxygen is electronegative and withdraws electrons through the sigma bonds. That makes the nitrogen a weaker base and its positive conjugate acid less stable. Both rings are saturated, so resonance and aromaticity are not possible, and an ether oxygen is far less basic than an amine nitrogen.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amines-basicity"
+ },
+ {
+  "question": "Rank these from strongest base to weakest base: aniline, cyclohexylamine, 4-methoxyaniline, 4-nitroaniline.",
+  "options": [
+   "cyclohexylamine > 4-nitroaniline > aniline > 4-methoxyaniline",
+   "4-methoxyaniline > cyclohexylamine > aniline > 4-nitroaniline",
+   "cyclohexylamine > 4-methoxyaniline > aniline > 4-nitroaniline",
+   "4-nitroaniline > aniline > 4-methoxyaniline > cyclohexylamine"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Cyclohexylamine's lone pair is not shared with a ring, so it is strongest by far. Among the anilines, OCH$_3$ donates electrons and raises basicity, while NO$_2$ withdraws them and takes up the lone pair by resonance. A donating group helps, but not enough to make an aniline beat an alkylamine.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amines-basicity"
+ },
+ {
+  "question": "An amine's conjugate acid has $pK_a = 10.4$. About what percent of the amine is protonated at pH 7.4?",
+  "options": [
+   "$99.9\\%$",
+   "$0.1\\%$",
+   "$70\\%$",
+   "$50\\%$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "$\\frac{[\\text{BH}^+]}{[\\text{B}]} = 10^{pK_a - pH} = 10^{10.4-7.4} = 1000$, so $1000/1001 \\approx 99.9\\%$ is protonated. When the pH is below the $pK_a$, the protonated form wins. Reversing the ratio gives 0.1%, which is the share of free amine.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amines-basicity"
+ },
+ {
+  "question": "Imidazole is an aromatic five-membered ring with two nitrogens: one bonded to H and one that is part of a C=N bond. Which nitrogen does acid protonate, and why?",
+  "options": [
+   "The C=N nitrogen, because its lone pair is one of the six pi electrons in the aromatic ring",
+   "The N-H nitrogen, because its lone pair lies in the ring plane and points away from the ring",
+   "The N-H nitrogen, because the H already on it donates electrons and makes it more basic",
+   "The C=N nitrogen, because its lone pair lies in the ring plane and isn't part of the pi system"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The N-H nitrogen puts its lone pair into the ring to reach 6 pi electrons, so protonating it would end the aromaticity. The C=N nitrogen is like pyridine's: its lone pair is in an $sp^2$ orbital in the plane, free to take a proton, and the ring stays aromatic.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amines-basicity"
+ },
+ {
+  "question": "Which amine can be made well by a Gabriel synthesis?",
+  "options": [
+   "Aniline",
+   "Benzylamine",
+   "tert-Butylamine",
+   "Dibenzylamine"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Gabriel synthesis attaches phthalimide's nitrogen to an alkyl halide by SN2, then releases a primary amine. Benzyl bromide is ideal. Bromobenzene and tert-butyl bromide can't do SN2, which rules out aniline and tert-butylamine, and dibenzylamine is a secondary amine.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amine-synthesis"
+ },
+ {
+  "question": "Which sequence turns 1-bromopentane into 1-hexanamine?",
+  "options": [
+   "NaCN, then LiAlH$_4$, then water",
+   "NaN$_3$, then LiAlH$_4$, then water",
+   "Excess NH$_3$, then CH$_3$I",
+   "NaCN, then H$_3$O$^+$ and heat"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The target has six carbons and the halide has five, so one carbon must be added. Cyanide adds it, and LiAlH$_4$ turns C≡N into CH$_2$NH$_2$. The azide route gives 1-pentanamine, with no new carbon, and hydrolyzing the nitrile gives hexanoic acid.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amine-synthesis"
+ },
+ {
+  "question": "Propanoyl chloride reacts with excess diethylamine, and the product is treated with LiAlH$_4$, then water. What is the final product?",
+  "options": [
+   "N,N-Diethylpropanamide",
+   "N-Ethyl-1-propanamine",
+   "N,N-Diethyl-1-propanamine",
+   "1-Propanol and diethylamine"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The acid chloride and diethylamine give N,N-diethylpropanamide. LiAlH$_4$ then changes the amide's C=O into CH$_2$ and keeps the C-N bond, giving a tertiary amine. Splitting into an alcohol and an amine is how an ester would behave, with the OR group leaving.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amine-synthesis"
+ },
+ {
+  "question": "sec-Butyltrimethylammonium hydroxide, CH$_3$CH$_2$CH(CH$_3$)N(CH$_3$)$_3^+$ OH$^-$, is heated. What is the main alkene?",
+  "options": [
+   "trans-2-Butene",
+   "cis-2-Butene",
+   "2-Methylpropene",
+   "1-Butene"
+  ],
+  "correctAnswer": 3,
+  "explanation": "This is a Hofmann elimination. The bulky N(CH$_3$)$_3$ leaving group steers the base to the less crowded, more acidic CH$_3$ hydrogens, so the less substituted alkene wins. Zaitsev's rule predicts 2-butene, and that is what 2-bromobutane with ethoxide would give.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amine-synthesis"
+ },
+ {
+  "question": "Which sequence is best for making 3-bromoaniline from benzene?",
+  "options": [
+   "HNO$_3$/H$_2$SO$_4$, then Fe/HCl, then Br$_2$/FeBr$_3$",
+   "HNO$_3$/H$_2$SO$_4$, then Br$_2$/FeBr$_3$, then Fe/HCl",
+   "Br$_2$/FeBr$_3$, then HNO$_3$/H$_2$SO$_4$, then Fe/HCl",
+   "Br$_2$/FeBr$_3$, then NaNH$_2$ at high temperature"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Br has to go meta to the nitrogen, so brominate while nitrogen is still a nitro group, a meta director, and reduce it afterward. Reducing first gives aniline, which sends Br to ortho and para positions. Brominating first makes nitration go ortho and para to Br.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "amine-synthesis"
+ },
+ {
+  "question": "Glutamic acid has $pK_a$ values of 2.1 (alpha COOH), 4.1 (side chain COOH) and 9.5 (amine). What is its isoelectric point?",
+  "options": [
+   "$5.2$",
+   "$5.8$",
+   "$6.8$",
+   "$3.1$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The neutral form has the alpha COOH ionized, the side chain COOH intact and the amine as NH$_3^+$. It exists between $pK_a$ 2.1 and 4.1, so $pI = \\frac{2.1+4.1}{2} = 3.1$. Averaging all three gives 5.2, and averaging 2.1 with 9.5 gives 5.8, as if the side chain did not matter.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "biomolecules"
+ },
+ {
+  "question": "Glucose gives a positive Tollens' test, but methyl glucoside (glucose with OCH$_3$ on its anomeric carbon) does not. Why?",
+  "options": [
+   "The methyl glucoside has no OH groups left that the silver ion is able to oxidize",
+   "The methyl glucoside is a hemiacetal, so it opens to a ketone instead of an aldehyde",
+   "The methyl glucoside is an acetal, so it can't open to the aldehyde in basic solution",
+   "The methyl glucoside has an ester group, and esters reduce silver ion too slowly to see"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Glucose's ring is a hemiacetal, which is always opening a little to the free aldehyde that Tollens' reagent oxidizes. With OCH$_3$ in place of the anomeric OH it is an acetal, and acetals are stable in base. The other OH groups are still there, but Tollens' reagent doesn't react with ordinary alcohols.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "biomolecules"
+ },
+ {
+  "question": "A compound $C_{10}H_{10}O$ has this $^1$H NMR spectrum: 2.4 ppm (singlet, 3H), 6.7 ppm (doublet, $J = 16$ Hz, 1H), 7.5 ppm (doublet, $J = 16$ Hz, 1H), and 7.3 to 7.6 ppm (multiplet, 5H). What is it?",
+  "options": [
+   "cis-C$_6$H$_5$CH=CHC(=O)CH$_3$",
+   "trans-C$_6$H$_5$CH=CHC(=O)CH$_3$",
+   "trans-C$_6$H$_5$C(=O)CH=CHCH$_3$",
+   "C$_6$H$_5$C(CH$_3$)=CHCHO"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The two 1H doublets with $J = 16$ Hz are H atoms trans to each other on a C=C, since a cis pair would be near 6 to 12 Hz. The 3H singlet at 2.4 is a CH$_3$ on a C=O with no neighbors. If CH$_3$ were on the C=C carbon next to an H, it would be split and appear near 2.0. No aldehyde H shows near 10.",
+  "domain": "amines-biomolecules",
+  "topicSlug": "nmr-advanced"
+ }
+]

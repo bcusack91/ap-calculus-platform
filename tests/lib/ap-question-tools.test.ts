@@ -4,7 +4,7 @@
  * (never the competitive banks or the authored unit-test supplements), files
  * it under the CED units exactly as the unit tests do, and every topic slug is
  * a production topic. The per-unit tests can be graded, logged and rebuilt
- * from (course, unit, variant) alone.
+ * from (course, unit, variant, layout) alone.
  */
 import { describe, it, expect, beforeAll } from 'vitest'
 import slugsByCourse from '../fixtures/ap-lesson-topic-slugs.json'
@@ -126,17 +126,18 @@ describe('AP question bank pools', () => {
   })
 })
 
-describe('AP per-unit tests: grade, log and rebuild from (course, unit, variant)', () => {
-  it('rebuilds exactly the questions, option order and key the page showed', async () => {
+describe('AP per-unit tests: grade, log and rebuild from (course, unit, variant, layout)', () => {
+  // Layout 1 = attempts from before Dec 2026, which must keep rebuilding.
+  it.each([1, 2])('rebuilds exactly the questions, option order and key the page showed (layout %i)', async (layout) => {
     for (const c of Object.keys(FLAGSHIPS)) {
       const ap = (await loadApUnitTestCourse(c))!
       const unit = ap.config.units[1]
-      const shown = redrawUnitTest(ap.config, unit.id, 3)!
+      const shown = redrawUnitTest(ap.config, unit.id, 3, layout)!
       const answers = shown.questions.map((q, i) => (i % 3 === 0 ? q.correctAnswer : (q.correctAnswer + 1) % q.options.length))
-      const graded = gradeApUnitTest(ap, { unitId: unit.id, variant: 3, answers, stems: shown.questions.map((q) => diagnosticItemKey(q.question)) })
+      const graded = gradeApUnitTest(ap, { unitId: unit.id, variant: 3, layout, answers, stems: shown.questions.map((q) => diagnosticItemKey(q.question)) })
       expect(graded.complete, c).toBe(true)
       expect(graded.positions.filter((p) => p.correct).length).toBe(answers.filter((_, i) => i % 3 === 0).length)
-      const review = apUnitTestReviewItems(ap, { unitId: unit.id, variant: 3 }, graded.positions.map((p) => ({ itemIndex: p.index, questionKey: p.item.key, chosenIndex: p.chosenIndex })))
+      const review = apUnitTestReviewItems(ap, { unitId: unit.id, variant: 3, layout }, graded.positions.map((p) => ({ itemIndex: p.index, questionKey: p.item.key, chosenIndex: p.chosenIndex })))
       expect(review.map((r) => r.question)).toEqual(shown.questions.map((q) => q.question))
       expect(review.map((r) => r.options)).toEqual(shown.questions.map((q) => q.options))
       expect(review.map((r) => r.correctIndex)).toEqual(shown.questions.map((q) => q.correctAnswer))
@@ -151,12 +152,12 @@ describe('AP per-unit tests: grade, log and rebuild from (course, unit, variant)
   it('grades what the page showed when its draw differs from the server (stale page), and skips unknown stems', async () => {
     const ap = (await loadApUnitTestCourse('ap-chemistry'))!
     const unit = ap.config.units[0]
-    const other = redrawUnitTest(ap.config, unit.id, 2)!
+    const other = redrawUnitTest(ap.config, unit.id, 2, 2)!
     const answers = other.questions.map((q) => q.correctAnswer)
     const stems = other.questions.map((q) => diagnosticItemKey(q.question))
     stems[0] = 'ffffffff'
     // Claimed variant 1, but the page showed variant 2's questions.
-    const graded = gradeApUnitTest(ap, { unitId: unit.id, variant: 1, answers, stems })
+    const graded = gradeApUnitTest(ap, { unitId: unit.id, variant: 1, layout: 2, answers, stems })
     expect(graded.complete).toBe(false)
     expect(graded.positions.map((p) => p.index)).toEqual(other.questions.slice(1).map((_, i) => i + 1))
     expect(graded.positions.map((p) => p.item.q.question)).toEqual(other.questions.slice(1).map((q) => q.question))

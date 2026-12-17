@@ -1,0 +1,412 @@
+{
+ "polynomial-functions-precalc": {
+  "title": "Polynomial functions: zeros, multiplicity and end behavior",
+  "lessons": [
+   "polynomial-functions-precalc",
+   "fundamental-theorem-algebra"
+  ],
+  "points": [
+   "The term with the highest power controls both ends, wherever it is written. Even degree: ends match. Odd degree: ends are opposite. A negative leading coefficient flips both.",
+   "$\\lim_{x \\to -\\infty} f(x) = \\infty$ says the graph rises on the left.",
+   "Odd multiplicity crosses the $x$-axis (power 3 or more flattens as it crosses). Even multiplicity touches and turns back.",
+   "Degree $n$ allows at most $n - 1$ turning points.",
+   "To solve $p(x) > 0$, mark the zeros and track signs. The sign changes only at zeros of odd multiplicity. To find $a$, plug in a known point."
+  ],
+  "example": {
+   "problem": "A cubic bounces off the $x$-axis at $x = 2$, crosses at $x = -3$ and has $y$-intercept $-6$. Find its equation.",
+   "solution": "The bounce gives $(x - 2)^2$ and the crossing gives $(x + 3)$, so $p(x) = a(x - 2)^2(x + 3)$. At $x = 0$: $a(4)(3) = -6$, so $a = -\\frac{1}{2}$. The equation is $p(x) = -\\frac{1}{2}(x - 2)^2(x + 3)$."
+  },
+  "watchOut": "In an inequality like $(x - 1)(x + 3)^2 < 0$, the squared zero does not change the sign, but it must be left out, since the product equals 0 there."
+ },
+ "rational-functions-precalc": {
+  "title": "Rational functions",
+  "lessons": [
+   "rational-functions-precalc",
+   "polynomial-division-remainder-theorem"
+  ],
+  "points": [
+   "Factor first. Every zero of the original denominator is excluded from the domain.",
+   "A factor that cancels completely gives a hole; its height comes from the simplified formula. A factor left in the denominator gives a vertical asymptote.",
+   "Compare degrees for end behavior. Bottom larger: $y = 0$. Equal: ratio of leading coefficients. Top larger by one: slant asymptote, found by division.",
+   "The $x$-intercepts are zeros of the top that are not zeros of the bottom.",
+   "For inequalities, get 0 on one side and make a sign chart using zeros of the top and bottom. Zeros of the bottom are never included."
+  ],
+  "example": {
+   "problem": "Solve $\\frac{x - 5}{x + 1} \\leq 0$.",
+   "solution": "The critical numbers are 5 (top) and $-1$ (bottom). Test $x = -2$: positive. Test $x = 0$: negative. Test $x = 6$: positive. So the expression is negative between them. Include 5, where it equals 0, but not $-1$. Solution: $(-1, 5]$."
+  },
+  "watchOut": "Do not call every zero of the denominator a vertical asymptote, and do not multiply an inequality by $x + 1$, since its sign is unknown. Factor and use a sign chart."
+ },
+ "transformations-precalc": {
+  "title": "Transformations of functions",
+  "lessons": [
+   "transformations-precalc",
+   "function-composition-inverses-precalc"
+  ],
+  "points": [
+   "For $g(x) = a f(b(x - h)) + k$, numbers outside $f$ act on outputs the way you expect: multiply by $a$, then add $k$.",
+   "Numbers inside act on inputs in reverse: $f(x - 3)$ moves right 3, and $f(4x)$ divides every $x$-value by 4.",
+   "$-f(x)$ reflects over the $x$-axis. $f(-x)$ reflects over the $y$-axis.",
+   "To track a point $(p, q)$ on $f$, solve inside $= p$ for the new $x$, then compute $aq + k$ for the new $y$. Domain, range and intercepts move the same way.",
+   "Even: $f(-x) = f(x)$. Odd: $f(-x) = -f(x)$."
+  ],
+  "example": {
+   "problem": "The point $(6, 4)$ is on the graph of $f$. Which point must be on $g(x) = -f(3x) + 1$?",
+   "solution": "Set the inside equal to 6: $3x = 6$, so $x = 2$. Then $f$ outputs 4, so $g(2) = -4 + 1 = -3$. The point is $(2, -3)$."
+  },
+  "watchOut": "In $f(2x - 6)$ the shift is not 6. Factor first: $f(2(x - 3))$ is a shift right 3. Solving inside $= p$ avoids the mistake."
+ },
+ "rates-of-change-precalc": {
+  "title": "Average and instantaneous rates of change",
+  "lessons": [
+   "rates-of-change-precalc",
+   "polynomial-functions-precalc"
+  ],
+  "points": [
+   "The average rate of change on $[a, b]$ is $\\frac{f(b) - f(a)}{b - a}$, the slope of the secant line.",
+   "To estimate the rate at one point, use a small interval around it, centered if the data allow.",
+   "If average rates over equal intervals increase, the graph is concave up. If they decrease, it is concave down. A function can decrease and still be concave up.",
+   "For a quadratic, rates over consecutive equal intervals change by a constant amount.",
+   "When interpreting, name the interval, the direction, the size and the units."
+  ],
+  "example": {
+   "problem": "Values of $f$ are $f(1) = 20$, $f(3) = 14$, $f(5) = 10$ and $f(7) = 8$. Is $f$ increasing or decreasing, and what is its concavity?",
+   "solution": "Average rates: $\\frac{14 - 20}{2} = -3$, $\\frac{10 - 14}{2} = -2$, $\\frac{8 - 10}{2} = -1$. They are negative, so $f$ is decreasing. They go up from $-3$ to $-1$, so $f$ is concave up."
+  },
+  "watchOut": "Concavity depends on whether the rates rise or fall, not on whether the function does. Rates $-2, -4, -7$ are getting smaller, so the graph is concave down."
+ },
+ "function-modeling-precalc": {
+  "title": "Choosing and building function models",
+  "lessons": [
+   "function-modeling-precalc",
+   "rates-of-change-precalc",
+   "transformations-precalc"
+  ],
+  "points": [
+   "With equal input steps: constant first differences mean linear, constant second differences mean quadratic, constant third differences mean cubic.",
+   "For a piecewise function, choose the one rule whose condition the input meets, then use only that rule. Closed dots and $\\leq$ include the endpoint.",
+   "For rates that change after a cutoff, use (cost up to the cutoff) + (new rate)(amount past the cutoff).",
+   "Limit the domain to values that make sense, such as positive lengths.",
+   "Report regression coefficients to three decimal places, but compute with the stored, unrounded model."
+  ],
+  "example": {
+   "problem": "Parking costs \\$5 for up to 3 hours and \\$2 for each hour past 3. Write the cost for $h > 3$ and find the cost of 7 hours.",
+   "solution": "After 3 hours you have paid \\$5. The extra time is $h - 3$ hours at \\$2 each, so $C(h) = 5 + 2(h - 3)$. For 7 hours: $5 + 2(4) = 13$, or \\$13."
+  },
+  "watchOut": "The new rate applies only to the amount past the cutoff. Writing $5 + 2h$ charges the first 3 hours twice. Use $h - 3$."
+ },
+ "polynomial-division-remainder-theorem": {
+  "title": "Polynomial division and the Remainder Theorem",
+  "lessons": [
+   "polynomial-division-remainder-theorem",
+   "rational-functions-precalc",
+   "fundamental-theorem-algebra"
+  ],
+  "points": [
+   "Division gives $p(x) = d(x) \\cdot q(x) + r(x)$, where the remainder has lower degree than the divisor. The same thing as a fraction: $\\frac{p}{d} = q + \\frac{r}{d}$.",
+   "Dividing by $x - c$ leaves remainder $p(c)$, so $(c, \\text{remainder})$ is a point on the graph of $p$.",
+   "$x - c$ is a factor exactly when $p(c) = 0$.",
+   "After dividing out a known factor, factor the quotient to find the other zeros.",
+   "If the top's degree is one more than the bottom's, the quotient is the slant asymptote."
+  ],
+  "example": {
+   "problem": "Find the slant asymptote of $f(x) = \\frac{x^2 + 5x + 1}{x + 2}$.",
+   "solution": "Divide by $x + 2$ using $-2$ with coefficients $1, 5, 1$. Bring down 1; $5 - 2 = 3$; $1 - 6 = -5$. So $f(x) = x + 3 - \\frac{5}{x + 2}$. The fraction goes to 0 at the ends, so the slant asymptote is $y = x + 3$."
+  },
+  "watchOut": "Put a 0 in for every missing power before you divide. For $x^3 - 2x^2 + 3$ the coefficients are $1, -2, 0, 3$. Skipping the 0 shifts everything."
+ },
+ "fundamental-theorem-algebra": {
+  "title": "Complex zeros and the Fundamental Theorem of Algebra",
+  "lessons": [
+   "fundamental-theorem-algebra",
+   "polynomial-functions-precalc",
+   "polynomial-division-remainder-theorem"
+  ],
+  "points": [
+   "A degree-$n$ polynomial has exactly $n$ complex zeros when you count multiplicity.",
+   "With real coefficients, non-real zeros come in pairs $a \\pm bi$. So the number of non-real zeros is even, and an odd-degree polynomial has at least one real zero.",
+   "Real zeros are $x$-intercepts. Non-real zeros never appear on the graph.",
+   "The zeros $a \\pm bi$ come from $x^2 - 2ax + (a^2 + b^2)$.",
+   "A quadratic has non-real zeros when $b^2 - 4ac < 0$. Given one zero, divide it out and solve what is left."
+  ],
+  "example": {
+   "problem": "Write the polynomial of least degree with real coefficients, leading coefficient 1, and zeros $-1$ and $2 + i$.",
+   "solution": "The conjugate $2 - i$ must be a zero too. The sum of the pair is 4 and the product is $4 + 1 = 5$, so the pair gives $x^2 - 4x + 5$. The answer is $(x + 1)(x^2 - 4x + 5)$, which has degree 3."
+  },
+  "watchOut": "Being told one non-real zero means there are two. Add the conjugate before you count the degree: zeros $3$, $-1$ and $2 - 5i$ need degree at least 4."
+ },
+ "precalc-frq-strategies": {
+  "title": "Free-response strategies",
+  "lessons": [
+   "precalc-frq-strategies",
+   "precalc-exam-review",
+   "function-modeling-precalc"
+  ],
+  "points": [
+   "Show the setup: write the difference quotient, the equation or the substitution before the answer.",
+   "Give decimals to three places, and predict with the stored, unrounded model. In the no-calculator part, give exact values.",
+   "Justify with the specific fact. \"First differences are constant\" earns credit. \"The graph curves up\" does not.",
+   "Interpretations need the interval, the quantity, the direction and the units.",
+   "For a sinusoid, the midline is the average of the maximum and minimum, the amplitude is half their difference, and $b = \\frac{2\\pi}{\\text{period}}$."
+  ],
+  "example": {
+   "problem": "A wheel's height is 26 cm at $t = 0$ (its highest), 4 cm at $t = 3$ seconds (its lowest), and repeats. Write a model.",
+   "solution": "Midline: $\\frac{26 + 4}{2} = 15$. Amplitude: $\\frac{26 - 4}{2} = 11$. High to low is half a cycle, so the period is 6 and $b = \\frac{2\\pi}{6} = \\frac{\\pi}{3}$. It starts at the maximum, so use cosine: $h(t) = 11\\cos\\left(\\frac{\\pi}{3}t\\right) + 15$."
+  },
+  "watchOut": "Do not round in the middle. Rounded coefficients can change the third decimal of a prediction and cost the point. Round only the answer you report."
+ },
+ "precalc-exam-review": {
+  "title": "AP Precalculus exam review",
+  "lessons": [
+   "precalc-exam-review",
+   "precalc-frq-strategies"
+  ],
+  "points": [
+   "Average rate of change is $\\frac{f(b) - f(a)}{b - a}$. Constant first differences mean linear. Constant ratios mean exponential.",
+   "Polynomial and rational graphs: factor, then read zeros, multiplicity, holes and asymptotes.",
+   "A line on a semi-log plot of $\\log y$ means exponential data, and the growth factor is $10^{\\text{slope}}$.",
+   "For $y = a\\cos(bx) + d$: maximum $d + |a|$, period $\\frac{2\\pi}{|b|}$.",
+   "$\\arctan$ answers lie between $-\\frac{\\pi}{2}$ and $\\frac{\\pi}{2}$. The graph of $r = 2a\\sin\\theta$ is a circle of radius $|a|$ centered at $(0, a)$."
+  ],
+  "example": {
+   "problem": "An exponential function has $f(0) = 6$ and $f(2) = 24$. Find $f(x)$ and $f(5)$.",
+   "solution": "Let $f(x) = 6b^x$. Then $6b^2 = 24$, so $b^2 = 4$ and $b = 2$ (the base must be positive). So $f(x) = 6 \\cdot 2^x$, and $f(5) = 6 \\cdot 32 = 192$."
+  },
+  "watchOut": "Factor before you label a rational graph. $\\frac{x^2 - 9}{x - 3}$ is a line with a hole at $(3, 6)$, not a graph with a vertical asymptote."
+ },
+ "function-composition-inverses-precalc": {
+  "title": "Composition and inverse functions",
+  "lessons": [
+   "function-composition-inverses-precalc",
+   "transformations-precalc"
+  ],
+  "points": [
+   "$f(g(x))$ means do $g$ first, then put its output into $f$. Work from the inside out, also with tables.",
+   "The domain of $f(g(x))$ needs $x$ allowed in $g$ and $g(x)$ allowed in $f$.",
+   "To find an inverse, write $y = f(x)$, swap $x$ and $y$, and solve for $y$.",
+   "An inverse swaps inputs and outputs: $f(2) = 7$ means $f^{-1}(7) = 2$. Domain and range swap, and an average rate of change becomes its reciprocal.",
+   "Only one-to-one functions have inverses, so $x^2$ needs a restricted domain."
+  ],
+  "example": {
+   "problem": "Find the inverse of $f(x) = \\frac{x + 1}{x - 2}$.",
+   "solution": "Swap: $x = \\frac{y + 1}{y - 2}$. Multiply: $xy - 2x = y + 1$. Collect the $y$ terms: $xy - y = 2x + 1$. Factor: $y(x - 1) = 2x + 1$. So $f^{-1}(x) = \\frac{2x + 1}{x - 1}$."
+  },
+  "watchOut": "$f^{-1}(x)$ is not $\\frac{1}{f(x)}$, and $f(g(x))$ is usually not $g(f(x))$. Check an inverse by testing that $f(f^{-1}(x)) = x$."
+ },
+ "sequences-series-precalc": {
+  "title": "Arithmetic and geometric sequences",
+  "lessons": [
+   "sequences-series-precalc",
+   "exponential-functions-precalc"
+  ],
+  "points": [
+   "Arithmetic: constant difference. $a_n = a_0 + dn$, or from any known term, $a_n = a_k + d(n - k)$.",
+   "Geometric: constant ratio. $g_n = g_0 r^n$, or $g_n = g_k r^{n-k}$.",
+   "Two terms give $d = \\frac{a_m - a_k}{m - k}$, or $r^{m-k} = \\frac{g_m}{g_k}$.",
+   "Arithmetic sequences match linear functions and geometric ones match exponentials. If outputs triple every 2 units, use $3^{x/2}$.",
+   "In $(a + b)^n$ the coefficients come from row $n$ of Pascal's triangle, and there are $n + 1$ terms."
+  ],
+  "example": {
+   "problem": "A geometric sequence with positive terms has $g_2 = 12$ and $g_4 = 108$. Find $g_0$ and a formula for $g_n$.",
+   "solution": "Two steps multiply by $r^2 = \\frac{108}{12} = 9$, so $r = 3$. Go back two steps: $g_0 = \\frac{12}{3^2} = \\frac{4}{3}$. The formula is $g_n = \\frac{4}{3} \\cdot 3^n$."
+  },
+  "watchOut": "Check whether the count starts at $n = 0$ or $n = 1$. From $a_1$ to $a_{20}$ is 19 steps, so use $a_1 + 19d$. Losing 15% means $r = 0.85$, not $0.15$."
+ },
+ "exponential-functions-precalc": {
+  "title": "Exponential functions",
+  "lessons": [
+   "exponential-functions-precalc",
+   "logarithmic-functions-precalc",
+   "exponential-logarithmic-modeling-precalc"
+  ],
+  "points": [
+   "In $f(x) = ab^x$, $a$ is the value at $x = 0$ and $b$ is the factor per unit. $b = 1.04$ is 4% growth and $b = 0.85$ is 15% decay.",
+   "A quantity multiplied by $m$ every $k$ units is $a \\cdot m^{x/k}$. That covers doubling and half-life.",
+   "$b^t = e^{kt}$ when $k = \\ln b$. For $e^{-kt}$ the half-life is $\\frac{\\ln 2}{k}$.",
+   "Two points: divide the outputs to get a power of $b$, then find $a$.",
+   "$y = ab^x + k$ has asymptote $y = k$ and $y$-intercept $a + k$."
+  ],
+  "example": {
+   "problem": "A sample of 200 g decays to 50 g in 12 days. How much is left after 18 days?",
+   "solution": "$\\frac{50}{200} = \\frac{1}{4}$ is two halvings in 12 days, so the half-life is 6 days. The model is $A(t) = 200\\left(\\frac{1}{2}\\right)^{t/6}$. At $t = 18$: $200\\left(\\frac{1}{2}\\right)^3 = 25$ g."
+  },
+  "watchOut": "Continuous growth $e^{0.05t}$ is not the same as $(1.05)^t$. Convert with $b = e^k$, so 5% continuous growth is a factor of about 1.0513 per year."
+ },
+ "logarithmic-functions-precalc": {
+  "title": "Logarithmic functions and equations",
+  "lessons": [
+   "logarithmic-functions-precalc",
+   "exponential-functions-precalc",
+   "exponential-logarithmic-modeling-precalc"
+  ],
+  "points": [
+   "$\\log_b x = y$ means $b^y = x$. Use it to evaluate logs and to switch forms.",
+   "$\\log_b(MN) = \\log_b M + \\log_b N$, $\\log_b\\frac{M}{N} = \\log_b M - \\log_b N$, $\\log_b(M^p) = p\\log_b M$, and $\\log_b x = \\frac{\\ln x}{\\ln b}$.",
+   "The graph of $\\log_b x$ with $b > 1$ has domain $x > 0$ and asymptote $x = 0$. It rises forever, more and more slowly.",
+   "Multiplying the input by $b$ adds 1 to the output. So 20 dB more means 100 times the intensity.",
+   "After solving a log equation, reject answers that make any log's input zero or negative."
+  ],
+  "example": {
+   "problem": "Solve $\\log_2 x + \\log_2 (x + 2) = 3$.",
+   "solution": "Combine: $\\log_2 [x(x + 2)] = 3$. Rewrite: $x^2 + 2x = 8$. Factor: $(x + 4)(x - 2) = 0$. Reject $x = -4$, since $\\log_2(-4)$ is undefined. The solution is $x = 2$."
+  },
+  "watchOut": "$\\log(M + N)$ is not $\\log M + \\log N$. The sum rule works only when the inputs are multiplied, so never split a sum inside a log."
+ },
+ "exponential-logarithmic-modeling-precalc": {
+  "title": "Exponential and log models and semi-log plots",
+  "lessons": [
+   "exponential-logarithmic-modeling-precalc",
+   "function-modeling-precalc",
+   "exponential-functions-precalc"
+  ],
+  "points": [
+   "Equal input steps with a constant ratio of outputs: exponential. Multiplying the input by a constant adds a constant to the output: logarithmic.",
+   "On a semi-log plot, $\\log y = mx + c$ is a line. Then $y = 10^c \\cdot (10^m)^x$, so the intercept gives $a = 10^c$ and the slope gives $b = 10^m$.",
+   "In $y = ab^x$, $b = 1.14$ means 14% growth per unit and $b = 0.91$ means a 9% decrease.",
+   "Residual = actual minus predicted. A pattern such as a U-shape means the model does not fit.",
+   "Predicting far outside the data is extrapolation and is less reliable."
+  ],
+  "example": {
+   "problem": "On a semi-log plot of $\\log y$ against $x$, data lie on a line through $(0, 2)$ and $(3, 5)$. Find the model.",
+   "solution": "The slope is $\\frac{5 - 2}{3 - 0} = 1$ and the intercept is 2, so $\\log y = x + 2$. Then $a = 10^2 = 100$ and $b = 10^1 = 10$. The model is $y = 100(10)^x$."
+  },
+  "watchOut": "The slope and intercept of a semi-log line are logs, not $b$ and $a$ themselves. Raise 10 to each one before writing the model."
+ },
+ "trigonometric-functions-precalc": {
+  "title": "Angles, radians and trigonometric functions",
+  "lessons": [
+   "trigonometric-functions-precalc",
+   "the-unit-circle",
+   "graphing-trig-functions"
+  ],
+  "points": [
+   "One radian is the angle whose arc is one radius long (about $57.3^\\circ$). Arc length is $s = r\\theta$ with $\\theta$ in radians. A full turn is $2\\pi$.",
+   "Coterminal angles differ by multiples of $2\\pi$. Negative angles turn clockwise.",
+   "On a circle of radius $r$, the point at angle $\\theta$ is $(r\\cos\\theta, r\\sin\\theta)$.",
+   "Get exact values from the reference angle, then set the sign by quadrant.",
+   "$\\tan\\theta$ and $\\sec\\theta$ are undefined where $\\cos\\theta = 0$. For $a\\sin(bx) + d$: amplitude $|a|$, period $\\frac{2\\pi}{|b|}$, midline $y = d$."
+  ],
+  "example": {
+   "problem": "A point starts at $(6, 0)$ and moves $4\\pi$ units counterclockwise on the circle of radius 6 centered at the origin. Where does it stop?",
+   "solution": "The angle is $\\theta = \\frac{s}{r} = \\frac{4\\pi}{6} = \\frac{2\\pi}{3}$. Then $x = 6\\cos\\frac{2\\pi}{3} = -3$ and $y = 6\\sin\\frac{2\\pi}{3} = 3\\sqrt{3}$. It stops at $(-3, 3\\sqrt{3})$."
+  },
+  "watchOut": "Arc length is not the angle unless the radius is 1. Divide the arc by the radius first, and keep your calculator in radian mode."
+ },
+ "trigonometric-identities-precalc": {
+  "title": "Trigonometric identities",
+  "lessons": [
+   "trigonometric-identities-precalc",
+   "solving-trig-equations",
+   "the-unit-circle"
+  ],
+  "points": [
+   "$\\sin^2 x + \\cos^2 x = 1$ and $1 + \\tan^2 x = \\sec^2 x$.",
+   "$\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B$. $\\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B$ (the sign flips).",
+   "$\\sin 2x = 2\\sin x\\cos x$. $\\cos 2x = \\cos^2 x - \\sin^2 x = 2\\cos^2 x - 1 = 1 - 2\\sin^2 x$.",
+   "$\\sin(-x) = -\\sin x$ and $\\cos(-x) = \\cos x$.",
+   "To solve an equation, rewrite it with one function and one angle, then factor. To find a missing ratio, use the Pythagorean identity and the quadrant's sign."
+  ],
+  "example": {
+   "problem": "If $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ is in Quadrant II, find $\\sin(2\\theta)$ and $\\cos(2\\theta)$.",
+   "solution": "In Quadrant II cosine is negative, so $\\cos\\theta = -\\frac{4}{5}$. Then $\\sin(2\\theta) = 2 \\cdot \\frac{3}{5} \\cdot \\left(-\\frac{4}{5}\\right) = -\\frac{24}{25}$. And $\\cos(2\\theta) = 1 - 2 \\cdot \\frac{9}{25} = \\frac{7}{25}$."
+  },
+  "watchOut": "$\\sin(A + B)$ is not $\\sin A + \\sin B$. And do not divide an equation by $\\cos x$, because that loses solutions. Move everything to one side and factor."
+ },
+ "inverse-trig-functions-precalc": {
+  "title": "Inverse trigonometric functions",
+  "lessons": [
+   "inverse-trig-functions-precalc",
+   "solving-trig-equations",
+   "the-unit-circle"
+  ],
+  "points": [
+   "$\\arcsin x$ is the angle in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ whose sine is $x$. $\\arccos x$ is in $[0, \\pi]$. $\\arctan x$ is in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.",
+   "Arcsine and arccosine accept only inputs from $-1$ to 1. Arctangent accepts any real number and has asymptotes $y = \\pm\\frac{\\pi}{2}$.",
+   "For something like $\\tan(\\arccos\\frac{5}{13})$, draw a right triangle and find the missing side.",
+   "An inverse function gives one angle. For every solution on $[0, 2\\pi)$, use symmetry: the other sine angle is $\\pi - \\theta$ and the other cosine angle is $2\\pi - \\theta$."
+  ],
+  "example": {
+   "problem": "Find the exact value of $\\arccos\\left(\\cos\\frac{5\\pi}{3}\\right)$.",
+   "solution": "The answer must lie in $[0, \\pi]$, and $\\frac{5\\pi}{3}$ does not. Work inside out: $\\cos\\frac{5\\pi}{3} = \\frac{1}{2}$. The angle in $[0, \\pi]$ with cosine $\\frac{1}{2}$ is $\\frac{\\pi}{3}$. So the value is $\\frac{\\pi}{3}$."
+  },
+  "watchOut": "The inverse does not always cancel. $\\arctan\\left(\\tan\\frac{5\\pi}{6}\\right)$ is $-\\frac{\\pi}{6}$, because the output has to be in the allowed range. Check the range every time."
+ },
+ "polar-coordinates-precalc": {
+  "title": "Polar coordinates and polar graphs",
+  "lessons": [
+   "polar-coordinates-precalc",
+   "trigonometric-functions-precalc",
+   "the-unit-circle"
+  ],
+  "points": [
+   "Polar to rectangular: $x = r\\cos\\theta$, $y = r\\sin\\theta$. Back: $r = \\sqrt{x^2 + y^2}$ and $\\tan\\theta = \\frac{y}{x}$, with the quadrant checked.",
+   "A negative $r$ plots on the opposite ray: $(-3, \\theta)$ is the same point as $(3, \\theta + \\pi)$.",
+   "Circles: $r = a\\sin\\theta$ or $a\\cos\\theta$. Cardioids: $r = a \\pm a\\cos\\theta$. Roses $r = a\\cos(n\\theta)$ have $n$ petals if $n$ is odd and $2n$ if even.",
+   "Distance from the pole is $|r|$. It grows when $r$ is positive and increasing, or negative and decreasing."
+  ],
+  "example": {
+   "problem": "Convert $(-2, 2)$ to polar with $r > 0$ and $0 \\leq \\theta < 2\\pi$.",
+   "solution": "$r = \\sqrt{4 + 4} = 2\\sqrt{2}$. $\\tan\\theta = \\frac{2}{-2} = -1$, and the point is in Quadrant II, so $\\theta = \\frac{3\\pi}{4}$ (not $-\\frac{\\pi}{4}$). The point is $\\left(2\\sqrt{2}, \\frac{3\\pi}{4}\\right)$."
+  },
+  "watchOut": "Increasing $r$ does not always mean moving away from the pole. If $r$ goes from $-3$ to $-1$, $r$ increases but the point gets closer. Look at $|r|$."
+ },
+ "the-unit-circle": {
+  "title": "The unit circle",
+  "lessons": [
+   "the-unit-circle",
+   "trigonometric-functions-precalc"
+  ],
+  "points": [
+   "The point at angle $\\theta$ on the unit circle is $(\\cos\\theta, \\sin\\theta)$, so $x^2 + y^2 = 1$ for every point.",
+   "Sines of $0, \\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}, \\frac{\\pi}{2}$ are $\\frac{\\sqrt{0}}{2}, \\frac{\\sqrt{1}}{2}, \\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{3}}{2}, \\frac{\\sqrt{4}}{2}$. Cosines are the same list backward.",
+   "The reference angle is the acute angle to the $x$-axis. Use its value, then set the sign by quadrant.",
+   "$\\tan\\theta = \\frac{y}{x}$.",
+   "Symmetry: $\\sin(\\pi - \\theta) = \\sin\\theta$, $\\sin(\\pi + \\theta) = -\\sin\\theta$, and $\\sin\\theta = \\cos\\left(\\frac{\\pi}{2} - \\theta\\right)$."
+  ],
+  "example": {
+   "problem": "A point in Quadrant IV on the unit circle has $x$-coordinate $\\frac{12}{13}$. Find $\\sin\\theta$ and $\\tan\\theta$.",
+   "solution": "$y^2 = 1 - \\frac{144}{169} = \\frac{25}{169}$, and $y$ is negative in Quadrant IV, so $\\sin\\theta = -\\frac{5}{13}$. Then $\\tan\\theta = \\frac{-5/13}{12/13} = -\\frac{5}{12}$."
+  },
+  "watchOut": "Finding the size is only half the job. $\\sin\\frac{5\\pi}{4}$ is $-\\frac{\\sqrt{2}}{2}$, not $\\frac{\\sqrt{2}}{2}$. Decide the quadrant and sign before you write the answer."
+ },
+ "graphing-trig-functions": {
+  "title": "Sinusoidal functions and modeling",
+  "lessons": [
+   "graphing-trig-functions",
+   "trigonometric-functions-precalc",
+   "function-modeling-precalc"
+  ],
+  "points": [
+   "For $y = a\\sin(b(x - c)) + d$: amplitude $|a|$, period $\\frac{2\\pi}{|b|}$, shift right $c$, midline $y = d$. Frequency is $\\frac{1}{\\text{period}}$.",
+   "From data: amplitude is half of maximum minus minimum, and the midline is their average. Maximum to next minimum is half a period.",
+   "Start at a maximum with $\\cos$, at a minimum with $-\\cos$, at the midline going up with $\\sin$.",
+   "Above the midline a sinusoid is concave down; below it, concave up.",
+   "$y = \\tan(bx)$ has period $\\frac{\\pi}{|b|}$ and asymptotes where $bx = \\frac{\\pi}{2} + n\\pi$."
+  ],
+  "example": {
+   "problem": "A sinusoid has a minimum at $(1, 3)$ and its next maximum at $(5, 11)$. Write an equation.",
+   "solution": "Amplitude: $\\frac{11 - 3}{2} = 4$. Midline: $\\frac{11 + 3}{2} = 7$. Half a period is $5 - 1 = 4$, so the period is 8 and $b = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. Start at the minimum: $y = -4\\cos\\left(\\frac{\\pi}{4}(x - 1)\\right) + 7$."
+  },
+  "watchOut": "In $\\sin(3x - \\pi)$ the shift is not $\\pi$. Factor out the 3 first: $\\sin\\left(3\\left(x - \\frac{\\pi}{3}\\right)\\right)$ is a shift right by $\\frac{\\pi}{3}$."
+ },
+ "solving-trig-equations": {
+  "title": "Solving trigonometric equations and inequalities",
+  "lessons": [
+   "solving-trig-equations",
+   "inverse-trig-functions-precalc",
+   "trigonometric-identities-precalc"
+  ],
+  "points": [
+   "Isolate the trig function, find the reference angle, then use the sign to choose the quadrants. Most values give two solutions on $[0, 2\\pi)$.",
+   "All solutions: add $2\\pi k$ for sine and cosine, $\\pi k$ for tangent.",
+   "If the equation is quadratic in a trig function, factor and solve each part.",
+   "With $\\sin(b\\theta)$, find every angle for $b\\theta$ first, over $b$ full turns, then divide by $b$.",
+   "From a calculator value: sine pairs are $\\theta$ and $\\pi - \\theta$; cosine pairs are $\\theta$ and $2\\pi - \\theta$. For inequalities, find the boundary angles, then choose the arc that fits."
+  ],
+  "example": {
+   "problem": "Solve $2\\sin(2\\theta) = \\sqrt{3}$ on $[0, 2\\pi)$.",
+   "solution": "$\\sin(2\\theta) = \\frac{\\sqrt{3}}{2}$. Over two turns, $2\\theta = \\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{7\\pi}{3}, \\frac{8\\pi}{3}$. Divide by 2: $\\theta = \\frac{\\pi}{6}, \\frac{\\pi}{3}, \\frac{7\\pi}{6}, \\frac{4\\pi}{3}$."
+  },
+  "watchOut": "Do not divide both sides by $\\sin\\theta$ or $\\cos\\theta$. That drops the solutions where it equals 0. Move everything to one side and factor."
+ }
+}

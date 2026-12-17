@@ -1,0 +1,564 @@
+{
+ "solving-linear-equations-algebra1": {
+  "title": "Solving linear equations",
+  "lessons": [
+   "solving-linear-equations-algebra1",
+   "word-problems-linear-algebra1"
+  ],
+  "points": [
+   "Undo operations in reverse: clear parentheses and fractions, move the $x$ terms to one side, undo adding or subtracting, then divide.",
+   "Distribute to every term: $-4(x - 2) = -4x + 8$.",
+   "To clear fractions, multiply every term by the common denominator. For $\\frac{A}{B} = \\frac{C}{D}$, cross multiply.",
+   "If the variable cancels, look at what is left. A false statement like $2 = 5$ means no solution. A true one like $4 = 4$ means infinitely many."
+  ],
+  "example": {
+   "problem": "Solve $3(2x - 5) = 2x + 9$.",
+   "solution": "Distribute: $6x - 15 = 2x + 9$. Subtract $2x$: $4x - 15 = 9$. Add 15: $4x = 24$. Divide by 4: $x = 6$. Check: $3(12 - 5) = 21$ and $2(6) + 9 = 21$."
+  },
+  "watchOut": "Multiplying only the first term in the parentheses. $3(x - 2)$ is $3x - 6$, not $3x - 2$. Plug your answer back in to catch it."
+ },
+ "linear-inequalities-algebra1": {
+  "title": "Linear inequalities",
+  "lessons": [
+   "linear-inequalities-algebra1",
+   "compound-absolute-value-inequalities-alg1"
+  ],
+  "points": [
+   "Solve like an equation, with one extra rule: when you multiply or divide both sides by a negative, flip the sign. Adding and subtracting never flip it.",
+   "Graphing: $<$ and $>$ use an open circle, $\\le$ and $\\ge$ use a closed one. Greater shades right, less shades left.",
+   "For a three-part inequality like $-5 < 2x - 1 < 7$, do the same step to all three parts.",
+   "\"At most\" means $\\le$ and \"at least\" means $\\ge$."
+  ],
+  "example": {
+   "problem": "Solve $7 - 3x \\ge 19$ and describe the graph.",
+   "solution": "Subtract 7: $-3x \\ge 12$. Divide by $-3$ and flip the sign: $x \\le -4$. The graph has a closed circle at $-4$ with shading to the left. Test $x = -5$: $7 + 15 = 22 \\ge 19$, which works."
+  },
+  "watchOut": "Forgetting to flip, or flipping just because you see a negative number. Flip only when you multiply or divide by a negative. Test one number to be sure."
+ },
+ "absolute-value-algebra1": {
+  "title": "Absolute value equations",
+  "lessons": [
+   "absolute-value-algebra1",
+   "compound-absolute-value-inequalities-alg1"
+  ],
+  "points": [
+   "$|x|$ is the distance from 0, so it is never negative. $|x - 3| = 5$ says $x$ is 5 units from 3.",
+   "Get the absolute value alone first. Then split it: the inside equals the number, or the inside equals its opposite.",
+   "A positive number on the other side gives two solutions, 0 gives one, and a negative gives none.",
+   "For $|A| = |B|$, solve $A = B$ and $A = -B$. If a variable is on the outside, check every answer."
+  ],
+  "example": {
+   "problem": "Solve $2|x - 4| + 1 = 11$.",
+   "solution": "Subtract 1: $2|x - 4| = 10$. Divide by 2: $|x - 4| = 5$. Split: $x - 4 = 5$ gives $x = 9$, and $x - 4 = -5$ gives $x = -1$. Check $x = -1$: $2(5) + 1 = 11$."
+  },
+  "watchOut": "Splitting into two cases too early. Isolate the absolute value before you split, and stop right away if it equals a negative number."
+ },
+ "word-problems-linear-algebra1": {
+  "title": "Linear equation word problems",
+  "lessons": [
+   "word-problems-linear-algebra1",
+   "solving-linear-equations-algebra1"
+  ],
+  "points": [
+   "Let $x$ be one unknown and write the others using $x$. Consecutive integers are $x, x + 1, x + 2$, and consecutive even ones are $x, x + 2$.",
+   "Fee problems: total = flat fee + rate times amount. Subtract the fee before you divide.",
+   "Use $d = rt$. Moving toward each other, add the speeds. For a chase, subtract them.",
+   "Age problems: add the years to everyone's age.",
+   "Simple interest is $P \\cdot r \\cdot t$, added to $P$ for the total."
+  ],
+  "example": {
+   "problem": "A gym charges a $\\$45$ joining fee plus $\\$18$ per month. Maya has paid $\\$207$ in all. How many months has she been a member?",
+   "solution": "Let $m$ be the months: $45 + 18m = 207$. Subtract the fee: $18m = 162$. Divide by 18: $m = 9$ months. Check: $45 + 18(9) = 45 + 162 = 207$."
+  },
+  "watchOut": "Solving for $x$ and stopping. Reread the question: it may want the larger number, the father's age, or the middle integer instead of $x$."
+ },
+ "compound-absolute-value-inequalities-alg1": {
+  "title": "Compound and absolute value inequalities",
+  "lessons": [
+   "compound-absolute-value-inequalities-alg1",
+   "linear-inequalities-algebra1"
+  ],
+  "points": [
+   "AND keeps the overlap, like $2 < x < 5$. OR keeps both pieces, like $x < 2$ or $x > 10$.",
+   "$|A| < c$ is a sandwich: $-c < A < c$. $|A| > c$ splits: $A < -c$ or $A > c$. Isolate the absolute value first.",
+   "$\\le$ and $\\ge$ include endpoints (closed dot, square bracket). $<$ and $>$ do not (open dot, parenthesis).",
+   "An absolute value is never negative, so $|A| < -3$ has no solution and $|A| > -3$ is always true."
+  ],
+  "example": {
+   "problem": "Solve $|2x - 3| - 1 \\le 8$.",
+   "solution": "Add 1: $|2x - 3| \\le 9$. Make the sandwich: $-9 \\le 2x - 3 \\le 9$. Add 3 to all parts: $-6 \\le 2x \\le 12$. Divide by 2: $-3 \\le x \\le 6$."
+  },
+  "watchOut": "Using the wrong shape. Less than gives one piece in the middle. Greater than gives two pieces going outward, so do not forget the negative side."
+ },
+ "graphing-linear-equations-algebra1": {
+  "title": "Slope and graphing lines",
+  "lessons": [
+   "graphing-linear-equations-algebra1",
+   "slope-intercept-form-algebra1"
+  ],
+  "points": [
+   "Slope is $m = \\frac{y_2 - y_1}{x_2 - x_1}$. In $y = mx + b$, $m$ is the slope and $(0, b)$ is the $y$-intercept.",
+   "For the $x$-intercept set $y = 0$. For the $y$-intercept set $x = 0$.",
+   "Horizontal lines are $y = c$ with slope 0. Vertical lines are $x = c$ with undefined slope.",
+   "Parallel lines have equal slopes. Perpendicular slopes are negative reciprocals, like $2$ and $-\\frac{1}{2}$.",
+   "Point-slope form is $y - y_1 = m(x - x_1)$."
+  ],
+  "example": {
+   "problem": "Find the slope and both intercepts of $5x - 2y = 20$.",
+   "solution": "Solve for $y$: $-2y = -5x + 20$, so $y = \\frac{5}{2}x - 10$. The slope is $\\frac{5}{2}$ and the $y$-intercept is $(0, -10)$. For the $x$-intercept set $y = 0$: $5x = 20$, so it is $(4, 0)$."
+  },
+  "watchOut": "Mixing up horizontal and vertical. $y = 5$ is flat with slope 0. $x = 5$ stands straight up and its slope is undefined."
+ },
+ "functions-basics-algebra1": {
+  "title": "Function notation and what makes a function",
+  "lessons": [
+   "functions-basics-algebra1",
+   "domain-range-algebra1"
+  ],
+  "points": [
+   "A function gives each input exactly one output. Repeated outputs are fine. On a graph, use the vertical line test.",
+   "$f(3)$ means replace every $x$ with 3. Use parentheses for negatives: $(-4)^2 = 16$.",
+   "If you are told $f(a) = 20$, then 20 is the output. Set the rule equal to 20 and solve.",
+   "For $f(g(2))$, work from the inside out. $(f - g)(x)$ and $(fg)(x)$ subtract and multiply outputs.",
+   "Domain is the inputs, range is the outputs."
+  ],
+  "example": {
+   "problem": "Let $f(x) = x^2 - 3x$ and $g(x) = x + 1$. Find $f(-2)$ and $f(g(4))$.",
+   "solution": "$f(-2) = (-2)^2 - 3(-2) = 4 + 6 = 10$. For $f(g(4))$, go inside first: $g(4) = 5$. Then $f(5) = 25 - 15 = 10$."
+  },
+  "watchOut": "Confusing input and output. $f(5)$ means plug in 5. $f(x) = 5$ means the answer is 5 and you have to solve for $x$."
+ },
+ "slope-intercept-form-algebra1": {
+  "title": "Writing linear equations",
+  "lessons": [
+   "slope-intercept-form-algebra1",
+   "graphing-linear-equations-algebra1"
+  ],
+  "points": [
+   "Find the slope $m$, put one point into $y = mx + b$, and solve for $b$.",
+   "From two points, find the slope first. If one point is $(0, b)$, you already have $b$.",
+   "For a parallel line, keep the slope. For a perpendicular line, flip it and change its sign. Then find the new $b$.",
+   "If both points share an $x$-value, the line is vertical: $x = c$. If they share a $y$-value, it is $y = c$.",
+   "To convert to slope-intercept form, get $y$ alone and divide every term."
+  ],
+  "example": {
+   "problem": "Write the equation of the line through $(3, 1)$ that is perpendicular to $y = \\frac{3}{2}x + 8$.",
+   "solution": "The negative reciprocal of $\\frac{3}{2}$ is $-\\frac{2}{3}$. Use the point: $1 = -\\frac{2}{3}(3) + b$, so $1 = -2 + b$ and $b = 3$. The line is $y = -\\frac{2}{3}x + 3$."
+  },
+  "watchOut": "Using the point's $y$-value as $b$. That works only when the point has $x = 0$. Otherwise plug the point in and solve for $b$."
+ },
+ "domain-range-algebra1": {
+  "title": "Domain and range",
+  "lessons": [
+   "domain-range-algebra1",
+   "domain-and-range",
+   "functions-basics-algebra1"
+  ],
+  "points": [
+   "Domain is every input that works. Range is every output you can get.",
+   "Lines, parabolas, absolute values, all polynomials and $2^x$ have a domain of all reals.",
+   "Fractions: leave out any $x$ that makes the denominator 0. Square roots: the inside must be at least 0. A root in a denominator must be more than 0.",
+   "For the range of $(x - h)^2 + k$ or $|x - h| + k$, look at the vertex: $y \\ge k$ if it opens up. With a negative in front, $y \\le k$."
+  ],
+  "example": {
+   "problem": "Find the domain of $f(x) = \\sqrt{2x - 10}$ and the range of $g(x) = -(x + 1)^2 + 6$.",
+   "solution": "For $f$, the inside must be at least 0: $2x - 10 \\ge 0$, so $x \\ge 5$. For $g$, the negative makes the parabola open down from its vertex $(-1, 6)$, so the highest output is 6 and the range is $y \\le 6$."
+  },
+  "watchOut": "Swapping the two. Domain restrictions are about $x$, range is about $y$. Keep the endpoint when the function really reaches it, as in $\\sqrt{0} = 0$."
+ },
+ "solving-systems-algebra1": {
+  "title": "Solving systems with algebra",
+  "lessons": [
+   "solving-systems-algebra1",
+   "graphing-systems-algebra1"
+  ],
+  "points": [
+   "Substitution: when one equation says $y = \\ldots$, put that expression into the other equation.",
+   "Elimination: line up the equations and add or subtract so one variable cancels. Multiply an equation first if you need matching numbers.",
+   "Find the second value too, write $(x, y)$ in order, and check it in both equations.",
+   "If both variables cancel, a false statement means no solution and a true one means infinitely many.",
+   "In word problems, write one equation for the count and one for the money or distance."
+  ],
+  "example": {
+   "problem": "Solve $2x + 3y = 13$ and $x - 2y = -4$.",
+   "solution": "From $x - 2y = -4$, $x = 2y - 4$. Substitute: $2(2y - 4) + 3y = 13$, so $7y - 8 = 13$ and $y = 3$. Then $x = 2(3) - 4 = 2$. The solution is $(2, 3)$. Check: $4 + 9 = 13$."
+  },
+  "watchOut": "Checking only one equation, or writing the pair backward. A solution has to work in both equations, with $x$ written before $y$."
+ },
+ "graphing-systems-algebra1": {
+  "title": "Solving systems by graphing",
+  "lessons": [
+   "graphing-systems-algebra1",
+   "solving-systems-algebra1",
+   "graphing-linear-equations-algebra1"
+  ],
+  "points": [
+   "The solution of a system is the point where the lines cross. It has to make both equations true.",
+   "Different slopes: the lines cross once, so 1 solution. Same slope, different intercepts: parallel, 0 solutions. Same slope and same intercept: the same line, infinitely many.",
+   "Put both equations in $y = mx + b$ form before you compare them.",
+   "To find the crossing point, set the two expressions for $y$ equal and solve.",
+   "$x = a$ and $y = b$ cross at $(a, b)$."
+  ],
+  "example": {
+   "problem": "How many solutions does the system $y = -3x + 4$ and $6x + 2y = 10$ have?",
+   "solution": "Rewrite the second equation: $2y = -6x + 10$, so $y = -3x + 5$. Both slopes are $-3$, but the intercepts are 4 and 5. The lines are parallel and never meet, so there are 0 solutions."
+  },
+  "watchOut": "Seeing equal slopes and saying \"infinitely many.\" Check the intercepts. Different intercepts mean parallel lines and no solution."
+ },
+ "exponent-rules-algebra1": {
+  "title": "Exponent rules",
+  "lessons": [
+   "exponent-rules-algebra1"
+  ],
+  "points": [
+   "Same base: multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
+   "An outside exponent hits everything inside: $(2x^3)^2 = 4x^6$.",
+   "$x^0 = 1$ when $x \\ne 0$. In $5x^0$ the 0 applies only to $x$, so it equals 5.",
+   "A negative exponent means reciprocal, not a negative number: $x^{-2} = \\frac{1}{x^2}$.",
+   "A plain $x$ is $x^1$. Multiply or divide coefficients as regular numbers."
+  ],
+  "example": {
+   "problem": "Simplify $\\frac{(3x^2)^3}{9x^8}$ using positive exponents.",
+   "solution": "Cube everything on top: $3^3 = 27$ and $(x^2)^3 = x^6$, so the top is $27x^6$. Divide the numbers: $27 \\div 9 = 3$. Subtract exponents: $6 - 8 = -2$. The result is $3x^{-2} = \\frac{3}{x^2}$."
+  },
+  "watchOut": "Mixing up adding and multiplying exponents. $x^3 \\cdot x^4 = x^7$, but $(x^3)^4 = x^{12}$. Write out the factors if you are not sure."
+ },
+ "factoring-algebra1": {
+  "title": "Factoring polynomials",
+  "lessons": [
+   "factoring-algebra1",
+   "multiplying-polynomials-algebra1",
+   "solving-quadratics-algebra1"
+  ],
+  "points": [
+   "Always take out the greatest common factor first.",
+   "For $x^2 + bx + c$, find two numbers that multiply to $c$ and add to $b$.",
+   "For $ax^2 + bx + c$, find two numbers that multiply to $ac$ and add to $b$, split the middle term, and group.",
+   "Patterns: $a^2 - b^2 = (a - b)(a + b)$ and $a^2 + 2ab + b^2 = (a + b)^2$.",
+   "\"Factor completely\" means keep going until nothing factors. Multiply back to check."
+  ],
+  "example": {
+   "problem": "Factor completely: $2x^2 - 4x - 30$.",
+   "solution": "Take out 2: $2(x^2 - 2x - 15)$. Find numbers that multiply to $-15$ and add to $-2$: $-5$ and $3$. So it is $2(x - 5)(x + 3)$. Check the middle: $3x - 5x = -2x$, and doubling gives $-4x$."
+  },
+  "watchOut": "Getting the product right but the signs backward. Check that your two numbers add to the middle coefficient, sign included."
+ },
+ "multiplying-polynomials-algebra1": {
+  "title": "Multiplying polynomials",
+  "lessons": [
+   "multiplying-polynomials-algebra1",
+   "polynomial-operations-algebra1"
+  ],
+  "points": [
+   "Multiply every term in one factor by every term in the other, then combine like terms. Two binomials give four products.",
+   "Multiply coefficients and add exponents: $2x^2 \\cdot 3x^3 = 6x^5$.",
+   "Squares have a middle term: $(a + b)^2 = a^2 + 2ab + b^2$.",
+   "$(a + b)(a - b) = a^2 - b^2$, because the middle terms cancel.",
+   "For three factors, multiply two, then multiply by the third."
+  ],
+  "example": {
+   "problem": "Multiply $(3x - 4)(2x + 5)$.",
+   "solution": "Four products: $3x \\cdot 2x = 6x^2$, $3x \\cdot 5 = 15x$, $-4 \\cdot 2x = -8x$, $-4 \\cdot 5 = -20$. Combine the middle: $15x - 8x = 7x$. The answer is $6x^2 + 7x - 20$."
+  },
+  "watchOut": "Writing $(x + 6)^2 = x^2 + 36$. You lose the middle term. Write it as $(x + 6)(x + 6)$ and you will see the $12x$."
+ },
+ "polynomial-operations-algebra1": {
+  "title": "Adding and subtracting polynomials",
+  "lessons": [
+   "polynomial-operations-algebra1",
+   "multiplying-polynomials-algebra1"
+  ],
+  "points": [
+   "Combine like terms only: same variable, same exponent. Add the coefficients and keep the exponent, so $3x^2 + 5x^2 = 8x^2$.",
+   "To subtract, change the sign of every term in the second group, then add.",
+   "\"Subtract A from B\" means $B - A$.",
+   "Standard form lists powers from highest to lowest. The highest exponent is the degree, its coefficient is the leading coefficient, and the number with no variable is the constant."
+  ],
+  "example": {
+   "problem": "Subtract $4x^2 - x + 6$ from $x^2 + 5x - 2$.",
+   "solution": "The order is $(x^2 + 5x - 2) - (4x^2 - x + 6)$. Change the signs: $x^2 + 5x - 2 - 4x^2 + x - 6$. Combine: $x^2 - 4x^2 = -3x^2$, $5x + x = 6x$, $-2 - 6 = -8$. The answer is $-3x^2 + 6x - 8$."
+  },
+  "watchOut": "Changing the sign of only the first term when you subtract. The minus sign goes to every term in the parentheses."
+ },
+ "solving-quadratics-algebra1": {
+  "title": "Solving quadratic equations",
+  "lessons": [
+   "solving-quadratics-algebra1",
+   "factoring-algebra1",
+   "quadratic-formula-detailed-algebra1"
+  ],
+  "points": [
+   "Get 0 on one side, factor, and set each factor equal to 0. The solutions have the opposite sign from the numbers in the factors.",
+   "With no $x$ term, or a perfect square like $(x - 2)^2 = 16$, take square roots and keep $\\pm$.",
+   "Never divide by $x$. For $x^2 = 3x$, factor to $x(x - 3) = 0$ so you keep $x = 0$.",
+   "The discriminant $b^2 - 4ac$ counts real solutions: positive 2, zero 1, negative 0."
+  ],
+  "example": {
+   "problem": "Solve $x^2 + 3x = 28$.",
+   "solution": "Move the 28: $x^2 + 3x - 28 = 0$. Find numbers that multiply to $-28$ and add to 3: $7$ and $-4$. So $(x + 7)(x - 4) = 0$, which gives $x = -7$ or $x = 4$. Check $x = 4$: $16 + 12 = 28$."
+  },
+  "watchOut": "Forgetting the negative root. $x^2 = 49$ has two solutions, $7$ and $-7$. Write $\\pm$ as soon as you take the square root."
+ },
+ "quadratic-formula-detailed-algebra1": {
+  "title": "The quadratic formula and discriminant",
+  "lessons": [
+   "quadratic-formula-detailed-algebra1",
+   "solving-quadratics-algebra1"
+  ],
+  "points": [
+   "For $ax^2 + bx + c = 0$, $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$. Get 0 on one side before you read off $a$, $b$ and $c$.",
+   "The discriminant is $b^2 - 4ac$. Positive: two real roots. Zero: one repeated root. Negative: no real roots.",
+   "When $c$ is negative, $-4ac$ becomes an addition (if $a$ is positive).",
+   "The roots add to $-\\frac{b}{a}$ and multiply to $\\frac{c}{a}$. Use that as a quick check."
+  ],
+  "example": {
+   "problem": "Solve $2x^2 - x = 6$ with the quadratic formula.",
+   "solution": "Rewrite: $2x^2 - x - 6 = 0$, so $a = 2$, $b = -1$, $c = -6$. Discriminant: $1 + 48 = 49$. Then $x = \\frac{1 \\pm 7}{4}$, which gives $x = 2$ or $x = -\\frac{3}{2}$."
+  },
+  "watchOut": "Dropping the sign on $-b$. If $b = -6$, then $-b$ is $+6$. Also divide the whole top by $2a$, not just the root."
+ },
+ "completing-the-square": {
+  "title": "Completing the square",
+  "lessons": [
+   "completing-the-square",
+   "solving-quadratics-algebra1",
+   "graphing-quadratics-algebra1"
+  ],
+  "points": [
+   "To complete $x^2 + bx$, add $\\left(\\frac{b}{2}\\right)^2$: halve the $x$ coefficient, then square. The result is $\\left(x + \\frac{b}{2}\\right)^2$.",
+   "When solving, move the constant, add the same number to both sides, take square roots with $\\pm$, and finish.",
+   "For vertex form, add and subtract the number on the same side.",
+   "If $x^2$ has a coefficient other than 1, divide by it first when solving.",
+   "The vertex of $(x - h)^2 + k$ is $(h, k)$."
+  ],
+  "example": {
+   "problem": "Solve $x^2 - 12x + 20 = 0$ by completing the square.",
+   "solution": "Move the 20: $x^2 - 12x = -20$. Half of $-12$ is $-6$, and $(-6)^2 = 36$. Add 36 to both sides: $(x - 6)^2 = 16$. So $x - 6 = \\pm 4$, which gives $x = 10$ or $x = 2$."
+  },
+  "watchOut": "Adding the number to only one side of the equation. Whatever you add on the left, add on the right too."
+ },
+ "graphing-quadratics-algebra1": {
+  "title": "Graphing quadratic functions",
+  "lessons": [
+   "graphing-quadratics-algebra1",
+   "completing-the-square",
+   "solving-quadratics-algebra1"
+  ],
+  "points": [
+   "In $y = a(x - h)^2 + k$ the vertex is $(h, k)$ and the axis of symmetry is $x = h$. The inside sign flips, so $x + 3$ means $h = -3$.",
+   "In $y = ax^2 + bx + c$ the vertex is at $x = -\\frac{b}{2a}$. Plug that in to get $y$.",
+   "$a > 0$ opens up (minimum $k$). $a < 0$ opens down (maximum $k$). Bigger $|a|$ is narrower.",
+   "For the $y$-intercept set $x = 0$. For the $x$-intercepts set $y = 0$."
+  ],
+  "example": {
+   "problem": "Find the vertex, axis of symmetry and minimum value of $y = x^2 - 10x + 18$.",
+   "solution": "$x = -\\frac{-10}{2(1)} = 5$. Plug in: $y = 25 - 50 + 18 = -7$. The vertex is $(5, -7)$ and the axis is $x = 5$. Since $a = 1$ is positive, it opens up, so the minimum value is $-7$."
+  },
+  "watchOut": "Reading the vertex sign straight from the parentheses. $(x + 2)^2$ has its vertex at $x = -2$. Ask which $x$ makes the inside 0."
+ },
+ "exponential-growth-decay-alg1": {
+  "title": "Exponential growth and decay",
+  "lessons": [
+   "exponential-growth-decay-alg1",
+   "exponent-rules-algebra1"
+  ],
+  "points": [
+   "In $y = ab^x$, $a$ is the starting value and $b$ is what you multiply by each step.",
+   "$b > 1$ is growth and $b = 1 + r$. $0 < b < 1$ is decay and $b = 1 - r$. So $1.05$ is 5% growth and $0.9$ is 10% decay.",
+   "Compound interest is $A = P(1 + r)^t$.",
+   "Doubling multiplies by $2$ each period, and a half-life multiplies by $\\frac{1}{2}$. Count the periods, then use that as the exponent."
+  ],
+  "example": {
+   "problem": "A laptop costs $\\$900$ and loses 20% of its value each year. What is it worth after 2 years?",
+   "solution": "Losing 20% leaves 80%, so the factor is $0.8$. The model is $y = 900(0.8)^t$. After 2 years: $900(0.8)^2 = 900(0.64) = 576$ dollars."
+  },
+  "watchOut": "Taking the percent from the starting amount every time. Each change is based on the newest amount, so multiply by the factor again for each period."
+ },
+ "simplifying-radicals-alg1": {
+  "title": "Simplifying radicals",
+  "lessons": [
+   "simplifying-radicals-alg1",
+   "simplifying-radicals-algebra1",
+   "radical-operations-algebra1"
+  ],
+  "points": [
+   "Pull out the largest perfect square factor: $\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}$.",
+   "$\\sqrt{16}$ means the positive root only, so it is $4$ and not $\\pm 4$.",
+   "For variables (nonnegative), cut the exponent in half: $\\sqrt{x^6} = x^3$.",
+   "For fractions, take the root of the top and the bottom.",
+   "Multiply inside with inside: $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$. Add only after the roots match."
+  ],
+  "example": {
+   "problem": "Simplify $\\sqrt{63x^4}$ (with $x \\ge 0$).",
+   "solution": "Find perfect squares: $63 = 9 \\cdot 7$. So $\\sqrt{63x^4} = \\sqrt{9} \\cdot \\sqrt{7} \\cdot \\sqrt{x^4}$. Take the roots: $3 \\cdot \\sqrt{7} \\cdot x^2$. The answer is $3x^2\\sqrt{7}$."
+  },
+  "watchOut": "Leaving the perfect square outside without taking its root. $\\sqrt{50}$ is $5\\sqrt{2}$, not $25\\sqrt{2}$. Check with a decimal if you are not sure."
+ },
+ "arithmetic-geometric-sequences-alg1": {
+  "title": "Arithmetic and geometric sequences",
+  "lessons": [
+   "arithmetic-geometric-sequences-alg1"
+  ],
+  "points": [
+   "Arithmetic: add the same $d$ each time, $a_n = a_1 + (n - 1)d$. Geometric: multiply by the same $r$, $a_n = a_1 \\cdot r^{n-1}$.",
+   "Find $d$ by subtracting a term from the next one. Find $r$ by dividing the next term by the one before it. Either can be negative.",
+   "Arithmetic sum: $S_n = \\frac{n(a_1 + a_n)}{2}$. Geometric sum: $S_n = \\frac{a_1(1 - r^n)}{1 - r}$.",
+   "A recursive rule with $a_{n-1} + d$ is arithmetic. One with $r \\cdot a_{n-1}$ is geometric."
+  ],
+  "example": {
+   "problem": "Find the 15th term of $7, 11, 15, \\ldots$ and the sum of those 15 terms.",
+   "solution": "The difference is $d = 4$. From term 1 to term 15 there are 14 jumps: $a_{15} = 7 + 14(4) = 63$. The sum is $\\frac{15(7 + 63)}{2} = \\frac{15 \\cdot 70}{2} = 525$."
+  },
+  "watchOut": "Using $n$ instead of $n - 1$. Getting to the 5th term takes only 4 jumps, because you already start on term 1."
+ },
+ "radical-operations-algebra1": {
+  "title": "Adding, subtracting and multiplying radicals",
+  "lessons": [
+   "radical-operations-algebra1",
+   "simplifying-radicals-alg1",
+   "simplifying-radicals-algebra1"
+  ],
+  "points": [
+   "Add or subtract only like radicals, those with the same number inside: $3\\sqrt{2} + 5\\sqrt{2} = 8\\sqrt{2}$. The inside never changes.",
+   "Simplify first. $\\sqrt{2} + \\sqrt{8}$ becomes $\\sqrt{2} + 2\\sqrt{2} = 3\\sqrt{2}$.",
+   "To multiply, do outside times outside and inside times inside. $\\sqrt{a} \\cdot \\sqrt{a} = a$.",
+   "To rationalize a fraction, multiply top and bottom by the root in the denominator."
+  ],
+  "example": {
+   "problem": "Simplify $2\\sqrt{27} - \\sqrt{48} + \\sqrt{3}$.",
+   "solution": "$\\sqrt{27} = 3\\sqrt{3}$, so $2\\sqrt{27} = 6\\sqrt{3}$. Also $\\sqrt{48} = 4\\sqrt{3}$. Now combine: $6\\sqrt{3} - 4\\sqrt{3} + 1\\sqrt{3} = 3\\sqrt{3}$."
+  },
+  "watchOut": "Adding the numbers under the roots. $\\sqrt{9} + \\sqrt{16}$ is $3 + 4 = 7$, not $\\sqrt{25} = 5$. Simplify each root, then combine."
+ },
+ "ratios-rates-algebra1": {
+  "title": "Ratios and rates",
+  "lessons": [
+   "ratios-rates-algebra1",
+   "proportions-algebra1"
+  ],
+  "points": [
+   "Keep the order of the words: boys to girls is boys written before girls. Simplify by dividing every part by the same number.",
+   "A unit rate is the amount per 1. Divide by the thing after \"per,\" so miles per hour is miles divided by hours.",
+   "Part to part is different from part to whole. With red to blue $2:3$, there are 5 parts in all, and blue is $\\frac{3}{5}$ of them.",
+   "To find the better deal, compare the price of one unit."
+  ],
+  "example": {
+   "problem": "A paint mix uses blue and yellow in the ratio $3:5$. How much yellow is in 40 cups of the mix?",
+   "solution": "The total number of parts is $3 + 5 = 8$. Each part is $40 \\div 8 = 5$ cups. Yellow has 5 parts, so there are $5 \\cdot 5 = 25$ cups. Check: blue is 15 cups, and $15 + 25 = 40$."
+  },
+  "watchOut": "Using a part as if it were the total. If the ratio is $2:3$, the whole is 5 parts, so add the parts before you make a fraction of the total."
+ },
+ "proportions-algebra1": {
+  "title": "Solving proportions",
+  "lessons": [
+   "proportions-algebra1",
+   "ratios-rates-algebra1"
+  ],
+  "points": [
+   "If $\\frac{a}{b} = \\frac{c}{d}$, then $ad = bc$. Cross multiply, then divide.",
+   "A shortcut: find what one denominator (or numerator) was multiplied by, and do the same to its partner.",
+   "Set up word problems with matching units in matching places, like $\\frac{\\text{gallons}}{\\text{miles}} = \\frac{\\text{gallons}}{\\text{miles}}$.",
+   "Scale and similar shapes multiply. They never add.",
+   "Direct variation is $y = kx$. Inverse variation is $y = \\frac{k}{x}$."
+  ],
+  "example": {
+   "problem": "A recipe uses 3 cups of rice for 8 people. How many cups are needed for 20 people?",
+   "solution": "Match the units: $\\frac{3}{8} = \\frac{x}{20}$. Cross multiply: $8x = 60$. Divide by 8: $x = 7.5$ cups. Check: 20 people is $2.5$ times 8, and $2.5 \\cdot 3 = 7.5$."
+  },
+  "watchOut": "Adding the same amount to both parts. Going from 4 wide to 12 wide is times 3, not plus 8, so multiply the height by 3 too."
+ },
+ "percent-problems-algebra1": {
+  "title": "Percent problems",
+  "lessons": [
+   "percent-problems-algebra1",
+   "proportions-algebra1"
+  ],
+  "points": [
+   "Percent means out of 100. Divide by 100 to get a decimal: $7\\% = 0.07$.",
+   "Part = percent times whole. If the whole is missing, divide the part by the decimal.",
+   "Percent change is $\\frac{\\text{new} - \\text{original}}{\\text{original}}$. A decrease is negative.",
+   "Use one multiplier: 20% off is $\\times 0.80$, and a 5% tax is $\\times 1.05$. For a discount then tax, multiply by both.",
+   "To undo a 25% discount, divide by $0.75$."
+  ],
+  "example": {
+   "problem": "A jacket costs $\\$63$ after a 30% discount. What was the original price?",
+   "solution": "After 30% off you pay 70%, so $0.70x = 63$. Divide: $x = 63 \\div 0.70 = 90$ dollars. Check: 30% of 90 is 27, and $90 - 27 = 63$."
+  },
+  "watchOut": "Dividing by the new amount for percent change. Always compare with the original. From 200 to 250 is $\\frac{50}{200} = 25\\%$, not 20%."
+ },
+ "linear-regression-correlation-alg1": {
+  "title": "Linear regression and correlation",
+  "lessons": [
+   "linear-regression-correlation-alg1",
+   "outliers-in-data"
+  ],
+  "points": [
+   "$r$ goes from $-1$ to $1$. The sign gives the direction, and the distance from 0 gives the strength. $-0.85$ is strong.",
+   "$r^2$ is the share of the variation in $y$ that the line explains.",
+   "Residual = observed minus predicted. The best fit line makes the sum of squared residuals smallest, and it passes through $(\\bar{x}, \\bar{y})$.",
+   "Interpolation predicts inside the data range. Extrapolation goes outside it and is risky.",
+   "Correlation does not prove causation. Outliers can change $r$ a lot."
+  ],
+  "example": {
+   "problem": "A best fit line is $\\hat{y} = 4x + 50$, where $x$ is hours studied and $y$ is the score. Ana studied 6 hours and scored 79. Find her residual.",
+   "solution": "Predicted score: $\\hat{y} = 4(6) + 50 = 74$. Residual = observed minus predicted = $79 - 74 = 5$. It is positive, so Ana's point is above the line."
+  },
+  "watchOut": "Thinking a negative $r$ means weak. The sign is only the direction. $r = -0.9$ is stronger than $r = 0.6$."
+ },
+ "mean-median-mode-algebra1": {
+  "title": "Mean, median, mode and range",
+  "lessons": [
+   "mean-median-mode-algebra1",
+   "outliers-in-data"
+  ],
+  "points": [
+   "Mean: sum divided by how many. So the sum is mean times count, which helps you find a missing value.",
+   "Median: put the values in order and take the middle one. With an even count, average the two middle values.",
+   "Mode: the most frequent value. There can be two, or none. Range: max minus min.",
+   "The mean gets pulled toward a long tail or an outlier. Use the median for skewed data and the mean for symmetric data."
+  ],
+  "example": {
+   "problem": "Five quiz scores have a mean of 84. Four of them are 78, 90, 85 and 80. Find the fifth score and the median.",
+   "solution": "The sum must be $5 \\cdot 84 = 420$. The four known scores add to 333, so the fifth is $420 - 333 = 87$. In order: 78, 80, 85, 87, 90. The middle one is 85, so the median is 85."
+  },
+  "watchOut": "Finding the median of a list that is not in order. Sort it first, then count in from both ends to the middle."
+ },
+ "box-plots": {
+  "title": "Box plots and the five-number summary",
+  "lessons": [
+   "box-plots",
+   "outliers-in-data",
+   "mean-median-mode-algebra1"
+  ],
+  "points": [
+   "A box plot shows the minimum, Q1, median, Q3 and maximum. It does not show the mean or single data values.",
+   "The box is the middle 50%, so its length is $\\text{IQR} = Q3 - Q1$. Range is max minus min.",
+   "To find quartiles, find the median, then the median of each half. With an odd count, leave the median out of both halves.",
+   "The longer whisker points toward the skew. Outliers are dots more than $1.5 \\cdot \\text{IQR}$ from the box."
+  ],
+  "example": {
+   "problem": "Find the five-number summary and IQR of $3, 5, 8, 9, 12, 14, 20$.",
+   "solution": "The median is the 4th value, 9. The lower half is 3, 5, 8, so $Q1 = 5$. The upper half is 12, 14, 20, so $Q3 = 14$. The summary is 3, 5, 9, 14, 20. The IQR is $14 - 5 = 9$."
+  },
+  "watchOut": "Thinking a longer section holds more data. Each of the four sections holds about 25% of the values. Longer just means more spread out."
+ },
+ "outliers-in-data": {
+  "title": "Outliers and how they affect data",
+  "lessons": [
+   "outliers-in-data",
+   "box-plots",
+   "mean-median-mode-algebra1"
+  ],
+  "points": [
+   "An outlier is far from the rest of the data. The usual test: below $Q1 - 1.5 \\cdot \\text{IQR}$ or above $Q3 + 1.5 \\cdot \\text{IQR}$. A z-score above 3 is another sign.",
+   "Outliers change the mean, range, standard deviation and $r$ a lot. The median and IQR barely move, so they are called robust.",
+   "A high outlier pulls the mean up and a low one pulls it down.",
+   "Check for mistakes before you remove one. It may be a real, rare value."
+  ],
+  "example": {
+   "problem": "A data set has $Q1 = 20$ and $Q3 = 32$. Is 52 an outlier? Is 5?",
+   "solution": "$\\text{IQR} = 32 - 20 = 12$, and $1.5 \\cdot 12 = 18$. The fences are $20 - 18 = 2$ and $32 + 18 = 50$. Since $52 > 50$, it is an outlier. Since 5 is above 2, it is not."
+  },
+  "watchOut": "Adding $1.5 \\cdot \\text{IQR}$ to the median or mean. The fences start at the edges of the box, so use $Q1$ and $Q3$."
+ }
+}

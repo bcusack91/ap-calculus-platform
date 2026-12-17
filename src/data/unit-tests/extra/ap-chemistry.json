@@ -1,0 +1,171 @@
+[
+ {
+  "question": "Pentane and 2,2-dimethylpropane are both nonpolar and both have the formula C₅H₁₂. Pentane is a long chain and boils at 36 °C. 2,2-Dimethylpropane is nearly spherical and boils at 10 °C. Which explanation is best?",
+  "options": [
+   "Pentane molecules have more electrons, so their dispersion forces are stronger.",
+   "Pentane molecules form hydrogen bonds between chains, and spheres cannot.",
+   "Pentane molecules touch over more surface, so their dispersion forces are stronger.",
+   "Pentane molecules have stronger covalent bonds, which must break to boil."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Both molecules have the same formula, so they have the same number of electrons, and both have only London dispersion forces. The long chains can line up and touch over a larger area, which makes the attractions stronger. C–H bonds cannot take part in hydrogen bonding, and no covalent bonds break when a liquid boils.",
+  "domain": "bonding",
+  "topicSlug": "types-intermolecular-forces"
+ },
+ {
+  "question": "Which substance cannot form hydrogen bonds between its own molecules in the pure liquid, but can form hydrogen bonds with water molecules?",
+  "options": [
+   "CH₃OCH₃",
+   "CH₃NH₂",
+   "CH₃CH₂CH₃",
+   "HOCH₂CH₂OH"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In CH₃OCH₃ every H is bonded to C, so the molecules have no H to donate to each other. The O atom still has lone pairs that can accept a hydrogen bond from water. Propane, CH₃CH₂CH₃, has no N, O or F at all, so it cannot hydrogen-bond with water either.",
+  "domain": "bonding",
+  "topicSlug": "types-intermolecular-forces"
+ },
+ {
+  "question": "The solubility of a salt is 110 g per 100 g of water at 60 °C and 32 g per 100 g of water at 20 °C. A saturated solution is made with 50.0 g of water at 60 °C and then cooled to 20 °C. What mass of salt crystallizes?",
+  "options": [
+   "78 g",
+   "16 g",
+   "55 g",
+   "39 g"
+  ],
+  "correctAnswer": 3,
+  "explanation": "With 50.0 g of water, 55 g of salt dissolves at 60 °C but only 16 g stays dissolved at 20 °C. So 55 − 16 = 39 g crystallizes. The answer 78 g is the difference for 100 g of water, and 16 g is the mass that stays in solution.",
+  "domain": "bonding",
+  "topicSlug": "solutions-solubility"
+ },
+ {
+  "question": "Methanol, CH₃OH, mixes with water in all proportions, but only about 0.6 g of 1-hexanol, CH₃(CH₂)₅OH, dissolves in 100 g of water. Which explanation is best?",
+  "options": [
+   "1-Hexanol has no polar group, so it cannot form hydrogen bonds with water.",
+   "The long nonpolar chain of 1-hexanol disrupts hydrogen bonds among water molecules.",
+   "1-Hexanol has weaker dispersion forces than methanol, so its molecules stay apart.",
+   "The covalent bonds in 1-hexanol are too strong for water molecules to break."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both molecules have an –OH group that can hydrogen-bond with water. In 1-hexanol most of the molecule is a nonpolar chain, and fitting it in breaks up water–water hydrogen bonds without replacing them with anything as strong. Saying it has no polar group ignores the –OH. Dissolving does not break covalent bonds.",
+  "domain": "bonding",
+  "topicSlug": "solutions-solubility"
+ },
+ {
+  "question": "A rigid 3.0 L flask of N₂ at 2.0 atm is connected by a closed valve to a rigid 1.0 L flask of He at 4.0 atm. The valve is opened at constant temperature. What is the final total pressure?",
+  "options": [
+   "3.0 atm",
+   "6.0 atm",
+   "2.5 atm",
+   "1.5 atm"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each gas spreads into 4.0 L. N₂ becomes $2.0 \\times \\frac{3.0}{4.0} = 1.5$ atm and He becomes $4.0 \\times \\frac{1.0}{4.0} = 1.0$ atm, for a total of 2.5 atm. Averaging the two starting pressures gives 3.0 atm, but that works only if the flasks are the same size.",
+  "domain": "bonding",
+  "topicSlug": "ideal-gas-law"
+ },
+ {
+  "question": "A rigid container holds CO at 2.0 atm and O₂ at 2.0 atm. They react completely by 2CO(g) + O₂(g) → 2CO₂(g), and the container returns to its original temperature. What is the final total pressure?",
+  "options": [
+   "3.0 atm",
+   "4.0 atm",
+   "2.0 atm",
+   "1.0 atm"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At constant volume and temperature, pressure is proportional to moles. CO is limiting: 2.0 atm of CO uses 1.0 atm of O₂ and makes 2.0 atm of CO₂. With 1.0 atm of O₂ left over, the total is 3.0 atm. The answer 2.0 atm counts only the CO₂ and forgets the extra O₂.",
+  "domain": "bonding",
+  "topicSlug": "ideal-gas-law"
+ },
+ {
+  "question": "How much heat is released when 9.00 g of steam at 100.0 °C condenses and the water then cools to 40.0 °C? ($\\Delta H_{vap} = 40.7$ kJ/mol, $c = 4.18$ J/(g·°C), molar mass = 18.0 g/mol)",
+  "options": [
+   "20.4 kJ",
+   "18.1 kJ",
+   "2.26 kJ",
+   "22.6 kJ"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Condensing 0.500 mol releases $0.500 \\times 40.7 = 20.35$ kJ. Cooling the water releases $(9.00)(4.18)(60.0) = 2257$ J, or 2.26 kJ. Both steps release heat, so add them: 22.6 kJ. Stopping at 20.4 kJ counts only the condensation, and 18.1 kJ comes from subtracting the two steps.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "A 20.0 g piece of ice at 0.0 °C is placed in 200. g of water at 30.0 °C in an insulated cup. All the ice melts. What is the final temperature? ($\\Delta H_{fus} = 334$ J/g, $c = 4.18$ J/(g·°C))",
+  "options": [
+   "27.3 °C",
+   "20.0 °C",
+   "22.0 °C",
+   "15.0 °C"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Heat lost by the warm water equals heat to melt the ice plus heat to warm the melted ice: $(200.)(4.18)(30.0 - T) = (20.0)(334) + (20.0)(4.18)(T)$. This gives $T = 20.0$ °C. Leaving out the warming of the melted ice gives 22.0 °C. Leaving out the melting step gives 27.3 °C.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "A pure solid is heated at a constant rate. The solid warms by 30 °C in 2.0 minutes, then melts for 8.0 minutes, and then the liquid warms by 30 °C in 5.0 minutes. Which conclusion is supported?",
+  "options": [
+   "The specific heat of the liquid is 2.5 times that of the solid.",
+   "The specific heat of the solid is 2.5 times that of the liquid.",
+   "The average kinetic energy of the particles rises most during melting.",
+   "The sample takes in no energy during the 8.0 minutes of melting."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The mass, the heating rate and $\\Delta T$ are the same for both phases, so the heat absorbed is proportional to the time. The liquid needs $\\frac{5.0}{2.0} = 2.5$ times as much heat for the same rise, so its specific heat is 2.5 times larger. During melting the sample still absorbs energy, but the temperature and the average kinetic energy stay constant.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "On a cold night, growers spray orange trees with water. As the water freezes on the fruit, the fruit stays near 0 °C and does not get colder. Why does this work?",
+  "options": [
+   "Freezing absorbs heat from the air and passes it on to the fruit.",
+   "Ice has a higher temperature than liquid water at the freezing point.",
+   "Freezing releases heat, because attractions form as the solid is made.",
+   "Water molecules gain kinetic energy as they lock into the solid."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Freezing is exothermic: molecules settle into a lower-energy arrangement with stronger attractions, and the energy they give up warms the fruit. At 0 °C, ice and liquid water have the same temperature and the same average kinetic energy. If freezing absorbed heat, it would make the fruit colder.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "The table shows enthalpies of vaporization for three liquids made of small molecules.\n\n| Liquid | $\\Delta H_{vap}$ (kJ/mol) |\n|---|---|\n| P | 8.2 |\n| Q | 26.5 |\n| R | 43.8 |\n\nWhich prediction is best supported?",
+  "options": [
+   "P has the highest boiling point of the three liquids.",
+   "R has the highest vapor pressure at a given temperature.",
+   "Q releases more heat than R when one mole condenses.",
+   "R has the lowest vapor pressure at a given temperature."
+  ],
+  "correctAnswer": 3,
+  "explanation": "A large $\\Delta H_{vap}$ means strong attractions between molecules. Fewer molecules of R can escape the liquid at a given temperature, so its vapor pressure is the lowest and its boiling point is the highest. Condensing releases the same amount that vaporizing takes in, so R releases more heat per mole than Q.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "For a certain substance, $\\Delta H_{fus} = 9.8$ kJ/mol and the enthalpy of sublimation (solid to gas) is 44.0 kJ/mol, both at the same temperature. How much heat is released when 0.500 mol of the gas condenses to a liquid at this temperature?",
+  "options": [
+   "22.0 kJ",
+   "26.9 kJ",
+   "17.1 kJ",
+   "4.9 kJ"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Subliming gets the substance to the same place as melting and then vaporizing, so $44.0 = 9.8 + \\Delta H_{vap}$ and $\\Delta H_{vap} = 34.2$ kJ/mol. Condensing 0.500 mol releases $0.500 \\times 34.2 = 17.1$ kJ. The answer 22.0 kJ is for the gas going straight to a solid, and 26.9 kJ adds the two values instead of subtracting.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ },
+ {
+  "question": "A 250 W heater (250 J/s) warms 50.0 g of ethanol that starts at 28.0 °C in an open, insulated container. Ethanol boils at 78.0 °C. What mass of ethanol has boiled away after 60.0 s? ($c = 2.44$ J/(g·°C), $\\Delta H_{vap} = 38.6$ kJ/mol, molar mass = 46.07 g/mol)",
+  "options": [
+   "17.9 g",
+   "10.6 g",
+   "7.28 g",
+   "0.231 g"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The heater supplies $250 \\times 60.0 = 15{,}000$ J. Warming the liquid to 78.0 °C takes $(50.0)(2.44)(50.0) = 6100$ J, which leaves 8900 J to vaporize it. That is $\\frac{8.90}{38.6} = 0.231$ mol, or 10.6 g. The answer 17.9 g uses all 15,000 J for boiling and skips the warming step.",
+  "domain": "thermochemistry",
+  "topicSlug": "properties-states-matter"
+ }
+]

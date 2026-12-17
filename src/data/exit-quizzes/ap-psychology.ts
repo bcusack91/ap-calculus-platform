@@ -612,7 +612,7 @@ export const apPsychQuestionPool: APPsychQuestion[] = [
   },
   {
     question: 'One early view held that people feel afraid only after they notice their own racing heart. Which finding would best SUPPORT the idea that the physiological response comes before the emotion?',
-    options: ['Forcing a smile by holding a pen in the teeth makes cartoons seem funnier', 'People report fear and a racing heart at exactly the same moment', 'People feel an emotion only after they choose a label for their arousal', 'People in every culture recognize facial expressions of anger and fear'],
+    options: ['People who deliberately pose a smile report feeling slightly happier afterward', 'People report fear and a racing heart at exactly the same moment', 'People feel an emotion only after they choose a label for their arousal', 'People in every culture recognize facial expressions of anger and fear'],
     correctAnswer: 0,
     explanation: 'The facial-feedback hypothesis, that changing the face changes the feeling, supports theories in which the physiological experience comes before the cognitive appraisal (CED 4.7.A.1). Simultaneous fear and arousal fits a different sequence, a required label stresses cognition, and universal recognition concerns expression rather than sequence.',
     difficulty: 'medium',

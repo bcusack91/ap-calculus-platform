@@ -6,11 +6,11 @@ import { AP_BIOLOGY_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-biology'
 export const metadata: Metadata = {
   title: 'AP Biology Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any AP Biology unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any AP Biology unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-bio-unit-tests' },
   openGraph: {
     title: 'AP Biology Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP Biology. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP Biology. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-bio-unit-tests',
   },
 }

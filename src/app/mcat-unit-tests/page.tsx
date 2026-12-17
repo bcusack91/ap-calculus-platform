@@ -6,11 +6,11 @@ import { MCAT_UNIT_TESTS_CONFIG } from '@/data/unit-tests/mcat'
 export const metadata: Metadata = {
   title: 'MCAT Subject Tests | Study Mondo',
   description:
-    'Drill any MCAT subject area — General Chemistry, Organic Chemistry, Physics, Biochemistry, Organ Systems, Psych/Soc, or CARS on its own. Each has 4 different test variations so you can retake until you master it.',
+    'Drill any MCAT subject area — General Chemistry, Organic Chemistry, Physics, Biochemistry, Organ Systems, Psych/Soc, or CARS on its own. Each has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/mcat-unit-tests' },
   openGraph: {
     title: 'MCAT Subject Tests',
-    description: 'Focused, subject-by-subject MCAT practice. 4 variations each.',
+    description: 'Focused, subject-by-subject MCAT practice. 4 versions each.',
     url: 'https://www.studymondo.com/mcat-unit-tests',
   },
 }

@@ -1,5 +1,7 @@
 import { aasQuestionPool } from '@/data/exit-quizzes/ap-african-american-studies'
 import type { CourseUnitTestConfig, UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-african-american-studies.json'
 
 export const AP_AAS_UNITS: UnitDef[] = [
   { id: 'origins-diaspora', unitNumber: 1, name: 'Unit 1: Origins of the African Diaspora', shortName: 'Origins of Diaspora', description: 'Early African societies, trade, and the origins of the African diaspora.', topicSlugs: ['origins-diaspora'], exam_weight: '20–25%', color: 'from-amber-500 to-orange-500', icon: '🌍' },
@@ -14,5 +16,5 @@ export const AP_AAS_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP African American Studies',
   unitTestRoute: '/ap-aas-unit-tests',
   units: AP_AAS_UNITS,
-  pool: aasQuestionPool,
+  pool: [...aasQuestionPool, ...asAdded(added)],
 }

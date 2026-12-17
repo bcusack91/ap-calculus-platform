@@ -157,7 +157,7 @@ async function build(courseSlug: ApToolCourse): Promise<ApUnitTestCourse> {
       topicSlug: topic ?? canonicalApTopicSlug(courseSlug, q.topicSlug),
       unitId: q.domain,
       unitLabel: unitName.get(q.domain) ?? q.domain,
-      exitPool: !supplementSet.has(q) && !supplementStems.has(q.question),
+      exitPool: !q.addedIn && !supplementSet.has(q) && !supplementStems.has(q.question),
       served: topic !== null,
     }
     items.push(item)

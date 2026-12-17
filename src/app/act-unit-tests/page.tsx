@@ -6,11 +6,11 @@ import { ACT_UNIT_TESTS_CONFIG } from '@/data/unit-tests/act'
 export const metadata: Metadata = {
   title: 'ACT Unit Tests | Study Mondo',
   description:
-    'Drill one ACT section at a time — English, Math, Reading, or Science. Each section has 4 different test variations so you can retake until you master it.',
+    'Drill one ACT section at a time — English, Math, Reading, or Science. Each section has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/act-unit-tests' },
   openGraph: {
     title: 'ACT Unit Tests',
-    description: 'Focused, section-by-section ACT practice. 4 variations each.',
+    description: 'Focused, section-by-section ACT practice. 4 versions each.',
     url: 'https://www.studymondo.com/act-unit-tests',
   },
 }

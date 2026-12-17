@@ -1,0 +1,712 @@
+{
+ "types-data-sampling": {
+  "title": "Types of variables, populations and samples",
+  "lessons": [
+   "types-data-sampling",
+   "sampling-methods"
+  ],
+  "points": [
+   "**Categorical** variables put individuals in groups (nominal has no order, ordinal does). **Quantitative** variables are numbers you can average: discrete if counted, continuous if measured.",
+   "The **observational unit** is who or what you collect data on. The **variable** is what you record about it.",
+   "A **parameter** describes a population, and a **statistic** describes a sample. Statistics change from sample to sample.",
+   "A **census** measures everyone, which is realistic only for a small population.",
+   "Set the investigative question before you collect data, and name the variable and the population in it."
+  ],
+  "example": {
+   "problem": "A biologist weighs 60 randomly chosen trout from a lake of 5,000 trout and finds a mean of 412 grams. Name the observational unit, the variable, and say whether 412 is a parameter or a statistic.",
+   "solution": "Each trout is a unit. The variable is weight in grams, which is quantitative and continuous. The 412 comes from 60 of the 5,000 trout, so it describes a sample and is a statistic."
+  },
+  "watchOut": "Numbers are not always quantitative. A ZIP code or jersey number is only a label. Ask whether an average would mean anything."
+ },
+ "displaying-distributions-graphs": {
+  "title": "Choosing and reading graphs of data",
+  "lessons": [
+   "displaying-distributions-graphs",
+   "describing-distributions"
+  ],
+  "points": [
+   "One quantitative variable: histogram, dotplot, stemplot or boxplot. Categories: bar chart, or a pie chart when the parts make one whole.",
+   "Two categorical variables: segmented bar chart or mosaic plot. In a mosaic plot, the column width shows the size of the group.",
+   "Use **relative** frequencies (count divided by total) when the groups have different sizes.",
+   "A boxplot hides peaks, gaps and clusters. Very wide histogram bins can hide them too.",
+   "The side with the long tail names the skew. Always read the key on a stemplot."
+  ],
+  "example": {
+   "problem": "A boxplot of wait times has minimum 2, $Q_1 = 5$, median 6, $Q_3 = 12$ and maximum 30 minutes. What shape does it suggest?",
+   "solution": "Compare the two sides of the median. The lower half covers 2 to 6, only 4 minutes. The upper half covers 6 to 30, which is 24 minutes. The long stretch is on the high side, so the distribution looks skewed right."
+  },
+  "watchOut": "Skew is named for the tail, not for the tall bars. Most scores high with a few trailing down low is skewed left."
+ },
+ "describing-distributions": {
+  "title": "Describing and comparing distributions",
+  "lessons": [
+   "describing-distributions",
+   "measures-of-center",
+   "measures-of-spread"
+  ],
+  "points": [
+   "Describe shape, center, variability and unusual features (outliers, gaps, clusters), always in context with units.",
+   "The mean gets pulled toward the tail. Skewed right: mean is usually above the median. Skewed left: mean is usually below it.",
+   "Skewed or with outliers: report the median and IQR. Roughly symmetric: the mean and standard deviation are fine.",
+   "Two peaks (bimodal) often mean two groups are mixed together.",
+   "To compare, use words like \"higher\" or \"more variable\" for both center and spread, and name both groups."
+  ],
+  "example": {
+   "problem": "Gym A visits have median 45 minutes and IQR 8. Gym B visits have median 38 minutes and IQR 20. Compare them.",
+   "solution": "Center: a typical visit is longer at Gym A, with a median of 45 minutes against 38 at Gym B. Variability: visit lengths vary more at Gym B, with an IQR of 20 minutes against 8 at Gym A."
+  },
+  "watchOut": "Listing numbers for each group is not a comparison. Write a sentence that says which one is larger, and keep the units and the context."
+ },
+ "measures-of-spread": {
+  "title": "Standard deviation, IQR and outliers",
+  "lessons": [
+   "measures-of-spread",
+   "measures-of-center"
+  ],
+  "points": [
+   "$\\text{IQR} = Q_3 - Q_1$ is the spread of the middle 50% of the data. It is resistant to outliers. The range and standard deviation are not.",
+   "The standard deviation is the typical distance of values from the mean, in the same units as the data. Variance is its square.",
+   "Outlier rule: below $Q_1 - 1.5\\,\\text{IQR}$ or above $Q_3 + 1.5\\,\\text{IQR}$.",
+   "Adding a constant does not change any measure of spread. Multiplying by $c$ multiplies the SD, IQR and range by $|c|$.",
+   "Compare values from different groups with $z = \\frac{x - \\text{mean}}{\\text{SD}}$."
+  ],
+  "example": {
+   "problem": "A data set has five-number summary 8, 20, 26, 32, 55. Is the maximum an outlier?",
+   "solution": "$\\text{IQR} = 32 - 20 = 12$ and $1.5 \\times 12 = 18$. The upper fence is $32 + 18 = 50$. Since $55 > 50$, the maximum is an outlier."
+  },
+  "watchOut": "Build the fences from the quartiles, not from the median or the mean. Students often compute $1.5 \\times \\text{IQR}$ and forget to add it to $Q_3$."
+ },
+ "measures-of-center": {
+  "title": "Mean, median and percentiles",
+  "lessons": [
+   "measures-of-center",
+   "describing-distributions"
+  ],
+  "points": [
+   "Mean = sum of the values divided by $n$. So sum = mean times $n$, which helps when a value is added.",
+   "The median is in position $\\frac{n+1}{2}$ after you put the data in order. For an even $n$, average the two middle values. $Q_1$ is the median of the lower half.",
+   "The median resists outliers and the mean does not.",
+   "Adding $k$ to every value adds $k$ to the mean and median. Multiplying by $c$ multiplies them by $c$.",
+   "The 80th percentile means 80% of values are at or below that one. Deviations from the mean add to 0."
+  ],
+  "example": {
+   "problem": "The mean of 6 package weights is 10 pounds. One 4-pound package is removed. What is the new mean?",
+   "solution": "Original total: $6 \\times 10 = 60$ pounds. After removing 4 pounds the total is 56, with 5 packages left. New mean: $56 \\div 5 = 11.2$ pounds."
+  },
+  "watchOut": "For a frequency table, multiply each value by its count before adding, and divide by the total count. Do not divide by the number of rows."
+ },
+ "normal-distributions": {
+  "title": "Normal distributions and z-scores",
+  "lessons": [
+   "normal-distributions",
+   "continuous-random-variables"
+  ],
+  "points": [
+   "$z = \\frac{x - \\mu}{\\sigma}$ tells how many standard deviations a value is above (positive) or below (negative) the mean.",
+   "Empirical rule: about 68% of values lie within 1 SD of the mean, 95% within 2, and 99.7% within 3.",
+   "To find a value from a percentile, look up $z$ and use $x = \\mu + z\\sigma$.",
+   "The standard normal has mean 0 and SD 1.",
+   "To compare values from two different groups, compare their z-scores. If lower is better, as in race times, the smaller $z$ wins."
+  ],
+  "example": {
+   "problem": "Commute times are approximately normal with mean 30 minutes and SD 6. What percent of commutes last more than 42 minutes?",
+   "solution": "$z = \\frac{42 - 30}{6} = 2$. About 95% of values are within 2 SDs, which leaves 5% for both tails. The curve is symmetric, so the upper tail holds about 2.5%."
+  },
+  "watchOut": "Read which side you need. A table gives the area to the left, so subtract from 1 for \"more than\". A quick sketch with shading prevents this slip."
+ },
+ "sampling-methods": {
+  "title": "Sampling methods",
+  "lessons": [
+   "sampling-methods",
+   "types-data-sampling"
+  ],
+  "points": [
+   "**SRS:** every group of size $n$ is equally likely. Number everyone, use a random generator and skip repeats.",
+   "**Stratified:** split into groups of similar individuals, then take a random sample from **every** group. This lowers variability.",
+   "**Cluster:** randomly choose some groups and survey **everyone** in them. It is cheap, but less precise if groups are alike inside.",
+   "**Systematic:** random start, then every $k$th individual, with $k = \\frac{N}{n}$.",
+   "The sampling frame is the list the sample is drawn from."
+  ],
+  "example": {
+   "problem": "A hotel has 12 floors with 20 rooms each. Plan A surveys 2 random rooms on every floor. Plan B surveys all rooms on 2 random floors. Name each method.",
+   "solution": "Plan A samples some rooms from every floor, so it is stratified by floor. Plan B picks whole floors and surveys every room on them, so it is a cluster sample."
+  },
+  "watchOut": "Stratified takes some from all groups. Cluster takes all from some groups. Say that line to yourself before you pick one."
+ },
+ "observational-vs-experiments": {
+  "title": "Observational studies and experiments",
+  "lessons": [
+   "observational-vs-experiments",
+   "experimental-design"
+  ],
+  "points": [
+   "In an **experiment**, the researcher imposes treatments. In an **observational study**, the researcher only records what people already do.",
+   "Only random **assignment** supports cause and effect. Random **selection** lets you generalize to the population.",
+   "A **confounding variable** is related to both the explanatory and the response variable, so their effects cannot be separated.",
+   "Prospective studies follow subjects forward. Retrospective studies look back at records.",
+   "Simpson's paradox: a trend in every group reverses when the groups are combined."
+  ],
+  "example": {
+   "problem": "Researchers randomly select 800 adults and find that those who own dogs have lower stress. Can they say dogs lower stress in adults?",
+   "solution": "The adults were randomly selected, so the link can be generalized to the population. Nobody was assigned a dog, so this is an observational study. Exercise or income could explain the difference. There is an association, not proof of a cause."
+  },
+  "watchOut": "Do not mix up the two kinds of random. Selection is about who the results apply to. Assignment is about whether the treatment caused the result."
+ },
+ "experimental-design": {
+  "title": "Designing experiments",
+  "lessons": [
+   "experimental-design",
+   "observational-vs-experiments"
+  ],
+  "points": [
+   "A good experiment has comparison, random assignment, replication (enough units) and control of other variables.",
+   "Random assignment makes the groups roughly alike apart from the treatment, so confounding variables balance out.",
+   "**Block design:** group similar units first, then randomly assign treatments inside each block. This removes variation caused by the blocking variable.",
+   "**Matched pairs:** each subject gets both treatments in random order, or similar subjects are paired.",
+   "A placebo controls for the placebo effect. Double-blind means neither subjects nor evaluators know who got what."
+  ],
+  "example": {
+   "problem": "A coach wants to compare two warm-ups using 24 sprinters and 16 distance runners. Describe a block design.",
+   "solution": "Block by type of runner. Randomly assign 12 sprinters to each warm-up, then randomly assign 8 distance runners to each warm-up. Compare the results within each block, so the type of runner does not hide the effect of the warm-up."
+  },
+  "watchOut": "Blocking is not the same as stratifying. Strata are for choosing a **sample**. Blocks are for assigning **treatments**. Also, units are never randomly assigned to blocks."
+ },
+ "bias-sampling-surveys": {
+  "title": "Bias in samples and surveys",
+  "lessons": [
+   "bias-sampling-surveys",
+   "sampling-methods"
+  ],
+  "points": [
+   "**Undercoverage:** some people have no chance of being chosen (only landlines, only homeowners).",
+   "**Nonresponse:** people who were chosen cannot be reached or refuse. Follow up with them to reduce it.",
+   "**Voluntary response:** people choose themselves, so strong opinions are overrepresented.",
+   "**Response bias:** answers are pushed off the truth by leading wording, an interviewer or a sensitive topic.",
+   "A bigger sample reduces variability, but it does not fix bias. Explain bias by saying who or what is missed and which way the estimate is off."
+  ],
+  "example": {
+   "problem": "A library emails a survey to 900 randomly chosen members about adding evening hours, and 120 reply. What is the likely bias and its direction?",
+   "solution": "The 900 were chosen at random, but 780 did not answer, so this is nonresponse bias. Members who want evening hours are more likely to reply, so the sample proportion in favor is probably too high."
+  },
+  "watchOut": "Nonresponse means the person was **selected** but did not answer. Undercoverage means the person could never have been selected. Ask whether they were on the list."
+ },
+ "basic-probability-rules": {
+  "title": "Basic probability rules",
+  "lessons": [
+   "basic-probability-rules",
+   "independence"
+  ],
+  "points": [
+   "All probabilities in a model add to 1, and $P(A') = 1 - P(A)$.",
+   "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. If the events are mutually exclusive, the overlap is 0.",
+   "For $n$ independent trials, $P(\\text{at least one}) = 1 - (1 - p)^n$.",
+   "The law of large numbers: over many trials, the relative frequency settles near the true probability. A simulation estimates a probability with successes divided by trials.",
+   "Count outcomes by multiplying: two dice have $6 \\times 6 = 36$."
+  ],
+  "example": {
+   "problem": "In a class, 45% of students take art, 30% take music and 12% take both. What is the probability that a random student takes neither?",
+   "solution": "Find the union: $0.45 + 0.30 - 0.12 = 0.63$. Neither is the complement: $1 - 0.63 = 0.37$."
+  },
+  "watchOut": "When you add two probabilities, ask whether both can happen at once. If they can, subtract the overlap once, because it was counted twice."
+ },
+ "conditional-probability": {
+  "title": "Conditional probability",
+  "lessons": [
+   "conditional-probability",
+   "independence",
+   "basic-probability-rules"
+  ],
+  "points": [
+   "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$. The condition after the bar is the new total.",
+   "In a two-way table, use only the row or column named after the word \"given\".",
+   "Multiplication rule: $P(A \\cap B) = P(A) \\cdot P(B \\mid A)$. Without replacement, the second fraction changes.",
+   "On a tree, multiply along a branch and add the branches that lead to the same result.",
+   "To reverse a condition, divide one branch by the sum of all branches with that result."
+  ],
+  "example": {
+   "problem": "A store gets 70% of its phones from supplier X and 30% from Y. 2% of X phones and 6% of Y phones are returned. If a phone is returned, what is the probability it came from Y?",
+   "solution": "X and returned: $0.70 \\times 0.02 = 0.014$. Y and returned: $0.30 \\times 0.06 = 0.018$. All returned: $0.032$. So $P(Y \\mid \\text{returned}) = \\frac{0.018}{0.032} = 0.5625$."
+  },
+  "watchOut": "$P(A \\mid B)$ and $P(B \\mid A)$ are different. Most people with a rare disease may test positive, while most positives can still be healthy people."
+ },
+ "independence": {
+  "title": "Independent events",
+  "lessons": [
+   "independence",
+   "conditional-probability"
+  ],
+  "points": [
+   "$A$ and $B$ are independent when knowing one does not change the other: $P(A \\mid B) = P(A)$.",
+   "Two equal checks: is $P(A \\cap B) = P(A) \\cdot P(B)$? Is the rate the same in every group of a two-way table?",
+   "Multiply probabilities directly only when events are independent.",
+   "If $A$ and $B$ are independent, so are $A$ and not $B$.",
+   "Mutually exclusive events with nonzero probabilities are never independent, since one happening rules out the other. Draws without replacement are not independent."
+  ],
+  "example": {
+   "problem": "$P(A) = 0.5$, $P(B) = 0.6$ and $P(A \\cup B) = 0.8$. Are $A$ and $B$ independent?",
+   "solution": "Find the overlap: $0.5 + 0.6 - 0.8 = 0.3$. Compare it with the product: $0.5 \\times 0.6 = 0.30$. They match, so $A$ and $B$ are independent."
+  },
+  "watchOut": "Independent does not mean \"cannot happen together\". That is mutually exclusive. Independent events can overlap, and they do so exactly $P(A) \\cdot P(B)$ of the time."
+ },
+ "discrete-random-variables": {
+  "title": "Discrete random variables",
+  "lessons": [
+   "discrete-random-variables",
+   "mean-sd-random-variables"
+  ],
+  "points": [
+   "A random variable gives a number to each outcome of a random process. Discrete means you can list its values, usually counts.",
+   "A valid distribution has every probability between 0 and 1 and a total of exactly 1. Use that total to find a missing one.",
+   "$E(X) = \\sum x \\cdot P(x)$, the long-run average. It need not be a possible value.",
+   "From cumulative values, $P(X = 3) = P(X \\leq 3) - P(X \\leq 2)$.",
+   "A long right tail pulls the mean above the median."
+  ],
+  "example": {
+   "problem": "$X$ has $P(0) = 0.4$, $P(1) = 0.3$, $P(2) = 0.2$ and $P(5) = k$. Find $k$ and $E(X)$.",
+   "solution": "The probabilities add to 1, so $k = 1 - 0.9 = 0.1$. Then $E(X) = 0(0.4) + 1(0.3) + 2(0.2) + 5(0.1) = 0.3 + 0.4 + 0.5 = 1.2$."
+  },
+  "watchOut": "Check whether the endpoint counts. $P(X < 3)$ leaves 3 out, while $P(X \\leq 3)$ includes it. For a discrete variable this changes the answer."
+ },
+ "binomial-distribution": {
+  "title": "Binomial distribution",
+  "lessons": [
+   "binomial-distribution",
+   "discrete-random-variables"
+  ],
+  "points": [
+   "Binomial needs four things: two outcomes, a fixed number of trials $n$, independent trials and the same $p$ each time.",
+   "$P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$",
+   "$\\mu = np$ and $\\sigma = \\sqrt{np(1 - p)}$. The mean is a long-run average over many sets of $n$ trials.",
+   "$P(X \\geq 1) = 1 - (1 - p)^n$. Use complements for \"at least\".",
+   "Sampling without replacement is fine if the sample is less than 10% of the population."
+  ],
+  "example": {
+   "problem": "15% of a large shipment of mugs are chipped. In a random sample of 8 mugs, what is the probability that exactly 1 is chipped?",
+   "solution": "$n = 8$, $p = 0.15$ and $k = 1$. $P(X = 1) = \\binom{8}{1}(0.15)^1(0.85)^7 = 8(0.15)(0.3206) \\approx 0.385$."
+  },
+  "watchOut": "$np(1 - p)$ is the variance. Take the square root to get the standard deviation. And do not forget the $\\binom{n}{k}$ that counts the arrangements."
+ },
+ "continuous-random-variables": {
+  "title": "Continuous random variables and density curves",
+  "lessons": [
+   "continuous-random-variables",
+   "normal-distributions"
+  ],
+  "points": [
+   "Probability is the **area** under the density curve over an interval. The total area is 1 and the curve is never below 0.",
+   "One exact value has probability 0, so $P(X \\leq 5) = P(X < 5)$.",
+   "Uniform on $[a, b]$: probability = (length of the interval you want) divided by $(b - a)$.",
+   "For normal curves, use $z = \\frac{x - \\mu}{\\sigma}$. A larger $\\sigma$ makes the curve shorter and wider, but it stays symmetric.",
+   "Going from a percent to a value: $x = \\mu + z\\sigma$."
+  ],
+  "example": {
+   "problem": "A bus arrives at a random time, uniform from 0 to 15 minutes. What is the probability that you wait more than 9 minutes?",
+   "solution": "The height of the density is $\\frac{1}{15}$. The interval from 9 to 15 is 6 long. Area: $6 \\times \\frac{1}{15} = 0.4$."
+  },
+  "watchOut": "The height of a density curve is not a probability. Only the area over an interval is, so always find a width as well."
+ },
+ "mean-sd-random-variables": {
+  "title": "Mean and standard deviation of a random variable",
+  "lessons": [
+   "mean-sd-random-variables",
+   "discrete-random-variables"
+  ],
+  "points": [
+   "Mean: $\\mu = E(X) = \\sum x \\cdot P(x)$. Multiply each value by its probability and add.",
+   "Variance: $\\sigma^2 = \\sum (x - \\mu)^2 P(x)$. The SD is its square root, the typical distance from the mean.",
+   "Expected **net** gain subtracts the cost: expected payout minus the price.",
+   "Interpret $E(X)$ as the average over many, many repetitions, not as what happens next time.",
+   "Outcomes farther from the mean give a larger SD. An SD of 0 means only one value is possible."
+  ],
+  "example": {
+   "problem": "A game costs \\$2. You win \\$10 with probability 0.1 and \\$3 with probability 0.2. What is the expected net gain?",
+   "solution": "Expected payout: $10(0.1) + 3(0.2) + 0(0.7) = 1.00 + 0.60 = 1.60$ dollars. Subtract the cost: $1.60 - 2.00 = -0.40$. On average, a player loses \\$0.40 per game in the long run."
+  },
+  "watchOut": "Use the probabilities as weights. Adding the values and dividing by how many there are works only if every outcome is equally likely."
+ },
+ "interpreting-ci": {
+  "title": "Interpreting confidence intervals",
+  "lessons": [
+   "interpreting-ci",
+   "ci-proportions",
+   "ci-means"
+  ],
+  "points": [
+   "Interval: \"We are 95% confident that the interval from [low] to [high] captures the true [parameter in context].\"",
+   "Level: if we took many samples and built an interval from each, about 95% of those intervals would capture the parameter.",
+   "The center is the point estimate. Margin of error = half the width.",
+   "Higher confidence means wider. A larger sample means narrower, and 4 times the sample size cuts the margin in half.",
+   "If the claimed value is outside a 95% interval, reject it in a two-sided test at $\\alpha = 0.05$. For a difference, look for 0."
+  ],
+  "example": {
+   "problem": "A 95% interval for the mean weight of a bag of chips is (27.6, 28.2) grams. The label says 28.5 grams. Find the margin of error and judge the claim.",
+   "solution": "Margin of error: $\\frac{28.2 - 27.6}{2} = 0.3$ grams. Every plausible value in the interval is below 28.5, so there is convincing evidence that the true mean is not 28.5 grams."
+  },
+  "watchOut": "Do not say there is a 95% chance the parameter is in this interval. The parameter is fixed. The 95% describes how often the method works."
+ },
+ "ci-proportions": {
+  "title": "Confidence intervals for a proportion",
+  "lessons": [
+   "ci-proportions",
+   "interpreting-ci"
+  ],
+  "points": [
+   "Interval: $\\hat{p} \\pm z^* \\sqrt{\\frac{\\hat{p}(1 - \\hat{p})}{n}}$, with $z^* = 1.645$ (90%), $1.96$ (95%) or $2.576$ (99%).",
+   "Conditions: random sample, sample under 10% of the population, and at least 10 successes and 10 failures in the sample.",
+   "Sample size for margin $m$: $n = \\hat{p}(1 - \\hat{p})\\left(\\frac{z^*}{m}\\right)^2$, rounded up. With no estimate, use 0.5, which gives the largest $n$.",
+   "To halve the margin, take 4 times as many people.",
+   "To narrow an interval from the same data, lower the confidence level."
+  ],
+  "example": {
+   "problem": "In a random sample of 250 drivers, 90 have a dash camera. Find a 95% confidence interval for the population proportion.",
+   "solution": "$\\hat{p} = \\frac{90}{250} = 0.36$. There are 90 successes and 160 failures, so the count condition is met. $SE = \\sqrt{\\frac{0.36(0.64)}{250}} \\approx 0.0304$. Margin: $1.96(0.0304) \\approx 0.060$. Interval: $(0.300, 0.420)$."
+  },
+  "watchOut": "Always round the sample size **up**, even from 384.1 to 385. Rounding down leaves the margin of error slightly larger than you wanted."
+ },
+ "hypothesis-testing-framework": {
+  "title": "How hypothesis tests work",
+  "lessons": [
+   "hypothesis-testing-framework",
+   "type-errors"
+  ],
+  "points": [
+   "$H_0$ says no change or no difference and has an equals sign. $H_a$ is what you want evidence for: $<$, $>$ or $\\neq$. Both are about a **parameter**.",
+   "The p-value is the probability of a result at least this extreme **if $H_0$ is true**.",
+   "p-value below $\\alpha$: reject $H_0$, convincing evidence for $H_a$. Otherwise fail to reject $H_0$, not convincing evidence. Never \"accept\" $H_0$.",
+   "A two-sided p-value is twice the one-sided one. Choose $\\alpha$ and $H_a$ before you see the data.",
+   "A huge sample can make a tiny effect statistically significant but not practically important."
+  ],
+  "example": {
+   "problem": "A school says students average 7 hours of sleep. A nurse believes it is less. Her test gives a p-value of 0.11 at $\\alpha = 0.05$. State the hypotheses and the conclusion.",
+   "solution": "$H_0: \\mu = 7$ and $H_a: \\mu < 7$, where $\\mu$ is the true mean hours of sleep. Since $0.11 > 0.05$, fail to reject $H_0$. There is not convincing evidence that the true mean is less than 7 hours."
+  },
+  "watchOut": "The p-value is not the probability that $H_0$ is true. It starts by assuming $H_0$ is true and asks how surprising the data would be."
+ },
+ "type-errors": {
+  "title": "Type I errors, Type II errors and power",
+  "lessons": [
+   "type-errors",
+   "hypothesis-testing-framework"
+  ],
+  "points": [
+   "**Type I:** reject a true $H_0$ (false alarm). Its probability is $\\alpha$.",
+   "**Type II:** fail to reject a false $H_0$ (missed effect). Its probability is $\\beta$.",
+   "**Power** $= 1 - \\beta$, the probability of correctly rejecting a false $H_0$.",
+   "Power goes up with a larger sample, a larger $\\alpha$ or a true value farther from $H_0$. Taking a larger sample raises power without raising the Type I risk.",
+   "Many tests at $\\alpha = 0.05$ make at least one Type I error likely."
+  ],
+  "example": {
+   "problem": "A city tests $H_0$: the water is safe, against $H_a$: the water is not safe. Describe each error and say which is worse.",
+   "solution": "Type I: the city says the water is unsafe when it is safe, which wastes money. Type II: the city finds no convincing evidence of a problem when the water is unsafe, so people drink it. Type II is worse here, so a larger $\\alpha$ makes sense."
+  },
+  "watchOut": "Write the errors in context. Ask what is really true, then what the test said. A Type I error needs a true $H_0$, so no real effect exists."
+ },
+ "tests-proportions": {
+  "title": "Tests for one proportion",
+  "lessons": [
+   "tests-proportions",
+   "hypothesis-testing-framework"
+  ],
+  "points": [
+   "Hypotheses: $H_0: p = p_0$, and $H_a$ replaces the equals sign with $<$, $>$ or $\\neq$. Use $p$, never $\\hat{p}$.",
+   "$z = \\frac{\\hat{p} - p_0}{\\sqrt{p_0(1 - p_0)/n}}$. The standard error uses $p_0$ because the test assumes $H_0$ is true.",
+   "Conditions: random sample, under 10% of the population, $np_0 \\geq 10$ and $n(1 - p_0) \\geq 10$.",
+   "For a two-sided test, double the one-tail area.",
+   "In a simulation run under $H_0$, the p-value is the share of results at least as extreme as yours."
+  ],
+  "example": {
+   "problem": "A cafe claims 30% of orders are online. In a random sample of 210 orders, 78 are online. Is there evidence the true proportion is higher?",
+   "solution": "$H_0: p = 0.30$, $H_a: p > 0.30$. $\\hat{p} = \\frac{78}{210} \\approx 0.371$. $z = \\frac{0.371 - 0.30}{\\sqrt{0.30(0.70)/210}} = \\frac{0.0714}{0.0316} \\approx 2.26$. The p-value is about 0.012, below 0.05, so reject $H_0$. There is convincing evidence that more than 30% of orders are online."
+  },
+  "watchOut": "Check large counts with $p_0$ in a test but with $\\hat{p}$ in an interval. With $n = 150$ and $p_0 = 0.05$, the expected count is only 7.5, so the test fails the condition."
+ },
+ "chi-square-tests": {
+  "title": "Chi-square test basics",
+  "lessons": [
+   "chi-square-tests",
+   "chi-square-independence-homogeneity"
+  ],
+  "points": [
+   "Use chi-square to study **counts** of categorical variables in a two-way table.",
+   "Expected count $= \\frac{(\\text{row total})(\\text{column total})}{\\text{table total}}$.",
+   "$\\chi^2 = \\sum \\frac{(O - E)^2}{E}$. It is never negative, and only large values count as evidence against $H_0$.",
+   "$df = (\\text{rows} - 1)(\\text{columns} - 1)$. The curve is skewed right, and less so as $df$ grows.",
+   "Conditions: random data, and **expected** counts all greater than 5."
+  ],
+  "example": {
+   "problem": "In a survey of 250 people, 100 are under 30 and 75 prefer texting. 45 people are both. What does this cell add to $\\chi^2$?",
+   "solution": "Expected count: $\\frac{100 \\times 75}{250} = 30$. Contribution: $\\frac{(45 - 30)^2}{30} = \\frac{225}{30} = 7.5$."
+  },
+  "watchOut": "Divide by the expected count, not the observed count. And check the condition on the expected counts too. A small observed count is not a problem."
+ },
+ "sampling-distributions": {
+  "title": "Sampling distributions",
+  "lessons": [
+   "sampling-distributions",
+   "sampling-distribution-sample-proportion",
+   "sampling-distribution-sample-mean"
+  ],
+  "points": [
+   "A sampling distribution shows the values of a **statistic** over all possible samples of the same size. It is not the distribution of one sample.",
+   "A statistic is **unbiased** if its sampling distribution is centered at the parameter. Both $\\hat{p}$ and $\\bar{x}$ are.",
+   "$\\sigma_{\\hat{p}} = \\sqrt{\\frac{p(1 - p)}{n}}$ and $\\sigma_{\\bar{x}} = \\frac{\\sigma}{\\sqrt{n}}$. With $s$ in place of $\\sigma$, it is called the standard error.",
+   "Larger $n$ means less variability, but the center stays the same.",
+   "Reshuffling groups many times shows the differences that chance alone can produce."
+  ],
+  "example": {
+   "problem": "A population has mean 60 and SD 15. Describe the mean and SD of $\\bar{x}$ for samples of 25, then for samples of 100.",
+   "solution": "The mean of $\\bar{x}$ is 60 for both sizes. For $n = 25$, the SD is $\\frac{15}{\\sqrt{25}} = 3$. For $n = 100$, it is $\\frac{15}{\\sqrt{100}} = 1.5$. Four times the sample size cut the SD in half."
+  },
+  "watchOut": "Low variability and low bias are different things. A large sample makes estimates agree with each other, but a bad sampling method can still center them on the wrong value."
+ },
+ "sampling-distribution-sample-proportion": {
+  "title": "Sampling distribution of a sample proportion",
+  "lessons": [
+   "sampling-distribution-sample-proportion",
+   "sampling-distributions"
+  ],
+  "points": [
+   "Center: the mean of $\\hat{p}$ is $p$, so $\\hat{p}$ is unbiased.",
+   "Spread: $\\sigma_{\\hat{p}} = \\sqrt{\\frac{p(1 - p)}{n}}$, if the sample is at most 10% of the population. It is largest at $p = 0.5$.",
+   "Shape: approximately normal if $np \\geq 10$ and $n(1 - p) \\geq 10$.",
+   "For a probability, find $z = \\frac{\\hat{p} - p}{\\sigma_{\\hat{p}}}$ and use the normal curve.",
+   "4 times the sample size halves the SD. The size of a very large population does not matter."
+  ],
+  "example": {
+   "problem": "In a large city, 25% of homes have solar panels. For a random sample of 300 homes, what is the probability that more than 30% have them?",
+   "solution": "Check: $300(0.25) = 75$ and $300(0.75) = 225$, both at least 10. $\\sigma_{\\hat{p}} = \\sqrt{\\frac{0.25(0.75)}{300}} = 0.025$. $z = \\frac{0.30 - 0.25}{0.025} = 2$. $P(Z > 2) \\approx 0.023$."
+  },
+  "watchOut": "Put the population $p$ in the SD formula here, not the sample value. Also, leaving out the square root or the $n$ is the most common calculation slip."
+ },
+ "two-sample-proportions": {
+  "title": "Comparing two proportions",
+  "lessons": [
+   "two-sample-proportions",
+   "tests-proportions",
+   "ci-proportions"
+  ],
+  "points": [
+   "$\\hat{p}_1 - \\hat{p}_2$ has mean $p_1 - p_2$ and SD $\\sqrt{\\frac{p_1(1 - p_1)}{n_1} + \\frac{p_2(1 - p_2)}{n_2}}$. Variances add, even for a difference.",
+   "**Interval:** use each sample's own $\\hat{p}$ in the standard error.",
+   "**Test** of $H_0: p_1 = p_2$: use the pooled $\\hat{p}_c = \\frac{\\text{all successes}}{n_1 + n_2}$ for both, in the standard error and in the count check.",
+   "If 0 is in the interval, there is no convincing evidence of a difference. All positive means $p_1 > p_2$.",
+   "With random assignment of volunteers, skip the 10% condition."
+  ],
+  "example": {
+   "problem": "In random samples, 84 of 120 teens and 90 of 150 adults use a streaming app. Find the test statistic for $H_0: p_1 = p_2$.",
+   "solution": "$\\hat{p}_1 = 0.70$, $\\hat{p}_2 = 0.60$ and $\\hat{p}_c = \\frac{174}{270} \\approx 0.644$. $SE = \\sqrt{0.644(0.356)\\left(\\frac{1}{120} + \\frac{1}{150}\\right)} \\approx 0.0586$. $z = \\frac{0.10}{0.0586} \\approx 1.71$."
+  },
+  "watchOut": "Pool only for the test. The test assumes the two proportions are equal, so one combined estimate makes sense. An interval makes no such assumption."
+ },
+ "chi-square-independence-homogeneity": {
+  "title": "Chi-square tests for independence and homogeneity",
+  "lessons": [
+   "chi-square-independence-homogeneity",
+   "chi-square-tests"
+  ],
+  "points": [
+   "**Independence:** one sample, two categorical variables. $H_0$: there is no association between them.",
+   "**Homogeneity:** separate samples or treatment groups, one categorical variable. $H_0$: its distribution is the same in every population.",
+   "The math is the same: $E = \\frac{\\text{row} \\times \\text{column}}{\\text{total}}$, $\\chi^2 = \\sum \\frac{(O - E)^2}{E}$ and $df = (r - 1)(c - 1)$.",
+   "All **expected** counts must be greater than 5.",
+   "A large $\\chi^2$ gives a small p-value. Below $\\alpha$, you have convincing evidence of an association or a difference."
+  ],
+  "example": {
+   "problem": "Random samples of 80 nurses, 80 teachers and 80 drivers are asked to pick one of four break activities. Name the test, $df$ and $H_0$.",
+   "solution": "There are three separate samples and one variable, so it is a test for homogeneity. $df = (3 - 1)(4 - 1) = 6$. $H_0$: the distribution of favorite break activity is the same for nurses, teachers and drivers."
+  },
+  "watchOut": "Look at how the data were collected, not at the table. One sample sorted two ways is independence. Several samples, with sizes set in advance, is homogeneity."
+ },
+ "central-limit-theorem": {
+  "title": "Central limit theorem",
+  "lessons": [
+   "central-limit-theorem",
+   "sampling-distribution-sample-mean"
+  ],
+  "points": [
+   "For large $n$, the sampling distribution of $\\bar{x}$ is approximately normal, whatever shape the population has.",
+   "The usual guideline is $n \\geq 30$. Extreme skew may need more.",
+   "If the population is already normal, $\\bar{x}$ is normal for **any** sample size.",
+   "If $n$ is small and the population is skewed, $\\bar{x}$ is still skewed.",
+   "The mean of $\\bar{x}$ is $\\mu$ and its SD is $\\frac{\\sigma}{\\sqrt{n}}$. As $n$ grows, the center stays, the spread shrinks and the shape gets more normal."
+  ],
+  "example": {
+   "problem": "Phone call lengths are strongly skewed right with $\\mu = 6$ minutes and $\\sigma = 8$. For random samples of 64 calls, describe the sampling distribution of $\\bar{x}$.",
+   "solution": "Shape: approximately normal, since $64 \\geq 30$. Center: 6 minutes. SD: $\\frac{8}{\\sqrt{64}} = 1$ minute. Single call lengths are still strongly skewed. Only the means are close to normal."
+  },
+  "watchOut": "The theorem is about the distribution of sample **means**. It does not make the population, or the data in one large sample, look normal."
+ },
+ "ci-means": {
+  "title": "Confidence intervals for a mean",
+  "lessons": [
+   "ci-means",
+   "interpreting-ci"
+  ],
+  "points": [
+   "Interval: $\\bar{x} \\pm t^* \\frac{s}{\\sqrt{n}}$ with $df = n - 1$.",
+   "Use $t$ because $s$ estimates $\\sigma$. The $t$ curve has heavier tails, so $t^*$ is larger than $z^*$. It gets close to $z^*$ as $df$ grows.",
+   "Conditions: random sample, under 10% of the population, and either $n \\geq 30$ or sample data with no strong skew or outliers.",
+   "For matched pairs, do all of this with the differences.",
+   "More data or less confidence makes the interval narrower."
+  ],
+  "example": {
+   "problem": "A random sample of 20 apples has mean weight 182 grams and $s = 15$. The data show no skew or outliers. With $t^* = 2.093$, find the 95% interval.",
+   "solution": "$df = 19$. Standard error: $\\frac{15}{\\sqrt{20}} \\approx 3.354$. Margin: $2.093(3.354) \\approx 7.02$. Interval: $182 \\pm 7.02$, or $(175.0, 189.0)$ grams."
+  },
+  "watchOut": "Divide $s$ by $\\sqrt{n}$ before you multiply by $t^*$. Using $s$ alone gives an interval for single values that is far too wide for the mean."
+ },
+ "tests-means": {
+  "title": "Tests for one mean",
+  "lessons": [
+   "tests-means",
+   "hypothesis-testing-framework"
+  ],
+  "points": [
+   "Hypotheses: $H_0: \\mu = \\mu_0$, and $H_a$ replaces the equals sign with $<$, $>$ or $\\neq$.",
+   "$t = \\frac{\\bar{x} - \\mu_0}{s / \\sqrt{n}}$ with $df = n - 1$.",
+   "Conditions: random, under 10% of the population, and $n \\geq 30$ or a sample with no strong skew or outliers.",
+   "A two-sided test uses both tails, so double the one-tail area.",
+   "The same difference and $s$ with a larger $n$ gives a larger $|t|$ and a smaller p-value. To compare two separate groups, use a two-sample $t$ test."
+  ],
+  "example": {
+   "problem": "A label says a bottle holds 500 mL. A random sample of 40 bottles has mean 497.6 and $s = 8$. Test whether the true mean is less than 500.",
+   "solution": "$H_0: \\mu = 500$, $H_a: \\mu < 500$. $n = 40 \\geq 30$. $t = \\frac{497.6 - 500}{8/\\sqrt{40}} = \\frac{-2.4}{1.265} \\approx -1.90$ with $df = 39$. The p-value is about 0.032, below 0.05, so reject $H_0$. There is convincing evidence the true mean is below 500 mL."
+  },
+  "watchOut": "Pick the direction of $H_a$ from the words of the claim, not from the sample mean. \"Different from\" is two-sided, even if your sample came out higher."
+ },
+ "paired-data": {
+  "title": "Paired data",
+  "lessons": [
+   "paired-data",
+   "tests-means",
+   "ci-means"
+  ],
+  "points": [
+   "Data are paired when each value in one group goes with one value in the other: before and after, twins, or the same person with both treatments.",
+   "Subtract to get one list of differences, then do a one-sample $t$ procedure on it.",
+   "$t = \\frac{\\bar{x}_d - 0}{s_d / \\sqrt{n}}$, where $n$ is the number of **pairs** and $df = n - 1$.",
+   "Check the differences for strong skew or outliers.",
+   "Pairing removes person-to-person variation, so real effects are easier to see. Randomize the order of the treatments."
+  ],
+  "example": {
+   "problem": "Nine cooks time a recipe with an old and a new knife. The differences (old minus new) have mean 1.5 minutes and $s_d = 1.8$. Find $t$ and $df$ for $H_0: \\mu_d = 0$.",
+   "solution": "There are 9 pairs, so $df = 8$. Standard error: $\\frac{1.8}{\\sqrt{9}} = 0.6$. Then $t = \\frac{1.5}{0.6} = 2.5$. A positive $t$ means the old knife took longer on average."
+  },
+  "watchOut": "Two columns of data do not always mean a two-sample test. If you can draw a line from each value to its partner, it is paired."
+ },
+ "sampling-distribution-sample-mean": {
+  "title": "Sampling distribution of a sample mean",
+  "lessons": [
+   "sampling-distribution-sample-mean",
+   "central-limit-theorem"
+  ],
+  "points": [
+   "The mean of $\\bar{x}$ is $\\mu$ for every sample size.",
+   "The SD of $\\bar{x}$ is $\\frac{\\sigma}{\\sqrt{n}}$, if the sample is at most 10% of the population.",
+   "The shape is normal if the population is normal. Otherwise it is approximately normal when $n \\geq 30$.",
+   "For a probability about a mean, use $z = \\frac{\\bar{x} - \\mu}{\\sigma / \\sqrt{n}}$.",
+   "To make the SD one-third as large, you need 9 times the sample. Averages vary less than individuals."
+  ],
+  "example": {
+   "problem": "Eggs have mean weight 58 grams and SD 4, approximately normal. What is the probability that the mean of 16 random eggs is below 57 grams?",
+   "solution": "The population is normal, so $\\bar{x}$ is too. SD of $\\bar{x}$: $\\frac{4}{\\sqrt{16}} = 1$ gram. $z = \\frac{57 - 58}{1} = -1$. $P(Z < -1) \\approx 0.159$."
+  },
+  "watchOut": "Read whether the question is about **one** individual or the **mean** of $n$. One value uses $\\sigma$. A mean uses $\\frac{\\sigma}{\\sqrt{n}}$."
+ },
+ "two-sample-means": {
+  "title": "Comparing two means",
+  "lessons": [
+   "two-sample-means",
+   "tests-means",
+   "paired-data"
+  ],
+  "points": [
+   "Use for two **independent** groups, such as separate random samples or randomly assigned treatments.",
+   "$t = \\frac{\\bar{x}_1 - \\bar{x}_2}{\\sqrt{s_1^2/n_1 + s_2^2/n_2}}$ and the interval is $(\\bar{x}_1 - \\bar{x}_2) \\pm t^* \\cdot SE$. Do not pool.",
+   "Get $df$ from technology, or use the smaller of $n_1 - 1$ and $n_2 - 1$.",
+   "Both samples need $n \\geq 30$ or no strong skew or outliers. Equal SDs are not required.",
+   "If 0 is in the interval, there is no convincing evidence of a difference."
+  ],
+  "example": {
+   "problem": "Route 1: $n = 30$, mean 24 minutes, $s = 5$. Route 2: $n = 45$, mean 21 minutes, $s = 6$. Find $t$ for $H_0: \\mu_1 = \\mu_2$.",
+   "solution": "$SE = \\sqrt{\\frac{25}{30} + \\frac{36}{45}} = \\sqrt{0.833 + 0.8} \\approx 1.278$. Then $t = \\frac{24 - 21}{1.278} \\approx 2.35$. The safe choice for $df$ is $30 - 1 = 29$."
+  },
+  "watchOut": "Square each $s$ before you divide by $n$, and **add** the two parts, even though you are subtracting means. Uncertainty from both samples builds up."
+ },
+ "scatterplots-correlation": {
+  "title": "Scatterplots and correlation",
+  "lessons": [
+   "scatterplots-correlation",
+   "least-squares-regression"
+  ],
+  "points": [
+   "Describe form (linear or curved), direction, strength and unusual features, in context.",
+   "$r$ measures the strength and direction of a **linear** relationship. It is between $-1$ and $1$ and has no units. Strength is how close $|r|$ is to 1.",
+   "Changing units or swapping $x$ and $y$ does not change $r$.",
+   "Outliers and curves can make $r$ misleading. With $r = 0$ there can still be a strong curve.",
+   "Correlation is not causation. A lurking variable, such as age or population, may drive both."
+  ],
+  "example": {
+   "problem": "Across 60 towns, the number of libraries and the number of car accidents have $r = 0.81$. Do libraries cause accidents?",
+   "solution": "$r = 0.81$ shows a fairly strong positive linear association. Larger towns have more libraries and also more cars. Population is a lurking variable that explains both, so there is no reason to say one causes the other."
+  },
+  "watchOut": "A negative $r$ is not weak. $r = -0.91$ is stronger than $r = 0.75$. Compare the sizes first and use the sign only for direction."
+ },
+ "least-squares-regression": {
+  "title": "Least-squares regression line",
+  "lessons": [
+   "least-squares-regression",
+   "residuals-residual-plots"
+  ],
+  "points": [
+   "The line $\\hat{y} = a + bx$ makes the sum of **squared** residuals as small as possible.",
+   "Slope: for each 1-unit increase in $x$, the **predicted** $y$ changes by $b$. Intercept: the predicted $y$ when $x = 0$, which may make no sense in context.",
+   "The line always goes through $(\\bar{x}, \\bar{y})$, so $a = \\bar{y} - b\\bar{x}$.",
+   "Predicting outside the range of the data is extrapolation, and it is risky.",
+   "Swapping $x$ and $y$ gives a different line but the same $r$."
+  ],
+  "example": {
+   "problem": "For plants measured from week 2 to week 12, $\\hat{y} = 4 + 3.5x$ predicts height in cm from weeks. Interpret the slope and predict the height at week 10.",
+   "solution": "Slope: each extra week raises the predicted height by 3.5 cm. At week 10: $\\hat{y} = 4 + 3.5(10) = 39$ cm. Week 10 is inside the data range, so this is a reasonable prediction."
+  },
+  "watchOut": "Say \"predicted\" or \"on average\" when you interpret a slope. Without it you claim that every individual changes by exactly that amount, which is wrong."
+ },
+ "residuals-residual-plots": {
+  "title": "Residuals and residual plots",
+  "lessons": [
+   "residuals-residual-plots",
+   "least-squares-regression"
+  ],
+  "points": [
+   "Residual = actual $-$ predicted $= y - \\hat{y}$.",
+   "Positive residual: the point is above the line, so the model predicted too low. Negative: the point is below, so it predicted too high.",
+   "A residual plot graphs residuals against $x$ or against the predicted values.",
+   "Random scatter around 0 means a line is a good form for the data. A curve or other pattern means it is not.",
+   "Check the plot even when $r$ is large, because a strong $r$ can hide a curve."
+  ],
+  "example": {
+   "problem": "The line $\\hat{y} = 60 - 2.5x$ predicts the value of a phone in tens of dollars from its age in years. A 4-year-old phone is worth 53. Find and interpret the residual.",
+   "solution": "Predicted: $60 - 2.5(4) = 50$. Residual: $53 - 50 = 3$. The phone is worth 3 tens of dollars, or \\$30, more than the model predicted, so the model underpredicted."
+  },
+  "watchOut": "Keep the order **actual minus predicted**. Reversing it flips the sign and turns an underprediction into an overprediction. Remember AP: actual, then predicted."
+ },
+ "coefficient-determination": {
+  "title": "Coefficient of determination",
+  "lessons": [
+   "coefficient-determination",
+   "scatterplots-correlation"
+  ],
+  "points": [
+   "$r^2$ is the proportion of the variation in $y$ that is explained by the linear model with $x$. It is between 0 and 1.",
+   "Template: \"About [number]% of the variation in [y] is explained by the linear relationship with [x].\" The rest, $1 - r^2$, is not explained.",
+   "To find $r$, take the square root of $r^2$ and give it the sign of the **slope**.",
+   "Swapping $x$ and $y$ does not change $r^2$.",
+   "A high $r^2$ does not prove causation, and it does not prove a line fits. Check the residual plot."
+  ],
+  "example": {
+   "problem": "A regression of resale price on mileage has slope $-0.09$ and $r^2 = 0.5625$. Find and interpret both $r$ and $r^2$.",
+   "solution": "$\\sqrt{0.5625} = 0.75$, and the slope is negative, so $r = -0.75$: a fairly strong negative linear relationship. About 56% of the variation in resale price is explained by the linear relationship with mileage."
+  },
+  "watchOut": "Do not read $r^2 = 0.64$ as \"64% of the points are on the line\" or \"64% of predictions are correct\". It is about variation in $y$."
+ }
+}

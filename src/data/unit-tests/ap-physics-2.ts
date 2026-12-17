@@ -1,5 +1,7 @@
 import { apPhysics2QuestionPool } from '@/data/exit-quizzes/ap-physics-2'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-physics-2.json'
 
 /**
  * The 7 units of the 2024-25 AP Physics 2 CED, numbered 9-15 as the CED
@@ -35,5 +37,5 @@ export const AP_PHYSICS2_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Physics 2',
   unitTestRoute: '/ap-physics2-unit-tests',
   units: AP_PHYSICS2_UNITS,
-  pool: assignUnits(apPhysics2QuestionPool, AP_PHYSICS2_UNIT_ASSIGNMENT),
+  pool: [...assignUnits(apPhysics2QuestionPool, AP_PHYSICS2_UNIT_ASSIGNMENT), ...asAdded(added)],
 }

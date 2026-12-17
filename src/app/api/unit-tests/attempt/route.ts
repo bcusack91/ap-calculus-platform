@@ -4,6 +4,7 @@ import { prisma } from '@/lib/prisma'
 import { recordCourseWorkCompletion } from '@/lib/assignment-autocomplete'
 import { recordQuestions } from '@/lib/study-tracking'
 import { loadApUnitTestCourse, type ApUnitTestCourse } from '@/lib/unit-tests/ap-unit-test-registry'
+import { asLayout } from '@/lib/unit-tests/engine'
 import { apUnitTestRows, gradeApUnitTest } from '@/lib/question-sources/ap-unit-test'
 
 /**
@@ -50,6 +51,8 @@ export async function POST(req: Request) {
     }
 
     const variant = Number.isFinite(Number(body.variant)) ? Math.max(1, Math.round(Number(body.variant))) : 1
+    const layout = asLayout(body.layout) // absent from a page opened before layouts existed
+    const stems = (Array.isArray(body.stems) ? body.stems : []).filter((s): s is string => typeof s === 'string' && /^[0-9a-f]{8}$/.test(s)).slice(0, 200)
     const rawTime = Number(body.timeSpent)
     // Clamp rather than reject: a clock the client got wrong should not lose the attempt.
     const timeSpent = Number.isFinite(rawTime) ? Math.min(Math.max(0, Math.round(rawTime)), 86_400) : 0
@@ -67,6 +70,7 @@ export async function POST(req: Request) {
         graded = gradeApUnitTest(course, {
           unitId,
           variant,
+          layout,
           answers: body.answers.slice(0, 200),
           stems: Array.isArray(body.stems) ? body.stems.slice(0, 200) : undefined,
         })
@@ -83,6 +87,8 @@ export async function POST(req: Request) {
         unitId,
         unitTitle: unitTitle || unitId,
         variant,
+        layout,
+        stems,
         correct: finalCorrect,
         total: finalTotal,
         percentage: Math.round((finalCorrect / finalTotal) * 100),

@@ -6,6 +6,7 @@ import type { ApPoolItem, ApUnitTestCourse } from '@/lib/unit-tests/ap-unit-test
 import {
   generateShownUnitTest,
   shownUnitTestQuestion,
+  asLayout,
   type CourseUnitTestConfig,
   type UnitTestData,
 } from '@/lib/unit-tests/engine'
@@ -14,9 +15,9 @@ import type { ReviewItem } from './types'
 /**
  * AP per-unit tests (/ap-chem-unit-tests and friends, UnitTestAttempt rows).
  *
- * The page draws each test deterministically from (course, unit, variant) and
+ * The page draws each test deterministically from (course, unit, variant, layout) and
  * shuffles options with a seed of the same plus the stem, so nothing about the
- * questions needs storing: the attempt row keeps unit and variant, and each
+ * questions needs storing: the attempt row keeps unit, variant and layout, and each
  * answer's QuestionActivity row keeps its question key and the choice in the
  * shown order. Logging re-draws the test on the server (checked against stem
  * fingerprints the page sends); review looks each logged key up in the pool
@@ -26,7 +27,7 @@ import type { ReviewItem } from './types'
  */
 
 /** The re-drawn test, tolerating a unit the static config doesn't list (content-store units). */
-export function redrawUnitTest(config: CourseUnitTestConfig, unitId: string, variant: number): UnitTestData | null {
+export function redrawUnitTest(config: CourseUnitTestConfig, unitId: string, variant: number, layout: unknown): UnitTestData | null {
   const known = config.units.some((u) => u.id === unitId)
   const cfg = known
     ? config
@@ -35,7 +36,7 @@ export function redrawUnitTest(config: CourseUnitTestConfig, unitId: string, var
         units: [...config.units, { id: unitId, unitNumber: 0, name: unitId, shortName: unitId, description: '', topicSlugs: [], exam_weight: '', color: '', icon: '' }],
       }
   try {
-    return generateShownUnitTest(cfg, unitId, variant)
+    return generateShownUnitTest(cfg, unitId, variant, asLayout(layout))
   } catch {
     return null
   }
@@ -73,9 +74,9 @@ const asChoice = (v: unknown, n: number): number | null =>
  */
 export function gradeApUnitTest(
   course: ApUnitTestCourse,
-  input: { unitId: string; variant: number; answers: unknown[]; stems?: unknown[] },
+  input: { unitId: string; variant: number; layout?: unknown; answers: unknown[]; stems?: unknown[] },
 ): { positions: GradedPosition[]; complete: boolean } {
-  const test = redrawUnitTest(course.config, input.unitId, input.variant)
+  const test = redrawUnitTest(course.config, input.unitId, input.variant, input.layout)
   const stems = Array.isArray(input.stems) ? input.stems : null
   const n = stems ? stems.length : input.answers.length
   const positions: GradedPosition[] = []
@@ -141,10 +142,10 @@ export interface LoggedUnitTestAnswer {
 /** Review items for one per-unit attempt, rebuilt from its answer-log rows. */
 export function apUnitTestReviewItems(
   course: ApUnitTestCourse,
-  attempt: { unitId: string; variant: number },
+  attempt: { unitId: string; variant: number; layout?: unknown },
   logged: LoggedUnitTestAnswer[],
 ): ReviewItem[] {
-  const test = redrawUnitTest(course.config, attempt.unitId, attempt.variant)
+  const test = redrawUnitTest(course.config, attempt.unitId, attempt.variant, attempt.layout)
   const byIndex = new Map<number, LoggedUnitTestAnswer>()
   for (const r of logged) if (typeof r.itemIndex === 'number' && !byIndex.has(r.itemIndex)) byIndex.set(r.itemIndex, r)
   const out: ReviewItem[] = []

@@ -1,0 +1,431 @@
+[
+ {
+  "question": "A museum charges 8 dollars for visitors younger than 12, 10 dollars for visitors 65 or older, and 15 dollars for everyone else. A student writes this procedure.\nPROCEDURE price(age) {\nIF (age ≤ 12) {\nRETURN(8)\n}\nIF (age > 65) {\nRETURN(10)\n}\nRETURN(15)\n}\nWhich pair of test inputs would reveal both errors in the procedure?",
+  "options": [
+   "12 and 66",
+   "5 and 70",
+   "11 and 66",
+   "12 and 65"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The procedure is wrong only at the two limits: a 12-year-old gets 8 instead of 15, and a 65-year-old gets 15 instead of 10. Testing 12 and 66 finds the first error but misses the second, since 66 is handled correctly. Values away from the limits never show either mistake.",
+  "domain": "creative-development",
+  "topicSlug": "csp-creative-development"
+ },
+ {
+  "question": "A team tests a prototype of a library checkout kiosk. Visitors who use wheelchairs cannot reach the buttons along the top of the screen. In an iterative development process, what should the team do next?",
+  "options": [
+   "Finish the remaining features and fix the buttons after the launch",
+   "Move the buttons and test the new version with wheelchair users",
+   "Go ahead with the design, since the kiosk's code has no errors",
+   "Add a comment in the code that notes the problem with the buttons"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Iterative development uses what testing shows to revise the design, and then tests again with the people affected. Waiting until after the launch makes the change more expensive and shuts some visitors out in the meantime. Error-free code can still be a poor design.",
+  "domain": "creative-development",
+  "topicSlug": "csp-creative-development"
+ },
+ {
+  "question": "The following code is meant to display the total of the values in days.\nFOR EACH d IN days {\ntotal ← 0\ntotal ← total + d\n}\nDISPLAY(total)\nFor days ← [5, 2, 9], what does the code display, and what change makes it correct?",
+  "options": [
+   "It displays 9; move total ← 0 so it runs once, before the loop",
+   "It displays 9; move DISPLAY(total) so that it is inside the loop",
+   "It displays 16; change total ← 0 so that total starts at days[1]",
+   "It displays 0; move total ← 0 so it comes after the addition"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Because total is set back to 0 on every pass, only the last value survives, so 9 is displayed. Setting total to 0 once before the loop lets 5, 2 and 9 add up to 16. Moving DISPLAY into the loop would just show 5, 2 and 9 one at a time.",
+  "domain": "creative-development",
+  "topicSlug": "csp-creative-development"
+ },
+ {
+  "question": "Two partners use pair programming for a month-long project, but the same student types every day while the other watches. Which change would best improve how they work?",
+  "options": [
+   "Split the program into two halves and have each partner write one alone",
+   "Switch driver and navigator roles often, so that each one writes and reviews",
+   "Have the student who watches write all of the comments after each session",
+   "Have the student who watches test the finished program on the last day"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Pair programming works best when partners trade the driver and navigator roles, because both then understand the code and both stay alert. Splitting the program in half is a reasonable way to divide work, but it is no longer pair programming: nobody is reviewing each line as it is written.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "Two teammates each write one procedure for a hiking app. The first returns a distance in miles. The second estimates hiking time but expects a distance in kilometers. Each procedure passes its own tests, yet the combined app gives wrong times. What would best have prevented this?",
+  "options": [
+   "Choosing longer names for the variables used inside each procedure",
+   "Agreeing in writing on each procedure's inputs, outputs and units",
+   "Running each procedure's own tests several more times beforehand",
+   "Having each teammate keep the procedure private until the last day"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both procedures do what their authors intended, so the problem lies in the connection between them. A shared, written description of inputs, outputs and units would have shown the mismatch. Repeating tests that already pass cannot reveal it, since each procedure is correct by itself.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "Consider this procedure.\nPROCEDURE report(t) {\nIF (t < 32) {\nDISPLAY(\"freezing\")\n} ELSE {\nIF (t > 90) {\nDISPLAY(\"hot\")\n} ELSE {\nDISPLAY(\"mild\")\n}\n}\n}\nWhich set of test inputs makes every DISPLAY statement run at least once?",
+  "options": [
+   "20, 31, 95",
+   "32, 90, 91",
+   "20, 60, 95",
+   "32, 60, 90"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The input 20 displays freezing, 60 displays mild and 95 displays hot, so all three statements run. The values 32 and 90 look like good limits to test, but both of them display mild, so the set 32, 60, 90 never reaches freezing or hot.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "A program calls three procedures in this order: loadScores, dropLowest, showAverage. The displayed average is wrong. The programmer displays the list after each step. After loadScores the list is [70, 95, 88, 91]. After dropLowest it is [70, 88, 91]. Where should she look for the error?",
+  "options": [
+   "In all three equally, since the last result depends on every step",
+   "In loadScores, since it is the procedure that created the list",
+   "In showAverage, since it is the step that displays the wrong value",
+   "In dropLowest, since its input was right but its result was wrong"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The list was correct going into dropLowest and wrong coming out, because 95 was removed instead of 70. That places the error inside dropLowest. The wrong number shows up in showAverage only because it was handed a bad list.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "Many people start a volunteer app's sign-up form but never finish it. The team wants to learn why. Which approach would tell them the most?",
+  "options": [
+   "Watching several new users fill out the form while they think aloud",
+   "Asking the team's own programmers to time themselves on the form",
+   "Counting how many people open the form but leave it on each day",
+   "Sending past volunteers a yes-or-no question about the app's colors"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Watching real new users and hearing their thoughts shows where they get stuck and the reason for it. Counting people who leave tells the team how big the problem is, but not its cause. The programmers already know the form, so they are unlikely to be confused by it.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "The comment above a procedure says \"returns the largest value in the list.\" Months ago the code was changed to return the position of the largest value instead. A new teammate relies on the comment and gets wrong results. What does this situation best show?",
+  "options": [
+   "A comment that does not match the code should cause a syntax error",
+   "Comments need to be updated whenever the code they describe changes",
+   "Comments should be left out, since the program ignores them anyway",
+   "The procedure's name should have been longer than the comment above it"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Documentation helps only when it matches what the code does, so it has to be revised along with the code. Programs do ignore comments when they run, but that is why people must keep them accurate. Removing them would leave teammates with even less to go on.",
+  "domain": "creative-development",
+  "topicSlug": "csp-collaboration-development"
+ },
+ {
+  "question": "One image format uses 4 bits each for the red, green and blue values of a pixel. A second format uses 5 bits for red, 6 bits for green and 5 bits for blue. How many times as many colors can the second format represent?",
+  "options": [
+   "16",
+   "1.33",
+   "4",
+   "64"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The first format uses 12 bits per pixel and the second uses 16, so they represent $2^{12} = 4096$ and $2^{16} = 65536$ colors. The ratio is $2^4 = 16$. The answer 4 counts the extra bits, and 1.33 compares the numbers of bits instead of the numbers of colors.",
+  "domain": "data",
+  "topicSlug": "csp-binary-data"
+ },
+ {
+  "question": "A row of 16 pixels is stored with 1 byte per pixel. The row has 6 white pixels, then 1 black, 1 white, 1 black, and 7 white. A run-length encoding stores each run as 1 byte for the count and 1 byte for the color. How many bytes does the encoding save for this row?",
+  "options": [
+   "10",
+   "5",
+   "11",
+   "6"
+  ],
+  "correctAnswer": 3,
+  "explanation": "There are 5 runs, and each takes 2 bytes, so the encoded row uses 10 bytes. That saves 16 − 10 = 6 bytes. The answer 10 is the encoded size rather than the savings, and 11 comes from counting only 1 byte for each run.",
+  "domain": "data",
+  "topicSlug": "csp-data-compression-analysis"
+ },
+ {
+  "question": "A text file has 4,000 characters, and the 6-letter word \"planet\" appears in it 300 times. A compression program replaces every \"planet\" with a single unused symbol and adds a 7-character key so the word can be restored. How many characters are in the compressed file, including the key?",
+  "options": [
+   "2,207",
+   "3,707",
+   "2,507",
+   "2,500"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each replacement turns 6 characters into 1, which saves 5, so the text loses 300 × 5 = 1,500 characters and has 2,500 left. Adding the 7-character key gives 2,507. The answer 2,207 subtracts all 6 letters and forgets that the symbol itself takes up space.",
+  "domain": "data",
+  "topicSlug": "csp-data-compression-analysis"
+ },
+ {
+  "question": "A bike shop keeps this table of daily rentals.\n\n| Day | Weather | Rentals | Complaints |\n|---|---|---|---|\n| Mon | rain | 40 | 6 |\n| Tue | sun | 90 | 3 |\n| Wed | rain | 50 | 4 |\n| Thu | sun | 110 | 5 |\n| Fri | rain | 60 | 2 |\n\nA program keeps only the rows where the weather is rain AND the number of complaints is less than 5. It then averages the rentals in the rows it kept. What is the result?",
+  "options": [
+   "50",
+   "67",
+   "70",
+   "55"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Only Wednesday (50) and Friday (60) meet both conditions, so the average is 110 / 2 = 55. Averaging all three rainy days gives 50, which ignores the complaints condition. Using only the complaints condition brings in Tuesday and gives about 67.",
+  "domain": "data",
+  "topicSlug": "csp-data"
+ },
+ {
+  "question": "A library system records one row for each loan with the book's title, the branch, the checkout date and the return date. Which question can NOT be answered using only this data?",
+  "options": [
+   "Which branch had the most checkouts during July?",
+   "Are books returned sooner at some branches than others?",
+   "Do teenagers borrow books more often than adults do?",
+   "Which titles are kept the longest on average?"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nothing in the rows describes the borrower, so the data cannot separate teenagers from adults. Loan length can be worked out from the two dates, which makes questions about how long books are kept answerable even though no column lists the number of days.",
+  "domain": "data",
+  "topicSlug": "csp-data"
+ },
+ {
+  "question": "Two clinics combine their appointment records. One writes dates as month/day/year, and the other writes them as day/month/year. A program merges the tables without changing the dates. Why might the resulting errors be hard to notice?",
+  "options": [
+   "A date such as 05/06/2026 is valid in both formats but means two different days",
+   "The program will stop with an error at the first date written in the other format",
+   "Every date from the second clinic will show a month number that is larger than 12",
+   "The merged table will have fewer rows, because a date can appear only one time"
+  ],
+  "correctAnswer": 0,
+  "explanation": "When the day is 12 or less, the date looks correct either way, so the program accepts it and puts the visit in the wrong month. Only dates with a day above 12 give a month that is clearly impossible. Converting both tables to one format before merging avoids the problem.",
+  "domain": "data",
+  "topicSlug": "csp-data"
+ },
+ {
+  "question": "A program has a 4-second setup step that must run first. After that come five independent tasks that take 8, 6, 5, 5 and 4 seconds. Each task runs on a single processor without being split. Using two processors, what is the least total time?",
+  "options": [
+   "19 seconds",
+   "18 seconds",
+   "16 seconds",
+   "14 seconds"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The five tasks add up to 28 seconds and can be split evenly as 8 + 6 and 5 + 5 + 4, which is 14 seconds on each processor. With the setup step the total is 18. The answer 16 halves everything, including the setup step that cannot be shared.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-computing-systems-networks"
+ },
+ {
+  "question": "A network has these eight direct connections: A to B, A to C, B to C, B to D, C to E, D to E, D to F, and E to F. Data can travel either way along each one. Which pair of failed connections would keep A from sending data to F?",
+  "options": [
+   "A to C and D to F",
+   "B to D and E to F",
+   "B to D and C to E",
+   "A to B and C to E"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The connections B to D and C to E are the only links between the A, B, C side and the D, E, F side, so losing both cuts the network in two. If A to B and C to E fail, the path A, C, B, D, F still works. The other pairs also leave a path, such as A, C, E, D, F.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-computing-systems-networks"
+ },
+ {
+  "question": "A student says that the Internet and the World Wide Web are two names for the same thing. Which example best shows that this is incorrect?",
+  "options": [
+   "A game console trades data with another console, and no web page is involved",
+   "A web page loads more slowly in the evening, when many people are online",
+   "A browser shows the same page on a phone and on a much larger laptop",
+   "A web page contains links that open pages stored in many other countries"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Internet is the network that carries data, and the Web is one service that runs on it, made of linked pages. Two consoles can use the network without any web pages, so the two cannot be the same thing. The other examples all involve web pages, so they do not separate the two ideas.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-computing-systems-networks"
+ },
+ {
+  "question": "An older kind of Internet address is 32 bits long, and a newer kind is 128 bits long. How many times as many addresses does the newer kind allow?",
+  "options": [
+   "$4$",
+   "$2^{96}$",
+   "$2^{4}$",
+   "$96$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The two kinds allow $2^{128}$ and $2^{32}$ addresses, and $2^{128} \\div 2^{32} = 2^{96}$. The new address is 4 times as long, but each added bit doubles the number of possible addresses, so the count grows far more than 4 times.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-internet-protocols"
+ },
+ {
+  "question": "A school moves its website to a new server that has a different IP address. Students keep typing the same web address, and the site loads as usual. What must have been updated to make this work?",
+  "options": [
+   "The routers between the students and the school's old web server",
+   "The browser on each student's device, so it accepts the new server",
+   "The HTTPS certificate, so that it lists every student's IP address",
+   "The DNS entry that matches the site's name with an IP address"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Domain Name System turns a name into an IP address, so once its entry points to the new server, the same name leads there. Browsers look the address up as needed and do not have to be changed one by one. A certificate confirms who runs a site and has nothing to do with visitors' addresses.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-internet-protocols"
+ },
+ {
+  "question": "A browser requests a web page. Which statement best describes how HTTP, TCP and IP work together to complete the request?",
+  "options": [
+   "HTTP, TCP and IP each send the whole request separately, and the browser keeps the first copy to arrive",
+   "HTTP encrypts the request, TCP picks the fastest route for it, and IP resends any packets that get lost",
+   "HTTP words the request, TCP keeps its packets complete and in order, and IP moves them toward the address",
+   "HTTP moves packets toward the address, TCP encrypts them, and IP puts the pieces back in order on arrival"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each protocol has its own job: HTTP defines the request and the reply, TCP checks that all packets arrive and orders them, and IP handles addressing and delivery attempts. Resending lost packets belongs to TCP, not IP, which makes no promise that a packet arrives.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-internet-protocols"
+ },
+ {
+  "question": "Six friends use symmetric encryption. Each pair of friends shares its own secret key, so that the other four cannot read that pair's messages. How many different keys are needed in all?",
+  "options": [
+   "12",
+   "30",
+   "6",
+   "15"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Each of the 6 friends needs a key with 5 others, and 6 × 5 = 30 counts every pair twice, so there are 15 keys. The answer 12 fits public key encryption, where each person would have one public and one private key.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-fault-tolerance-security"
+ },
+ {
+  "question": "An office copies its files every night to a backup drive that always stays plugged into the server. Ransomware gets onto the server and locks all of its files. Why might the backup be useless?",
+  "options": [
+   "The malware can reach the connected drive and lock the backup files too",
+   "Ransomware works by slowing the network, so the backup cannot be copied",
+   "A backup made at night does not include any files created in the daytime",
+   "Backup files are compressed, so they cannot be opened on a different server"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Anything the server can write to, the malware can write to as well, so a drive that is always connected can be locked along with everything else. Keeping a copy disconnected or in another place avoids this. A nightly backup might miss that day's work, but it would still hold all of the older files.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-fault-tolerance-security"
+ },
+ {
+  "question": "A hospital pays for two Internet connections from two companies. Both cables enter the building through the same underground pipe. A construction crew cuts through the pipe, and the hospital loses both connections. What does this best show?",
+  "options": [
+   "Packets cannot be sent by another route once they have left the building",
+   "Backup paths help only if they do not share a single point of failure",
+   "Two connections are less reliable than one, because more parts can break",
+   "Redundancy works only when both connections come from a single company"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The second connection was meant to take over if the first failed, but both depended on the same pipe, so one accident removed both. Running the cables along separate paths would have kept the hospital online. Extra connections do add parts, but they normally make a total loss less likely.",
+  "domain": "computing-systems",
+  "topicSlug": "csp-fault-tolerance-security"
+ },
+ {
+  "question": "A music app never asks users about their sleep. A researcher shows that the times of each user's last song at night and first song in the morning closely predict when that person sleeps. What does this best illustrate?",
+  "options": [
+   "Play times are not personal data, because they do not include a user's name",
+   "Data collected for one purpose can reveal things users never chose to share",
+   "Users give up all of their privacy rights when they install a free music app",
+   "Apps that collect time stamps must be doing so in order to track users' sleep"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The app gathered play times for its own features, yet the pattern exposes a private habit that nobody typed in. Data without a name can still describe a person closely, so calling it not personal is a mistake. Nothing in the situation shows that the company meant to track sleep.",
+  "domain": "impact",
+  "topicSlug": "csp-impact-of-computing"
+ },
+ {
+  "question": "Satellite positioning was first developed for military use. Today farmers use it to steer tractors, and runners use it to measure their routes. Which statement about computing innovations does this best support?",
+  "options": [
+   "An innovation spreads to the public mainly because its inventors plan for that use",
+   "An innovation stops serving its first purpose once the public begins to use it",
+   "An innovation can be useful in ways that its creators did not intend",
+   "An innovation that is useful in many fields has few harmful effects"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Positioning technology spread to farming and fitness, uses that were not the original goal, so its effects went beyond the plan. Wide use does not prove that there are no harms, since location tracking also raises privacy concerns. The military use did not end when new uses appeared.",
+  "domain": "impact",
+  "topicSlug": "csp-impact-of-computing"
+ },
+ {
+  "question": "A weather project maps city temperatures using thermometers in volunteers' yards. Some volunteers place theirs in direct sun, so those readings are too high. Which change best keeps the benefits of crowdsourcing while improving the data?",
+  "options": [
+   "Replace the volunteers with one very accurate thermometer in the city center",
+   "Delete every reading above the city's average temperature before making the map",
+   "Give volunteers placement rules and flag stations that differ from nearby ones",
+   "Ask each volunteer to send readings more often, so that the errors average out"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Clear rules plus a check against neighbors fixes or catches bad stations and still keeps many locations. More frequent readings from a thermometer in the sun are all too high in the same direction, so they do not average out. Deleting every high value would also remove places that really are hot.",
+  "domain": "impact",
+  "topicSlug": "csp-impact-of-computing"
+ },
+ {
+  "question": "A site requires passwords made only of lowercase letters (26 choices each). It raises the required length from exactly 6 letters to exactly 8 letters. How many times as many passwords are possible now?",
+  "options": [
+   "676",
+   "52",
+   "26",
+   "2"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each added letter multiplies the number of passwords by 26, so two more letters multiply it by 26 × 26 = 676. The answer 52 adds 26 and 26 instead of multiplying. This is why length makes a password so much harder to guess.",
+  "domain": "impact",
+  "topicSlug": "csp-safe-computing"
+ },
+ {
+  "question": "A driver sees a QR code sticker on a parking meter that says \"Scan to pay.\" The sticker looks as if it was placed on top of another label. What is the safest way to pay?",
+  "options": [
+   "Scan the code and pay, as long as the page shows a padlock symbol",
+   "Scan the code, but enter only the card number and not the license plate",
+   "Scan the code with a second phone to see if it opens the same page",
+   "Type the city's official parking address into the browser yourself"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A sticker can send people to a fake payment page, which is a form of phishing, so going to a known address yourself avoids the trap. A padlock only means that the connection is encrypted, and a fake site can have one. Two phones reading the same sticker would open the same fake page.",
+  "domain": "impact",
+  "topicSlug": "csp-safe-computing"
+ },
+ {
+  "question": "Over a few months, a student publicly posts a photo in her team jersey, a post that says \"practice every Tuesday at 5,\" and a picture of her front porch with the house number showing. Each post seems harmless by itself. What is the main risk?",
+  "options": [
+   "Her school account password can be reset by anyone who knows her team",
+   "The posts give up her copyright in the photos, so strangers may resell them",
+   "Combined, the posts can tell a stranger where she lives and when she is away",
+   "Each post lets the site begin tracking her location through her phone"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Small details from separate posts can be put together to show her school, her schedule and her home. This is why personal information needs to be judged as a whole, not one post at a time. Posting a photo publicly does not give up its copyright, and the posts alone do not turn on location tracking.",
+  "domain": "impact",
+  "topicSlug": "csp-safe-computing"
+ },
+ {
+  "question": "A company tests a face-unlock feature. Among 950 testers with lighter skin, it fails for 19. Among 50 testers with darker skin, it fails for 10. The company advertises that the feature \"works for 97 percent of people.\" Which statement is best supported by these results?",
+  "options": [
+   "The failure rate is lower for testers with darker skin, since only 10 failed",
+   "The feature fails for about 3 percent of the testers in each of the two groups",
+   "The failure rate is about 10 times as high for testers with darker skin",
+   "The feature treats both groups about equally, since 97 percent is a high rate"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The failure rates are 19/950 = 2 percent and 10/50 = 20 percent, so one group fails 10 times as often. Comparing the counts 19 and 10 is misleading because the groups are such different sizes. The overall 97 percent mostly reflects the much larger group.",
+  "domain": "impact",
+  "topicSlug": "csp-social-ethical-impacts"
+ },
+ {
+  "question": "A photographer shares a picture under a license that allows reuse with credit for noncommercial purposes only. A student prints the picture on shirts, sells them, and puts the photographer's name on each tag. Which statement is correct?",
+  "options": [
+   "The use is allowed, because the picture was shared online first",
+   "The use breaks the license, because the shirts are being sold",
+   "The use is allowed, because the photographer is given credit",
+   "The use breaks the license, because tags cannot show a name"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The license sets two conditions, credit and noncommercial use, and selling shirts breaks the second one. Giving credit is required, but it does not cancel the other condition. Sharing a picture online does not give up the creator's rights to it.",
+  "domain": "impact",
+  "topicSlug": "csp-social-ethical-impacts"
+ },
+ {
+  "question": "A university changes its medical journal from paid subscriptions to open access. Which effect follows most directly from this change?",
+  "options": [
+   "The articles enter the public domain, so no credit to the authors is needed",
+   "The articles no longer need to be reviewed by experts before they are released",
+   "Researchers may copy and resell the articles under any terms they choose",
+   "Doctors at small clinics can read the findings without paying for a subscription"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Open access removes the cost of reading, so people and clinics that could not pay for a subscription can use the research. It does not put the work in the public domain: authors keep credit, and the license still sets what others may do. Expert review can continue exactly as before.",
+  "domain": "impact",
+  "topicSlug": "csp-social-ethical-impacts"
+ }
+]

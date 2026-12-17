@@ -1,0 +1,15 @@
+[
+ {
+  "question": "Before collecting data, a researcher plans a test of $H_0: \\mu = 15$ against $H_a: \\mu > 15$. The sample gives $t = 1.80$ with $df = 24$ and a p-value of $0.042$. Suppose she had planned a two-sided test instead and collected the same data. At $\\alpha = 0.05$, what would be her p-value and decision?",
+  "options": [
+   "p-value $0.021$, so reject $H_0$",
+   "p-value $0.042$, so reject $H_0$",
+   "p-value $0.084$, so fail to reject $H_0$",
+   "p-value $0.958$, so fail to reject $H_0$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A two-sided test counts results this extreme in both tails, so the p-value doubles: $2(0.042) = 0.084$. That is greater than $0.05$, so she fails to reject $H_0$. Cutting the p-value in half to $0.021$ goes the wrong way, since a two-sided test needs stronger evidence, not weaker.",
+  "domain": "inference-means",
+  "topicSlug": "hypothesis-testing-framework"
+ }
+]

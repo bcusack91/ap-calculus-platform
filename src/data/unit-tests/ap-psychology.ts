@@ -1,6 +1,8 @@
 import { apPsychQuestionPool } from '@/data/exit-quizzes/ap-psychology'
 import { AP_PSYCHOLOGY_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-psychology-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-psychology.json'
 
 // Units follow the 2024-25 AP Psychology Course and Exam Description (five
 // units); research methods are science practices tested across them. The exit
@@ -53,5 +55,5 @@ export const AP_PSYCHOLOGY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Psychology',
   unitTestRoute: '/ap-psych-unit-tests',
   units: AP_PSYCHOLOGY_UNITS,
-  pool: [...assignUnits(apPsychQuestionPool, AP_PSYCHOLOGY_UNIT_ASSIGNMENT), ...AP_PSYCHOLOGY_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(apPsychQuestionPool, AP_PSYCHOLOGY_UNIT_ASSIGNMENT), ...AP_PSYCHOLOGY_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

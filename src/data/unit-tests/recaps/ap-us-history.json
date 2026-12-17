@@ -1,0 +1,290 @@
+{
+ "apush-native-societies-exploration": {
+  "title": "Native societies and European exploration, 1491 to 1607",
+  "lessons": [
+   "apush-native-societies-exploration",
+   "apush-colonial-america"
+  ],
+  "points": [
+   "**Environment shaped life:** Southwest peoples irrigated maize, Great Basin bands stayed small and mobile, Northwest coast peoples fished from permanent villages, and Eastern Woodlands and Mississippian peoples (Cahokia) farmed and built towns.",
+   "**Columbian Exchange:** maize and potatoes went to Europe and Africa. Horses, sugar, and smallpox came to the Americas. Disease caused most Native deaths.",
+   "**Spanish system:** encomienda labor, Catholic missions, and a casta ranking by ancestry. Enslaved Africans replaced dying Native workers.",
+   "**Las Casas** defended Native humanity, and **Sepúlveda** defended conquest.",
+   "**French** colonists mostly traded furs through alliances with Native peoples."
+  ],
+  "example": {
+   "problem": "Explain why Spanish Caribbean colonies shifted from Native labor to enslaved African labor in the 1500s. Use one cause and one piece of evidence.",
+   "solution": "Cause: the Native labor force collapsed, mainly because of diseases to which people had no immunity. Evidence: the Taíno of Hispaniola were reduced to a small fraction of their numbers within a few decades of 1492. Planters already knew the Portuguese sugar model, which used enslaved Africans on Atlantic islands, so they copied it."
+  },
+  "watchOut": "Giving Plains peoples horses before 1492. Horses came with the Spanish, so any claim about life before contact cannot include them."
+ },
+ "apush-colonial-america": {
+  "title": "The English colonies and their regions",
+  "lessons": [
+   "apush-colonial-america",
+   "apush-colonial-society-conflicts"
+  ],
+  "points": [
+   "**New England:** Puritan families, small farms, towns, schools, and religious conformity. Dissenters such as Roger Williams were banished.",
+   "**Chesapeake:** tobacco, and indentured servants drawn by the headright system. After Bacon's Rebellion (1676), planters turned more to enslaved Africans.",
+   "**Middle Colonies:** wheat, diversity, and toleration, as in Penn's colony. **Lower South:** rice and an enslaved majority in South Carolina.",
+   "**Self-rule:** House of Burgesses (1619), Mayflower Compact (1620), town meetings, and assemblies strengthened by salutary neglect.",
+   "**English** settlers came in large numbers for land. **French** and **Dutch** colonies centered on trade."
+  ],
+  "example": {
+   "problem": "Two colonies are described. One has church-centered towns, small farms, and a college. The other has scattered plantations, tobacco exports, and many young male servants. Name each region and one cause of the difference.",
+   "solution": "The first is New England, and the second is the Chesapeake. One cause is who came and why: Puritan families moved to build religious communities, while the Chesapeake drew single young men seeking work. Environment mattered too, since tobacco needed large amounts of land and labor."
+  },
+  "watchOut": "Saying Puritans came to give everyone religious freedom. They wanted to practice their own faith and punished people who disagreed."
+ },
+ "apush-colonial-society-conflicts": {
+  "title": "Colonial slavery, religion, trade, and conflict",
+  "lessons": [
+   "apush-colonial-society-conflicts",
+   "apush-colonial-america"
+  ],
+  "points": [
+   "**Slavery hardened by law:** Virginia's 1662 act made status follow the mother. Stono (1739) aimed for freedom in Spanish Florida and led to harsher codes.",
+   "**Native resistance:** King Philip's War devastated New England, and the Pueblo Revolt (1680) drove Spain out for about twelve years and won concessions.",
+   "**First Great Awakening:** emotional revivals challenged established ministers. New Lights supported it, and Old Lights opposed it.",
+   "**Mercantilism:** the Navigation Acts sent trade through England, but loose enforcement (salutary neglect) let colonists smuggle.",
+   "**French and Indian War:** British debt led to new taxes."
+  ],
+  "example": {
+   "problem": "How did the First Great Awakening help prepare colonists to question authority, even though it was a religious movement? Give the cause-and-effect chain.",
+   "solution": "Revival preachers said that ordinary people could judge their own faith and even leave a minister they found lacking. Many did, and churches split. People across all the colonies shared the experience of challenging an established leader. That habit did not cause the Revolution by itself, but it made questioning other authorities easier."
+  },
+  "watchOut": "Mixing up King Philip's War and the Pueblo Revolt. The first was in New England against the English. The second was in New Mexico against Spain."
+ },
+ "apush-revolution-independence": {
+  "title": "Road to revolution and independence",
+  "lessons": [
+   "apush-revolution-independence",
+   "apush-colonial-society-conflicts",
+   "apush-constitution-early-republic"
+  ],
+  "points": [
+   "**Order:** Proclamation of 1763, Stamp Act (1765), Townshend Acts (1767), Boston Massacre (1770), Tea Party (1773), Coercive Acts (1774), Lexington (1775), Declaration (1776).",
+   "**Argument:** only elected assemblies could tax colonists. Parliament claimed they had \"virtual representation.\"",
+   "**Common Sense** attacked monarchy itself. The **Declaration** used natural rights and the social contract.",
+   "**War:** Saratoga (1777) brought the French alliance, and Yorktown (1781) was decisive.",
+   "**Limits:** Northern states began gradual emancipation, and republican motherhood valued women's education, but Native nations lost land in the 1783 treaty."
+  ],
+  "example": {
+   "problem": "A colonist in 1766 writes, \"We will buy no British cloth until this stamp tax is gone. We are loyal subjects, but only our own assembly may tax us.\" Is this a call for independence? What event is it reacting to?",
+   "solution": "It reacts to the Stamp Act of 1765. The writer calls colonists loyal subjects and asks for a traditional English right, taxation only by elected representatives. That is resistance inside the empire. Open calls for independence spread widely only in 1776, after fighting had begun and Common Sense appeared."
+  },
+  "watchOut": "Putting the Coercive Acts before the Tea Party. Parliament closed Boston Harbor as punishment for the destroyed tea."
+ },
+ "apush-constitution-early-republic": {
+  "title": "The Constitution and the first parties",
+  "lessons": [
+   "apush-constitution-early-republic",
+   "apush-revolution-independence"
+  ],
+  "points": [
+   "**Articles:** no power to tax, as Shays' Rebellion helped expose. The Northwest Ordinance was their lasting success, creating a path to statehood.",
+   "**Compromises:** the Senate gives states equal votes, the House goes by population, three-fifths of enslaved people counted, and the slave trade was protected until 1808.",
+   "**Federalists** defended a large republic with checks. **Anti-Federalists** feared distant power and won a Bill of Rights.",
+   "**Hamilton's** party wanted a bank, loose construction, and ties to Britain. **Jefferson's** wanted strict construction and favored France.",
+   "The **Alien and Sedition Acts** led to the Virginia and Kentucky Resolutions. The election of 1800 passed power peacefully."
+  ],
+  "example": {
+   "problem": "Someone in 1791 argues that Congress may create a national bank because the bank helps it collect taxes and borrow money. Which party and which view of the Constitution does this reflect?",
+   "solution": "The Constitution does not mention a bank, so the speaker relies on implied powers through the Necessary and Proper Clause. That is loose construction, the position of Hamilton and the Federalists. Jefferson and Madison argued that powers not listed belonged to the states or the people, which is strict construction."
+  },
+  "watchOut": "Mixing up Shays' Rebellion and the Whiskey Rebellion. Shays (1786) exposed weak government. The Whiskey Rebellion (1794) showed federal power to enforce law."
+ },
+ "apush-democracy-expansion": {
+  "title": "Jefferson to Jackson: democracy, markets, and expansion",
+  "lessons": [
+   "apush-democracy-expansion",
+   "apush-reform-movements"
+  ],
+  "points": [
+   "**Marshall Court:** Marbury set up judicial review, and McCulloch upheld the national bank and implied powers.",
+   "**Expansion:** Louisiana Purchase (1803), Florida (1819), the Monroe Doctrine (1823), and the Oregon boundary (1846).",
+   "**Market Revolution:** canals, mills, and the cotton gin tied regions together and deepened dependence on slavery.",
+   "**Jackson:** wider white male suffrage, the spoils system, the Bank veto, opposition to nullification, and Indian Removal despite Worcester v. Georgia.",
+   "**Whigs** backed Clay's American System: a tariff, a bank, and internal improvements. The **Missouri Compromise** drew the 36°30' line."
+  ],
+  "example": {
+   "problem": "Jackson claimed to defend the common man, yet he used federal power in some cases and opposed it in others. Give one example of each.",
+   "solution": "He opposed federal power when he vetoed the recharter of the Second Bank in 1832, calling it a tool of the rich. He used federal power during the Nullification Crisis, when he threatened force to make South Carolina obey the tariff. The link is his view of himself as the direct voice of ordinary white voters."
+  },
+  "watchOut": "Thinking the Cherokee lost in court. They won Worcester v. Georgia in 1832, but the ruling was not enforced."
+ },
+ "apush-reform-movements": {
+  "title": "Antebellum reform and the Second Great Awakening",
+  "lessons": [
+   "apush-reform-movements",
+   "apush-democracy-expansion"
+  ],
+  "points": [
+   "**Second Great Awakening:** people could choose salvation and improve society, which fueled temperance, abolition, and other reforms.",
+   "**Abolition:** Garrison demanded immediate emancipation, Walker urged resistance, Douglass gave firsthand testimony, and Free Soilers only opposed slavery's spread. Nat Turner's revolt (1831) led to harsher slave codes.",
+   "**Women:** Seneca Falls (1848) copied the Declaration of Independence and challenged the cult of domesticity.",
+   "**Others:** Mann (public schools), Dix (care for the mentally ill), Thoreau and Emerson (Transcendentalism), and utopian communities.",
+   "By the 1830s Southern leaders such as Calhoun called slavery a \"positive good.\""
+  ],
+  "example": {
+   "problem": "A speaker in 1850 says slavery is wrong but that Congress should only keep it out of the western territories. Another says it must end everywhere at once. Which groups do they sound like?",
+   "solution": "Stopping slavery's spread without attacking it where it already existed was the Free Soil position, pursued through elections. Demanding an immediate end everywhere was the position of abolitionists such as Garrison. Both opposed slavery, but they differed in goals and methods."
+  },
+  "watchOut": "Treating all antislavery views as the same. Colonization, gradual emancipation, free soil, and immediate abolition were different and often opposed positions."
+ },
+ "apush-civil-war": {
+  "title": "Sectional crisis and the Civil War",
+  "lessons": [
+   "apush-civil-war",
+   "apush-democracy-expansion",
+   "apush-reconstruction"
+  ],
+  "points": [
+   "**Slavery in the territories** drove the crisis: Wilmot Proviso (1846), Compromise of 1850 with its strong Fugitive Slave Act, Kansas-Nebraska Act (1854), Dred Scott (1857), and John Brown's raid (1859).",
+   "**1860:** Democrats split, Lincoln won without Southern electors, and the Deep South seceded.",
+   "**Emancipation Proclamation (1863):** a war measure for areas in rebellion, not for loyal border states.",
+   "**Union strategy:** blockade, control of the Mississippi (Vicksburg), and Sherman's total war.",
+   "**Wartime acts:** Homestead Act, Pacific Railway Act, and suspension of habeas corpus."
+  ],
+  "example": {
+   "problem": "Why did the Kansas-Nebraska Act make sectional conflict worse? Explain the change it made and one result.",
+   "solution": "The Missouri Compromise had banned slavery in that region, which lies north of 36°30'. The act repealed the ban and let settlers decide by popular sovereignty. Many Northerners saw this as opening closed land to slavery. One result was violence in Kansas between rival settlers. Another was the creation of the Republican Party."
+  },
+  "watchOut": "Saying the Emancipation Proclamation ended slavery everywhere. It did not apply to loyal border states. The 13th Amendment abolished slavery nationwide in 1865."
+ },
+ "apush-reconstruction": {
+  "title": "Reconstruction and its collapse",
+  "lessons": [
+   "apush-reconstruction",
+   "apush-civil-war",
+   "apush-gilded-age"
+  ],
+  "points": [
+   "**Amendments:** 13th ended slavery, 14th gave citizenship and equal protection, 15th barred denying the vote by race.",
+   "**Presidential** plans were lenient and allowed Black Codes. **Congressional** Reconstruction (1867) set up military districts and required Black male suffrage. Johnson was impeached but not removed.",
+   "**Gains:** Black officeholders such as Hiram Revels, schools, and the Freedmen's Bureau.",
+   "**Limits:** no land reform led to sharecropping, and the Klan used terror.",
+   "**End:** the Panic of 1873, Northern fatigue, narrow Court rulings, and the Compromise of 1877. Later poll taxes and literacy tests blocked Black voters."
+  ],
+  "example": {
+   "problem": "Was Reconstruction a success or a failure? Write a one-sentence claim that uses evidence for both sides.",
+   "solution": "Start with the limit, then the achievement: \"Although Reconstruction failed to protect Black Southerners from violence and economic dependence after 1877, it added the 14th and 15th Amendments, which later generations used to win civil rights.\" The claim takes a position, names specific evidence, and recognizes change over time."
+  },
+  "watchOut": "Swapping the amendments. Remember them in order: free (13th), citizens (14th), vote (15th)."
+ },
+ "apush-gilded-age": {
+  "title": "The Gilded Age: industry, labor, farmers, and the West",
+  "lessons": [
+   "apush-gilded-age",
+   "apush-progressivism-wwi"
+  ],
+  "points": [
+   "**Business:** vertical integration owns every stage, and horizontal integration buys up rivals. Social Darwinism defended inequality, while Carnegie said the rich should give wealth away.",
+   "**Labor:** the 1877 strike, Haymarket, Homestead, and Pullman. Government usually sided with owners.",
+   "**Politics:** machines traded favors for votes, the Pendleton Act began merit hiring, and early laws (Interstate Commerce, Sherman) were weak.",
+   "**Farmers:** debt and falling prices led to the Alliances and the Populists, who wanted free silver and regulation.",
+   "**West and South:** the Dawes Act broke up reservations, and sharecropping and Plessy entrenched inequality."
+  ],
+  "example": {
+   "problem": "Why would a farmer who owes money want the government to coin more silver, and why would a banker oppose it?",
+   "solution": "More silver means more money in circulation, which tends to raise prices. The farmer sells crops at higher prices while the debt stays the same size, so it is easier to repay. The banker is repaid in dollars that buy less. That is why Populists backed free silver and creditors backed gold."
+  },
+  "watchOut": "Assuming the Sherman Antitrust Act quickly broke up monopolies. In the 1890s it was used more effectively against striking unions."
+ },
+ "apush-progressivism-wwi": {
+  "title": "Progressive reform, empire, and World War I",
+  "lessons": [
+   "apush-progressivism-wwi",
+   "apush-gilded-age"
+  ],
+  "points": [
+   "**Progressives** used government to fix industrial problems. Muckrakers: Tarbell (Standard Oil), Sinclair (meatpacking), Steffens (city corruption).",
+   "**Reforms:** initiative, referendum, and recall, plus the 16th (income tax), 17th (direct election of senators), 18th, and 19th Amendments, and the Federal Reserve under Wilson.",
+   "**Empire:** the 1898 war brought Puerto Rico, Guam, and the Philippines. The Roosevelt Corollary claimed police power in Latin America, and the Open Door sought trade in China.",
+   "**World War I:** submarine warfare brought U.S. entry. The Senate rejected Versailles over the League.",
+   "**Home front:** Schenck, the Great Migration, and the Red Scare."
+  ],
+  "example": {
+   "problem": "Why did the Senate refuse to approve the Treaty of Versailles, even though the United States had helped win the war?",
+   "solution": "The main dispute was the League of Nations. Many senators, led by Henry Cabot Lodge, feared it could pull the country into wars without a vote of Congress, and they asked for reservations. Wilson told Democrats to reject those changes. Neither version won two-thirds, so the United States never joined the League."
+  },
+  "watchOut": "Saying the Lusitania brought the United States into war. It sank in 1915. War came in April 1917, after Germany resumed unrestricted submarine attacks."
+ },
+ "apush-depression-wwii": {
+  "title": "The Great Depression, the New Deal, and World War II",
+  "lessons": [
+   "apush-depression-wwii",
+   "apush-progressivism-wwi"
+  ],
+  "points": [
+   "**Causes:** stock bought on borrowed money, weak banks, and overproduction. The Hawley-Smoot Tariff shrank trade.",
+   "**New Deal:** relief (CCC, WPA), recovery (AAA), and reform (FDIC, Social Security, Wagner Act). Critics came from the left (Huey Long) and the right. War spending, not the New Deal, ended the Depression.",
+   "**Court:** Schechter struck down the NIRA. The court-packing plan failed, but the Court soon upheld New Deal laws.",
+   "**Toward war:** Cash-and-Carry, Destroyers-for-Bases, Lend-Lease, Pearl Harbor.",
+   "**Home front:** Japanese American incarceration (Korematsu), Double V, and a ban on defense industry discrimination."
+  ],
+  "example": {
+   "problem": "Sort these into relief, recovery, or reform, and explain: the Civilian Conservation Corps, the FDIC, and the Agricultural Adjustment Act.",
+   "solution": "The Civilian Conservation Corps is relief, because it gave young men jobs right away. The Agricultural Adjustment Act is recovery, because it tried to raise farm prices by cutting production. The FDIC is reform, because it changed the banking system for good by insuring deposits so that bank runs would not return."
+  },
+  "watchOut": "Crediting the New Deal with ending the Depression. It eased suffering and changed government, but unemployment stayed high until wartime production."
+ },
+ "apush-cold-war-civil-rights": {
+  "title": "The Cold War and the civil rights movement",
+  "lessons": [
+   "apush-cold-war-civil-rights",
+   "apush-vietnam-social-change"
+  ],
+  "points": [
+   "**Containment** meant stopping communism's spread, not freeing countries already under it. Tools: the Truman Doctrine, Marshall Plan, NATO, and a limited war in Korea.",
+   "**At home:** the Second Red Scare, suburbs built with GI Bill and FHA loans, and science funding after Sputnik.",
+   "**Civil rights:** Truman desegregated the military (1948), Brown (1954) met resistance, and Montgomery, the sit-ins, and Birmingham used nonviolent action.",
+   "**Laws:** the Civil Rights Act (1964) and Voting Rights Act (1965). Black Power stressed pride and self-determination.",
+   "**1970s:** détente, Watergate, and stagflation."
+  ],
+  "example": {
+   "problem": "In 1956 Hungarians rose up against Soviet control and the United States did not send troops. In 1950 it did send troops to defend South Korea. How can both actions fit the same policy?",
+   "solution": "The policy was containment, which aimed to stop communism from spreading to new places. South Korea was a noncommunist state under attack, so defending it fit the goal. Hungary was already inside the Soviet bloc, so stepping in would have been rollback, with a high risk of a much larger war."
+  },
+  "watchOut": "Crediting the Civil Rights Act with ending literacy tests. The Voting Rights Act of 1965 did that. The 1964 act focused on public places and jobs."
+ },
+ "apush-vietnam-social-change": {
+  "title": "Vietnam and the social movements of the 1960s and 1970s",
+  "lessons": [
+   "apush-vietnam-social-change",
+   "apush-cold-war-civil-rights"
+  ],
+  "points": [
+   "**Escalation:** aid to France, the blocked 1956 elections, Kennedy's advisers, the Gulf of Tonkin Resolution (1964), then combat troops.",
+   "**Turning point:** the Tet Offensive (1968) was a military loss for communist forces, but it destroyed trust in official claims.",
+   "**Exit:** Vietnamization, Cambodia and Kent State (1970), the Paris accords (1973), and the fall of Saigon (1975). The War Powers Act limited presidents.",
+   "**Cost at home:** inflation, pressure on the Great Society, unfair draft deferments, and the Pentagon Papers.",
+   "**Movements:** Friedan and NOW, Chávez and Huerta, the New Left, AIM, and environmentalism after Silent Spring."
+  ],
+  "example": {
+   "problem": "American and South Vietnamese forces drove back the Tet Offensive. Why do historians still call it a turning point against the war?",
+   "solution": "Military result: communist forces took heavy losses and held almost none of their targets for long. Public effect: officials had just said the end was coming into view, and the size of the attacks made that claim look false. Result: trust fell, and about two months later Johnson announced that he would not seek reelection."
+  },
+  "watchOut": "Mixing up the order. Tonkin (1964), Tet (1968), Kent State (1970), and the Paris accords (1973) come up often in sequence questions."
+ },
+ "apush-reagan-to-present": {
+  "title": "Conservative resurgence to the present",
+  "lessons": [
+   "apush-reagan-to-present",
+   "apush-vietnam-social-change"
+  ],
+  "points": [
+   "**Reagan coalition:** religious conservatives, tax cutters, and working-class Democrats. Supply-side tax cuts plus a defense buildup raised the debt.",
+   "**End of the Cold War:** pressure from Reagan, Gorbachev's glasnost and perestroika, and Moscow's choice not to use force in Eastern Europe.",
+   "**1990s:** the Gulf War, NAFTA, welfare reform, and budget surpluses.",
+   "**After 9/11:** Afghanistan, the Patriot Act debate over liberties, and Iraq, where no banned weapons were found.",
+   "**Economy:** factory jobs lost to automation and trade, weaker unions, rising inequality, and the 2008 crisis. Population shifted to the South and West."
+  ],
+  "example": {
+   "problem": "From 1980 to 2010 factory output rose while factory jobs fell. A student says this proves that Americans stopped making things. What is wrong with that claim, and what explains the numbers?",
+   "solution": "Output rose, so Americans were producing more, not less. The jobs fell because machines and better methods let fewer workers make more goods, and foreign competition removed many labor-intensive jobs. The result was a shift toward service work, weaker unions, and job losses in the older industrial states."
+  },
+  "watchOut": "Confusing the two Iraq conflicts. The 1991 war pushed Iraq out of Kuwait and left Saddam Hussein in power. The 2003 invasion removed him."
+ }
+}

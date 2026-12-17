@@ -1,0 +1,340 @@
+[
+ {
+  "question": "For constants $a$ and $b$, $\\lim_{x \\to 1} \\frac{\\sqrt{x + a} - b}{x - 1} = \\frac{1}{6}$. What are $a$ and $b$?",
+  "options": [
+   "$a = 3,\\ b = 2$",
+   "$a = 8,\\ b = 3$",
+   "$a = 35,\\ b = 6$",
+   "$a = 6,\\ b = \\sqrt{7}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The bottom goes to $0$, so the top must too: $\\sqrt{1 + a} = b$. Multiplying by the conjugate leaves $\\frac{1}{\\sqrt{x+a} + b}$, whose limit is $\\frac{1}{2b}$. Setting $\\frac{1}{2b} = \\frac16$ gives $b = 3$ and $a = 8$. Getting $b = 6$ comes from using $\\frac1b$ and forgetting that both terms in the bottom contribute a $b$.",
+  "domain": "limits",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "An oven is turned off and its temperature $T(t)$, in $^\\circ$F, is recorded $t$ minutes later.\n\n| $t$ | 0 | 5 | 12 | 20 |\n|---|---|---|---|---|\n| $T(t)$ | 350 | 330 | 295 | 267 |\n\nWhich statement gives the best estimate of $T'(8)$ with a correct meaning?",
+  "options": [
+   "At $t = 8$ the temperature is falling at about $5^\\circ$F per minute.",
+   "During the first $8$ minutes the temperature falls by about $5^\\circ$F.",
+   "At $t = 8$ the temperature is falling at about $4.15^\\circ$F per minute.",
+   "At $t = 8$ the temperature is falling at about $35^\\circ$F per minute."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The closest table times around $t = 8$ are $5$ and $12$, so $T'(8) \\approx \\frac{295 - 330}{12 - 5} = -5$ degrees per minute. A derivative is a rate at one instant, not a total change over $8$ minutes. The value $4.15$ uses the whole table from $0$ to $20$, which is a worse estimate.",
+  "domain": "differentiation",
+  "topicSlug": "tables-data-calcab"
+ },
+ {
+  "question": "The table gives values of the differentiable functions $f$ and $g$ and their derivatives.\n\n| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |\n|---|---|---|---|---|\n| 3 | 2 | $-1$ | 4 | 3 |\n\nIf $h(x) = \\frac{x f(x)}{g(x)}$, what is $h'(3)$?",
+  "options": [
+   "$-1$",
+   "$-\\frac{1}{3}$",
+   "$-\\frac{15}{8}$",
+   "$-\\frac{11}{8}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The top is a product, so its derivative at $3$ is $f(3) + 3f'(3) = 2 - 3 = -1$, and its value is $3 \\cdot 2 = 6$. The quotient rule gives $\\frac{(-1)(4) - (6)(3)}{4^2} = -\\frac{22}{16} = -\\frac{11}{8}$. Dividing the two derivatives gives $-\\frac13$, but a quotient does not work that way.",
+  "domain": "differentiation",
+  "topicSlug": "tables-data-calcab"
+ },
+ {
+  "question": "Water flows into a pool at a differentiable rate $R(t)$, in liters per minute, where $t$ is in minutes.\n\n| $t$ | 0 | 4 | 10 | 16 |\n|---|---|---|---|---|\n| $R(t)$ | 12 | 20 | 29 | 26 |\n\nWhat is the best estimate of $R'(7)$?",
+  "options": [
+   "$1.5$ liters per minute",
+   "$24.5$ liters per minute",
+   "$1.5$ liters per minute per minute",
+   "$0.875$ liters per minute per minute"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Use the points on each side of $7$: $\\frac{29 - 20}{10 - 4} = 1.5$. $R$ is already in liters per minute, so its derivative is in liters per minute per minute. Averaging $20$ and $29$ to get $24.5$ estimates $R(7)$, the rate itself, not how fast the rate is changing.",
+  "domain": "differentiation",
+  "topicSlug": "tables-data-calcab"
+ },
+ {
+  "question": "The table gives values of a function $f$ that is differentiable at $x = 3$.\n\n| $x$ | 2.9 | 2.99 | 3 | 3.01 | 3.1 |\n|---|---|---|---|---|---|\n| $f(x)$ | 6.41 | 6.9401 | 7 | 7.0601 | 7.61 |\n\nBased on the table, what is the best estimate of the slope of the line normal to the graph of $f$ at $x = 3$?",
+  "options": [
+   "$6$",
+   "$-\\frac{1}{6}$",
+   "$\\frac{1}{6}$",
+   "$-6$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The closest points give $f'(3) \\approx \\frac{7.0601 - 6.9401}{3.01 - 2.99} = \\frac{0.12}{0.02} = 6$. The normal line is perpendicular to the tangent line, so its slope is the negative reciprocal, $-\\frac16$. Stopping at $6$ gives the slope of the tangent line.",
+  "domain": "differentiation",
+  "topicSlug": "tables-data-calcab"
+ },
+ {
+  "question": "Let $h(x) = f(x)$ for $x \\le 2$ and $h(x) = a\\,g(x) + bx$ for $x > 2$, where $f$ and $g$ are differentiable and have these values.\n\n| | $f(2)$ | $f'(2)$ | $g(2)$ | $g'(2)$ |\n|---|---|---|---|---|\n| value | 2 | 4 | 4 | 1 |\n\nFor what values of $a$ and $b$ is $h$ differentiable at $x = 2$?",
+  "options": [
+   "$a = -3,\\ b = 7$",
+   "$a = 7,\\ b = -3$",
+   "$a = \\frac{1}{2},\\ b = 0$",
+   "$a = 3,\\ b = -5$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The pieces must meet: $4a + 2b = 2$. The slopes must match: $a \\cdot 1 + b = 4$. Substituting $b = 4 - a$ gives $2a + 8 = 2$, so $a = -3$ and $b = 7$. With $a = \\frac12$ and $b = 0$ the pieces meet, but the slopes are $4$ and $\\frac12$, so there is a corner.",
+  "domain": "differentiation",
+  "topicSlug": "tables-data-calcab"
+ },
+ {
+  "question": "At what value of $x$ does the graph of $f(x) = x^2 \\ln x$ have a horizontal tangent line?",
+  "options": [
+   "$x = 0$",
+   "$x = e^{-2}$",
+   "$x = 1$",
+   "$x = e^{-1/2}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The product rule gives $f'(x) = 2x\\ln x + x^2 \\cdot \\frac1x = x(2\\ln x + 1)$. The domain is $x > 0$, so $2\\ln x + 1 = 0$, which gives $\\ln x = -\\frac12$ and $x = e^{-1/2}$. At $x = 1$ the function equals $0$, but its slope there is $1$.",
+  "domain": "differentiation",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "If $f(x) = \\frac{2^x}{x^2}$, what is $f'(2)$?",
+  "options": [
+   "$\\ln 2$",
+   "$1 - \\ln 2$",
+   "$\\ln 2 - 1$",
+   "$-\\frac{1}{2}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "By the quotient rule, $f'(x) = \\frac{2^x \\ln 2 \\cdot x^2 - 2^x \\cdot 2x}{x^4}$. At $x = 2$ this is $\\frac{16\\ln 2 - 16}{16} = \\ln 2 - 1$. The answer $1 - \\ln 2$ comes from subtracting the two products in the wrong order. Using the power rule on $2^x$ also fails, because the variable is in the exponent.",
+  "domain": "differentiation",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "A one-to-one differentiable function $f$ has the values below. Let $g = f^{-1}$ and $h(x) = g(x^2 + 1)$.\n\n| $x$ | $f(x)$ | $f'(x)$ |\n|---|---|---|\n| 2 | 5 | 3 |\n| 5 | 7 | 6 |\n\nWhat is $h'(2)$?",
+  "options": [
+   "$\\frac{4}{3}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{1}{3}$",
+   "$12$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "By the chain rule, $h'(2) = g'(5) \\cdot 2(2)$. Since $f(2) = 5$, $g'(5) = \\frac{1}{f'(2)} = \\frac13$, so $h'(2) = \\frac43$. Using $\\frac{1}{f'(5)} = \\frac16$ gives $\\frac23$, but $5$ is an output of $f$ here, so you need the input that produces it.",
+  "domain": "differentiation-composite",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "The depth of a reservoir is $H(t) = 20 + 6te^{-t/2}$ feet, where $t$ is in hours. An FRQ asks for $H'(4)$ and what it means. Which answer is correct?",
+  "options": [
+   "The depth is rising at $\\frac{6}{e^2}$ feet per hour at $t = 4$.",
+   "The depth drops by $\\frac{6}{e^2}$ feet over the first $4$ hours.",
+   "The depth is falling at $\\frac{6}{e^2}$ feet per hour at $t = 4$.",
+   "The depth is falling at $\\frac{12}{e^2}$ feet per hour at $t = 4$."
+  ],
+  "correctAnswer": 2,
+  "explanation": "$H'(t) = 6e^{-t/2} - 3te^{-t/2}$, so $H'(4) = 6e^{-2} - 12e^{-2} = -\\frac{6}{e^2}$. The negative sign means the depth is falling at that instant, in feet per hour. A derivative at one time does not give the total change over the first $4$ hours. Leaving out the $6e^{-t/2}$ term is how you get $\\frac{12}{e^2}$.",
+  "domain": "applications-derivatives",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "Let $y = f(x)$ be the solution to $\\frac{dy}{dx} = 2x - y$ with $f(1) = 2$. Which statement is true about $f$ at $x = 1$?",
+  "options": [
+   "It has a local maximum.",
+   "It has a local minimum.",
+   "It has an inflection point.",
+   "It is increasing there."
+  ],
+  "correctAnswer": 1,
+  "explanation": "At $(1, 2)$, $\\frac{dy}{dx} = 2(1) - 2 = 0$, so the tangent is horizontal. Differentiating again, $\\frac{d^2y}{dx^2} = 2 - \\frac{dy}{dx} = 2 - 0 = 2$, which is positive. A zero slope with upward concavity is a local minimum. A local maximum would need a negative second derivative.",
+  "domain": "diffeq",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "If $\\frac{dy}{dx} = y^2\\cos x$ and $y(0) = \\frac{1}{2}$, what is $y\\left(\\frac{\\pi}{2}\\right)$?",
+  "options": [
+   "$\\frac{1}{3}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{e}{2}$",
+   "$1$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Separate to get $y^{-2}\\,dy = \\cos x\\,dx$, so $-\\frac1y = \\sin x + C$. The starting point gives $C = -2$, so $y = \\frac{1}{2 - \\sin x}$ and $y\\left(\\frac{\\pi}{2}\\right) = 1$. The value $\\frac13$ comes from losing the negative sign on $-\\frac1y$. The value $\\frac{e}{2}$ comes from treating $y^2$ as if it were $y$.",
+  "domain": "diffeq",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "Which function is a solution of $x\\frac{dy}{dx} = y + x^2$ for $x > 0$?",
+  "options": [
+   "$y = x^2 + 3$",
+   "$y = 3x^2$",
+   "$y = x^2 + 3x$",
+   "$y = x^2\\ln x$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Test each one by plugging in. For $y = x^2 + 3x$, the left side is $x(2x + 3) = 2x^2 + 3x$ and the right side is $x^2 + 3x + x^2 = 2x^2 + 3x$, so they match. For $y = x^2 + 3$, the left side is $2x^2$ but the right side is $2x^2 + 3$.",
+  "domain": "diffeq",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "The amount of salt in a tank satisfies $\\frac{dA}{dt} = \\frac{24 - A}{2}$, with $A$ in grams, $t$ in minutes and $A(0) = 4$. How much salt is in the tank at $t = 2\\ln 5$?",
+  "options": [
+   "$20$ grams",
+   "$28$ grams",
+   "$23.2$ grams",
+   "$4$ grams"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Separate: $\\frac{dA}{24 - A} = \\frac12\\,dt$, so $-\\ln|24 - A| = \\frac{t}{2} + C$ and $24 - A = 20e^{-t/2}$. At $t = 2\\ln 5$, $e^{-t/2} = \\frac15$, so $A = 24 - 4 = 20$. The value $4$ is only the gap left below $24$, and $23.2$ comes from dropping the $\\frac12$ in the exponent.",
+  "domain": "diffeq",
+  "topicSlug": "ap-exam-review-calcab"
+ },
+ {
+  "question": "A medicine leaves the blood at a rate proportional to the amount present. After $3$ hours, $80\\%$ of a dose is left. What fraction of the dose is left after $9$ hours?",
+  "options": [
+   "$0.400$",
+   "$0.512$",
+   "$0.488$",
+   "$0.267$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A rate proportional to the amount means exponential decay, so each $3$ hour period multiplies the amount by $0.8$. Nine hours is three periods: $0.8^3 = 0.512$. The answer $0.400$ treats the loss as the same $20\\%$ of the original dose each time, which is linear. The value $0.488$ is the fraction that is gone.",
+  "domain": "diffeq",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "A mold colony satisfies $\\frac{dM}{dt} = kM$. At $t = 0$ its mass is $40$ mg and it is growing at $6$ mg per day. What is its mass, in mg, at $t = 10$ days?",
+  "options": [
+   "$100$",
+   "$40e^{60}$",
+   "$40e^{0.6}$",
+   "$40e^{1.5}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At $t = 0$, $6 = k(40)$, so $k = 0.15$ and $M = 40e^{0.15t}$. At $t = 10$ the mass is $40e^{1.5}$. The answer $100$ keeps the growth at $6$ mg per day forever, but the rate rises as the mass rises. The $6$ is the starting rate, not $k$, so $e^{60}$ is wrong.",
+  "domain": "diffeq",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "For which values of $k$ is $y = e^{kt}$ a solution of $y'' - y' - 6y = 0$?",
+  "options": [
+   "$k = -3$ and $k = 2$",
+   "$k = 3$ and $k = -2$",
+   "$k = \\ln 6$ only",
+   "$k = 6$ and $k = -1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "$y' = ke^{kt}$ and $y'' = k^2e^{kt}$. Substituting gives $e^{kt}(k^2 - k - 6) = 0$. Since $e^{kt}$ is never $0$, $(k - 3)(k + 2) = 0$, so $k = 3$ or $k = -2$. The pair $-3$ and $2$ comes from a sign slip when factoring, and it solves $k^2 + k - 6 = 0$ instead.",
+  "domain": "diffeq",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "Colony A has $100e^{0.03t}$ cells and colony B has $400e^{-0.01t}$ cells after $t$ minutes. At what time do they have the same number of cells?",
+  "options": [
+   "$t = 25\\ln 4$",
+   "$t = 50\\ln 4$",
+   "$t = 100$",
+   "$t = 25\\ln 300$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Set them equal and divide: $e^{0.03t} = 4e^{-0.01t}$, so $e^{0.04t} = 4$. Then $t = \\frac{\\ln 4}{0.04} = 25\\ln 4$. Subtracting the rates, $0.03 - 0.01$, gives $50\\ln 4$, but moving $e^{-0.01t}$ to the other side adds the exponents.",
+  "domain": "diffeq",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "If $\\frac{dy}{dx} = \\frac{\\ln x}{xy}$ and $y(1) = 3$, what is $y(e^4)$?",
+  "options": [
+   "$7$",
+   "$\\sqrt{22}$",
+   "$5$",
+   "$4$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Separate: $y\\,dy = \\frac{\\ln x}{x}\\,dx$. With $u = \\ln x$, this gives $\\frac{y^2}{2} = \\frac{(\\ln x)^2}{2} + C$, and $y(1) = 3$ gives $C = \\frac92$. So $y = \\sqrt{(\\ln x)^2 + 9}$ and $y(e^4) = \\sqrt{16 + 9} = 5$. Taking the root of each term separately gives $4 + 3 = 7$, which is not valid.",
+  "domain": "diffeq",
+  "topicSlug": "derivatives-of-exponential-functions"
+ },
+ {
+  "question": "A student solves $\\frac{dy}{dx} = x^2(y - 2)$ with $y(0) = 5$.\n\nStep 1: $\\frac{dy}{y - 2} = x^2\\,dx$\n\nStep 2: $\\ln|y - 2| = \\frac{x^3}{3} + C$\n\nStep 3: $y - 2 = e^{x^3/3} + C$\n\nStep 4: $C = 2$, so $y = e^{x^3/3} + 4$\n\nWhere is the first mistake?",
+  "options": [
+   "In Step 1, because the equation is not separable.",
+   "In Step 2, because $C$ should be added at the end.",
+   "In Step 4, because $C$ should equal $3$.",
+   "In Step 3, because $C$ should be in the exponent."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Steps 1 and 2 are correct. Exponentiating both sides gives $|y - 2| = e^{x^3/3 + C} = e^C e^{x^3/3}$, so the constant multiplies instead of being added. With $y(0) = 5$ the correct solution is $y = 2 + 3e^{x^3/3}$. The value of $C$ in Step 4 follows from the mistake already made in Step 3.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "If $\\frac{dy}{dx} = xy^2$, which expression equals $\\frac{d^2y}{dx^2}$ in terms of $x$ and $y$?",
+  "options": [
+   "$y^2 + 2xy$",
+   "$2xy^3$",
+   "$y^2 + 2x^2y^3$",
+   "$y^2 + x^2y^3$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Use the product rule and the chain rule: $\\frac{d^2y}{dx^2} = y^2 + x \\cdot 2y\\frac{dy}{dx}$. Then replace $\\frac{dy}{dx}$ with $xy^2$ to get $y^2 + 2xy(xy^2) = y^2 + 2x^2y^3$. Writing $y^2 + 2xy$ forgets that $y$ is a function of $x$, so its derivative brings in $\\frac{dy}{dx}$.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "The function $y = f(x)$ satisfies $\\frac{dy}{dx} = xy^2 + 1$ and $f(2) = 1$. What estimate of $f(2.1)$ does the line tangent to the graph of $f$ at $x = 2$ give?",
+  "options": [
+   "$1.2$",
+   "$1.3$",
+   "$3.1$",
+   "$1.1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The slope at $(2, 1)$ is $2(1)^2 + 1 = 3$. The tangent line gives $f(2.1) \\approx 1 + 3(0.1) = 1.3$. The value $1.2$ leaves out the $+1$ in the slope. The value $3.1$ mixes up the slope with the starting height.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "What is the particular solution of $\\frac{dy}{dx} = -\\frac{x}{y}$ with $y(3) = -4$, and where is it valid?",
+  "options": [
+   "$y = -\\sqrt{25 - x^2}$ for $-5 < x < 5$",
+   "$y = \\sqrt{25 - x^2}$ for $-5 < x < 5$",
+   "$y = -\\sqrt{25 - x^2}$ for all real $x$",
+   "$y = -\\sqrt{x^2 + 7}$ for all real $x$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Separating gives $\\frac{y^2}{2} = -\\frac{x^2}{2} + C$, and $(3, -4)$ makes it $x^2 + y^2 = 25$. Because $y(3)$ is negative, take the negative root. The root needs $25 - x^2 \\ge 0$, and the equation is undefined when $y = 0$, so $-5 < x < 5$. The positive root fails the starting condition.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "The height $h$ of a vine, in inches, grows at a rate proportional to the square root of its height. It is $4$ inches tall at $t = 0$ and $9$ inches tall at $t = 1$ month. How tall is it at $t = 3$ months?",
+  "options": [
+   "$19$ inches",
+   "$16$ inches",
+   "$\\frac{729}{16}$ inches",
+   "$25$ inches"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The model is $\\frac{dh}{dt} = k\\sqrt{h}$, so $2\\sqrt{h} = kt + C$. At $t = 0$, $C = 4$. At $t = 1$, $6 = k + 4$, so $k = 2$ and $\\sqrt{h} = t + 2$. At $t = 3$, $h = 5^2 = 25$. The answer $\\frac{729}{16}$ assumes the rate is proportional to $h$ itself, and $19$ assumes it is constant.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "Let $f$ be the solution to $\\frac{dy}{dx} = 3 - y$ with $f(0) = 1$. The line tangent to the graph of $f$ at $x = 0$ is used to estimate $f(0.2)$. Which is correct?",
+  "options": [
+   "$1.4$, an underestimate",
+   "$1.4$, an overestimate",
+   "$1.6$, an overestimate",
+   "$1.6$, an underestimate"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The slope at $(0, 1)$ is $3 - 1 = 2$, so the estimate is $1 + 2(0.2) = 1.4$. Also $\\frac{d^2y}{dx^2} = -\\frac{dy}{dx} = y - 3$, which is negative while $y < 3$. The graph is concave down and lies below its tangent line, so $1.4$ is too big. An increasing function does not by itself make the estimate too small.",
+  "domain": "diffeq",
+  "topicSlug": "free-response-strategies-calcab"
+ },
+ {
+  "question": "The region under $y = 3\\sqrt{x}$ from $x = 0$ to $x = 4$ is split by the vertical line $x = k$ into two regions with equal areas. What is $k$?",
+  "options": [
+   "$2$",
+   "$4^{1/3}$",
+   "$2\\sqrt{2}$",
+   "$4^{2/3}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The total area is $\\int_0^4 3x^{1/2}\\,dx = [2x^{3/2}]_0^4 = 16$, so the left part must have area $8$. Then $2k^{3/2} = 8$, so $k^{3/2} = 4$ and $k = 4^{2/3} \\approx 2.52$. Choosing $k = 2$ splits the width in half, but the graph is higher on the right, so the areas would not match.",
+  "domain": "applications-integration",
+  "topicSlug": "ap-exam-review-calcab"
+ }
+]

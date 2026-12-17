@@ -7,8 +7,8 @@
  * thin. The engine picks a unit's questions by `domain === unit.id`, so:
  *   - every exit-pool item must land in some unit (or be dropped on purpose by
  *     a null stem rule: items about the exam itself, not CED content);
- *   - every unit must draw at least 40 distinct items, enough for four
- *     12-question variations that barely overlap;
+ *   - every unit must draw at least 48 distinct items, enough for four
+ *     12-question versions that share nothing (unit-test-versions.test.ts);
  *   - stem rules must keep matching exactly one item, so an edited stem can't
  *     silently fall back to the wrong unit;
  *   - the generated teacher unit picker (course-units.ts) must match.
@@ -128,7 +128,7 @@ const COURSES: Course[] = [
   { config: AP_WORLD_HISTORY_UNIT_TESTS_CONFIG, pools: [worldHistQuestionPool], rules: [AP_WORLD_HISTORY_UNIT_ASSIGNMENT], supplement: AP_WORLD_HISTORY_UNIT_SUPPLEMENT },
 ]
 
-const MIN_ITEMS_PER_UNIT = 40
+const MIN_ITEMS_PER_UNIT = 48
 const slug = (c: Course) => c.config.courseSlug
 const unitIds = (c: Course) => new Set(c.config.units.map((u) => u.id))
 const droppedStems = (c: Course) =>
@@ -188,7 +188,7 @@ describe('AP unit tests cover the whole course', () => {
     expect(bad).toEqual([])
   })
 
-  it.each(COURSES.map((c) => [slug(c), c] as const))('%s: every unit generates a full 12-question variation', (_, c) => {
+  it.each(COURSES.map((c) => [slug(c), c] as const))('%s: every unit generates a full 12-question version', (_, c) => {
     for (const u of c.config.units) {
       const test = generateUnitTest(c.config, u.id, 1)
       expect(test.totalQuestions).toBe(12)

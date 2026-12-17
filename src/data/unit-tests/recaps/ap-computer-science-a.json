@@ -1,0 +1,305 @@
+{
+ "csa-variables-types": {
+  "title": "Variables, data types and casting",
+  "lessons": [
+   "csa-variables-types"
+  ],
+  "points": [
+   "int holds whole numbers, double holds decimals, boolean holds true or false. An int fits into a double automatically, but storing a double in an int needs a cast or the code will not compile.",
+   "int / int throws away the decimal part, even if the answer goes into a double. Make one value a double first: (double) a / b.",
+   "The cast (int) cuts off the decimal part, moving toward 0. It does not round. For a positive d, use (int) (d + 0.5) to round.",
+   "A final variable can never be given a new value. Variable names use camelCase and cannot start with a digit or contain spaces."
+  ],
+  "example": {
+   "problem": "What is printed?\nint a = 19;\nint b = 4;\ndouble x = a / b;\ndouble y = (double) a / b;\nSystem.out.println(x + \" \" + y);",
+   "solution": "1. a / b is int division, so 19 / 4 is 4. Storing it in a double gives x = 4.0.\n2. (double) a makes 19.0 before the division, so y = 19.0 / 4 = 4.75.\n3. The output is 4.0 4.75."
+  },
+  "watchOut": "A double on the left side does not rescue int division. Check the types of the two numbers being divided, then work out the assignment."
+ },
+ "csa-expressions-operators": {
+  "title": "Expressions, % and compound assignment",
+  "lessons": [
+   "csa-expressions-operators"
+  ],
+  "points": [
+   "Do * / % first, left to right, then + and -, left to right. Parentheses go before everything.",
+   "a % b is the remainder. Use n % k == 0 to test for a multiple, n % 10 for the last digit, n / 10 to drop the last digit, and (s + 1) % n to wrap around.",
+   "x += 3 means x = x + 3, and n++ adds 1. Run the statements one at a time and update the value after each.",
+   "With +, Java works left to right. It adds numbers until it meets a String, and from then on it joins text."
+  ],
+  "example": {
+   "problem": "What is printed?\nint n = 58;\nint r = n / 10 + n % 10;\nr *= 2;\nSystem.out.println(r + 1 + \"!\" + r + 1);",
+   "solution": "1. 58 / 10 is 5 and 58 % 10 is 8, so r = 13.\n2. r *= 2 makes r = 26.\n3. Left to right: 26 + 1 is 27, then 27 + \"!\" is \"27!\".\n4. Now it is text, so 26 and 1 are joined: 27!261."
+  },
+  "watchOut": "After a String appears, + 1 joins a 1 instead of adding. Only numbers before the String, or inside parentheses, are added."
+ },
+ "csa-strings-objects": {
+  "title": "String methods",
+  "lessons": [
+   "csa-strings-objects"
+  ],
+  "points": [
+   "Indexes start at 0, so the last index is length() - 1.",
+   "substring(a, b) starts at a and stops before b, so it has b - a characters. substring(a) runs to the end. An index past the end throws an exception.",
+   "indexOf returns where the first match starts, or -1 if there is none.",
+   "Compare text with equals, not ==. compareTo is negative when the first String comes earlier in the dictionary, 0 when they match, positive when it comes later.",
+   "Strings never change. A call like s.substring(1) does nothing to s unless you store the result."
+  ],
+  "example": {
+   "problem": "What is printed?\nString s = \"volcano\";\nint k = s.indexOf(\"c\");\nSystem.out.println(s.substring(k) + s.substring(1, k));",
+   "solution": "1. Number the letters: v0 o1 l2 c3 a4 n5 o6, so k = 3.\n2. substring(3) is \"cano\".\n3. substring(1, 3) takes indexes 1 and 2, which is \"ol\".\n4. The output is canool."
+  },
+  "watchOut": "The second number in substring is not included. Write the index under each letter before you answer."
+ },
+ "csa-using-objects": {
+  "title": "Creating objects, references and the Math class",
+  "lessons": [
+   "csa-strings-objects",
+   "csa-expressions-operators"
+  ],
+  "points": [
+   "new creates an object and runs a constructor. The arguments must match the constructor's parameters in number, order and type.",
+   "A variable for an object holds a reference. After b = a, both names point to one object, so a change made through b shows up through a. Primitives such as int are copied instead.",
+   "Calling a method on a null reference throws a NullPointerException.",
+   "Static methods are called on the class: Math.abs(-4). Math.pow and Math.sqrt return doubles.",
+   "(int) (Math.random() * n) + low gives n equally likely ints starting at low."
+  ],
+  "example": {
+   "problem": "Write an expression for a random int from 15 to 40, inclusive.",
+   "solution": "1. Count the values: 40 - 15 + 1 = 26.\n2. Math.random() * 26 is a double from 0 up to, but not including, 26.\n3. Casting gives 0 through 25.\n4. Add the low end: (int) (Math.random() * 26) + 15, which gives 15 through 40."
+  },
+  "watchOut": "(int) Math.random() * 26 is always 0, because the cast happens first. Put parentheses around the whole product before casting."
+ },
+ "csa-boolean-if": {
+  "title": "Boolean expressions and if statements",
+  "lessons": [
+   "csa-conditionals"
+  ],
+  "points": [
+   "&& needs both sides true. || needs at least one. && is done before ||.",
+   "Java stops early: if the left side of && is false, or the left side of || is true, the right side is never evaluated.",
+   "De Morgan: !(a && b) is !a || !b, and !(a || b) is !a && !b. Flip each comparison too: the opposite of < is >=.",
+   "In an if / else if chain only the first true branch runs. Separate if statements are each tested.",
+   "Use equals for Strings, since == asks if they are the same object."
+  ],
+  "example": {
+   "problem": "Simplify !(x > 4 && y <= 9) for int x and y.",
+   "solution": "1. Put ! on each part and change && to ||: !(x > 4) || !(y <= 9).\n2. The opposite of x > 4 is x <= 4.\n3. The opposite of y <= 9 is y > 9.\n4. Answer: x <= 4 || y > 9.\n5. Check with x = 5, y = 9: the original is !(true) = false, and the answer is false too."
+  },
+  "watchOut": "When you remove a !, the && or || in the middle must flip as well. Test one pair of numbers to be sure."
+ },
+ "csa-conditionals": {
+  "title": "Tracing nested if and else",
+  "lessons": [
+   "csa-conditionals"
+  ],
+  "points": [
+   "Trace with actual values. Go into a branch only when its condition is true, and keep track of variables that change inside it.",
+   "An else belongs to the nearest unmatched if above it, whatever the indentation says. Braces are the only thing that changes this.",
+   "A return ends the method right away, so later code runs only if no earlier return did.",
+   "if (a == b) return false; else return true; is the same as return a != b; and a nested if with no else is the same as joining the conditions with &&."
+  ],
+  "example": {
+   "problem": "What is printed?\nint a = 3;\nint b = 8;\nif (a > 5)\n    if (b > 5)\n        System.out.print(\"X\");\n    else\n        System.out.print(\"Y\");\nSystem.out.print(\"Z\");",
+   "solution": "1. The else goes with the nearest if, which is if (b > 5).\n2. So the whole inner if and else sits inside if (a > 5).\n3. a > 5 is false for 3, so both X and Y are skipped.\n4. The last print is outside every if. The output is Z."
+  },
+  "watchOut": "Separate ifs can undo each other. A later if can overwrite the value an earlier one stored, so keep reading to the end."
+ },
+ "csa-iteration": {
+  "title": "for and while loops",
+  "lessons": [
+   "csa-loops"
+  ],
+  "points": [
+   "A for loop runs in this order: set up once, test, body, update, test again. It stops the first time the test is false.",
+   "Make a small table with one column per variable and fill in a row for each pass. This beats guessing.",
+   "for (int i = a; i < b; i++) runs b - a times. With <= it runs one more.",
+   "A while loop needs something in the body that moves it toward stopping. If the test can never become false, it runs forever.",
+   "To walk through the digits of n, use n % 10 for a digit and n /= 10 to remove it."
+  ],
+  "example": {
+   "problem": "What is the value of t after this runs?\nint t = 0;\nint k = 12;\nwhile (k > 3) {\n    t += k;\n    k -= 4;\n}",
+   "solution": "1. k = 12: 12 > 3, so t = 12 and k = 8.\n2. k = 8: 8 > 3, so t = 20 and k = 4.\n3. k = 4: 4 > 3, so t = 24 and k = 0.\n4. k = 0: the test is false, so the loop stops.\n5. t is 24."
+  },
+  "watchOut": "Off by one errors decide many of these questions. Check the first value, the last value, and what the variable holds after the loop ends."
+ },
+ "csa-loops": {
+  "title": "Nested loops and String traversal",
+  "lessons": [
+   "csa-loops"
+  ],
+  "points": [
+   "The inner loop runs all the way through for each single pass of the outer loop. When the two loops do not depend on each other, multiply the counts.",
+   "If the inner loop starts or stops at the outer variable, add up the inner counts instead, such as 1 + 2 + 3.",
+   "Loops placed one after another add their counts. They do not multiply.",
+   "s.substring(i, i + 1) is one character. Forward goes from 0 to i < s.length(). When you compare neighbors, stop at s.length() - 1.",
+   "r = r + letter builds text in order. r = letter + r builds it in reverse."
+  ],
+  "example": {
+   "problem": "How many times does count++ run?\nfor (int i = 1; i <= 4; i++) {\n    for (int j = i; j <= 6; j += 2) {\n        count++;\n    }\n}",
+   "solution": "1. i = 1: j is 1, 3, 5, so 3 times.\n2. i = 2: j is 2, 4, 6, so 3 times.\n3. i = 3: j is 3, 5, so 2 times.\n4. i = 4: j is 4, 6, so 2 times.\n5. Total: 3 + 3 + 2 + 2 = 10."
+  },
+  "watchOut": "Do not multiply when the inner loop uses the outer variable. List the inner count for each outer value, then add."
+ },
+ "csa-writing-classes": {
+  "title": "Writing constructors, accessors and mutators",
+  "lessons": [
+   "csa-class-design"
+  ],
+  "points": [
+   "Instance variables are private. Other classes reach them only through public methods.",
+   "A constructor has the class name and no return type, not even void. If a class has any constructor, the no-argument one exists only if you write it.",
+   "Fields you do not set start at 0, 0.0, false or null.",
+   "An accessor returns a value. A mutator changes a field and is often void.",
+   "If a parameter has the same name as a field, the plain name means the parameter. Use this.name for the field."
+  ],
+  "example": {
+   "problem": "What is printed?\npublic class Cart {\n    private int items;\n    private int limit;\n    public Cart(int items, int max) {\n        items = items;\n        limit = max;\n    }\n    public int left() { return limit - items; }\n}\n// in another class\nSystem.out.println(new Cart(3, 10).left());",
+   "solution": "1. In the constructor, items means the parameter, so items = items changes nothing outside it.\n2. The field items keeps its default, 0.\n3. limit = max works, because the names differ, so limit is 10.\n4. left() returns 10 - 0, so 10 is printed."
+  },
+  "watchOut": "When a constructor sets name = name, the field never changes. Look for this. before you trust that a value was stored."
+ },
+ "csa-class-design": {
+  "title": "Static members, scope and passing objects",
+  "lessons": [
+   "csa-class-design"
+  ],
+  "points": [
+   "A static variable has one copy shared by the whole class. Each object has its own copy of an instance variable.",
+   "A static method is called with the class name and cannot use instance variables or this.",
+   "A variable exists only inside the braces where it is declared. A loop variable is gone after the loop.",
+   "Java passes copies. Changing an int parameter does nothing to the caller. A method can change the object it was given, but pointing the parameter at a new object does not affect the caller.",
+   "Overloaded methods need different parameter types or counts. A different return type is not enough."
+  ],
+  "example": {
+   "problem": "What is printed?\npublic static void edit(int[] a, int n) {\n    a[0] += n;\n    n = 50;\n    a = new int[] {7};\n}\n// in main\nint[] d = {1, 2};\nint k = 4;\nedit(d, k);\nSystem.out.println(d[0] + \" \" + k);",
+   "solution": "1. a and d point to the same array, so a[0] += n makes d[0] equal 1 + 4 = 5.\n2. n is a copy of k, so n = 50 leaves k at 4.\n3. a = new int[] {7} moves only the parameter. d still points to the old array.\n4. The output is 5 4."
+  },
+  "watchOut": "Ask whether the method changed the object or only moved its own variable. The first is visible to the caller, the second is not."
+ },
+ "csa-array": {
+  "title": "Array basics and traversals",
+  "lessons": [
+   "csa-arrays"
+  ],
+  "points": [
+   "new int[n] makes n elements with indexes 0 through n - 1. They start at 0, 0.0, false or null.",
+   "arr.length has no parentheses. Using arr[arr.length] throws an ArrayIndexOutOfBoundsException.",
+   "In for (int x : arr), x is a copy. Changing x does not change the array. To change elements, use an index: arr[i] = ...",
+   "q = p does not copy an array. Both names then refer to the same one.",
+   "To find a largest or smallest value, start with arr[0], not with 0."
+  ],
+  "example": {
+   "problem": "What is printed?\nint[] a = {4, 1, 6};\nint[] b = a;\nfor (int i = 1; i < a.length; i++) {\n    b[i] = b[i] + a[i - 1];\n}\nSystem.out.println(a[2]);",
+   "solution": "1. a and b are the same array, {4, 1, 6}.\n2. i = 1: 1 + 4 = 5, so the array is {4, 5, 6}.\n3. i = 2: 6 + a[1], and a[1] is now 5, so the element becomes 11.\n4. a[2] is 11."
+  },
+  "watchOut": "Use the updated array on each pass. Reading the original values, when the loop has already changed them, is the usual wrong answer."
+ },
+ "csa-arrays": {
+  "title": "Array algorithms: search, shift, sort",
+  "lessons": [
+   "csa-arrays"
+  ],
+  "points": [
+   "Linear search checks elements in order. If it returns inside the loop it gives the first match, and the return -1 belongs after the loop.",
+   "To make room, shift right starting from the end. To remove, shift left starting from the gap. Going the wrong way copies one value over everything.",
+   "A swap needs a temp variable. Reversing in place stops at the middle, or it undoes itself.",
+   "Selection sort: each pass swaps the smallest remaining value into the next front spot. For n elements it makes n(n - 1)/2 comparisons."
+  ],
+  "example": {
+   "problem": "Selection sort puts {7, 5, 2, 8, 3} in ascending order. What is the array after two passes?",
+   "solution": "1. Pass 1: the smallest value is 2, at index 2. Swap it with index 0: {2, 5, 7, 8, 3}.\n2. Pass 2: from index 1 on, the smallest is 3, at index 4. Swap it with index 1: {2, 3, 7, 8, 5}.\n3. After two passes the array is {2, 3, 7, 8, 5}."
+  },
+  "watchOut": "Selection sort swaps two elements. The others do not slide over, so do not write the smallest value in front and push the rest right."
+ },
+ "csa-arraylist": {
+  "title": "ArrayList methods",
+  "lessons": [
+   "csa-arraylist-usage"
+  ],
+  "points": [
+   "Use size(), get(i), set(i, x), add(x), add(i, x) and remove(i). Square brackets and length do not work on a list.",
+   "add(i, x) pushes later elements one place right. remove(i) pulls them one place left. set replaces without changing the size.",
+   "set returns the old element, and remove(i) returns the one taken out.",
+   "A list holds objects, so write ArrayList<Integer>, not int.",
+   "get, set and remove need 0 to size() - 1. add(i, x) also allows i equal to size()."
+  ],
+  "example": {
+   "problem": "nums is an ArrayList of Integer containing [5, 8, 1, 9]. What is it after this runs?\nnums.add(2, 4);\nnums.set(0, nums.remove(3));\nnums.add(6);",
+   "solution": "1. add(2, 4) gives [5, 8, 4, 1, 9].\n2. remove(3) takes out the 1 and returns it: [5, 8, 4, 9].\n3. set(0, 1) replaces the 5: [1, 8, 4, 9].\n4. add(6) puts 6 at the end: [1, 8, 4, 9, 6]."
+  },
+  "watchOut": "Every add or remove changes the indexes after it. Rewrite the whole list after each statement before reading the next."
+ },
+ "csa-arraylist-usage": {
+  "title": "Looping through and changing an ArrayList",
+  "lessons": [
+   "csa-arraylist-usage"
+  ],
+  "points": [
+   "When you remove index i in a forward loop, the next element slides into i. Then i++ skips it.",
+   "Fix it by looping from size() - 1 down to 0, by writing i-- after the removal, or by using a while loop that adds 1 only when nothing is removed.",
+   "Never add or remove inside a for-each loop over the same list. It can throw a ConcurrentModificationException.",
+   "To keep the original list unchanged, build a new list and add the values you want.",
+   "To insert into a sorted list, find the first index whose value is not smaller, then call add(i, v)."
+  ],
+  "example": {
+   "problem": "nums is an ArrayList of Integer containing [6, 6, 6, 3, 6]. What is left after this runs?\nfor (int i = 0; i < nums.size(); i++) {\n    if (nums.get(i) == 6) {\n        nums.remove(i);\n    }\n}",
+   "solution": "1. i = 0: remove, leaving [6, 6, 3, 6].\n2. i = 1: the value is 6, so remove, leaving [6, 3, 6].\n3. i = 2: the value is 6, so remove, leaving [6, 3].\n4. i = 3: the size is 2, so the loop stops. Result: [6, 3]."
+  },
+  "watchOut": "Equal values sitting next to each other are where a forward removal loop fails. Trace i and the list together, one row per pass."
+ },
+ "csa-2d-array": {
+  "title": "2D array basics",
+  "lessons": [
+   "csa-2d-arrays"
+  ],
+  "points": [
+   "new int[r][c] has r rows and c columns. The row always comes first: m[row][col].",
+   "m.length is the number of rows. m[0].length is the number of columns. Multiply them for the total number of elements.",
+   "m[0] is a whole row, so it is a 1D array. In a for-each loop the outer variable is int[] row.",
+   "Row-major order keeps the row fixed and runs through its columns. Column-major order makes the column the outer loop.",
+   "Looping rows up to m[0].length fails when the array is not square."
+  ],
+  "example": {
+   "problem": "What is printed?\nint[][] t = {{2, 7, 4}, {5, 1, 3}};\nfor (int c = t[0].length - 1; c >= 0; c--) {\n    System.out.print(t[0][c] - t[1][c] + \" \");\n}",
+   "solution": "1. t[0].length is 3, so c goes 2, 1, 0.\n2. c = 2: 4 - 3 = 1.\n3. c = 1: 7 - 1 = 6.\n4. c = 0: 2 - 5 = -3.\n5. The output is 1 6 -3."
+  },
+  "watchOut": "m.length counts rows, not columns. Before tracing, write the size as rows by columns and check each loop limit against it."
+ },
+ "csa-2d-arrays": {
+  "title": "2D array algorithms",
+  "lessons": [
+   "csa-2d-arrays"
+  ],
+  "points": [
+   "To add up one row, fix the row and loop over columns. To add up one column, fix the column and loop over rows.",
+   "On the main diagonal the row equals the column. The last column is m[0].length - 1.",
+   "A running total for each row or column must be reset to 0 inside the outer loop.",
+   "Border cells are in the first or last row or column. Inside an R by C array there are (R - 2)(C - 2) cells that are not on the border.",
+   "To find a largest value, start from an element of the array, since every value could be negative."
+  ],
+  "example": {
+   "problem": "What is printed?\nint[][] m = {{3, 1, 2}, {0, 4, 5}, {6, 1, 1}};\nint s = 0;\nfor (int i = 0; i < m.length; i++) {\n    s += m[i][m.length - 1 - i];\n}\nSystem.out.println(s);",
+   "solution": "1. m.length is 3, so the column is 2 - i.\n2. i = 0: m[0][2] is 2.\n3. i = 1: m[1][1] is 4.\n4. i = 2: m[2][0] is 6.\n5. The sum of this other diagonal is 12."
+  },
+  "watchOut": "If you reset the total outside the outer loop, earlier rows leak into later sums. Check where the line that sets it to 0 sits."
+ },
+ "csa-recursive-methods": {
+  "title": "Tracing recursion",
+  "lessons": [
+   "csa-recursive-methods"
+  ],
+  "points": [
+   "Every recursive method needs a base case that stops, and a call that moves toward it. If the base case is never reached, the stack overflows.",
+   "Write each call on its own line, go down to the base case, then fill in the returned values on the way back up.",
+   "Code before the recursive call runs on the way down. Code after it runs on the way back, so it runs in reverse order.",
+   "A returned value that is not used or returned is lost.",
+   "Two recursive calls per level grow fast, because smaller cases are solved again and again."
+  ],
+  "example": {
+   "problem": "What does f(13) return?\npublic static int f(int n) {\n    if (n < 4) {\n        return n;\n    }\n    return f(n / 2) + n % 2;\n}",
+   "solution": "1. f(13) = f(6) + 1, since 13 / 2 is 6 and 13 % 2 is 1.\n2. f(6) = f(3) + 0.\n3. f(3) = 3, the base case.\n4. Go back up: f(6) = 3, then f(13) = 3 + 1 = 4."
+  },
+  "watchOut": "Do not stop at the base case and report its value. Each waiting call still has its own work to finish on the way back."
+ }
+}

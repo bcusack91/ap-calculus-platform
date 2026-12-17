@@ -5,11 +5,11 @@ import { AP_HUMAN_GEO_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-human-geogr
 
 export const metadata: Metadata = {
   title: 'AP Human Geography Unit Tests | Study Mondo',
-  description: 'Take a focused unit test on any AP Human Geography unit. 4 variations per unit so you can retake until you master it.',
+  description: 'Take a focused unit test on any AP Human Geography unit. 4 versions per unit so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-human-geo-unit-tests' },
   openGraph: {
     title: 'AP Human Geography Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP Human Geography. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP Human Geography. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-human-geo-unit-tests',
   },
 }

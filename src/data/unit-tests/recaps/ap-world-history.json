@@ -1,0 +1,439 @@
+{
+ "wh-global-tapestry": {
+  "title": "The world around 1200 to 1450",
+  "lessons": [
+   "wh-developments-east-asia",
+   "wh-dar-al-islam",
+   "wh-americas-africa-1200"
+  ],
+  "points": [
+   "**Song China** was the richest economy: paper money, sea trade, officials picked by Confucian exams, and Champa rice that gave two harvests. Foot binding shows women's lower status.",
+   "**Europe** ran on feudal ties: land for military service. Serfs were bound to the manor but not owned. The Catholic Church claimed authority over kings.",
+   "**West Africa:** Mali's Muslim rulers grew rich by controlling gold and trading it for Saharan salt.",
+   "**Swahili cities** blended Bantu and Arab culture. Islam spread mostly through merchants and Sufis there and in Southeast Asia.",
+   "**Crusades and trade reports** raised European demand for Asian goods."
+  ],
+  "example": {
+   "problem": "Explain one way Islam spread differently in northern India than in the port cities of Southeast Asia before 1450.",
+   "solution": "1. Northern India: Turkic Muslim armies conquered territory and set up the Delhi Sultanate, so Muslim rule came by force, though many conversions came later through Sufis. 2. Southeast Asian ports: Muslim traders settled, and rulers such as Malacca's converted partly to attract commerce. 3. Compare directly: conquest opened the way in one region, trade in the other."
+  },
+  "watchOut": "Do not call a serf a slave. Serfs could not leave the land, but they were not property that could be bought and sold on their own."
+ },
+ "wh-dar-al-islam": {
+  "title": "Dar al-Islam and South Asia",
+  "lessons": [
+   "wh-dar-al-islam"
+  ],
+  "points": [
+   "The Abbasid caliph kept religious prestige after Turkish sultans took real power. Mongols ended the Baghdad caliphate in 1258, and the Mamluks stopped them at Ain Jalut in 1260.",
+   "Shared Islamic law and learning let judges and scholars like Ibn Battuta work from Morocco to India.",
+   "Trade tools: written credit orders moved money without coins, and partnerships split profit without charging interest.",
+   "Sufis won converts by adapting to local customs. Christians and Jews could keep their faith by paying the jizya.",
+   "The Delhi Sultanate ruled a Hindu majority, held off Mongol invasions, and blended Persian and Indian culture."
+  ],
+  "example": {
+   "problem": "Why did Islam win many converts in South Asia even though most rulers did not force people to convert?",
+   "solution": "1. Rulers had a reason not to push: they needed taxes and help from the Hindu majority. 2. Sufi teachers used local languages, music, and shrines, so the new faith felt familiar. 3. Some lower-status people were drawn to the message of equality before God. 4. Claim: persuasion and adaptation mattered more than force."
+  },
+  "watchOut": "Mamluks and Mongols get mixed up. Mamluks were former slave soldiers who ruled Egypt and defeated the Mongols."
+ },
+ "wh-americas-africa-1200": {
+  "title": "The Americas and Africa before 1500",
+  "lessons": [
+   "wh-americas-africa-1200"
+  ],
+  "points": [
+   "**Aztecs:** conquered city-states kept their own rulers but paid tribute, so enemies like Tlaxcala later helped Cortés. Raised lake plots (chinampas) fed Tenochtitlan.",
+   "**Inca:** tighter control. The state moved populations, kept records on knotted cords (quipus), and required rotating labor (mit'a).",
+   "**Cahokia:** a Mississippian mound city that lived on maize.",
+   "**Africa:** Mali, then Songhai, taxed the gold and salt trade, and Timbuktu was a center of learning. Great Zimbabwe's gold reached the Indian Ocean through Swahili ports like Kilwa.",
+   "Isolation from Afro-Eurasia left Americans without immunity to smallpox."
+  ],
+  "example": {
+   "problem": "Compare how the Aztecs and the Inca controlled conquered peoples.",
+   "solution": "1. Aztecs: left local rulers in place and demanded tribute in goods. 2. Inca: sent officials, resettled groups, and required labor for roads and terraces. 3. Comparison: Inca rule was more direct, while Aztec rule was looser and relied on fear of war. 4. So what: resentful tributary peoples had reason to join the Spanish."
+  },
+  "watchOut": "Tribute and mit'a are different. Aztec subjects mostly sent goods, while Inca communities mostly owed labor."
+ },
+ "wh-developments-east-asia": {
+  "title": "Developments in East Asia",
+  "lessons": [
+   "wh-developments-east-asia"
+  ],
+  "points": [
+   "**Song economy:** busy markets, paper money, and taxes on trade made the state rich. Trade, not only farming, drove growth.",
+   "**Confucian government:** exams trained educated officials, and Neo-Confucian ideas supported a strict family hierarchy with men on top.",
+   "**Yuan rule:** Mongols gave high posts to foreigners and pushed Han scholars aside, but trade and Confucian values continued. Order: Song, Yuan, Ming.",
+   "**Neighbors adapted selectively:** Korea and Vietnam copied exams but kept their own rulers. Japan took writing and Buddhism but was run by shoguns, daimyo, and samurai.",
+   "**Tributary system:** gifts and ritual respect in return for trade and recognition."
+  ],
+  "example": {
+   "problem": "How did Japan's government differ from Korea's in the 1300s, even though both borrowed from China?",
+   "solution": "1. Shared borrowing: Chinese characters, Buddhism, and Confucian learning. 2. Korea: officials took Confucian exams and served a king. 3. Japan: warrior lords held land and served a shogun, while the emperor had little power. 4. Conclusion: both adapted Chinese ideas, but Korea copied the bureaucracy far more closely."
+  },
+  "watchOut": "Borrowing culture does not mean being ruled by China. Korea, Vietnam, and Japan all kept their own governments."
+ },
+ "wh-silk-roads-mongols": {
+  "title": "Silk Roads and the Mongol Empire",
+  "lessons": [
+   "wh-silk-roads-mongols"
+  ],
+  "points": [
+   "Mongol conquest put most of Eurasia under related rulers. Relay stations, official passes, and caravan inns made travel safer, so trade grew.",
+   "The Mongols spared cities that surrendered and recruited skilled people, such as siege engineers, artisans, and officials. That moved technology and ideas.",
+   "The empire split into khanates: Yuan (China), Ilkhanate (Persia), Golden Horde (Russia), Chagatai (Central Asia). The western ones adopted Islam.",
+   "Plague traveled the same routes in the 1340s. Labor shortages raised wages in Europe, and unrest helped end the Yuan in 1368.",
+   "Later, sea routes gained importance."
+  ],
+  "example": {
+   "problem": "Did the Mongols help or hurt Afro-Eurasian exchange? Write a claim that covers both.",
+   "solution": "1. Hurt: the conquests killed huge numbers and destroyed cities such as Baghdad. 2. Help: after conquest, guarded routes carried silk, gunpowder, and scholars. 3. Claim: \"Although Mongol conquest devastated many cities, unified rule then increased exchange across Eurasia, including the spread of plague.\" The word \"although\" lets you show both sides."
+  },
+  "watchOut": "Check dates before you pick a cause. The Ottomans took Constantinople in 1453, so they cannot explain trade changes in the 1300s."
+ },
+ "wh-indian-ocean-trade": {
+  "title": "Indian Ocean and trans-Saharan trade",
+  "lessons": [
+   "wh-indian-ocean-trade"
+  ],
+  "points": [
+   "Monsoon winds reverse by season, so merchants planned around them, waited in port cities, and formed diaspora communities there.",
+   "No single state ran the Indian Ocean. Ports like Malacca, Calicut, Kilwa, and Aden got rich by taxing trade and welcoming all faiths. Gujarat sold cotton cloth.",
+   "Across the Sahara, camel caravans traded salt for gold. Mali taxed it, and Islam brought scholars and mosques to Timbuktu.",
+   "Zheng He's voyages (1405 to 1433) displayed Ming power. The Ming chose to stop.",
+   "After 1498 Portugal used forts and passes to tax trade, but never fully controlled it."
+  ],
+  "example": {
+   "problem": "Why did Muslim merchants settle in Southeast Asian ports, and what was one effect?",
+   "solution": "1. Cause: ships had to wait months for the winds to reverse. 2. So traders stayed, married locally, and opened businesses. 3. Effect: Islam spread through family and business ties, and local rulers converted partly to attract more traders. 4. Link the two: wind patterns helped spread a religion."
+  },
+  "watchOut": "Do not say Portugal took over Indian Ocean trade after 1498. It taxed and disrupted trade, but Asian merchants still carried most goods."
+ },
+ "wh-land-based-empires": {
+  "title": "Land-based empires, 1450 to 1750",
+  "lessons": [
+   "wh-islamic-empires",
+   "wh-east-asian-empires"
+  ],
+  "points": [
+   "Empires grew with gunpowder, then needed loyal officials. Ottomans used the devshirme, Mughals gave ranks that were not inherited, the Qing used Confucian exams, and Russia relied on nobles who owed service.",
+   "Rulers claimed legitimacy through religion and great buildings: Safavid Shia Islam, Ottoman mosques, the Taj Mahal.",
+   "Minority rulers had choices. Akbar and the Manchu Qing worked with local elites and customs.",
+   "Peter the Great borrowed Western ways to strengthen Russia.",
+   "Limits showed at Vienna (1529), Lepanto (1571), and in old groups like the janissaries that blocked reform."
+  ],
+  "example": {
+   "problem": "Give one similarity in how the Ottomans and the Mughals kept officials loyal.",
+   "solution": "1. Ottomans: boys taken in the devshirme were cut off from their families and owed their careers to the sultan. 2. Mughals: officials held ranks set by the emperor that their sons did not automatically inherit. 3. Similarity: both made power depend on the ruler, not on birth, which weakened rival noble families."
+  },
+  "watchOut": "Match each ruler to the right majority. The Mughals were Muslims ruling mostly Hindus, and the Qing were Manchus ruling mostly Han Chinese."
+ },
+ "wh-islamic-empires": {
+  "title": "Ottoman, Safavid, and Mughal empires",
+  "lessons": [
+   "wh-islamic-empires"
+  ],
+  "points": [
+   "All three used gunpowder. Ottoman guns beat Safavid cavalry at Chaldiran in 1514, and cannon took Constantinople in 1453.",
+   "**Ottomans:** Sunni. Christian and Jewish communities ran many of their own affairs. The devshirme supplied janissaries.",
+   "**Safavids:** made Shia Islam Persia's official faith, which fed wars with the Ottomans. Shah Abbas I built a corps of slave soldiers with guns and grew the silk trade.",
+   "**Mughals:** Muslim rulers over a Hindu majority. Akbar ended the jizya and promoted tolerance. Aurangzeb brought it back, and revolts followed.",
+   "Rivalry was about land, too, especially Iraq."
+  ],
+  "example": {
+   "problem": "Explain how Aurangzeb's religious policy differed from Akbar's, and give one effect.",
+   "solution": "1. Akbar: ended the tax on non-Muslims, married Rajput princesses, and hosted debates among faiths. 2. Aurangzeb: restored the tax in 1679 and destroyed some temples. 3. Effect: groups such as the Marathas and Sikhs resisted, and the wars drained the treasury. 4. Conclusion: tolerance had helped hold a diverse empire together."
+  },
+  "watchOut": "The Safavids were the Shia empire. The Ottomans and Mughals had Sunni rulers. Fix that first, and many questions become easy."
+ },
+ "wh-east-asian-empires": {
+  "title": "East Asian and Russian empires",
+  "lessons": [
+   "wh-east-asian-empires"
+  ],
+  "points": [
+   "**Ming China:** restored Han rule in 1368, revived Confucian exams, and took in silver for silk and porcelain.",
+   "**Tokugawa Japan:** shoguns controlled the daimyo, expelled missionaries, and limited foreign trade to a few ports like Nagasaki. Japan was restricted, not sealed: Dutch books still got in.",
+   "**Korea:** Sejong's alphabet helped commoners read, while the yangban elite held office through Confucian exams.",
+   "**Vietnam:** used Chinese-style government but fought off Chinese rule.",
+   "**Tributary system:** neighbors honored China's emperor and gained trade rights. These policies aimed at order at home."
+  ],
+  "example": {
+   "problem": "Was Tokugawa Japan completely isolated? Support your answer.",
+   "solution": "1. Evidence for limits: Japanese could not travel abroad, and Portuguese ships were banned in 1639. 2. Evidence against full isolation: Dutch and Chinese merchants traded at Nagasaki, and Korea kept up relations. 3. Reason for the limits: shoguns feared that Christianity and foreign trade would strengthen rivals. 4. Answer: contact was controlled, not ended."
+  },
+  "watchOut": "Ming China and Tokugawa Japan were governed differently: exam-chosen officials in China, hereditary daimyo under a shogun in Japan."
+ },
+ "wh-exploration-columbian-exchange": {
+  "title": "Exploration and the Columbian Exchange",
+  "lessons": [
+   "wh-exploration-columbian-exchange"
+  ],
+  "points": [
+   "Motives: direct access to Asian goods, religion, and rivalry between states. Tools came from many places: the compass from China, the astrolabe from the Islamic world, lateen sails for sailing into the wind.",
+   "Disease, mainly smallpox, killed most Indigenous Americans. Native allies also helped Spain win.",
+   "Crops from the Americas (maize, potatoes) raised populations in Afro-Eurasia. Horses, cattle, and sugar went west.",
+   "Silver from Potosí fed world trade and raised prices in Spain. Spain adapted the Inca mit'a for mining.",
+   "Native peoples resisted (Pueblo Revolt, 1680) and blended beliefs."
+  ],
+  "example": {
+   "problem": "Explain one demographic effect of the Columbian Exchange in the Americas and one in Afro-Eurasia.",
+   "solution": "1. Americas: people had no immunity to smallpox and measles, so populations collapsed, often by well over half. 2. Afro-Eurasia: maize, potatoes, and sweet potatoes gave more calories per acre and grew on poor land, so populations rose in China, Ireland, and West Africa. 3. Same exchange, opposite effects."
+  },
+  "watchOut": "Keep directions straight. Potatoes, maize, and tomatoes came FROM the Americas. Horses, wheat, sugar, and smallpox went TO the Americas."
+ },
+ "wh-maritime-empires-labor": {
+  "title": "Maritime empires and coerced labor",
+  "lessons": [
+   "wh-maritime-empires-labor"
+  ],
+  "points": [
+   "**Portugal** controlled sea lanes with forts and passes. **Spain** ruled land through viceroys. **The Dutch** used a joint-stock company that spread risk among investors.",
+   "Labor systems differ. Chattel slavery was for life, inherited, and tied to race. Indenture lasted a set term. Debt peonage tied workers to what they owed. The encomienda gave colonists Native labor, though Native people were legally Crown subjects.",
+   "Sugar drove slavery: most captives went to Brazil and the Caribbean.",
+   "In Africa the trade fed wars and took mostly men. Enslaved people resisted through maroon communities and the Haitian Revolution."
+  ],
+  "example": {
+   "problem": "Why did planters in the Caribbean turn from European indentured servants to enslaved Africans during the 1600s?",
+   "solution": "1. Sugar needed many workers year round in harsh conditions. 2. Servants left when their terms ended, and fewer Europeans signed up as conditions became known. 3. Slave traders could supply captives in large numbers, and colonial laws held them and their children for life. 4. Claim: planters chose the system that gave them permanent control."
+  },
+  "watchOut": "Ending the slave TRADE is not ending SLAVERY. Britain banned the trade in 1807 but passed its law ending slavery in 1833."
+ },
+ "wh-transoceanic": {
+  "title": "Transoceanic links, 1450 to 1750",
+  "lessons": [
+   "wh-exploration-columbian-exchange",
+   "wh-maritime-empires-labor"
+  ],
+  "points": [
+   "**First global trade:** from 1565 Manila galleons carried American silver to Asia for Chinese silk and porcelain. Ming taxes paid in silver pulled it in.",
+   "**Mercantilism:** states used trade laws, chartered companies, and colonies to keep profits from rivals. England's Navigation Act of 1651 targeted Dutch shippers.",
+   "**New suppliers:** demand for furs, sugar, and silver tied distant peoples to world markets, by exchange or by force.",
+   "**Mixing and loss:** new creole languages and blended faiths formed, while new diseases struck isolated peoples.",
+   "**Later:** steamships, telegraphs, and the Suez Canal (1869) sped up these same links and tightened industrial powers' control."
+  ],
+  "example": {
+   "problem": "How was a mercantilist colony in 1700 supposed to make its ruling country richer?",
+   "solution": "1. Mercantilists thought the world's wealth was limited, so a state should export more than it imported. 2. The colony supplied sugar, tobacco, or silver cheaply. 3. It had to buy finished goods from the ruling country and use that country's ships. 4. Result: profits, customs duties, and precious metal flowed to the center."
+  },
+  "watchOut": "European ships linked the oceans, but Europe did not run all the trade. Chinese demand for silver and Asian merchants shaped it just as much."
+ },
+ "wh-enlightenment-political-revolutions": {
+  "title": "Enlightenment and political revolutions",
+  "lessons": [
+   "wh-enlightenment-political-revolutions"
+  ],
+  "points": [
+   "Locke: people have natural rights, and may replace a government that violates them. Rousseau: power rests on the general will. Smith: markets, not state control (mercantilism).",
+   "**American:** taxes after the Seven Years' War, kept elites in charge.",
+   "**French:** unequal estates and royal debt led to deeper social change. Napoleon kept legal equality but not political freedom.",
+   "**Haitian:** enslaved people applied rights to themselves and ended slavery.",
+   "**Latin American:** Napoleon's invasion of Spain opened the door. Creoles led and kept most of the social order. Women and enslaved people were usually left out."
+  ],
+  "example": {
+   "problem": "Which revolution changed society the most: American, Haitian, or Latin American? Defend your choice.",
+   "solution": "1. Set a test: who held power and property before and after? 2. American and Latin American: property-owning elites of European descent stayed on top, and slavery continued in many places. 3. Haitian: enslaved people overthrew their owners, ended slavery, and formed a state by 1804. 4. Claim: Haiti's was the most radical."
+  },
+  "watchOut": "Do not assume that \"all men\" meant everyone. Ask who was left out: women, enslaved people, and people without property."
+ },
+ "wh-industrial-revolution": {
+  "title": "The Industrial Revolution",
+  "lessons": [
+   "wh-industrial-revolution"
+  ],
+  "points": [
+   "Britain led for several reasons together: coal and iron close by, rivers and canals, more food from fewer farmers, overseas capital, and patent laws.",
+   "Steam power freed factories from rivers. Cities grew fast, with crowding, smoke, and cholera.",
+   "Responses: Luddites broke machines, and Parliament limited child labor and gave new cities seats (1832).",
+   "Other paths: France was slowed by war, Germany joined markets in a customs union and used science, and Japan's state led after 1868 to resist the West.",
+   "Mills needed cotton, which expanded U.S. slavery and made Egypt rely on one crop."
+  ],
+  "example": {
+   "problem": "Explain one way industrialization changed family life for British workers.",
+   "solution": "1. Before: families often spun and wove at home and set their own pace. 2. Change: factories moved work outside the home, with fixed hours and a clock. 3. Effect: parents and children worked apart for wages, often 12 hours or more a day. 4. Connect it: work and home became separate places, which later shaped ideas about men's and women's roles."
+  },
+  "watchOut": "Class shaped women's lives differently. Working-class women often worked for wages, while middle-class wives were expected to stay home."
+ },
+ "wh-revolutions": {
+  "title": "Revolutions and nationalism, 1750 to 1900",
+  "lessons": [
+   "wh-enlightenment-political-revolutions",
+   "wh-imperialism"
+  ],
+  "points": [
+   "**Latin America:** peninsulares held top offices, so creoles led independence but kept social ranks. Brazil stayed a monarchy until 1889. Gran Colombia split over regional rivalries.",
+   "**1848:** most revolts failed because liberals and workers, or rival nationalities, divided.",
+   "**Germany:** Bismarck used war and Realpolitik, ending with victory over France in 1871.",
+   "**Japan:** Perry's ships exposed Tokugawa weakness. The Meiji state remade government and society, while China's reforms mostly changed weapons.",
+   "**Resistance:** India's 1857 revolt led to direct Crown rule, and Ethiopia beat Italy at Adwa in 1896."
+  ],
+  "example": {
+   "problem": "How could nationalism unite people in one place and break up a state in another?",
+   "solution": "1. Unite: Germans and Italians were divided among many states, so a shared language and culture helped leaders join them by 1871. 2. Break up: the Austrian and Ottoman empires held many peoples, so Hungarians, Greeks, and Serbs used the same idea to demand self-rule. 3. Claim: the effect depended on whether borders were smaller or larger than the nation."
+  },
+  "watchOut": "Creoles and peninsulares were both of Spanish descent. The difference is birthplace: creoles were born in the Americas, peninsulares in Spain."
+ },
+ "wh-consequences-industrialization": {
+  "title": "Social effects of industrialization",
+  "lessons": [
+   "wh-industrial-revolution",
+   "wh-reform-migration"
+  ],
+  "points": [
+   "Responses to factory life: laws limiting women's and children's work, unions, Chartists asking for the vote, and Marx's call for workers' revolution. Bismarck offered insurance to weaken socialism.",
+   "**Social Darwinism** (Herbert Spencer) misused \"survival of the fittest\" to excuse poverty, racism, and empire.",
+   "Middle-class families praised separate spheres: men at work, women at home.",
+   "Death rates fell before birth rates did, so populations jumped. Germ theory improved public health.",
+   "Migrants followed family networks, while indentured workers from India and China were bound by contracts."
+  ],
+  "example": {
+   "problem": "How would a socialist and a Social Darwinist each explain poverty in an 1880s factory city?",
+   "solution": "1. Socialist: wages are low because owners keep the profit, so the system must change. 2. Social Darwinist: the poor lost in a natural competition, so aid only interferes. 3. Difference: one blames the economic system, the other blames individuals. 4. Use it: ask which view supports state relief. Only the socialist would."
+  },
+  "watchOut": "Not every reformer was a Marxist. Chartists and most unions wanted votes and better pay, not a revolution."
+ },
+ "wh-imperialism": {
+  "title": "Imperialism and nationalism",
+  "lessons": [
+   "wh-imperialism"
+  ],
+  "points": [
+   "Causes: raw materials, markets, places to invest, rivalry, and racist ideas such as the \"White Man's burden.\" Machine guns and steamships made conquest possible.",
+   "Forms: direct rule, **indirect rule** through local leaders, **spheres of influence** in China, and **economic imperialism** (British money in Argentina).",
+   "Effects: India went from selling cloth to selling raw cotton. Forced labor in the Congo caused outrage.",
+   "Resistance: the Maji Maji and Boxer risings were crushed, but Ethiopia won at Adwa.",
+   "Western education gave critics the language of rights to use against empire."
+  ],
+  "example": {
+   "problem": "What is the difference between a colony under direct rule and one under indirect rule? Use an example.",
+   "solution": "1. Ask who gives daily orders. 2. Direct: European officials replace local rulers, as the French often did in West Africa. 3. Indirect: local rulers stay in office but answer to the colonizer, as with the British and the emirs of northern Nigeria. 4. Both still served the empire. Indirect rule was mainly cheaper and needed fewer European officials."
+  },
+  "watchOut": "Check who wrote the source and why. Company ads and colonial officials had reasons to make empire look kind."
+ },
+ "wh-reform-migration": {
+  "title": "Reform and migration",
+  "lessons": [
+   "wh-reform-migration"
+  ],
+  "points": [
+   "Slavery ended in different ways: by law in Britain (1833) and Brazil (1888), by civil war in the United States. Legal freedom did not bring instant equality, as British \"apprenticeship\" shows.",
+   "Abolitionists used petitions, boycotts, and religious and moral appeals.",
+   "Cheap steamships moved millions. Many sent money home or returned. Indentured workers from India and China replaced enslaved labor.",
+   "Settler states such as Australia passed laws to shut out Asians.",
+   "Women claimed equal rights using Enlightenment words or argued as mothers. Diaspora groups backed Gandhi, Sun Yat-sen, and Pan-Africanism."
+  ],
+  "example": {
+   "problem": "Why did settler countries recruit migrants and also pass laws to keep some migrants out?",
+   "solution": "1. Employers wanted cheap labor for railways, mines, and farms. 2. Many white workers feared lower wages, and racist ideas painted Asians as unable to fit in. 3. Politicians answered voters with laws such as the U.S. Chinese Exclusion Act of 1882. 4. Claim: economic demand pulled migrants in, while racism and job fears shut doors by race."
+  },
+  "watchOut": "Indenture was not the same as free migration. Workers signed contracts, but debt, distance, and harsh rules often kept them in place."
+ },
+ "wh-world-wars": {
+  "title": "World wars and totalitarianism",
+  "lessons": [
+   "wh-world-wars"
+  ],
+  "points": [
+   "World War I: militarism, alliances, imperialism, and nationalism built tension. The trigger was Sarajevo and Austria's ultimatum to Serbia in July 1914.",
+   "**Total war:** governments ran economies, used propaganda, drew in women and colonies, and later bombed cities.",
+   "Results: Ottoman, Russian, and other empires fell, colonies expected self-rule, and Versailles blamed Germany.",
+   "The Depression cut off U.S. loans and helped Hitler and Japan's military gain power. The League could not stop aggression, and appeasement failed.",
+   "Soviet Five-Year Plans raised industrial output through state command."
+  ],
+  "example": {
+   "problem": "How did World War I change the relationship between governments and their citizens?",
+   "solution": "1. Before 1914 most governments left the economy largely to private owners. 2. The war used up men and shells so fast that states set prices, rationed food, ran factories, and drafted millions. 3. They used propaganda and censorship to keep support. 4. Claim: total war gave governments far more control over daily life, and some of it lasted."
+  },
+  "watchOut": "Sort long-term causes from triggers. Alliances took decades to build. The assassination and ultimatum set the war off in weeks."
+ },
+ "wh-mass-atrocities": {
+  "title": "Mass atrocities and resistance",
+  "lessons": [
+   "wh-mass-atrocities"
+  ],
+  "points": [
+   "**Genocide** means intent to destroy a national, ethnic, racial, or religious group. Leaders call the group a threat, strip its rights, then kill, often under cover of war.",
+   "**Know the methods:** Armenians (1915), desert marches. Holocaust, laws, then camps and shootings. Cambodia (1975 to 1979), targeted class and education. Rwanda (1994), radio and local militias.",
+   "**State-made famine:** Soviet Ukraine, 1932 to 1933.",
+   "**Responses:** the Nuremberg trials held individuals responsible, and the Genocide Convention (1948) made it a crime. Outsiders often failed to act, as in Rwanda.",
+   "**Resistance** happened, as in the Warsaw Ghetto."
+  ],
+  "example": {
+   "problem": "Compare the methods of the Armenian Genocide and the Rwandan Genocide, then name one similarity.",
+   "solution": "1. Armenians: the Ottoman state ordered deportations, and people died on marches toward the Syrian desert and in massacres. 2. Rwanda: militias and neighbors killed at roadblocks and in homes, guided by radio. 3. Similarity: in both, leaders described a minority as an enemy during wartime and organized the killing. 4. So it was planned, not random."
+  },
+  "watchOut": "Use the word \"intent.\" A huge death toll alone does not meet the legal definition of genocide. The aim to destroy a group does."
+ },
+ "wh-cold-war-decolonization": {
+  "title": "Cold War and decolonization",
+  "lessons": [
+   "wh-cold-war-decolonization"
+  ],
+  "points": [
+   "After 1945 Europe split into U.S. and Soviet blocs. Containment began with aid to Greece and Turkey and the Marshall Plan.",
+   "Rivalry was fought through proxy wars (Korea, Vietnam), coups (Iran, Guatemala), aid, and the arms race. Cuba in 1962 pushed both sides toward better communication.",
+   "Decolonization had its own roots. Some states negotiated (Ghana), others fought (Algeria, Vietnam, Kenya).",
+   "Non-aligned states met at Bandung in 1955 and took aid from both sides.",
+   "Gorbachev's reforms, and his refusal to send troops in 1989, let the bloc fall apart."
+  ],
+  "example": {
+   "problem": "Was the Vietnam War a Cold War conflict or an anticolonial one?",
+   "solution": "1. Start: Ho Chi Minh's forces fought France for independence and won in 1954. 2. Change: Vietnam was divided, the Soviets and China backed the north, and the United States backed the south. 3. Answer: both. It began as an anticolonial war and became a proxy war. 4. This shows how the two processes overlapped."
+  },
+  "watchOut": "The Cold War did not cause decolonization. Nationalist movements came first, and the superpowers then influenced how they played out."
+ },
+ "wh-newly-independent-states": {
+  "title": "Newly independent states",
+  "lessons": [
+   "wh-newly-independent-states"
+  ],
+  "points": [
+   "Colonial borders joined rival groups and split others. Breakaway attempts in Katanga and Biafra failed, though Bangladesh won in 1971.",
+   "Partition of India (1947) brought mass migration and violence. Israel's creation (1948) led to refugees and repeated wars.",
+   "Economic paths: import substitution in India, state socialism in Tanzania, export-led growth in South Korea. Many moved toward free markets by the 1990s.",
+   "Colonial economies left countries relying on one export.",
+   "Superpowers used aid to win allies. Many people moved to the former ruling country, and women's gains were uneven."
+  ],
+  "example": {
+   "problem": "Compare economic strategy in India and South Korea after independence.",
+   "solution": "1. India: high tariffs, licenses, and state firms aimed to make goods at home instead of importing them. 2. South Korea: the state backed private firms that sold abroad, and it invested in schools. 3. Similarity: both governments guided the economy. 4. Difference: India looked inward, South Korea outward, and South Korea's growth was faster."
+  },
+  "watchOut": "Winning independence did not erase colonial economies. Check who owns the mines and what the country exports before you call it fully independent."
+ },
+ "wh-globalization-tech": {
+  "title": "Globalization and technology",
+  "lessons": [
+   "wh-globalization-tech"
+  ],
+  "points": [
+   "Container ships, air travel, satellites, and the Internet cut costs, so firms spread production over many countries.",
+   "Institutions set rules: the IMF and World Bank (1944), GATT, then the WTO (1995), plus regional blocs like the EU and NAFTA.",
+   "From about 1980 many governments turned to free markets: Thatcher, Reagan, and Deng's reforms in China.",
+   "Winners and losers: cheaper goods and new factory jobs, but lost jobs in old industrial regions and protests such as Seattle in 1999.",
+   "The Green Revolution and medicine raised populations. Culture flowed in many directions, including Bollywood and reggae."
+  ],
+  "example": {
+   "problem": "Give one benefit and one cost of the Green Revolution.",
+   "solution": "1. Define it: from the 1960s, new seeds, fertilizer, and irrigation were introduced, especially in Asia and Latin America. 2. Benefit: grain harvests rose sharply, which lowered the risk of famine. 3. Cost: farmers had to buy chemicals and water, which favored richer farmers and harmed soil and groundwater. 4. Use both for a complex claim."
+  },
+  "watchOut": "Technology did not start globalization by itself. Trade rules, institutions, and cheap shipping came before the Internet."
+ },
+ "wh-challenges-21st-century": {
+  "title": "Challenges of the 21st century",
+  "lessons": [
+   "wh-challenges-21st-century"
+  ],
+  "points": [
+   "After 1991 the United States was the only superpower, but China rose through market reforms and trade.",
+   "Al-Qaeda's attacks on September 11, 2001, showed that non-state networks could threaten states. War in Afghanistan followed.",
+   "**Climate:** greenhouse gases trap heat. Kyoto (1997) bound only developed nations. The Montreal Protocol on ozone is the success story.",
+   "**Disease:** viruses can jump from animals to people and spread by air travel, as HIV/AIDS showed.",
+   "Globalization spreads these problems and also brings backlash from people who feel left behind or want to protect local culture."
+  ],
+  "example": {
+   "problem": "Why did the world act faster on the ozone layer than on climate change?",
+   "solution": "1. Ozone: a few chemicals caused the damage, and substitutes were available, so the 1987 Montreal Protocol could phase them out. 2. Climate: carbon dioxide comes from energy, transport, and farming, so cuts touch the whole economy. 3. Politics: rich and poor states disagree over who should pay. 4. Claim: cost and fairness explain the gap."
+  },
+  "watchOut": "Ozone loss and global warming are different problems. Ozone blocks ultraviolet rays, while greenhouse gases trap heat."
+ }
+}

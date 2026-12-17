@@ -27,9 +27,9 @@ const questionPool: MCATQuizQuestion[] = [
   },
   {
     question: 'A reaction has an activation energy of 50 kJ/mol without a catalyst and 30 kJ/mol with a catalyst. By what factor does the rate increase at 310 K? (R = 8.314 J/mol·K)',
-    options: ['~2,200 times faster', '~1.7 times faster', '~670 times faster', '~20 times faster'],
+    options: ['~2,300 times faster', '~1.7 times faster', '~670 times faster', '~20 times faster'],
     correctAnswer: 0,
-    explanation: 'Using the Arrhenius equation ratio: $k_{2}/k_{1}$ = $e^{(Ea_{1}-Ea_{2})/RT}$ = $e^{20000/(8.314\\times 310)}$ ≈ $e^{7.76}$ ≈ 2,340. The catalyzed reaction is approximately 2,200 times faster.',
+    explanation: 'Using the Arrhenius equation ratio: $k_{2}/k_{1}$ = $e^{(Ea_{1}-Ea_{2})/RT}$ = $e^{20000/(8.314\\times 310)}$ ≈ $e^{7.76}$ ≈ 2,340. The catalyzed reaction is approximately 2,300 times faster.',
     difficulty: 'hard',
     subtopicSlug: 'mcat-general-chemistry-kinetics-mcat',
   },

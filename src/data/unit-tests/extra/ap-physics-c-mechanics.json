@@ -1,0 +1,730 @@
+[
+ {
+  "question": "The speed of a particle moving along the $+x$ axis depends on its position as $v = \\beta\\sqrt{x}$, where $\\beta$ is a positive constant. Which describes the particle's acceleration as it moves outward?",
+  "options": [
+   "It increases with position as $\\beta^2x$.",
+   "It is constant and equal to $\\frac{\\beta^2}{2}$.",
+   "It is constant and equal to $\\beta^2$.",
+   "It decreases with position as $\\frac{\\beta}{2\\sqrt{x}}$."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Use $a = v\\frac{dv}{dx}$. Here $\\frac{dv}{dx} = \\frac{\\beta}{2\\sqrt{x}}$, so $a = \\beta\\sqrt{x}\\cdot\\frac{\\beta}{2\\sqrt{x}} = \\frac{\\beta^2}{2}$, a constant. This matches $v^2 = 2ax$. The expression $\\frac{\\beta}{2\\sqrt{x}}$ is only $\\frac{dv}{dx}$, which is not an acceleration until you multiply by $v$.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A boat's engine is shut off when its speed is $v_0$. The water then gives it an acceleration $a = -kv^2$, where $k$ is a positive constant. How far does the boat travel while its speed falls from $v_0$ to $\\frac{v_0}{2}$?",
+  "options": [
+   "$\\frac{3}{8k}$",
+   "$\\frac{1}{kv_0}$",
+   "$\\frac{v_0}{2k}$",
+   "$\\frac{\\ln 2}{k}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The question is about distance, so use $v\\frac{dv}{dx} = -kv^2$, which becomes $\\frac{dv}{v} = -k\\,dx$. Integrating from $v_0$ to $\\frac{v_0}{2}$ gives $\\ln\\frac{1}{2} = -kx$, so $x = \\frac{\\ln 2}{k}$. The distance does not depend on $v_0$. The expression $\\frac{1}{kv_0}$ is the **time** for the speed to halve, not the distance.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A particle is released from rest at $x = x_0$ and moves toward the origin with acceleration $a = -\\frac{\\alpha}{x^2}$, where $\\alpha$ is a positive constant. What is its speed when it reaches $x = \\frac{x_0}{2}$?",
+  "options": [
+   "$\\sqrt{\\frac{2\\alpha}{x_0}}$",
+   "$\\sqrt{\\frac{4\\alpha}{x_0}}$",
+   "$2\\sqrt{\\frac{2\\alpha}{x_0}}$",
+   "$\\sqrt{\\frac{\\alpha}{x_0}}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Integrate $v\\,dv = -\\frac{\\alpha}{x^2}\\,dx$ from $x_0$ to $\\frac{x_0}{2}$. The result is $\\frac{1}{2}v^2 = \\alpha\\left(\\frac{2}{x_0} - \\frac{1}{x_0}\\right) = \\frac{\\alpha}{x_0}$, so $v = \\sqrt{\\frac{2\\alpha}{x_0}}$. Forgetting the factor of $\\frac{1}{2}$ from integrating $v\\,dv$ gives $\\sqrt{\\frac{\\alpha}{x_0}}$.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A particle starts from rest. Its acceleration-time graph is a straight line that falls from $+6.0\\text{ m/s}^2$ at $t = 0$ to $-6.0\\text{ m/s}^2$ at $t = 4.0\\text{ s}$. How far from its starting point is the particle at $t = 4.0\\text{ s}$?",
+  "options": [
+   "$24\\text{ m}$",
+   "$0\\text{ m}$",
+   "$16\\text{ m}$",
+   "$32\\text{ m}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The line is $a = 6 - 3t$, so $v = 6t - 1.5t^2$ and $x = 3t^2 - 0.5t^3$. At $t = 4.0\\text{ s}$, $x = 48 - 32 = 16\\text{ m}$. The net area under the acceleration graph is zero, which means the **velocity** is back to zero. The particle moved forward the whole time, so its displacement is not zero.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "An object is dropped from rest and falls with acceleration $a = g - bv$, where $b$ is a positive constant. How long does it take to reach half of its terminal speed?",
+  "options": [
+   "$\\frac{\\ln 2}{b}$",
+   "$\\frac{1}{b}$",
+   "$\\frac{g}{2b}$",
+   "$\\frac{1}{2b}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Terminal speed is where $a = 0$, so $v_T = \\frac{g}{b}$. Separating variables gives $v = v_T(1 - e^{-bt})$. Setting $v = \\frac{1}{2}v_T$ gives $e^{-bt} = \\frac{1}{2}$, or $t = \\frac{\\ln 2}{b}$. The value $\\frac{1}{2b}$ is the time to reach that speed with no drag at all, and drag must make it longer.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A particle moving at speed $v_0$ slows down with acceleration $a = -k\\sqrt{v}$, where $k$ is a positive constant. How far does it travel before it stops?",
+  "options": [
+   "$\\frac{v_0^{3/2}}{k}$",
+   "$\\frac{2v_0^{3/2}}{k}$",
+   "$\\frac{2v_0^{3/2}}{3k}$",
+   "$\\frac{2v_0^{1/2}}{k}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "To relate speed and distance, use $v\\frac{dv}{dx} = -k\\sqrt{v}$, or $\\sqrt{v}\\,dv = -k\\,dx$. Integrating from $v_0$ to $0$ gives $\\frac{2}{3}v_0^{3/2} = kx$. The expression $\\frac{2v_0^{1/2}}{k}$ is the stopping **time**, and multiplying it by $v_0$ overestimates the distance because the particle is slowing.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A particle starts from rest at the origin at $t = 0$ with acceleration $a(t) = A\\sin(\\omega t)$. Where is it after one full period, at $t = \\frac{2\\pi}{\\omega}$?",
+  "options": [
+   "$x = 0$",
+   "$x = \\frac{4\\pi A}{\\omega^2}$",
+   "$x = \\frac{A}{\\omega^2}$",
+   "$x = \\frac{2\\pi A}{\\omega^2}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Integrating with $v(0) = 0$ gives $v = \\frac{A}{\\omega}(1 - \\cos\\omega t)$, which is never negative. Integrating again gives $x = \\frac{A}{\\omega}t - \\frac{A}{\\omega^2}\\sin\\omega t$, and at $t = \\frac{2\\pi}{\\omega}$ this is $\\frac{2\\pi A}{\\omega^2}$. The particle does not return to the origin, because starting from rest adds a constant drift velocity $\\frac{A}{\\omega}$.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "Students record the position $x$ and speed $v$ of a coasting cart at several points but have no time data. They suspect the cart's acceleration is $a = -kv$. Which graph is a straight line if they are right, and what is its slope?",
+  "options": [
+   "$v^2$ versus $x$, with slope $-2k$",
+   "$v$ versus $x$, with slope $-k$",
+   "$\\ln v$ versus $x$, with slope $-k$",
+   "$\\frac{1}{v}$ versus $x$, with slope $k$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "With $a = v\\frac{dv}{dx} = -kv$, the $v$ cancels and $\\frac{dv}{dx} = -k$, so $v = v_0 - kx$ is linear. A straight line for $\\ln v$ against $x$ would instead mean $a = -kv^2$. A straight line for $v^2$ against $x$ would mean constant acceleration.",
+  "domain": "kinematics",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A block of mass $m$ starts from rest on a frictionless surface. A horizontal net force $F(t) = F_0\\left(1 - \\frac{t}{\\tau}\\right)$ acts on it from $t = 0$ to $t = \\tau$. How far does the block move during that time?",
+  "options": [
+   "$\\frac{F_0\\tau^2}{2m}$",
+   "$\\frac{F_0\\tau^2}{4m}$",
+   "$\\frac{F_0\\tau^2}{3m}$",
+   "$\\frac{F_0\\tau^2}{6m}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Integrate once: $v = \\frac{F_0}{m}\\left(t - \\frac{t^2}{2\\tau}\\right)$. Integrate again from $0$ to $\\tau$: $x = \\frac{F_0}{m}\\left(\\frac{\\tau^2}{2} - \\frac{\\tau^2}{6}\\right) = \\frac{F_0\\tau^2}{3m}$. Using the average force $\\frac{F_0}{2}$ as if it were constant gives $\\frac{F_0\\tau^2}{4m}$, which is too small because the force is largest early on.",
+  "domain": "newtons-laws",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A ball that experiences a drag force of magnitude $bv$ is thrown straight up with an initial speed equal to its terminal falling speed. What is the magnitude of its acceleration just after release, and what is it at the highest point?",
+  "options": [
+   "$0$ just after release and $g$ at the top",
+   "$2g$ just after release and $g$ at the top",
+   "$2g$ just after release and $0$ at the top",
+   "$g$ just after release and $g$ at the top"
+  ],
+  "correctAnswer": 1,
+  "explanation": "At terminal speed the drag force equals $mg$. On the way up, drag points down along with gravity, so the net force is $2mg$ and $a = 2g$. At the top $v = 0$, so drag vanishes and only gravity acts, giving $g$. Zero acceleration at the start would be true only if the ball were falling at terminal speed, with drag pointing up.",
+  "domain": "newtons-laws",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A uniform flexible rope of length $L$ lies on a frictionless table with a length $x_0$ hanging over the edge. It is released from rest. What is its speed at the moment the last of the rope leaves the table?",
+  "options": [
+   "$\\sqrt{\\frac{2g(L^2 - x_0^2)}{L}}$",
+   "$\\sqrt{g(L - x_0)}$",
+   "$\\sqrt{2g(L - x_0)}$",
+   "$\\sqrt{\\frac{g(L^2 - x_0^2)}{L}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "When a length $x$ hangs, the pull is $\\frac{x}{L}Mg$ on the whole mass $M$, so $a = \\frac{gx}{L}$. Then $v\\,dv = \\frac{g}{L}x\\,dx$, and integrating from $x_0$ to $L$ gives $v^2 = \\frac{g}{L}(L^2 - x_0^2)$. The expression $\\sqrt{2g(L - x_0)}$ treats the rope as if it were in free fall the whole time, but the acceleration only gradually grows to $g$.",
+  "domain": "newtons-laws",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A boat of mass $m$ is moving at speed $v_0$ when its engine is cut. The only horizontal force on it afterward is a drag force of magnitude $cv^2$. How long does it take for the boat's speed to fall to $\\frac{v_0}{3}$?",
+  "options": [
+   "$\\frac{2m}{cv_0}$",
+   "$\\frac{3m}{cv_0}$",
+   "$\\frac{m\\ln 3}{c}$",
+   "$\\frac{2m}{3cv_0}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Newton's second law gives $m\\frac{dv}{dt} = -cv^2$, so $\\frac{1}{v} - \\frac{1}{v_0} = \\frac{ct}{m}$. With $v = \\frac{v_0}{3}$ the left side is $\\frac{3}{v_0} - \\frac{1}{v_0} = \\frac{2}{v_0}$, and $t = \\frac{2m}{cv_0}$. The logarithm is what appears for the distance, or for a drag force proportional to $v$. Keeping only $\\frac{3}{v_0}$ forgets the lower limit of the integral.",
+  "domain": "newtons-laws",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "Students drop nested stacks of coffee filters. Every stack has the same shape and size, but the mass $m$ varies. They measure each terminal speed $v_T$ and find that a graph of $\\ln v_T$ against $\\ln m$ is a line with slope $0.50$. What does this show about the drag force at speed $v$?",
+  "options": [
+   "It is proportional to $v$.",
+   "It is proportional to $v^4$.",
+   "It is proportional to $\\sqrt{v}$.",
+   "It is proportional to $v^2$."
+  ],
+  "correctAnswer": 3,
+  "explanation": "At terminal speed the drag equals $mg$. If drag is $cv^p$, then $v_T^p \\propto m$, so $\\ln v_T = \\frac{1}{p}\\ln m + \\text{constant}$. A slope of $0.50$ means $p = 2$. Reading the slope directly as the exponent gives $\\sqrt{v}$, but the slope is $\\frac{1}{p}$, not $p$.",
+  "domain": "newtons-laws",
+  "topicSlug": "physics-c-variable-acceleration"
+ },
+ {
+  "question": "A projectile is fired straight up from the surface of an airless planet of mass $M$ and radius $R$ with speed $\\sqrt{\\frac{GM}{R}}$. How high above the surface does it rise?",
+  "options": [
+   "$R$",
+   "$2R$",
+   "It never stops rising.",
+   "$\\frac{1}{2}R$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Per unit mass, the energy is $\\frac{GM}{2R} - \\frac{GM}{R} = -\\frac{GM}{2R}$. At the highest point this equals $-\\frac{GM}{r}$, so $r = 2R$ and the height is $R$. The value $2R$ is the distance from the center. Using $mgh$ with constant $g$ gives $\\frac{1}{2}R$, which is too small because gravity weakens with height. Escape would need $\\sqrt{\\frac{2GM}{R}}$.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A probe of mass $m$ is at rest on the surface of an airless planet of mass $M$ and radius $R$. What is the least work needed to bring it to rest at a distance $3R$ from the planet's center?",
+  "options": [
+   "$\\frac{2GMm}{R}$",
+   "$\\frac{2GMm}{3R}$",
+   "$\\frac{GMm}{3R}$",
+   "$\\frac{8GMm}{9R}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The probe starts and ends at rest, so the work equals $\\Delta U = -\\frac{GMm}{3R} + \\frac{GMm}{R} = \\frac{2GMm}{3R}$. This is also $\\int_R^{3R}\\frac{GMm}{r^2}\\,dr$. The value $\\frac{2GMm}{R}$ comes from multiplying the surface weight by the distance $2R$, which ignores how quickly the force weakens.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A narrow frictionless tunnel is drilled through the center of a uniform airless planet of mass $M$ and radius $R$. An object is dropped from rest at the surface into the tunnel. What is its speed as it passes the center?",
+  "options": [
+   "$\\sqrt{\\frac{GM}{2R}}$",
+   "$\\sqrt{\\frac{3GM}{R}}$",
+   "$\\sqrt{\\frac{GM}{R}}$",
+   "$\\sqrt{\\frac{2GM}{R}}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Inside a uniform planet the force is $\\frac{GMm}{R^3}r$, toward the center. The work done from $r = R$ to $r = 0$ is $\\frac{GMm}{R^3}\\cdot\\frac{R^2}{2} = \\frac{GMm}{2R}$. Setting this equal to $\\frac{1}{2}mv^2$ gives $v = \\sqrt{\\frac{GM}{R}}$. Treating the force as if it kept its surface value all the way down gives $\\sqrt{\\frac{2GM}{R}}$.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "Two fixed stars of masses $M$ and $4M$ are a distance $d$ apart. A small probe is at the midpoint of the line joining them. What is the smallest launch speed that lets the probe travel infinitely far from both stars?",
+  "options": [
+   "$\\sqrt{\\frac{12GM}{d}}$",
+   "$\\sqrt{\\frac{20GM}{d}}$",
+   "$\\sqrt{\\frac{10GM}{d}}$",
+   "$\\sqrt{\\frac{5GM}{d}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Potential energies add as scalars: $U = -\\frac{GMm}{d/2} - \\frac{4GMm}{d/2} = -\\frac{10GMm}{d}$. Escape needs $\\frac{1}{2}mv^2 = \\frac{10GMm}{d}$, so $v = \\sqrt{\\frac{20GM}{d}}$. Subtracting the two contributions, as you would for opposing forces, gives the wrong value $\\sqrt{\\frac{12GM}{d}}$.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A graph of gravitational potential energy $U$ versus distance $r$ from the center of an airless planet of radius $R$ shows $U = -12\\text{ MJ}$ at $r = R$ for a certain rock. The rock is launched straight up from the surface with $9\\text{ MJ}$ of kinetic energy. What is the greatest distance from the planet's center that it reaches?",
+  "options": [
+   "$4R$",
+   "$\\frac{4}{3}R$",
+   "$5R$",
+   "$3R$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The total energy is $9 - 12 = -3\\text{ MJ}$. The rock turns around where $U = -3\\text{ MJ}$. Because $U \\propto -\\frac{1}{r}$, going from $-12$ to $-3\\text{ MJ}$ means $r$ is 4 times as large, so $r = 4R$. The answer $3R$ is the height above the surface, not the distance from the center.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "Two small spheres of masses $m$ and $2m$ are released from rest in deep space with their centers a distance $d$ apart. They move together under their mutual gravity alone. What is the speed of the lighter sphere when the separation is $\\frac{d}{2}$?",
+  "options": [
+   "$\\sqrt{\\frac{4Gm}{3d}}$",
+   "$\\sqrt{\\frac{2Gm}{3d}}$",
+   "$\\sqrt{\\frac{4Gm}{d}}$",
+   "$\\sqrt{\\frac{8Gm}{3d}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The potential energy lost is $2Gm^2\\left(\\frac{2}{d} - \\frac{1}{d}\\right) = \\frac{2Gm^2}{d}$. Momentum conservation makes the heavier sphere move at $\\frac{v}{2}$, so the total kinetic energy is $\\frac{1}{2}mv^2 + \\frac{1}{2}(2m)\\frac{v^2}{4} = \\frac{3}{4}mv^2$. Solving gives $v^2 = \\frac{8Gm}{3d}$. Treating the heavier sphere as fixed gives the larger value $\\sqrt{\\frac{4Gm}{d}}$.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A probe is slowly raised from the surface of a planet of radius $R$ to a height of $\\frac{R}{4}$. A student estimates the increase in gravitational potential energy as $mgh$, using the surface value of $g$. What is the ratio of the student's estimate to the actual increase?",
+  "options": [
+   "$\\frac{4}{5}$",
+   "$\\frac{9}{8}$",
+   "$\\frac{5}{4}$",
+   "$\\frac{25}{16}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The actual increase is $GMm\\left(\\frac{1}{R} - \\frac{4}{5R}\\right) = \\frac{GMm}{5R} = \\frac{1}{5}mgR$, since $GM = gR^2$. The estimate is $\\frac{1}{4}mgR$, so the ratio is $\\frac{5}{4}$. The estimate is too large because $g$ decreases on the way up. The ratio $\\frac{25}{16}$ compares the field strengths at the two heights, not the energies.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "Planets X and Y are airless, uniform, and made of material with the same density. Planet Y's radius is 3 times planet X's. What is the ratio of the escape speed from Y's surface to that from X's surface?",
+  "options": [
+   "$3$",
+   "$\\frac{1}{\\sqrt{3}}$",
+   "$9$",
+   "$\\sqrt{3}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Equal density means $M \\propto R^3$. Then $v_{esc} = \\sqrt{\\frac{2GM}{R}} \\propto \\sqrt{\\frac{R^3}{R}} = R$, so tripling the radius triples the escape speed. Planet Y has 27 times the mass of X. The value $\\frac{1}{\\sqrt{3}}$ comes from changing only the $R$ in the denominator and forgetting that the mass grows too.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A projectile is launched from the surface of an isolated airless planet at twice the planet's escape speed $v_{esc}$. What is its speed when it is extremely far from the planet?",
+  "options": [
+   "$v_{esc}$",
+   "$2v_{esc}$",
+   "$\\sqrt{3}\\,v_{esc}$",
+   "$\\sqrt{2}\\,v_{esc}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Energy conservation gives $\\frac{1}{2}v_\\infty^2 = \\frac{1}{2}(2v_{esc})^2 - \\frac{GM}{R}$, and $\\frac{GM}{R} = \\frac{1}{2}v_{esc}^2$. So $v_\\infty^2 = 4v_{esc}^2 - v_{esc}^2 = 3v_{esc}^2$. Subtracting speeds to get $v_{esc}$ does not work, because it is the kinetic energies, which go as $v^2$, that subtract.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A thin uniform ring of mass $M$ and radius $R$ is fixed in deep space. A particle is released from rest on the ring's axis, a distance $\\sqrt{3}\\,R$ from its center. What is the particle's speed as it passes through the center of the ring?",
+  "options": [
+   "$\\sqrt{\\frac{GM}{2R}}$",
+   "$\\sqrt{\\frac{2GM}{R}}$",
+   "Zero, because the field is zero at the center",
+   "$\\sqrt{\\frac{GM}{R}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Every bit of the ring is $\\sqrt{R^2 + 3R^2} = 2R$ from the release point and $R$ from the center. So $U$ goes from $-\\frac{GMm}{2R}$ to $-\\frac{GMm}{R}$, a drop of $\\frac{GMm}{2R} = \\frac{1}{2}mv^2$, and $v = \\sqrt{\\frac{GM}{R}}$. The zero field at the center means the acceleration is zero there. That is where the speed is greatest, not where it is zero.",
+  "domain": "work-energy-power",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A thin rod lies along the $x$-axis from $x = 0$ to $x = L$. Its linear mass density is $\\lambda(x) = \\lambda_0\\left(1 + \\frac{x^2}{L^2}\\right)$. Where is its center of mass?",
+  "options": [
+   "$\\frac{1}{2}L$",
+   "$\\frac{9}{16}L$",
+   "$\\frac{5}{8}L$",
+   "$\\frac{3}{4}L$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The mass is $\\int_0^L\\lambda\\,dx = \\lambda_0L\\left(1 + \\frac{1}{3}\\right) = \\frac{4}{3}\\lambda_0L$. The moment is $\\int_0^Lx\\lambda\\,dx = \\lambda_0L^2\\left(\\frac{1}{2} + \\frac{1}{4}\\right) = \\frac{3}{4}\\lambda_0L^2$. Dividing gives $\\frac{9}{16}L$, slightly past the middle toward the denser end. Dividing by $\\lambda_0L$ instead of the real mass gives $\\frac{3}{4}L$.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "A uniform circular disk of radius $R$ is centered at the origin. A circular hole of radius $\\frac{R}{2}$ is cut out of it, centered at $x = +\\frac{R}{2}$. Where is the center of mass of the piece that remains?",
+  "options": [
+   "$x = -\\frac{R}{6}$",
+   "$x = -\\frac{R}{8}$",
+   "$x = -\\frac{R}{2}$",
+   "$x = -\\frac{R}{4}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The hole has one fourth of the area, so treat it as a mass of $-\\frac{M}{4}$ at $\\frac{R}{2}$. Then $x_{cm} = \\frac{0 - \\frac{M}{4}\\cdot\\frac{R}{2}}{M - \\frac{M}{4}} = -\\frac{R}{6}$. Dividing by the original mass $M$ instead of the remaining $\\frac{3}{4}M$ gives $-\\frac{R}{8}$.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "A thin uniform plate fills the region under the curve $y = bx^2$ from $x = 0$ to $x = a$, where $b$ is a positive constant. What is the $x$-coordinate of its center of mass?",
+  "options": [
+   "$\\frac{4}{5}a$",
+   "$\\frac{2}{3}a$",
+   "$\\frac{1}{2}a$",
+   "$\\frac{3}{4}a$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Slice the plate into vertical strips with $dm = \\sigma bx^2\\,dx$. Then $x_{cm} = \\frac{\\int_0^ax\\cdot x^2\\,dx}{\\int_0^ax^2\\,dx} = \\frac{a^4/4}{a^3/3} = \\frac{3}{4}a$. The value $\\frac{2}{3}a$ would be correct for a triangle, where the height grows in proportion to $x$ rather than $x^2$.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "Block A (mass $m$) touches a wall. Block B (mass $3m$) is attached to A by a light spring of constant $k$ on a frictionless floor. B is pushed toward the wall until the spring is compressed a distance $D$, and then released. What is the speed of the system's center of mass after A leaves the wall?",
+  "options": [
+   "$D\\sqrt{\\frac{k}{4m}}$",
+   "$\\frac{3}{4}D\\sqrt{\\frac{k}{3m}}$",
+   "$\\frac{1}{4}D\\sqrt{\\frac{k}{3m}}$",
+   "$D\\sqrt{\\frac{k}{3m}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A leaves the wall when the spring reaches its natural length. Until then only B moves, so $\\frac{1}{2}kD^2 = \\frac{1}{2}(3m)v_B^2$ gives $v_B = D\\sqrt{\\frac{k}{3m}}$. At that instant A is at rest, so $v_{cm} = \\frac{3mv_B}{4m} = \\frac{3}{4}v_B$, and it stays constant afterward. The value $D\\sqrt{\\frac{k}{4m}}$ wrongly gives all of the spring energy to the center-of-mass motion.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "Blocks of mass $m$ and $3m$ hang from the ends of a light string that passes over a light, frictionless pulley. The blocks are released from rest. What is the acceleration of the center of mass of the two-block system?",
+  "options": [
+   "$\\frac{1}{2}g$, downward",
+   "$g$, downward",
+   "$\\frac{1}{4}g$, downward",
+   "Zero, since the blocks move oppositely"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Each block accelerates at $\\frac{3m - m}{4m}g = \\frac{g}{2}$, the heavier one down and the lighter one up. Then $a_{cm} = \\frac{3m(g/2) - m(g/2)}{4m} = \\frac{g}{4}$ downward. The value $\\frac{g}{2}$ is the acceleration of each block, not of the center of mass. The motions do not cancel because the masses differ.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "A shell in flight explodes in midair into two fragments. One fragment reaches the ground well before the other. Air resistance is negligible. Which describes the motion of the fragments' center of mass?",
+  "options": [
+   "It falls straight down starting from the instant of the explosion.",
+   "It leaves the original parabola at the instant of the explosion.",
+   "It follows the original parabola until the later fragment lands.",
+   "It follows the original parabola only until the earlier fragment lands."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Explosion forces are internal, so right after the blast gravity is still the only external force and the center of mass stays on the original parabola. When one fragment hits the ground, the ground exerts a new external force on the system, so the motion of the center of mass changes then. Assuming the parabola lasts until both land ignores that force.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "A uniform wire of length $2L$ is bent at its midpoint into a right angle, making two straight arms of length $L$. How far is the wire's center of mass from the corner?",
+  "options": [
+   "$\\frac{\\sqrt{2}}{4}L$",
+   "$\\frac{1}{4}L$",
+   "$\\frac{1}{2}L$",
+   "$\\frac{\\sqrt{2}}{2}L$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Put the arms along the $x$ and $y$ axes. Their centers are at $\\left(\\frac{L}{2}, 0\\right)$ and $\\left(0, \\frac{L}{2}\\right)$, and the arms have equal mass, so the center of mass is at $\\left(\\frac{L}{4}, \\frac{L}{4}\\right)$. Its distance from the corner is $\\frac{\\sqrt{2}}{4}L \\approx 0.35L$. The value $\\frac{1}{4}L$ is just one coordinate, not the distance.",
+  "domain": "momentum",
+  "topicSlug": "physics-c-center-of-mass"
+ },
+ {
+  "question": "A force $\\vec{F} = (4\\hat{x} + 1\\hat{y})\\text{ N}$ acts on a particle at the point $(3, 2)\\text{ m}$. What is the torque of this force about the point $(1, -1)\\text{ m}$?",
+  "options": [
+   "$+14\\hat{z}\\text{ N·m}$",
+   "$+10\\hat{z}\\text{ N·m}$",
+   "$-10\\hat{z}\\text{ N·m}$",
+   "$-5\\hat{z}\\text{ N·m}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The position vector must start at the chosen point: $\\vec{r} = (3-1, 2+1) = (2, 3)\\text{ m}$. Then $\\tau_z = xF_y - yF_x = 2(1) - 3(4) = -10\\text{ N·m}$. Using the particle's coordinates directly gives the torque about the origin, $3(1) - 2(4) = -5\\text{ N·m}$.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A $2.0\\text{ kg}$ particle moves with position $\\vec{r}(t) = (3t)\\hat{x} + (4t^2)\\hat{y}$, in SI units. What is the net torque on the particle about the origin at $t = 1.0\\text{ s}$?",
+  "options": [
+   "$+80\\hat{z}\\text{ N·m}$",
+   "$+48\\hat{z}\\text{ N·m}$",
+   "$+24\\hat{z}\\text{ N·m}$",
+   "$+16\\hat{z}\\text{ N·m}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The acceleration is $8\\hat{y}\\text{ m/s}^2$, so $\\vec{F} = 16\\hat{y}\\text{ N}$. At $t = 1.0\\text{ s}$, $\\vec{r} = (3, 4)\\text{ m}$, and $\\tau_z = xF_y - yF_x = 3(16) - 4(0) = 48\\text{ N·m}$. You can check with $L = m(xv_y - yv_x) = 24t^2$, whose derivative is $48t$. The value $24$ is the angular momentum at that moment, and $80$ uses the full distance $5\\text{ m}$ as the lever arm.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A projectile of mass $m$ is launched from the origin over level ground at speed $v_0$ and angle $\\theta$ above the horizontal. Air resistance is negligible. What is the magnitude of its angular momentum about the launch point when it is at its highest point?",
+  "options": [
+   "$\\frac{mv_0^3\\sin^2\\theta\\cos\\theta}{2g}$",
+   "$\\frac{mv_0^3\\sin\\theta\\cos^2\\theta}{g}$",
+   "$\\frac{mv_0^3\\sin^2\\theta\\cos\\theta}{g}$",
+   "$\\frac{mv_0^3\\sin\\theta\\cos^2\\theta}{2g}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At the top the velocity is horizontal, $v_0\\cos\\theta$, so the perpendicular distance from the launch point to the line of motion is the height $\\frac{v_0^2\\sin^2\\theta}{2g}$. Multiplying $m$, speed, and height gives $\\frac{mv_0^3\\sin^2\\theta\\cos\\theta}{2g}$. The horizontal distance, which would bring in $\\cos^2\\theta$, is parallel to the velocity and does not count. Integrating gravity's torque $mgv_0\\cos\\theta\\,t$ gives the same result.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A wheel with rotational inertia $I$ is spinning at $\\omega_0$ when its motor is switched off. After that, the only torque on it is a drag torque $\\tau = -b\\omega$, where $b$ is a positive constant. Through what total angle does the wheel turn before it stops?",
+  "options": [
+   "$\\frac{I\\omega_0^2}{2b}$",
+   "$\\frac{I\\omega_0}{2b}$",
+   "$\\frac{b\\omega_0}{I}$",
+   "$\\frac{I\\omega_0}{b}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "From $I\\frac{d\\omega}{dt} = -b\\omega$, replace $\\omega\\,dt$ with $d\\theta$ to get $I\\,d\\omega = -b\\,d\\theta$. Integrating from $\\omega_0$ to $0$ gives $\\Delta\\theta = \\frac{I\\omega_0}{b}$. The same result comes from integrating $\\omega_0e^{-bt/I}$ over all time. The version with a factor of 2 assumes the wheel slows at a constant rate, but the drag torque weakens as it slows.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "The angular momentum of a wheel about its fixed axis is $L(t) = 4t^3 - 12t$, in SI units. The wheel's rotational inertia is $3.0\\text{ kg·m}^2$. What is its angular acceleration at $t = 2.0\\text{ s}$?",
+  "options": [
+   "$2.7\\text{ rad/s}^2$",
+   "$36\\text{ rad/s}^2$",
+   "$12\\text{ rad/s}^2$",
+   "$16\\text{ rad/s}^2$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Torque is $\\frac{dL}{dt} = 12t^2 - 12$, which is $36\\text{ N·m}$ at $t = 2.0\\text{ s}$. Dividing by $I$ gives $\\alpha = \\frac{36}{3.0} = 12\\text{ rad/s}^2$. The value $36$ is the torque, and $2.7$ comes from $\\frac{L}{I}$, which is the angular velocity at that moment.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A force $+F\\hat{y}$ acts at the point $(a, 0)$ and a force $-F\\hat{y}$ acts at the point $(-a, 0)$. What is the net torque of these two forces about the point $(0, 5a)$?",
+  "options": [
+   "$10aF\\hat{z}$",
+   "$2aF\\hat{z}$",
+   "$aF\\hat{z}$",
+   "$0$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "From $(0, 5a)$ the position vectors are $(a, -5a)$ and $(-a, -5a)$. Using $\\tau_z = xF_y - yF_x$ with $F_x = 0$, the torques are $aF$ and $(-a)(-F) = aF$, for a total of $2aF$. When the net force is zero, the net torque is the same about every point. A zero net force does not make the torque zero, because the two forces act along different lines.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A motor applies a constant torque $\\tau_0$ to a wheel of rotational inertia $I$ that starts from rest. A drag torque of magnitude $b\\omega$ opposes the motion. What angular speed does the wheel approach, and what is the time constant for approaching it?",
+  "options": [
+   "$\\frac{\\tau_0}{I}$, with time constant $\\frac{I}{b}$",
+   "$\\frac{\\tau_0}{b}$, with time constant $\\frac{I}{b}$",
+   "$\\frac{\\tau_0}{b}$, with time constant $\\frac{b}{I}$",
+   "$\\frac{\\tau_0}{Ib}$, with time constant $\\frac{I}{b}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The equation of motion is $I\\frac{d\\omega}{dt} = \\tau_0 - b\\omega$. The speed stops changing when $\\omega = \\frac{\\tau_0}{b}$. The solution is $\\omega = \\frac{\\tau_0}{b}(1 - e^{-bt/I})$, so the time constant is $\\frac{I}{b}$. A units check rules out $\\frac{b}{I}$, which is an inverse time. The limiting speed does not depend on $I$; a heavier wheel just takes longer to get there.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A particle moves under a single force that always points toward the origin. At a distance $r_0$ from the origin its velocity is perpendicular to its position vector and has magnitude $v_0$. Later its distance from the origin is $\\frac{r_0}{3}$. What must be true at that later moment?",
+  "options": [
+   "Its speed is at most $3v_0$.",
+   "Its speed is exactly $\\frac{v_0}{3}$.",
+   "Its speed is exactly $9v_0$.",
+   "Its speed is at least $3v_0$."
+  ],
+  "correctAnswer": 3,
+  "explanation": "A central force exerts no torque about the origin, so $mr_0v_0 = m\\frac{r_0}{3}v_\\perp$, and the component of velocity perpendicular to the position vector is $3v_0$. The particle may also be moving toward or away from the origin, and that radial part can only add to the speed. So the speed is $3v_0$ or more.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A uniform solid disk of mass $M$ and radius $R$ starts from rest on a frictionless axle. A force $F(t) = ct$, where $c$ is a constant, is applied tangentially at the rim. Through what angle has the disk turned at time $t$?",
+  "options": [
+   "$\\frac{ct^3}{6MR}$",
+   "$\\frac{ct^3}{MR}$",
+   "$\\frac{ct^3}{3MR}$",
+   "$\\frac{ct^2}{MR}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The angular acceleration is $\\alpha = \\frac{ctR}{\\frac{1}{2}MR^2} = \\frac{2ct}{MR}$. Integrating once gives $\\omega = \\frac{ct^2}{MR}$, and again gives $\\theta = \\frac{ct^3}{3MR}$. Putting the changing $\\alpha$ into $\\frac{1}{2}\\alpha t^2$ gives $\\frac{ct^3}{MR}$, which is 3 times too large. The value $\\frac{ct^3}{6MR}$ uses the rotational inertia of a hoop.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-angular-momentum"
+ },
+ {
+  "question": "A thin rod of length $L$ and total mass $M$ lies along the $x$-axis with one end at $x = 0$. Its linear mass density is $\\lambda(x) = \\lambda_0\\left(1 + \\frac{x}{L}\\right)$. What is its rotational inertia about a perpendicular axis through $x = 0$?",
+  "options": [
+   "$\\frac{7}{18}ML^2$",
+   "$\\frac{1}{3}ML^2$",
+   "$\\frac{1}{2}ML^2$",
+   "$\\frac{7}{12}ML^2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The mass is $M = \\int_0^L\\lambda\\,dx = \\frac{3}{2}\\lambda_0L$. The rotational inertia is $\\int_0^Lx^2\\lambda\\,dx = \\lambda_0L^3\\left(\\frac{1}{3} + \\frac{1}{4}\\right) = \\frac{7}{12}\\lambda_0L^3$. Substituting $\\lambda_0L = \\frac{2}{3}M$ gives $\\frac{7}{18}ML^2$. That is a little more than the uniform rod's $\\frac{1}{3}ML^2$, as expected with extra mass far from the axis. Replacing $\\lambda_0L$ with $M$ gives the wrong factor $\\frac{7}{12}$.",
+  "domain": "rotational-dynamics",
+  "topicSlug": "physics-c-moment-of-inertia"
+ },
+ {
+  "question": "Two stars, each of mass $m$, move in circular orbits about the point midway between them. The distance between the stars is $d$. What is the period of the motion?",
+  "options": [
+   "$2\\pi\\sqrt{\\frac{d^3}{4Gm}}$",
+   "$2\\pi\\sqrt{\\frac{d^3}{2Gm}}$",
+   "$2\\pi\\sqrt{\\frac{d^3}{8Gm}}$",
+   "$2\\pi\\sqrt{\\frac{d^3}{Gm}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The force uses the full separation, $\\frac{Gm^2}{d^2}$, but each orbit has radius $\\frac{d}{2}$. So $\\frac{Gm^2}{d^2} = m\\omega^2\\frac{d}{2}$, which gives $\\omega^2 = \\frac{2Gm}{d^3}$ and $T = 2\\pi\\sqrt{\\frac{d^3}{2Gm}}$. Using $d$ as the orbital radius as well gives $\\sqrt{\\frac{d^3}{Gm}}$, and using $\\frac{d}{2}$ in both places gives $\\sqrt{\\frac{d^3}{8Gm}}$.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A satellite moves in a circular orbit of radius $r$. A brief rocket burn raises its speed without changing its direction, putting it in an elliptical orbit whose farthest point is $7r$ from the planet's center. By what factor did the burn multiply its speed?",
+  "options": [
+   "$\\frac{\\sqrt{7}}{2}$",
+   "$\\sqrt{2}$",
+   "$\\frac{7}{4}$",
+   "$\\sqrt{\\frac{13}{7}}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The long axis of the ellipse is $r + 7r = 8r$, so $a = 4r$. From $\\frac{1}{2}v^2 - \\frac{GM}{r} = -\\frac{GM}{2(4r)}$, $v^2 = \\frac{7GM}{4r}$. The circular speed has $v_c^2 = \\frac{GM}{r}$, so the ratio is $\\frac{\\sqrt{7}}{2} \\approx 1.32$. A factor of $\\sqrt{2}$ would let the satellite escape completely, and $\\frac{7}{4}$ is the ratio of kinetic energies.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-universal-gravitation"
+ },
+ {
+  "question": "A wheel of rotational inertia $I$ starts from rest at $\\theta = 0$. As it turns, the net torque on it is $\\tau(\\theta) = \\tau_0e^{-\\theta/\\theta_0}$, where $\\tau_0$ and $\\theta_0$ are positive constants. What angular speed does the wheel approach after turning through a very large angle?",
+  "options": [
+   "$\\frac{\\tau_0\\theta_0}{I}$",
+   "$\\sqrt{\\frac{\\tau_0\\theta_0}{I}}$",
+   "It grows without limit.",
+   "$\\sqrt{\\frac{2\\tau_0\\theta_0}{I}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The work done is $\\int_0^\\infty\\tau_0e^{-\\theta/\\theta_0}\\,d\\theta = \\tau_0\\theta_0$, which is finite. Setting it equal to $\\frac{1}{2}I\\omega^2$ gives $\\omega = \\sqrt{\\frac{2\\tau_0\\theta_0}{I}}$. Although the torque never reaches exactly zero, it fades so quickly that only a limited amount of energy is delivered. Leaving out the $\\frac{1}{2}$ in kinetic energy gives the version without the factor of 2.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A uniform solid cylinder of mass $M$ and radius $R$ is pulled along a rough horizontal surface by a horizontal force $F$ applied at its central axis. It rolls without slipping. What friction force does the surface exert on the cylinder?",
+  "options": [
+   "$\\frac{2}{3}F$, opposite to $F$",
+   "$\\frac{1}{3}F$, in the direction of $F$",
+   "$\\frac{1}{3}F$, opposite to $F$",
+   "$\\frac{1}{2}F$, opposite to $F$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Friction $f$ supplies the only torque about the center, so it must point backward to make the cylinder roll forward. The equations are $F - f = Ma$ and $fR = \\frac{1}{2}MR^2\\frac{a}{R}$, so $f = \\frac{1}{2}Ma$. Then $F = \\frac{3}{2}Ma$ and $f = \\frac{1}{3}F$. The value $\\frac{2}{3}F$ is $Ma$, the net force.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A light string is wrapped around a uniform solid cylinder of mass $M$ and radius $R$ that rests on a rough horizontal surface. The string is pulled horizontally with force $F$ from the top of the cylinder, and the cylinder rolls without slipping. What is the acceleration of its center?",
+  "options": [
+   "$\\frac{2F}{M}$",
+   "$\\frac{4F}{3M}$",
+   "$\\frac{2F}{3M}$",
+   "$\\frac{F}{M}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Take torques about the contact point, where friction has no lever arm. The string's torque is $F(2R)$ and the rotational inertia is $\\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2$. So $\\alpha = \\frac{4F}{3MR}$ and $a = R\\alpha = \\frac{4F}{3M}$. This is larger than $\\frac{F}{M}$, so friction here points forward. The value $\\frac{2F}{3M}$ is for a pull at the center.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A thin hoop rolls from rest down an incline that makes an angle $\\theta$ with the horizontal. What is the smallest coefficient of static friction that lets it roll without slipping?",
+  "options": [
+   "$\\tan\\theta$",
+   "$\\frac{1}{3}\\tan\\theta$",
+   "$\\frac{1}{2}\\sin\\theta$",
+   "$\\frac{1}{2}\\tan\\theta$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "For a hoop, $fR = MR^2\\frac{a}{R}$ gives $f = Ma$. Along the slope, $Mg\\sin\\theta - f = Ma$, so $f = \\frac{1}{2}Mg\\sin\\theta$. Since $f \\le \\mu_sMg\\cos\\theta$, the minimum is $\\mu_s = \\frac{1}{2}\\tan\\theta$. The value $\\tan\\theta$ is for a block that must not slide at all, and $\\frac{1}{3}\\tan\\theta$ is the result for a solid cylinder.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A very small uniform solid sphere rolls without slipping from rest down a track and around a vertical loop of radius $R$, where $R$ is much larger than the sphere. From what minimum height above the bottom of the loop must it be released to stay on the track at the top?",
+  "options": [
+   "$2.5R$",
+   "$3.0R$",
+   "$2.7R$",
+   "$2.2R$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "At the top, the minimum speed satisfies $v^2 = gR$. A rolling sphere has kinetic energy $\\frac{7}{10}mv^2$. So $mgh = mg(2R) + \\frac{7}{10}mgR$, and $h = 2.7R$. The value $2.5R$ is for a block that slides without friction, which leaves out the energy tied up in rotation. A hoop would need $3.0R$.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A block of mass $m$ hangs from a light string wrapped around a pulley of radius $R$ and rotational inertia $I$. Friction at the axle exerts a constant torque $\\tau_f$. The block is released from rest and the string does not slip. What is the block's speed after it has fallen a distance $h$?",
+  "options": [
+   "$\\sqrt{\\frac{2h\\left(mg - \\tau_f/R\\right)}{m + I/R^2}}$",
+   "$\\sqrt{\\frac{2h\\left(mg + \\tau_f/R\\right)}{m + I/R^2}}$",
+   "$\\sqrt{\\frac{2h\\left(mg - \\tau_f\\right)}{m + I/R^2}}$",
+   "$\\sqrt{\\frac{2h\\left(mg - \\tau_f/R\\right)}{m + I}}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The pulley turns through $\\frac{h}{R}$, so friction removes energy $\\frac{\\tau_fh}{R}$. Energy conservation gives $mgh - \\frac{\\tau_fh}{R} = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\frac{v^2}{R^2}$, which rearranges to the result. Units catch the mistakes: a torque cannot be subtracted from a force, and a rotational inertia cannot be added to a mass, until you divide by the right power of $R$.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A motor delivers constant power to a flywheel that starts from rest on a frictionless axle at $t = 0$. The flywheel's angular acceleration is $\\alpha_1$ at time $t_1$. What is its angular acceleration at time $4t_1$?",
+  "options": [
+   "$\\alpha_1$",
+   "$2\\alpha_1$",
+   "$\\frac{1}{2}\\alpha_1$",
+   "$\\frac{1}{4}\\alpha_1$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Constant power means $\\frac{1}{2}I\\omega^2 = Pt$, so $\\omega = \\sqrt{\\frac{2Pt}{I}}$. Differentiating, $\\alpha \\propto t^{-1/2}$, so at 4 times the time $\\alpha$ is half as large. This also follows from $P = \\tau\\omega$: the angular speed has doubled, so the torque is halved. Constant power is not constant torque, so the acceleration does not stay at $\\alpha_1$.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "Students release a round object from rest at various heights $h$ on a ramp, where it rolls without slipping, and measure its speed $v$ at the bottom. A graph of $v^2$ against $h$ is a line through the origin with slope $14\\text{ m/s}^2$. Which object did they use? ($g = 9.8\\text{ m/s}^2$)",
+  "options": [
+   "A thin hoop, with $I = MR^2$",
+   "A thin spherical shell, with $I = \\frac{2}{3}MR^2$",
+   "A solid cylinder, with $I = \\frac{1}{2}MR^2$",
+   "A solid sphere, with $I = \\frac{2}{5}MR^2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Write $I = cMR^2$. Energy conservation gives $gh = \\frac{1}{2}(1 + c)v^2$, so the slope of $v^2$ against $h$ is $\\frac{2g}{1 + c}$. Setting $\\frac{19.6}{1 + c} = 14$ gives $c = 0.40$, a solid sphere. A solid cylinder would give a slope of about $13$, a shell about $12$, and a hoop $9.8\\text{ m/s}^2$.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A uniform solid disk of mass $M$ and radius $R$ spins about a fixed axis that is perpendicular to the disk and passes through a point on its rim. What fraction of its total kinetic energy equals $\\frac{1}{2}Mv_{cm}^2$, the part due to the motion of its center of mass?",
+  "options": [
+   "$\\frac{2}{3}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{4}$",
+   "$\\frac{1}{3}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "About the rim, $I = \\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2$, so $K = \\frac{3}{4}MR^2\\omega^2$. The center moves at $v_{cm} = R\\omega$, so $\\frac{1}{2}Mv_{cm}^2 = \\frac{1}{2}MR^2\\omega^2$. The fraction is $\\frac{1/2}{3/4} = \\frac{2}{3}$. The remaining $\\frac{1}{3}$ is rotation about the center of mass.",
+  "domain": "rotating-systems",
+  "topicSlug": "physics-c-rotational-kinematics-dynamics"
+ },
+ {
+  "question": "A solid cylinder of mass $m$ and cross-sectional area $A$ floats upright in a liquid of density $\\rho$. It is pushed down slightly and released. Ignoring drag and the motion of the liquid, what is the period of its vertical oscillation?",
+  "options": [
+   "$2\\pi\\sqrt{\\frac{m}{\\rho A}}$",
+   "$2\\pi\\sqrt{\\frac{m}{\\rho gA}}$",
+   "$2\\pi\\sqrt{\\frac{mA}{\\rho g}}$",
+   "$2\\pi\\sqrt{\\frac{\\rho gA}{m}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Pushing the cylinder down an extra distance $y$ displaces extra liquid of weight $\\rho gAy$, so the net force is $-(\\rho gA)y$. That is Hooke's law with effective $k = \\rho gA$, so $T = 2\\pi\\sqrt{\\frac{m}{\\rho gA}}$. The inverted fraction is $2\\pi\\omega$ instead of $\\frac{2\\pi}{\\omega}$. A wider cylinder is stiffer, so $A$ belongs in the denominator.",
+  "domain": "oscillations",
+  "topicSlug": "physics-c-simple-harmonic-motion"
+ },
+ {
+  "question": "A particle of mass $m$ has potential energy $U(x) = U_0\\left[1 - \\cos(bx)\\right]$, where $U_0$ and $b$ are positive constants. What is the period of small oscillations about $x = 0$?",
+  "options": [
+   "$2\\pi\\sqrt{\\frac{m}{U_0b}}$",
+   "$\\frac{2\\pi}{b}\\sqrt{\\frac{m}{U_0}}$",
+   "$\\frac{2\\pi}{b}$",
+   "$2\\pi b\\sqrt{\\frac{m}{U_0}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The force is $F = -\\frac{dU}{dx} = -U_0b\\sin(bx)$. For small $x$, $\\sin(bx) \\approx bx$, so $F \\approx -U_0b^2x$ and the effective spring constant is $U_0b^2$. Then $T = 2\\pi\\sqrt{\\frac{m}{U_0b^2}}$, which simplifies to the result. Differentiating only once inside the cosine gives a single factor of $b$, and $\\frac{2\\pi}{b}$ is a distance: the spacing of the energy wells.",
+  "domain": "oscillations",
+  "topicSlug": "physics-c-simple-harmonic-motion"
+ },
+ {
+  "question": "A block of mass $m$ rests on top of a block of mass $M$, which is attached to a horizontal spring of constant $k$ on a frictionless floor. The coefficient of static friction between the blocks is $\\mu_s$. What is the largest amplitude for which the top block does not slip?",
+  "options": [
+   "$\\frac{\\mu_smg}{k}$",
+   "$\\frac{\\mu_sg(M + m)}{2k}$",
+   "$\\frac{\\mu_sg(M + m)}{k}$",
+   "$\\frac{2\\mu_sg(M + m)}{k}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Friction alone accelerates the top block, so its acceleration cannot exceed $\\mu_sg$. Moving together, the blocks have $\\omega^2 = \\frac{k}{M + m}$ and a greatest acceleration of $A\\omega^2$ at the turning points. Setting $\\frac{kA}{M + m} = \\mu_sg$ gives the result. The value $\\frac{\\mu_smg}{k}$ wrongly sets the spring force equal to the friction, but the spring must accelerate both blocks.",
+  "domain": "oscillations",
+  "topicSlug": "physics-c-simple-harmonic-motion"
+ },
+ {
+  "question": "A uniform thin rod of length $L$ swings with small amplitude about a horizontal pivot drilled through the rod at a distance $d$ from its center. What value of $d$ gives the shortest period?",
+  "options": [
+   "$\\frac{L}{4}$",
+   "As close to $0$ as possible",
+   "$\\frac{L}{2}$",
+   "$\\frac{L}{\\sqrt{12}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The period is $2\\pi\\sqrt{\\frac{I}{mgd}}$ with $I = \\frac{1}{12}mL^2 + md^2$, so $T^2 \\propto \\frac{L^2}{12d} + d$. Setting the derivative $-\\frac{L^2}{12d^2} + 1$ equal to zero gives $d = \\frac{L}{\\sqrt{12}} \\approx 0.29L$. As $d$ approaches zero, the restoring torque vanishes and the period grows without limit, so a pivot near the center is the worst choice.",
+  "domain": "oscillations",
+  "topicSlug": "physics-c-simple-harmonic-motion"
+ },
+ {
+  "question": "A block of mass $M$ is at rest on a frictionless floor, attached to a relaxed horizontal spring of constant $k$. A bullet of mass $m$ moving along the spring's axis at speed $v$ strikes the block and stays embedded in it. What is the amplitude of the oscillation that follows?",
+  "options": [
+   "$\\frac{mv}{\\sqrt{k(M + m)}}$",
+   "$v\\sqrt{\\frac{M + m}{k}}$",
+   "$v\\sqrt{\\frac{m}{k}}$",
+   "$\\frac{mv}{\\sqrt{kM}}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Momentum is conserved in the quick collision: the block and bullet move at $\\frac{mv}{M + m}$. After that, energy is conserved: $\\frac{1}{2}(M + m)\\left(\\frac{mv}{M + m}\\right)^2 = \\frac{1}{2}kA^2$, which gives the result. The expression $v\\sqrt{\\frac{m}{k}}$ assumes that all of the bullet's kinetic energy reaches the spring, but most of it is lost as the bullet embeds.",
+  "domain": "oscillations",
+  "topicSlug": "physics-c-simple-harmonic-motion"
+ }
+]

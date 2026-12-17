@@ -1,0 +1,886 @@
+[
+ {
+  "question": "In the 1230s the Mongol khan Ögedei freed Buddhist monks, Daoist priests, Muslim scholars, and Christian clergy from most taxes and labor service, even though most Mongols at the time followed none of these faiths. Which goal best explains this policy?",
+  "options": [
+   "Preparing the Mongol people for conversion to a single state religion",
+   "Replacing the tribute system with voluntary gifts from temples",
+   "Winning the support of religious leaders who influenced conquered peoples",
+   "Repaying the clergy for lending money to the armies on campaign"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Clergy shaped public opinion, so exempting them cost little and made foreign rule easier to accept. The Mongols were not working toward one state religion: the khanates later adopted different faiths, and the exemptions covered rival religions at the same time.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-silk-roads-mongols"
+ },
+ {
+  "question": "Mongol khans maintained relay stations, often about a day's ride apart, where official messengers could change horses, eat, and sleep. Nearby households had to supply the horses, food, and labor. Which claim about Mongol rule does this system best support?",
+  "options": [
+   "Fast imperial communication rested on burdens placed on local subjects",
+   "The khans governed conquered lands without taxing settled people",
+   "Private merchants paid for and managed the empire's road network",
+   "Mongol rulers relied on rivers more than on overland travel"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The stations let orders cross Eurasia quickly, but the horses and supplies came from the households living nearby. Merchants did benefit from the roads, yet the stations were a state system built on required service, not a private business.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-silk-roads-mongols"
+ },
+ {
+  "question": "In the 1260s Berke, the Muslim khan of the Golden Horde, cooperated with the Mamluk sultan of Egypt against Berke's own cousin Hulegu, who ruled the Ilkhanate in Persia. This alliance best illustrates which development?",
+  "options": [
+   "The recovery of the Abbasid caliphs as leaders in Baghdad",
+   "The splitting of the Mongol Empire into competing khanates",
+   "The refusal of Mongol rulers to deal with settled states",
+   "The unification of the Muslim world under one ruling family"
+  ],
+  "correctAnswer": 1,
+  "explanation": "By the 1260s the khanates had their own interests and fought each other over land and trade, so a Mongol khan could side with Egypt against a relative. Shared faith helped the alliance, but it did not unite the Muslim world, and Baghdad's caliphate had already been destroyed in 1258.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-silk-roads-mongols"
+ },
+ {
+  "question": "William of Rubruck, a Franciscan friar who visited the Mongol capital of Karakorum in 1254, reported meeting a goldsmith from Paris who had been captured in Hungary and now made silverwork for the khan. He also described whole quarters of Muslim merchants and Chinese craftsmen (summary). His report best illustrates which Mongol practice?",
+  "options": [
+   "Training Mongol herders to take over the work of city craftsmen",
+   "Requiring European kings to send artisans as yearly tribute",
+   "Banning foreign merchants from living near the ruling family",
+   "Moving skilled people across Eurasia to serve the imperial court"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Mongols often spared artisans and resettled them where the court needed them, which is how a Parisian ended up working in Mongolia. The goldsmith was a war captive, not a payment sent by a European king.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-silk-roads-mongols"
+ },
+ {
+  "question": "Around 1330 Italian merchants regularly traveled overland to China, but by the 1370s almost none did. Which development best explains the change?",
+  "options": [
+   "The Ottoman capture of Constantinople closed the Black Sea to Italian ships",
+   "The Portuguese route around Africa made land travel too expensive to continue",
+   "The breakup of the Ilkhanate and the fall of the Yuan made the journey riskier",
+   "Ming treasure fleets began delivering Chinese goods directly to Italian ports"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Ilkhanate fell apart after 1335 and the Yuan lost China in 1368, so no strong powers protected the whole route any longer. Constantinople did not fall until 1453 and the Portuguese reached India only in 1498, so both came far too late to explain a change by the 1370s.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-silk-roads-mongols"
+ },
+ {
+  "question": "A fourteenth-century traveler described Taghaza, a Saharan settlement with no trees or farms, where houses were built from blocks of salt and food had to be brought in by caravan (summary). Which factor best explains why people kept such a place going?",
+  "options": [
+   "The site was a required stop on the pilgrimage to Mecca",
+   "Its position on the coast made it a useful harbor for ships",
+   "Gold was mined directly beneath the settlement's salt beds",
+   "Salt was scarce and highly prized in the lands to the south"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Salt preserves food and is needed for health, and West African buyers with little of their own would trade gold for it. That profit paid for hauling food into the desert. The gold itself came from far to the south, near the upper Niger and Senegal rivers, not from Taghaza.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-indian-ocean-trade"
+ },
+ {
+  "question": "In the 1300s few merchants sailed all the way from Aden to Guangzhou. Instead, goods usually changed hands at ports along the way, such as Calicut in southern India. Which factor best explains this pattern?",
+  "options": [
+   "The timing of the monsoons favored shorter voyages linked together",
+   "Ships of the period could not carry enough cargo for a long voyage",
+   "Indian rulers barred Arab and Chinese ships from crossing the ocean",
+   "Portuguese patrols forced merchants to unload their goods in India"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Because the winds reverse by season, a trader who tried the whole route could wait months for the next favorable wind. Selling at a midpoint port let each merchant go out and return on one cycle. Portuguese patrols did not exist until after 1498.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-indian-ocean-trade"
+ },
+ {
+  "question": "In the 1300s and 1400s the Hindu ruler of Calicut let Muslim merchants build mosques and settle disputes among themselves, and he protected the cargo of wrecked ships instead of seizing it. Which motive best explains these policies?",
+  "options": [
+   "Driving local Hindu merchants out of the trade in black pepper",
+   "Preparing his subjects to convert to Islam along with the court",
+   "Attracting foreign traders whose customs duties enriched the state",
+   "Obeying orders from a Muslim empire that had conquered the port"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A port ruler earned money each time a ship chose his harbor, so fair treatment of foreigners was good business. Calicut stayed under Hindu rulers, which rules out both conquest by a Muslim empire and a planned conversion of the court.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-indian-ocean-trade"
+ },
+ {
+  "question": "A historian claims that trans-Saharan trade changed how West African states were governed, not just what they bought and sold. Which evidence would best support this claim?",
+  "options": [
+   "Rulers of Mali employed Muslim scholars and scribes at their courts",
+   "Caravans often crossed the desert during the cooler months of the year",
+   "Camels could carry heavier loads across the desert than donkeys could",
+   "Mints in Cairo and Italian cities used gold from West African mines"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The claim is about government, so the evidence has to show a political change. Literate Muslim advisers, who arrived through trade contacts, helped kings keep records and apply law. West African gold in foreign mints shows economic importance, but it says nothing about how Mali was ruled.",
+  "domain": "networks-exchange",
+  "topicSlug": "wh-indian-ocean-trade"
+ },
+ {
+  "question": "In the 1600s the Ottoman government increasingly sold the right to collect a district's taxes to the highest bidder, who could keep whatever he raised above the amount owed to the state. Which long-term effect did this practice most likely have?",
+  "options": [
+   "The sultan gained closer control of provincial officials and their income",
+   "The janissaries were disbanded because the treasury no longer needed them",
+   "Peasants paid lower taxes because bidders competed for their loyalty",
+   "Peasants were squeezed while local notables gained power over the center"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A bidder profited by taking as much as he could, so farmers bore the cost, and families who held these contracts built up local wealth and influence. The sultan got quick cash, but he gave up control over the provinces in return.",
+  "domain": "land-based-empires",
+  "topicSlug": "wh-land-based-empires"
+ },
+ {
+  "question": "In the early 1600s Shah Abbas I forcibly moved thousands of Armenian Christian merchants to a new suburb of his capital, Isfahan. There he allowed them to build churches and gave them a leading role in exporting Persian silk. These actions best support which conclusion?",
+  "options": [
+   "Abbas wanted to end Persian trade with the merchants of Europe",
+   "Abbas had given up Shia Islam as the official religion of the empire",
+   "Abbas used a minority's trading skill to raise revenue for his state",
+   "Abbas treated religious minorities as the legal equals of Shia Muslims"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Armenian merchants had trade contacts across Europe and Asia, and silk exports helped pay for the shah's army. Letting them build churches was a practical bargain. It did not make them equal to Shia subjects, and the move itself was forced.",
+  "domain": "land-based-empires",
+  "topicSlug": "wh-islamic-empires"
+ },
+ {
+  "question": "Under Suleiman I (ruled 1520 to 1566), Ottoman jurists organized the sultan's own decrees on taxes, land, and crime into law codes and argued that these codes agreed with Sharia. What does this effort best reveal about Ottoman rule?",
+  "options": [
+   "Ottoman courts stopped using Sharia in cases that involved Muslims",
+   "Sultans widened their own authority while claiming Islamic legitimacy",
+   "Ottoman law came to be copied from the codes of European kingdoms",
+   "Sultans gave up lawmaking so that religious scholars could rule instead"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The sultan's decrees, called kanun, covered matters Sharia did not settle in detail, so they added to his power. Presenting them as consistent with Sharia made that power acceptable to Muslim subjects. Religious scholars advised the sultan, but they did not replace him.",
+  "domain": "land-based-empires",
+  "topicSlug": "wh-islamic-empires"
+ },
+ {
+  "question": "Beginning in 1635, the Tokugawa shogunate required daimyo to spend alternating periods in Edo and to leave their wives and heirs there when they returned home. Which European practice had the most similar political purpose?",
+  "options": [
+   "Louis XIV drawing great nobles to live at court in Versailles",
+   "The Dutch Republic chartering a company to trade in Asian waters",
+   "Spanish rulers granting encomiendas to soldiers in the Americas",
+   "Peter the Great founding St. Petersburg as a port on the Baltic"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Both rulers kept powerful nobles close, expensive to maintain, and away from their local bases, which made rebellion harder. St. Petersburg was mainly about access to the sea and Western contact, and encomiendas handed power to distant landholders instead of limiting it.",
+  "domain": "land-based-empires",
+  "topicSlug": "wh-east-asian-empires"
+ },
+ {
+  "question": "John Cabot sailed for England in 1497, Jacques Cartier for France in 1534, and Henry Hudson for English backers in 1610. All three explored the coasts of northern North America. Which goal did these voyages share?",
+  "options": [
+   "Seizing the silver mines of Mexico from Spanish control",
+   "Finding a northern sea passage to the markets of Asia",
+   "Locating the source of the gold that was traded in Mali",
+   "Buying enslaved Africans for sugar plantations in Canada"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Spain and Portugal dominated the southern routes, so northern Europeans hoped to reach Asia by going around or through North America. No such passage was practical at the time, but the search led to claims in Canada and the fur and fishing trades. Sugar cannot be grown in Canada's climate.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "Horses reached the Americas with the Spanish in the 1500s. By the mid-1700s the Comanche were hunting bison on horseback, trading horses and captives, and dominating much of the southern Great Plains. Which claim about the Columbian Exchange does this example best support?",
+  "options": [
+   "Some Indigenous peoples used new imports to expand their own power",
+   "Its effects on Indigenous peoples were limited to the spread of disease",
+   "Animals from Afro-Eurasia benefited only the European settlers",
+   "Its main effect was to carry American animals to other continents"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Comanche took an animal introduced by Europeans and built a new economy and regional power around it. Disease was devastating across the Americas, but this case shows that it was not the only effect and that Indigenous peoples shaped what came next.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "In 1602 the Dutch East India Company sold shares to more than a thousand people, from wealthy merchants to household servants. How did this form of organization most directly help the Dutch compete in Asian trade?",
+  "options": [
+   "It guaranteed each investor a fixed payment even when ships were lost",
+   "It gave the Dutch monarch direct ownership of the company's ships",
+   "It spread the risk of costly voyages across a large number of investors",
+   "It removed the need for forts, soldiers, or treaties in Asian ports"
+  ],
+  "correctAnswer": 2,
+  "explanation": "One lost ship could ruin a single merchant, but when many shareholders split the loss each one gave up only a little, so the company could raise huge sums for long voyages. Shareholders had no guaranteed return, and the company relied heavily on forts and soldiers.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "European slave traders carried off roughly two men for every woman. A count taken in Portuguese Angola in the 1770s found about two adult women for every adult man. Which social change in affected regions is most consistent with this evidence?",
+  "options": [
+   "Women withdrew from farming as men came back from the coast",
+   "Villages grew quickly as new families settled on empty land",
+   "European men moved inland in large numbers to replace workers",
+   "More men had several wives, and women took on added farm work"
+  ],
+  "correctAnswer": 3,
+  "explanation": "With so many men taken, the women who remained did more of the farming and household support, and marriages of one man to several wives became more common. The men did not come back, and losses on this scale slowed population growth.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "In the 1600s Russian officials collected furs as tribute from Siberian peoples, while French traders gave the Wendat (Huron) metal tools and cloth for beaver pelts. Which broader development do both examples best illustrate?",
+  "options": [
+   "Fur replaced silver as the main good that Europe sold to China",
+   "Rising world demand drew northern peoples into global trade",
+   "European farmers settled northern lands in very large numbers",
+   "Northern peoples avoided contact with expanding empires"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Wealthy buyers in Europe and China wanted furs, so empires reached into cold regions that had little farmland or gold. The methods differed, since Russia demanded tribute and France relied on exchange, but both tied local hunters to distant markets. Large farming settlements were not the point of either trade.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-transoceanic"
+ },
+ {
+  "question": "England's Navigation Act of 1651 required most goods from Asia, Africa, and the Americas to enter England only on ships owned and crewed by the English or their colonists. Which rival was this law chiefly meant to weaken?",
+  "options": [
+   "The Portuguese, whose navy controlled the Caribbean sugar islands",
+   "The Ming, whose merchants ran trading posts in North America",
+   "The Ottomans, whose galleys carried spices into English ports",
+   "The Dutch, whose merchant ships carried much of Europe's trade"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Dutch shippers were the cheap carriers of Europe in the mid-1600s, and this mercantilist law cut them out so that shipping profits would stay in English hands. War between England and the Dutch Republic followed in 1652. Portugal's strength was in Brazil and parts of Asia, not the Caribbean.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-transoceanic"
+ },
+ {
+  "question": "\"...whenever the legislators endeavour to take away, and destroy the property of the people, or to reduce them to slavery under arbitrary power, they put themselves into a state of war with the people, who are thereupon absolved from any farther obedience.\" (John Locke, Second Treatise of Government, 1690) A reader who agreed with Locke would most likely defend which action?",
+  "options": [
+   "Nobles defending their exemption from taxes as an ancient right",
+   "Colonists removing a governor who seized property without consent",
+   "A general taking emergency power to protect an unpopular ruler",
+   "A king dissolving an assembly that refused to approve new taxes"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Locke says a government that attacks the people's property breaks its side of the bargain, so the people no longer owe it obedience. Removing such a governor fits that logic exactly. A king who shuts down an assembly over taxes is the kind of arbitrary power Locke is warning against.",
+  "domain": "revolutions",
+  "topicSlug": "wh-enlightenment-political-revolutions"
+ },
+ {
+  "question": "In 1780 a man who took the name Túpac Amaru II led tens of thousands of Andean villagers in a revolt against forced labor and forced purchases of goods. Spanish troops did not fully crush it until 1783. How did the memory of this rebellion most likely affect Peru's creole elites in the 1810s?",
+  "options": [
+   "Most pressed Spain to end forced labor throughout the Andean region",
+   "Many left Peru to settle in the newly independent United States",
+   "Many hesitated to back independence for fear of another mass uprising",
+   "Most joined Indigenous leaders in order to restore the Inca monarchy"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Creoles disliked Spanish privileges, but the revolt had shown how a challenge to Spain could turn into an attack on their own property and status. Peru stayed loyal longer than most colonies, and armies from outside, led by San Martín and then Bolívar, did much of the work of ending Spanish rule there.",
+  "domain": "revolutions",
+  "topicSlug": "wh-enlightenment-political-revolutions"
+ },
+ {
+  "question": "In the 1820s and 1830s Muhammad Ali of Egypt built state-owned textile mills and limited imports of foreign cloth. A commercial treaty that Britain signed with the Ottoman Empire in 1838 banned state monopolies and kept import duties low, and most of Egypt's mills soon closed. Which conclusion do these events best support?",
+  "options": [
+   "Britain used trade agreements to limit possible industrial rivals",
+   "Industrialization outside Europe began only after the year 1900",
+   "Egyptian rulers rejected modern machinery on religious grounds",
+   "Egypt had no raw materials that were suitable for making textiles"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Without tariffs or state control, new Egyptian mills had to face cheap British cloth before they were ready to compete, which suited British manufacturers. Raw material was not the problem, because Egypt grew high-quality cotton that it then exported to British mills.",
+  "domain": "revolutions",
+  "topicSlug": "wh-industrial-revolution"
+ },
+ {
+  "question": "At his cotton mills in New Lanark, Scotland, in the early 1800s, Robert Owen shortened the working day, refused to hire young children, and opened a school, and the mills still made money. Reformers most often cited New Lanark to argue that",
+  "options": [
+   "better treatment of workers did not have to ruin a business",
+   "factory owners should be free from all government inspection",
+   "machines should be destroyed to bring back hand production",
+   "workers should seize the factories through armed revolution"
+  ],
+  "correctAnswer": 0,
+  "explanation": "New Lanark's profits answered the owners who said that shorter hours and schooling would bankrupt them. Owen wanted cooperation and reform, not violent revolution, and he also supported laws limiting child labor.",
+  "domain": "consequences",
+  "topicSlug": "wh-consequences-industrialization"
+ },
+ {
+  "question": "In the United States, women held fewer than one in twenty office clerk jobs in 1870 but more than one in three by 1910. Most of these workers were young and single, and many employers expected them to quit when they married. Which conclusion do these facts best support?",
+  "options": [
+   "Industrial economies had ended the idea that men should support their families",
+   "Married women gained the same access to office careers that men already had",
+   "New office work widened women's choices without ending domestic expectations",
+   "Women left paid work in general as factories replaced home-based production"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The numbers show a real new opening for women, while the pressure to quit at marriage shows that the old ideal of the wife at home survived. Any claim that married women had equal access conflicts directly with the last detail in the question.",
+  "domain": "consequences",
+  "topicSlug": "wh-consequences-industrialization"
+ },
+ {
+  "question": "In 1899 the German socialist Eduard Bernstein argued that wages were rising, that the middle class was not disappearing, and that workers could gain power through elections (summary). His argument most directly challenged which prediction made by Karl Marx?",
+  "options": [
+   "Industrial production would greatly increase the output of goods",
+   "Worsening conditions would drive workers to overthrow capitalism",
+   "Economic conditions would shape politics and social relations",
+   "Factory owners and wage workers would have different interests"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Marx expected workers to grow poorer and more numerous until they revolted. Bernstein pointed to better pay and the vote as evidence that reform could work instead. He did not deny that owners and workers had different interests, which is why he remained a socialist.",
+  "domain": "consequences",
+  "topicSlug": "wh-consequences-industrialization"
+ },
+ {
+  "question": "In the 1830s British merchants sold large amounts of opium, grown in British-ruled India, to buyers in southern China. When a Chinese official seized and destroyed the foreign traders' opium at Guangzhou in 1839, Britain went to war. Which factor best explains why this trade mattered so much to Britain?",
+  "options": [
+   "It paid for tea and silk without draining silver from Britain",
+   "It let Britain repay large debts that it owed to the Qing state",
+   "It supplied British factories with a raw material for textiles",
+   "It gave British missionaries legal entry to China's interior"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Britons bought huge amounts of Chinese tea, but China wanted few British goods, so silver had been flowing east. Opium reversed that flow. Missionaries did gain access to China, but only later, through treaties that came after British military victories.",
+  "domain": "consequences",
+  "topicSlug": "wh-imperialism"
+ },
+ {
+  "question": "King Chulalongkorn of Siam (ruled 1868 to 1910) ended slavery, built railways and modern ministries, and gave up claims to Laos, Cambodia, and several Malay states. Siam was never colonized. Which explanation best fits these facts?",
+  "options": [
+   "Its lack of farmland gave the European powers no reason to show interest",
+   "Siam's navy defeated both the British and the French fleets in open battle",
+   "Reform and territorial concessions kept it useful as a buffer between empires",
+   "A military alliance with Japan protected it from European attacks after 1868"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Siam lay between British Burma and Malaya and French Indochina, and both powers could accept a neutral state there. Modernizing made Siam harder to call backward, and giving up border lands bought time. It never beat the European fleets: French gunboats forced concessions from it in 1893.",
+  "domain": "consequences",
+  "topicSlug": "wh-imperialism"
+ },
+ {
+  "question": "Between 1896 and 1901 Britain brought more than 30,000 workers from India to build a railway in East Africa. Most went home when their contracts ended, but several thousand stayed, and other Indians followed to open shops along the line. This case best illustrates how",
+  "options": [
+   "indentured workers were usually barred from ever returning home",
+   "industrial jobs in Europe drew workers away from colonial projects",
+   "East Africans moved to India to find work in railway construction",
+   "colonial labor recruitment led to lasting diaspora communities"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The contracts were temporary, but the people who stayed built families, businesses, and temples and mosques in Kenya and Uganda. Return was clearly possible, since the question says that most workers went home.",
+  "domain": "consequences",
+  "topicSlug": "wh-reform-migration"
+ },
+ {
+  "question": "After Britain banned its slave trade in 1807, its navy patrolled West Africa, and British factories bought growing amounts of West African palm oil for soap and machine grease. Many West African producers met the demand by using more enslaved workers at home. These facts best support which argument?",
+  "options": [
+   "British industry replaced the demand for captives with a demand for free wage labor in Africa",
+   "Industrial demand for raw materials could expand slavery inside Africa even as exports of captives fell",
+   "The end of the slave trade left West African rulers without goods that Europeans wanted to buy",
+   "Palm oil exports grew mainly because British companies took over West African farmland"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Captives who could no longer be sold overseas could be put to work producing palm oil for British factories, so abolishing the sea trade did not abolish slavery itself. African producers, not British landowners, ran most of this production in the early 1800s, and it gave rulers a new export rather than none.",
+  "domain": "consequences",
+  "topicSlug": "wh-reform-migration"
+ },
+ {
+  "question": "Between 1929 and 1931 the value of Japan's raw silk exports, sold mostly to the United States, fell by more than half, and many farm families could not buy food. How did these conditions most directly contribute to Japan's actions in the 1930s?",
+  "options": [
+   "They convinced voters to keep civilian parties in firm control",
+   "They led Japan to disarm in order to pay for relief to its farmers",
+   "They strengthened officers who promised resources through conquest",
+   "They pushed Japan into an alliance with the Soviet Union and China"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Depression discredited civilian leaders who had relied on world trade, and military officers argued that an empire would secure markets and raw materials. The army seized Manchuria in 1931. Civilian parties lost influence during these years instead of gaining it.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-world-wars"
+ },
+ {
+  "question": "In German South West Africa (now Namibia) between 1904 and 1908, a German general ordered that the Herero be driven out or killed. Troops forced them into the desert and guarded the water holes, and survivors, along with the Nama, were held in deadly labor camps. Historians often call this an early genocide of the twentieth century mainly because",
+  "options": [
+   "the victims were chosen for their social class and level of education",
+   "state forces set out to destroy whole peoples, not only armed rebels",
+   "radio broadcasts persuaded ordinary civilians to attack their neighbors",
+   "the killing took place during a world war between industrial empires"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The order and the methods were aimed at entire groups, including women and children, which is the core of the idea of genocide. No world war was under way in 1904. Radio broadcasts belong to Rwanda in 1994, and targeting by class or education fits Cambodia.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "In 1995 Bosnian Serb forces captured Srebrenica, a town the United Nations had declared a safe area and where a few hundred lightly armed peacekeepers were stationed. They then killed about 8,000 Bosnian Muslim men and boys. Which conclusion does this event best support?",
+  "options": [
+   "The United Nations refused to send any peacekeepers to Bosnia",
+   "Promises of protection fail without enough force to back them up",
+   "Outside powers agreed early on to stop the war with ground troops",
+   "The killings were the accidental result of a battle over the town"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The town had been promised safety, but the peacekeepers lacked the numbers, weapons, and orders to stop an army. Peacekeepers were present, so the failure was not a refusal to send them. The victims were prisoners who were separated out and shot, which international courts later ruled was genocide.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "The International Criminal Court began work in 2002. Which feature most clearly sets it apart from the courts that tried Nazi leaders at Nuremberg and leaders of the Rwandan Genocide?",
+  "options": [
+   "It can arrest suspects with a police force of its own in any country",
+   "It is the first international court to hear charges of mass killing",
+   "It is a permanent court rather than one created for a single conflict",
+   "It tries whole countries rather than individuals accused of crimes"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Nuremberg and Rwanda courts were set up after particular events and then closed, while the International Criminal Court stands ready for future cases. Like those courts, it tries individuals. It has no police of its own and depends on member states to make arrests.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "In July 1938 delegates from 32 countries met at Évian, France, to discuss Jewish refugees from Nazi Germany. Nearly all expressed sympathy, but almost none agreed to admit more refugees. Which argument does this outcome best support?",
+  "options": [
+   "Germany had sealed its borders so that no Jewish people could leave by 1938",
+   "Immigration limits elsewhere cut off escape before the mass killing began",
+   "The Allied powers had already agreed to go to war to protect German Jews",
+   "Most governments did not know that Jews were being persecuted in Germany"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The conference took place three years before systematic mass murder began, when many Jews were still trying to get out and needed somewhere to go. The delegates knew about the persecution, since that was why they had met. In 1938 Nazi policy was still pushing Jews to emigrate.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "In 1942 the commander of a German reserve police unit, made up largely of middle-aged men from Hamburg, offered his roughly 500 men the chance to be excused from shooting Jewish civilians in a Polish town. Only about a dozen stepped forward at first. A historian would most likely use this evidence to argue that",
+  "options": [
+   "the Holocaust was carried out only by a small group of elite SS officers",
+   "conformity and obedience, not only fanatical belief, made killing possible",
+   "soldiers who refused such orders were nearly always executed on the spot",
+   "German civilians at home had taken control of the killing from the army"
+  ],
+  "correctAnswer": 1,
+  "explanation": "These were ordinary men who were given a way out, and most of them still took part, which points to peer pressure and habits of obedience. The offer itself shows that refusing did not mean certain death. The men were police reservists, so the killers were clearly not limited to elite SS officers.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "Raphael Lemkin, the Polish Jewish lawyer who coined the word \"genocide\" in 1944, said he had been troubled as a student that the men behind the killing of Ottoman Armenians had broken no international law. Which older principle was Lemkin's later work mainly meant to overturn?",
+  "options": [
+   "That treaties between governments should be put into writing",
+   "That soldiers are responsible for crimes against enemy troops",
+   "That civilians should be protected from harm during a war",
+   "That a state's treatment of its own people is its internal affair"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Under older ideas of sovereignty, a government that killed its own subjects answered to no outside court. The 1948 Genocide Convention, which Lemkin campaigned for, made such killing an international crime. Rules protecting civilians in wartime already existed, and he wanted to extend that protection, not end it.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "Beginning in 2003 militias armed by Sudan's government attacked villages in Darfur and killed or displaced huge numbers of people. The International Criminal Court issued an arrest warrant for Sudan's president in 2009, yet he remained in office for ten more years and visited several countries without being arrested. Which conclusion do these facts best support?",
+  "options": [
+   "International courts depend on states to carry out their decisions",
+   "International courts can charge officials only after they leave office",
+   "The United Nations had no role in responding to the conflict in Darfur",
+   "The Genocide Convention applies only to wars between separate states"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The court could issue the warrant but could not enforce it, because arrests depend on governments that may have reasons not to act. The warrant was issued while he was still president, which shows that a sitting leader can be charged.",
+  "domain": "global-conflict",
+  "topicSlug": "wh-mass-atrocities"
+ },
+ {
+  "question": "Which statement most accurately compares the outcomes of the Korean War (1950 to 1953) and the Vietnam War (which ended in 1975)?",
+  "options": [
+   "Both countries remained divided near the lines drawn before the fighting",
+   "Both countries were reunited under governments allied with the United States",
+   "Korea stayed divided, while Vietnam was reunited under communist rule",
+   "Korea was reunited under communist rule, while Vietnam stayed divided"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Korean armistice left the border close to the 38th parallel, where the war had started, and the peninsula is still divided. In Vietnam, North Vietnamese forces took Saigon in 1975 and unified the country. Vietnam had also been split, at the 17th parallel, but that line did not last.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-cold-war-decolonization"
+ },
+ {
+  "question": "Sirimavo Bandaranaike became prime minister of Ceylon (now Sri Lanka) in 1960, and Indira Gandhi became prime minister of India in 1966. Each belonged to a leading political family, and in both countries women held only a small share of seats in parliament. These facts best support which claim?",
+  "options": [
+   "Newly independent states gave women political rights earlier than Western states did",
+   "Socialist economic policies were the main path by which women entered politics",
+   "Independence movements had made women the majority of local party leaders",
+   "Individual women could reach top offices without broad political equality for women"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Family ties helped these two women reach the top, but the small number of women in parliament shows that politics in general had not opened to the same degree. One famous leader is weak evidence for equality across a whole society, and nothing here compares the dates of voting rights or links the result to economic policy.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "Joseph Mobutu seized power in the Congo in 1965 and later renamed the country Zaire. He banned rival parties and presented himself to the United States as a firm opponent of communism. Western aid flowed in for decades while roads, schools, and clinics fell apart. This case best illustrates how",
+  "options": [
+   "foreign aid reliably created democratic governments in former colonies",
+   "Soviet support allowed one-party rule to spread across Central Africa",
+   "newly independent states avoided taking sides in the superpower rivalry",
+   "Cold War alliances could keep corrupt rulers in power after independence"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Donors valued Mobutu as an anti-communist ally, so they kept sending money despite the way he ruled. The aid did not build democracy, and his support came mainly from the West, not from the Soviet Union.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "After independence, Tanzania promoted Swahili, a trade language that belonged to no single dominant ethnic group. Nigeria kept English as its official language instead of choosing Hausa, Yoruba, or Igbo. What goal did these two policies share?",
+  "options": [
+   "Avoiding the appearance of favoring one ethnic group over the others",
+   "Returning local power to the precolonial kingdoms in each region",
+   "Preparing both countries to merge into a single East African state",
+   "Removing every trace of colonial influence from government and schools"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In a country with many peoples, making one group's language official could look like giving that group control, so leaders looked for a more neutral choice. Nigeria's choice was the colonial language itself, so erasing colonial influence cannot be the shared goal.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "In 1964 the Organization of African Unity resolved to respect the borders that existed at independence, even though many African leaders had called those borders artificial. Which concern best explains this decision?",
+  "options": [
+   "The borders already matched the territories of major ethnic groups",
+   "The United Nations refused to admit states whose borders had changed",
+   "Redrawing borders could set off endless claims and separatist wars",
+   "The former colonial powers had threatened to invade to defend them"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nearly every new state contained groups that might want to leave or to join a neighbor, so opening one border question could open them all. The leaders did not think the lines matched ethnic territories. They judged that keeping them was less dangerous than changing them.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "From 1947 to 1971 Pakistan had two parts separated by about 1,000 miles of Indian territory. In the 1970 election a party based in the Bengali-speaking east won a majority of the seats, but leaders in the west delayed letting it take power, and war followed. The breakup of Pakistan best supports which claim?",
+  "options": [
+   "Pakistan broke apart because its two halves followed different religions",
+   "Partition along religious lines removed the causes of later conflict",
+   "A shared religion could not outweigh divisions of language and power",
+   "Colonial officials returned in 1971 to redraw the borders of South Asia"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Both halves were mostly Muslim, so religion was what they had in common, not what drove them apart. Bengalis objected to western control of the army, the budget, and the national language, and in 1971 the east became Bangladesh.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "In a 1965 book Kwame Nkrumah argued that a state can have all the outward signs of sovereignty while its economy, and so its policy, is directed from outside (summary). Which evidence would best support his argument?",
+  "options": [
+   "Governments opened new universities to train their own civil servants",
+   "African and Asian states came to form a majority in the UN General Assembly",
+   "New states adopted their own flags, anthems, and national holidays",
+   "Foreign companies still controlled the mines and export trade of new states"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Nkrumah separates the symbols of independence from real economic control, so proof has to show outsiders directing the economy. Flags and UN votes are the outward signs he says can be misleading, and new universities would show growing independence instead.",
+  "domain": "cold-war-decolonization",
+  "topicSlug": "wh-newly-independent-states"
+ },
+ {
+  "question": "Beginning in 2007 millions of Kenyans, many of whom had never had a bank account, used a mobile phone service to send and receive money by text message. Which claim about technology and globalization does this example best support?",
+  "options": [
+   "New technology can let poorer regions skip older kinds of infrastructure",
+   "New technology spreads only after a country has built a full banking system",
+   "Technology since 1990 has developed only for customers in wealthy countries",
+   "Digital tools have made cash and physical goods unnecessary in Africa"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Few rural areas had bank branches or good landline service, yet phone towers brought financial services directly to users. The example contradicts the idea that a full banking network has to come first, and it says nothing about cash disappearing.",
+  "domain": "globalization",
+  "topicSlug": "wh-globalization-tech"
+ },
+ {
+  "question": "In 2013 a building that housed clothing factories in Bangladesh collapsed and killed more than 1,100 workers. Labels from European and North American brands were found in the ruins, and after protests many global brands signed an agreement to pay for safety inspections. This episode best supports which claim?",
+  "options": [
+   "International labor law already made brands legally responsible for their suppliers",
+   "Outsourcing had moved decisions about product design to low-wage countries",
+   "Consumers in wealthy countries stopped buying clothing made in South Asia",
+   "Public pressure can lead global firms to accept duties that laws did not impose"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The brands did not own the factories and were not legally bound to pay for inspections, but publicity linked their names to the disaster and pushed them to act. Garment exports from Bangladesh kept growing afterward, so buyers did not turn away from its goods.",
+  "domain": "globalization",
+  "topicSlug": "wh-globalization-tech"
+ },
+ {
+  "question": "In 2007 and 2008 large losses on home loans in the United States were followed by bank failures in Britain and Iceland and by a sharp drop in exports from Asian factories. What does this sequence best illustrate?",
+  "options": [
+   "The shift of manufacturing from Asia back to North America and Europe",
+   "The way linked financial markets can turn one country's losses into a global crisis",
+   "The danger of fixed exchange rates tied to the value of gold",
+   "The effect of regional trade blocs on lending between their members"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Banks in many countries had bought investments tied to American mortgages, so losses moved quickly, and frightened consumers then bought fewer imported goods. The gold standard had ended decades earlier, and the crisis crossed the borders of trade blocs.",
+  "domain": "globalization",
+  "topicSlug": "wh-globalization-tech"
+ },
+ {
+  "question": "Which statement best describes a difference between the Kyoto Protocol of 1997 and the Paris Agreement of 2015?",
+  "options": [
+   "Kyoto was signed by rich and poor states, while Paris was signed only by rich ones",
+   "Kyoto dealt with greenhouse gases, while Paris dealt with ozone-destroying gases",
+   "Paris set one equal emissions limit for every country, while Kyoto set none",
+   "Paris asked all countries for targets, while Kyoto bound only developed ones"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Kyoto gave binding limits to industrialized countries only, which critics said ignored fast-growing emitters. Under Paris, nearly every country submits its own plan, and those plans differ from one another, so there is no single equal limit. Chemicals that destroy ozone were the subject of the 1987 Montreal Protocol.",
+  "domain": "globalization",
+  "topicSlug": "wh-challenges-21st-century"
+ },
+ {
+  "question": "By the end of 2021 most people in high-income countries had received at least one COVID-19 vaccine dose, compared with fewer than one in ten people in low-income countries. Which conclusion do these figures best support?",
+  "options": [
+   "Diseases of poverty had replaced pandemics as the main global health threat",
+   "Most low-income countries had refused to take part in international health programs",
+   "Unequal access to medical advances can persist even when a threat is shared by all",
+   "Vaccines developed in the 2000s spread more slowly than those developed in the 1900s"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Wealthy governments bought up early supplies, so protection followed money even though the virus crossed every border. Low-income countries did join international vaccine programs, but doses arrived slowly and in smaller numbers than planned. The figures compare groups of countries, not centuries.",
+  "domain": "globalization",
+  "topicSlug": "wh-challenges-21st-century"
+ },
+ {
+  "question": "Protests that began in Tunisia in December 2010 spread within weeks to Egypt, Libya, Syria, and other states, helped by satellite television and social media. By 2014 Tunisia had a new democratic constitution, Egypt was again led by a former general, and Syria was in civil war. Which claim do these events best support?",
+  "options": [
+   "The movements shared religious goals that decided which governments fell",
+   "New media could spread protest quickly, but local conditions shaped each outcome",
+   "Governments with oil wealth were the only ones able to survive the protests",
+   "Outside military intervention decided the result in each of the three states"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The quick spread shows the power of new media, and the three very different endings show that armies, institutions, and divisions inside each country decided what came next. Tunisia reached its constitution without foreign armies, so outside intervention cannot explain all three cases.",
+  "domain": "globalization",
+  "topicSlug": "wh-challenges-21st-century"
+ },
+ {
+  "question": "In 2016 a narrow majority of British voters chose to leave the European Union. Many who voted to leave said they wanted Britain to control its own laws and its own immigration policy. This vote is best understood as an example of",
+  "options": [
+   "a demand that Britain adopt the single European currency",
+   "support for replacing national governments with regional ones",
+   "the collapse of the European Union as its members all withdrew",
+   "resistance to giving national powers to a larger regional body"
+  ],
+  "correctAnswer": 3,
+  "explanation": "European Union members share some rules on trade and the movement of people, and many Leave voters wanted those decisions made in London. Britain had never adopted the euro, and the other 27 members stayed in the union.",
+  "domain": "globalization",
+  "topicSlug": "wh-challenges-21st-century"
+ },
+ {
+  "question": "From the 1960s Soviet planners diverted two rivers in Central Asia to irrigate cotton fields. The Aral Sea, which the rivers had fed, lost most of its water within a few decades, its fishing industry collapsed, and winds spread salt and pesticides from the dry seabed. This case would be most useful as evidence against which claim?",
+  "options": [
+   "Severe environmental damage comes only from profit-seeking private firms",
+   "Governments sometimes put output goals ahead of environmental costs",
+   "Irrigation projects can have effects far from the fields that they water",
+   "Human activity can reshape large ecosystems within one lifetime"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Aral Sea was drained by state planners in a communist economy, so private profit cannot be the only cause of serious environmental harm. The other three claims are all supported by the case, since it shows distant effects, output goals coming first, and rapid change.",
+  "domain": "globalization",
+  "topicSlug": "wh-challenges-21st-century"
+ },
+ {
+  "question": "In the 1494 Treaty of Tordesillas, Spain and Portugal divided between themselves the lands newly reached by Europeans. King Francis I of France is said to have replied that he would like to see the clause in Adam's will that left him out (summary). Which development does this reply best help explain?",
+  "options": [
+   "A decision by northern European states to stay out of the Atlantic",
+   "A Spanish and Portuguese agreement to share their colonies with France",
+   "French, English, and Dutch voyages that ignored Iberian claims",
+   "The end of religious motives for exploration after the year 1500"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Francis was mocking the idea that two kingdoms could own the world between them. He sponsored voyages to North America, and English and Dutch sailors later raided and settled in places the Iberian powers claimed. Northern Europeans entered the Atlantic in growing numbers, so the reply was not a withdrawal.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "Columbus asked the king of Portugal to pay for a westward voyage to Asia before he turned to Spain. Portugal lost interest for good after Bartolomeu Dias rounded the southern tip of Africa in 1488. Which reasoning best explains Portugal's decision?",
+  "options": [
+   "Its rulers had decided that overseas trade was no longer profitable",
+   "Its sailors had already mapped the coasts of North and South America",
+   "The Ottomans had offered it free passage for spices through Egypt",
+   "An eastward sea route to Asia now seemed to be within its reach"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Dias showed that ships could get around Africa, so Portugal had little reason to gamble on an uncertain western route. Vasco da Gama reached India by the eastern route in 1498. Portugal was expanding its overseas trade at this point, not giving it up.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "In the 1400s Portuguese settlers grew sugar on Madeira, and by the early 1500s they ran sugar plantations worked by enslaved Africans on the island of São Tomé. Large sugar plantations then appeared in Brazil. Which claim does this sequence best support?",
+  "options": [
+   "The plantation system was developed on Atlantic islands before it reached the Americas",
+   "Plantation slavery began in Brazil and was later copied on islands near Africa",
+   "Sugar was an American crop that the Portuguese carried across the Atlantic to Africa",
+   "Portuguese planters relied on free wage workers until they settled in Brazil"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The order of events matters here: the islands came first, so planters brought a tested model with them to Brazil. Sugarcane came from Asia and reached the Atlantic islands by way of the Mediterranean, so it was not an American crop.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "In the 1500s Spanish colonists brought millions of sheep and cattle into central Mexico. Herds trampled unfenced fields of maize, and parts of some valleys turned from farmland into dry scrub. Which conclusion do these facts best support?",
+  "options": [
+   "The Columbian Exchange could change landscapes in ways that undercut Native farming",
+   "The decline of Native farming came mainly from the spread of wheat and sugar cane",
+   "The Spanish crown moved Native communities off farmland to create royal pastures",
+   "Native communities gave up settled farming to become herders of the new animals"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Native fields had not been fenced against large grazing animals, because Mexico had none before the Spanish arrived. Overgrazing then stripped plants that had held the soil. Maize remained the basic food of Native communities, and the facts given point to animals, not to new crops or a royal order.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "By the early 1700s rice was the leading export of South Carolina. Planters there paid higher prices for captives from rice-growing regions of West Africa, and many fields were worked with tools and methods similar to those used in that region. Which argument does this evidence best support?",
+  "options": [
+   "Rice was first grown in the Americas and then carried to farmers in Africa",
+   "Enslaved Africans brought useful knowledge as well as labor to the colonies",
+   "Planters chose captives without any interest in the skills that they had",
+   "English settlers had long experience growing rice before they left Europe"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Paying more for people from rice-growing regions suggests that planters valued what those people knew. Historians debate how much of the system came from Africa, but the evidence points to skill as well as muscle. Rice does not grow well in England's climate, so settlers had no such background.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "During the 1600s tobacco spread so widely that the Ottoman sultan Murad IV and the last Ming emperor each tried to ban it, with little lasting success. Chili peppers had meanwhile become common in Indian cooking. These facts best support which claim about the Columbian Exchange?",
+  "options": [
+   "Trade in luxury goods had ended the demand for everyday products",
+   "American plants changed daily life far beyond Europe's own colonies",
+   "Asian rulers were the main sponsors of new crops from the Americas",
+   "American plants spread only where European armies had taken control"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Neither the Ottoman Empire nor Ming China was a European colony, yet American crops took hold in both, and in India as well. Merchants and ordinary buyers spread the new plants. The failed bans show rulers trying to stop one of these crops, not sponsoring it.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "Ferdinand Magellan's expedition left Spain in 1519. It crossed the Pacific, and one surviving ship returned in 1522 by way of the Indian Ocean. Which later development built most directly on this voyage?",
+  "options": [
+   "England's founding of a tobacco colony in Virginia in the 1600s",
+   "The fall of the Aztec capital to an army led by Hernán Cortés",
+   "Spain's colonization of the Philippines beginning in the 1560s",
+   "Portugal's opening of a sea route to India around southern Africa"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Magellan reached the Philippines in 1521 and was killed there, and Spain later used the voyage to support its claim to the islands. Manila then became the Asian end of Spain's Pacific trade. Portugal had already opened the route around Africa in 1498, more than twenty years earlier.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "In a letter written in 1493, Columbus told his supporters at the Spanish court that the islands he had reached were rich in gold and spices and that their people were timid and easy to rule (summary). Why should a historian be cautious about these claims?",
+  "options": [
+   "He was writing to warn rulers against sending out settlers",
+   "He had not landed on any of the islands that he wrote about",
+   "He wrote the letter many years after the events it describes",
+   "He wanted the court to pay for more voyages and reward him"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Columbus needed money, ships, and titles, so he had good reason to describe the islands as richer and easier to control than they were. That makes the letter useful evidence of what he hoped to sell to his sponsors. He had visited the islands himself only months earlier, so distance in time is not the problem.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-exploration-columbian-exchange"
+ },
+ {
+  "question": "In 1526 King Afonso I of Kongo, a Christian who traded with Portugal, wrote to the Portuguese king that merchants were buying his own free subjects, even nobles, and that his kingdom was losing its people (summary). Which conclusion does his letter best support?",
+  "options": [
+   "African rulers could lose control of a trade they had once welcomed",
+   "Portugal's king had sent an army to conquer the kingdom of Kongo",
+   "Kongo took part in the slave trade only after becoming a colony",
+   "African rulers had refused all contact with Portugal from the start"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Afonso had welcomed Portuguese goods, priests, and advisers, and Kongo had sold captives. His complaint is that private traders were now going around his authority and seizing protected people. Kongo was still an independent kingdom, which is why he wrote as one king to another.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "In 1698 forces from Oman, an Arab state with its own strong navy, captured Fort Jesus at Mombasa and drove the Portuguese from most of the East African coast north of Mozambique. This event would best support which argument?",
+  "options": [
+   "The decline of Portugal in East Africa was caused by Dutch and English attacks",
+   "Gunpowder weapons gave European forts an advantage that Asian states could not match",
+   "Regional powers remained able to contest European control of Indian Ocean trade",
+   "Muslim states united under the Ottomans to expel Christian powers from the region"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Oman took a major stone fortress after a long siege and then became a leading power along that coast. Portugal's chain of forts had looked strong, but it was thinly staffed and could be broken. Oman acted as an independent state with its own navy, not under Ottoman direction.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "In the 1680s the English East India Company fought the Mughal Empire in the hope of gaining better trading terms. It lost, paid a large fine, and asked Emperor Aurangzeb to let it trade again. What does this episode best show about Europeans in India before 1750?",
+  "options": [
+   "Their trade depended on the terms set by powerful land-based empires",
+   "Their control of the sea lanes gave them control of inland production",
+   "Their rivalry with each other was the main limit on their expansion",
+   "Their companies acted only with direct military support from their kings"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The Company was strong at sea but could not stand up to Mughal armies on land, so it had to apologize to get its trading rights back. British rule over large parts of India came only after Mughal power had weakened in the 1700s. Here the limit was the Mughal state, not another European company.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "In 1640 Barbados was home mainly to small English farmers and servants who grew tobacco and cotton. By 1680 large sugar estates covered the island, and enslaved Africans outnumbered Europeans by about two to one. Which statement best explains the change?",
+  "options": [
+   "English law required each colony to have more African than European residents",
+   "Small farmers brought in enslaved workers so that they could stop exporting crops",
+   "Sugar favored large estates, which pushed out small farms and spread slavery",
+   "Tobacco prices rose so high that planters no longer needed to sell sugar"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Sugar needed costly mills and large work gangs, so wealthy planters bought up the land and relied on enslaved labor. Many poorer colonists left for other colonies. A rise in tobacco prices would have helped the small farmers stay, which is the opposite of what happened.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "Spanish law in the 1600s required nearly all trade with Spanish America to pass through official fleets and one port in Spain. Yet settlers near Buenos Aires regularly traded silver and hides for goods carried by Dutch, Portuguese, and English ships. Which conclusion is best supported?",
+  "options": [
+   "Trade monopolies were hard to enforce when rivals offered cheaper goods",
+   "Spain had given up the idea that colonies should benefit the home country",
+   "The silver mines had closed, so colonists had nothing to trade with Spain",
+   "Colonists in the Americas had no contact with ships from other empires"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The official route was slow and made European goods expensive, so colonists had strong reasons to smuggle. The law itself shows that Spain still held mercantilist aims, even though it could not police a long coastline. Silver kept flowing, and some of it simply left by the illegal route.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "Most captives taken across the Atlantic were men, while a larger share of those taken across the Sahara to North Africa and the Middle East were women. Which factor best explains the difference?",
+  "options": [
+   "Ships on the Atlantic could not carry women because of their design",
+   "Buyers in the two regions wanted captives for different kinds of work",
+   "African rulers sold captives only to buyers who shared their faith",
+   "Islamic law did not allow merchants to hold any men in slavery"
+  ],
+  "correctAnswer": 1,
+  "explanation": "American planters and mine owners paid most for men to do heavy field and mine labor, while many buyers in North Africa and the Middle East wanted women for household service. Men were enslaved in Islamic lands too, for example as soldiers, so a legal ban cannot explain the pattern.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "In 1739 a group of enslaved people in South Carolina took up arms and marched south toward Spanish Florida, where officials had promised freedom to people who escaped from British colonies. The colony's militia stopped them. What does this event best illustrate?",
+  "options": [
+   "British officials encouraging people to settle in Spanish lands",
+   "Indentured servants demanding the land they had been promised",
+   "Spain's decision to abolish slavery throughout its own empire",
+   "Enslaved people using rivalry between empires to seek freedom"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The rebels knew that Spain and Britain were rivals and that Florida offered refuge, so they headed for the border. Spain's offer was meant to weaken British colonies. It did not end slavery in Spanish America, which lasted well into the 1800s in places such as Cuba.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ },
+ {
+  "question": "Which thesis best responds to the prompt \"Evaluate the extent to which labor systems in the Americas changed between 1450 and 1750\"?",
+  "options": [
+   "Spain adapted older labor drafts such as the mit'a, but hereditary slavery based on race was largely new",
+   "Labor systems did not change, because the Inca and the Aztecs had already run sugar plantations",
+   "Labor systems changed because European indentured servants did most of the work in mines and on plantations",
+   "Labor systems changed completely, because Europeans ended every practice that had existed before 1492"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A strong thesis answers \"to what extent\" by naming both a continuity and a change, and here each half is true. The claim of a complete break ignores the mit'a, which Spain kept and made harsher. Sugar plantations arrived with Europeans, and enslaved Africans, not servants, did most plantation work by 1750.",
+  "domain": "transoceanic",
+  "topicSlug": "wh-maritime-empires-labor"
+ }
+]

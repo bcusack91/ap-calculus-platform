@@ -12,6 +12,8 @@
 import { apPhysicsCMechQuestionPool } from '@/data/exit-quizzes/ap-physics-c-mechanics'
 import { AP_PHYSICS_C_MECH_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-physics-c-mechanics-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-physics-c-mechanics.json'
 
 /**
  * Units follow the 2024-25 Physics C: Mechanics CED (seven units). The exit
@@ -158,6 +160,6 @@ export const AP_PHYSICS_C_MECH_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Physics C: Mechanics',
   unitTestRoute: '/ap-physics-c-mech-unit-tests',
   units: AP_PHYSICS_C_MECH_UNITS,
-  pool: [...assignUnits(apPhysicsCMechQuestionPool, AP_PHYSICS_C_MECH_UNIT_ASSIGNMENT), ...AP_PHYSICS_C_MECH_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(apPhysicsCMechQuestionPool, AP_PHYSICS_C_MECH_UNIT_ASSIGNMENT), ...AP_PHYSICS_C_MECH_UNIT_SUPPLEMENT, ...asAdded(added)],
   slugLabels: AP_PHYSICS_C_MECH_SLUG_LABELS,
 }

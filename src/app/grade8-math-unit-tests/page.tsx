@@ -6,11 +6,11 @@ import { GRADE_8_UNIT_TESTS_CONFIG } from '@/data/unit-tests/grade-8-math'
 export const metadata: Metadata = {
   title: 'Grade 8 Math Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any Grade 8 Math unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any Grade 8 Math unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/grade8-math-unit-tests' },
   openGraph: {
     title: 'Grade 8 Math Unit Tests',
-    description: 'Focused unit-by-unit assessments for Grade 8 Math. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for Grade 8 Math. 4 versions per unit.',
     url: 'https://www.studymondo.com/grade8-math-unit-tests',
   },
 }

@@ -46,7 +46,7 @@ interface StudentReport {
     completedAt?: string
   }[]
   selfDirected?: {
-    unitTests: { courseSlug: string; unit: string; correct: number; total: number; percentage: number; completedAt: string }[]
+    unitTests: { courseSlug: string; unit: string; correct: number; total: number; percentage: number; version: number | null; repeats: number | 'all'; completedAt: string }[]
     frqs: { courseSlug: string; mode: string; pointsEarned: number; pointsPossible: number; questionCount: number; percentage: number; completedAt: string }[]
     satPracticeTests: { exam?: 'psat'; testNumber: number; totalScore: number; rwScore: number; mathScore: number; completedAt: string }[]
     mcatPracticeTests: { section: string; score: number; percentage: number; completedAt: string }[]
@@ -332,7 +332,7 @@ export default function StudentReportModal({
                     <WorkRow
                       key={`ut-${i}`}
                       title={`Unit test — ${u.unit}`}
-                      meta={`${u.courseSlug} · ${u.correct}/${u.total} · ${new Date(u.completedAt).toLocaleDateString()}`}
+                      meta={`${u.courseSlug} ${u.version ? ` · version ${u.version}` : ''}${u.repeats === 'all' ? ', repeat: all questions seen before' : u.repeats ? `, ${u.repeats} of ${u.total} questions seen before` : ''} · ${u.correct}/${u.total} · ${new Date(u.completedAt).toLocaleDateString()}`}
                       right={`${u.percentage}%`}
                       tone={scoreTone(u.percentage, 70)}
                     />

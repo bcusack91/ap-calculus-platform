@@ -1,0 +1,593 @@
+{
+ "central-ideas-psat": {
+  "title": "Central ideas and summaries",
+  "lessons": [
+   "sat-central-ideas",
+   "sat-central-ideas-details"
+  ],
+  "points": [
+   "The central idea covers the **whole** text, not one sentence. If the text gives a benefit and a cost, the central idea needs both.",
+   "Details, examples, and numbers support the central idea. They are not the central idea.",
+   "Space is a clue: the point that gets most of the sentences, or the term that keeps coming back, is usually the focus.",
+   "For purpose, ask why the author wrote this: to report, correct a belief, compare, or propose a solution.",
+   "Words like \"however\" and \"yet\" often introduce the half of the idea that students miss."
+  ],
+  "example": {
+   "problem": "A text says a town's new night market brought in many visitors. It then says that shops nearby lost evening sales and asked the town to move the market. What is the central idea?",
+   "solution": "Step 1: list the main parts. The market drew visitors, and nearby shops were hurt. Step 2: join them in one sentence: \"The night market attracted visitors but took business from nearby shops.\" Step 3: test it against every sentence. An answer that says only \"the market was a success\" skips the second half of the text."
+  },
+  "watchOut": "Don't pick an answer just because it is true. Check that it covers the whole text, since many wrong answers repeat one accurate detail."
+ },
+ "evidence-psat": {
+  "title": "Command of evidence",
+  "lessons": [
+   "sat-evidence-textual",
+   "sat-evidence-quantitative",
+   "sat-command-evidence"
+  ],
+  "points": [
+   "First put the claim in your own words, including **every** part of it. Good evidence speaks to all of those parts.",
+   "To support a cause, look for a fair comparison: a treated group against a similar untreated group.",
+   "To weaken a cause, look for another explanation, or for the same result where the cause was missing.",
+   "With tables and graphs, use only what the numbers show. A true number that does not address the claim is still wrong.",
+   "One story, a small or narrow sample, or a match between two trends does not prove a cause."
+  ],
+  "example": {
+   "problem": "A student claims that background music helps people solve puzzles faster. Which would support this more: (1) most people say they like music, or (2) a group with music finished in 6 minutes, and a similar group without it took 9?",
+   "solution": "The claim links music to faster solving. Finding (1) is about liking music, not about speed, so it does not touch the claim. Finding (2) compares similar groups with and without music and measures time, which is exactly what the claim is about. Finding (2) is the support."
+  },
+  "watchOut": "A finding on the same topic is not always evidence. Ask, \"Does this make the exact claim more likely to be true?\""
+ },
+ "inferences-psat": {
+  "title": "Inferences",
+  "lessons": [
+   "sat-inferences"
+  ],
+  "points": [
+   "An inference is not stated, but the text makes it almost certain. Stay as close to the text as you can.",
+   "Contrast words matter. \"Although a treaty was signed, neither army shrank\" tells you the signing did not change much.",
+   "Respect limits such as \"preliminary,\" \"in the lab,\" or \"may.\" A careful text needs a careful conclusion.",
+   "When the blank is at the end, combine the facts given. The right ending uses all of them and adds nothing new."
+  ],
+  "example": {
+   "problem": "\"The bakery sells out of rye bread by 9 a.m. every day, yet it has not baked more.\" What can you infer?",
+   "solution": "Use only the facts. Selling out by 9 a.m. means that people who come later cannot get rye bread. The word \"yet\" shows that the bakery knows it could probably sell more. A safe inference is that demand for the rye bread is greater than the supply. You cannot infer why the bakery has not baked more, since the text gives no reason."
+  },
+  "watchOut": "Words like \"always,\" \"never,\" \"proves,\" and \"all\" usually go further than the text does. Pick the answer you could defend with a quoted phrase."
+ },
+ "words-context-psat": {
+  "title": "Words in context",
+  "lessons": [
+   "sat-words-in-context-meaning",
+   "sat-words-in-context-blanks",
+   "sat-vocabulary-context"
+  ],
+  "points": [
+   "Cover the word and predict your own simple word from the clues around it. Then match your prediction to the answers.",
+   "Clues often sit right after the word as a result (\"leaving users guessing\"), an example (\"over sixty books\"), or a description (\"stripped of ornament\").",
+   "Familiar words can have a second meaning. A \"measured\" tone is a controlled one, not one checked with a ruler.",
+   "Read the sentence again with your answer in place. The whole sentence should still make sense."
+  ],
+  "example": {
+   "problem": "\"The guide's directions were so convoluted that three of the hikers drew their own map.\" What does \"convoluted\" most nearly mean?",
+   "solution": "Cover \"convoluted\" and look for the result: the hikers had to draw their own map. The directions must have been hard to follow, so predict \"confusing.\" The best match is \"complicated.\" A word like \"lengthy\" is possible for directions, but length alone would not force the hikers to make a map."
+  },
+  "watchOut": "Don't choose the meaning you know best. Choose the meaning that the clues in this sentence point to."
+ },
+ "text-structure-psat": {
+  "title": "Text structure and sentence function",
+  "lessons": [
+   "sat-text-structure-function"
+  ],
+  "points": [
+   "**Function** asks what a part does, not what it says: gives an example, adds a limit, defines a term, answers an objection, or states a result.",
+   "Opening words often reveal the job. \"For instance\" gives an example, \"consequently\" gives a result, \"more precisely\" sharpens a point, and \"nevertheless\" holds a position despite an objection.",
+   "For overall structure, label each sentence in a few words and then read your labels in order.",
+   "Common patterns include time order, problem and solution, claim and support, and old view and new view."
+  ],
+  "example": {
+   "problem": "\"Many people think deserts are always hot. The Gobi, however, can fall far below freezing in winter.\" What is the function of the second sentence?",
+   "solution": "Label each sentence. Sentence 1 gives a common belief. Sentence 2 has \"however\" and names a cold desert. So the second sentence gives an example that goes against the belief in the first. An answer such as \"it describes winter in the Gobi\" tells what the sentence says, not what job it does."
+  },
+  "watchOut": "Check every verb in an answer. If it says the text \"proposes\" or \"criticizes,\" find the sentence that does that."
+ },
+ "purpose-psat": {
+  "title": "Author's purpose",
+  "lessons": [
+   "sat-text-purpose",
+   "sat-text-structure-function"
+  ],
+  "points": [
+   "Ask why the author wrote the text, and answer with a verb: inform, argue, explain, correct, or instruct.",
+   "Tone is a clue. Neutral facts suggest informing, while \"should\" and calls to action suggest persuading.",
+   "For one detail, ask what would be lost without it. It may support a claim, set a scene, or stop a misunderstanding.",
+   "Mentioning the other side is usually a way to build trust or prepare an answer. It does not mean the author agrees.",
+   "The right answer fits the whole text and is no stronger than the text."
+  ],
+  "example": {
+   "problem": "A text explains that ladybugs eat crop pests, lists two farms that use them, and ends, \"Growers should try ladybugs before reaching for a spray.\" What is the purpose?",
+   "solution": "Look at the ending: \"should try\" is a recommendation, so the text does more than inform. The facts about pests and the two farms are there to back it up. The purpose is to persuade growers to try ladybugs as pest control. \"To describe what ladybugs eat\" covers only the first part."
+  },
+  "watchOut": "Don't confuse the topic with the purpose. \"Ladybugs\" is a topic. \"To persuade growers to use ladybugs\" is a purpose."
+ },
+ "cross-text-psat": {
+  "title": "Cross-text connections",
+  "lessons": [
+   "sat-cross-text-positions",
+   "sat-cross-text-agreement"
+  ],
+  "points": [
+   "Read one text at a time and sum up each author's claim in a few words before you look at the answers.",
+   "Find the exact point where they meet. Authors may share the facts and disagree about the cause, the size, or what to do.",
+   "For \"how would Author 2 respond,\" use only what Text 2 says, and aim it at the claim in Text 1.",
+   "One text often limits the other: a counterexample, a different group studied, or another explanation.",
+   "For \"both would agree,\" you need support in **both** texts."
+  ],
+  "example": {
+   "problem": "Text 1: A new bus lane cut travel times, so the city should build more. Text 2: Travel times fell on every street that month because schools were closed. How would the author of Text 2 respond to Text 1?",
+   "solution": "Text 1 claims that the bus lane caused faster trips. Text 2 says that trips were faster everywhere and gives another cause, the school break. So the author of Text 2 would say that the bus lane may not be what cut travel times. The author would not deny that times fell, because both texts accept that."
+  },
+  "watchOut": "Wrong answers often exaggerate. An author who questions the cause of a result is not saying that the result is false."
+ },
+ "synthesis-psat": {
+  "title": "Rhetorical synthesis",
+  "lessons": [
+   "sat-rhetorical-synthesis",
+   "sat-effective-language-use"
+  ],
+  "points": [
+   "Read the **goal** first. Underline what it asks for: a contrast, a similarity, a definition, a limit, a result, or an introduction.",
+   "Every answer may be true. The right one does the job the goal names.",
+   "A contrast needs both sides and a word such as \"while\" or \"though.\" A similarity needs \"both\" or \"like.\"",
+   "To show size, change, or method, the sentence needs specific numbers, dates, or steps.",
+   "If readers are new to the topic, the sentence must say who or what it is about."
+  ],
+  "example": {
+   "problem": "Notes: (1) The Orin ferry opened in 1950. (2) It once carried 900 riders a day. (3) It now carries 60. Goal: emphasize how ridership has changed.",
+   "solution": "The goal is change, so the sentence needs two amounts from two times. Use notes 2 and 3: \"The Orin ferry, which once carried 900 riders a day, now carries only 60.\" A sentence such as \"The ferry opened in 1950 and carries 60 riders a day\" is true, but it gives only one amount, so it shows no change."
+  },
+  "watchOut": "Don't pick the sentence with the most facts. Pick the one that meets every part of the goal, even if it uses only two notes."
+ },
+ "transitions-psat": {
+  "title": "Transitions",
+  "lessons": [
+   "sat-transitions",
+   "sat-transitions-organization"
+  ],
+  "points": [
+   "Before looking at the answers, decide how the second idea relates to the first: same direction, opposite direction, result, example, or time order.",
+   "**Result:** consequently, accordingly, as a result, therefore. **Contrast:** however, by contrast, even so, nevertheless.",
+   "**Addition:** in addition, furthermore. **Similar case:** similarly, likewise. **Example:** for instance.",
+   "**Time:** subsequently, eventually, ultimately. **Emphasis:** indeed. **Summary:** in short.",
+   "If two answers mean the same thing, such as \"therefore\" and \"consequently,\" neither one is likely to be right."
+  ],
+  "example": {
+   "problem": "\"The trail is steep and poorly marked. ______, it draws thousands of hikers every year.\" Which fits: \"As a result\" or \"Nevertheless\"?",
+   "solution": "Idea 1: the trail is difficult. Idea 2: many people hike it. You would expect a difficult trail to be empty, so the second idea goes against the first. That calls for a contrast word, and \"Nevertheless\" fits. \"As a result\" would say that people come because the trail is poorly marked."
+  },
+  "watchOut": "Don't choose a word because it sounds formal or smooth. Name the relationship first, then find the word that matches it."
+ },
+ "boundaries-psat": {
+  "title": "Sentence boundaries",
+  "lessons": [
+   "sat-boundaries-clauses",
+   "sat-boundaries-supplements"
+  ],
+  "points": [
+   "An independent clause has a subject and a verb and can stand alone. Two of them need a period, a semicolon, or a comma **plus** a word like \"and,\" \"but,\" or \"so.\"",
+   "A comma alone between two independent clauses is a comma splice. Nothing at all is a run-on.",
+   "After an opening dependent clause (\"Although it rained\"), use a comma.",
+   "Extra information gets a matching pair: two commas or two dashes.",
+   "A colon needs a complete sentence before it. What follows can be a list or an explanation."
+  ],
+  "example": {
+   "problem": "Fix this sentence: \"The river flooded, the bridge stayed open.\"",
+   "solution": "Test each half. \"The river flooded\" can stand alone. \"The bridge stayed open\" can stand alone too. A comma by itself cannot join them. The ideas contrast, so \"The river flooded, but the bridge stayed open\" works. A semicolon also works: \"The river flooded; the bridge stayed open.\""
+  },
+  "watchOut": "Don't place punctuation by where you would pause. Check whether the words on each side form a complete sentence."
+ },
+ "agreement-psat": {
+  "title": "Subject-verb and pronoun agreement",
+  "lessons": [
+   "sat-agreement",
+   "sat-subject-verb-agreement",
+   "sat-pronoun-agreement"
+  ],
+  "points": [
+   "Find the real subject and skip the phrases between it and the verb. In \"the list of items,\" the subject is \"list.\"",
+   "\"Each,\" \"every,\" \"neither,\" and \"one of\" take singular verbs.",
+   "With \"or\" and \"nor,\" the verb matches the nearer subject.",
+   "When a sentence starts with \"there\" or a place phrase, the subject comes **after** the verb.",
+   "A group acting as one unit, such as a committee, is singular. So are words like \"mathematics.\""
+  ],
+  "example": {
+   "problem": "Choose the verb: \"The box of old photographs (was / were) found in the attic.\"",
+   "solution": "Ask what was found. The box was. Cross out the phrase \"of old photographs,\" because a noun inside an \"of\" phrase cannot be the subject here. You are left with \"The box was found in the attic.\" The plural \"photographs\" sits right next to the verb only to distract you."
+  },
+  "watchOut": "Don't match the verb to the closest noun. Cross out the phrases in between and read the subject and verb together."
+ },
+ "modifiers-psat": {
+  "title": "Modifiers and parallel structure",
+  "lessons": [
+   "sat-verbs-modifiers-parallelism",
+   "sat-grammar-usage"
+  ],
+  "points": [
+   "An opening descriptive phrase must describe the noun right after the comma. \"Walking to school, I...\" works because I was the one walking.",
+   "If that noun is wrong, the modifier dangles. Change the subject instead of only moving commas.",
+   "Put describing words next to what they describe. \"Almost all\" and \"almost finished\" mean different things.",
+   "Items in a list need the same form: all nouns, all -ing words, or all \"to\" phrases.",
+   "Compare like things: feathers with feathers, not feathers with a bird."
+  ],
+  "example": {
+   "problem": "Fix this sentence: \"Baked in a clay oven, Marco sliced the bread.\"",
+   "solution": "Ask who or what was baked in a clay oven. The bread was, but the sentence puts \"Marco\" right after the comma, so it says that Marco was baked. Put the bread there instead: \"Baked in a clay oven, the bread was sliced by Marco.\" Another fix is \"Marco sliced the bread, which had been baked in a clay oven.\""
+  },
+  "watchOut": "A dangling modifier can sound natural. Every time a sentence opens with a descriptive phrase, check the first noun after the comma."
+ },
+ "verbs-psat": {
+  "title": "Verb tense and form",
+  "lessons": [
+   "sat-verbs-modifiers-parallelism",
+   "sat-grammar-usage"
+  ],
+  "points": [
+   "Let time clues choose the tense. Dates in a finished past call for simple past, and \"since 2015\" calls for \"has\" or \"have.\"",
+   "Use \"had\" plus a verb for the earlier of two past events: \"the show had started when we arrived.\"",
+   "Keep verbs in a series in the same tense unless the time really changes.",
+   "For an unreal situation, use \"if I were\" and \"if she had known.\" Never write \"would of\" or \"would have went.\"",
+   "Every sentence needs a main verb. An -ing word alone, such as \"building,\" cannot do that job."
+  ],
+  "example": {
+   "problem": "Choose the verb: \"The letters that Ana found in the trunk (describing / describe) a long sea voyage.\"",
+   "solution": "Find the subject: \"The letters.\" The words \"that Ana found in the trunk\" only tell you which letters, so \"found\" is not the main verb. The sentence still needs one. \"Describe\" is a complete verb and matches the plural \"letters.\" With \"describing,\" the sentence would be a fragment."
+  },
+  "watchOut": "When the answers mix forms like \"led\" and \"leading,\" first check whether the sentence already has a main verb."
+ },
+ "pronouns-psat": {
+  "title": "Pronouns",
+  "lessons": [
+   "sat-agreement",
+   "sat-pronoun-agreement"
+  ],
+  "points": [
+   "A pronoun must match the noun it replaces. Find that noun first: singular takes \"it\" or \"its,\" and plural takes \"they\" or \"their.\"",
+   "Possessive pronouns have no apostrophe: its, their, whose. The forms it's, they're, and who's mean \"it is,\" \"they are,\" and \"who is.\"",
+   "After a preposition, use me, him, her, us, or them: \"between you and me.\"",
+   "Use \"who\" for a subject and \"whom\" for an object.",
+   "If \"she\" or \"it\" could mean two things, repeat the noun."
+  ],
+  "example": {
+   "problem": "Choose the word: \"The company moved (its / it's / their) offices to a building near the river.\"",
+   "solution": "Find the noun: \"company.\" It is one company, so the pronoun must be singular, which rules out \"their.\" Now test \"it's\" by expanding it: \"The company moved it is offices\" makes no sense. The possessive \"its\" is correct: \"The company moved its offices.\""
+  },
+  "watchOut": "To test a compound like \"her and I,\" remove the other person. \"The award went to I\" sounds wrong, so use \"me.\""
+ },
+ "punctuation-psat": {
+  "title": "Apostrophes, lists, and commas",
+  "lessons": [
+   "sat-boundaries-supplements",
+   "sat-verbs-modifiers-parallelism",
+   "sat-punctuation"
+  ],
+  "points": [
+   "Singular possessive: add 's (the company's profits). Plural ending in s: add only an apostrophe (the teachers' lounge). Plain plurals get no apostrophe.",
+   "Use commas between simple list items. If the items already contain commas, separate them with semicolons.",
+   "Extra information in the middle of a sentence needs matching marks on both sides.",
+   "Don't put a comma between a subject and its verb, or after a title in front of a name (chef Ada Wynn).",
+   "A question mark goes inside the quotation marks when the quoted words are the question."
+  ],
+  "example": {
+   "problem": "Punctuate this: \"The (writers / writer's / writers') rooms, which face the sea are small.\" There are several writers.",
+   "solution": "Step 1: the rooms belong to several writers. Write the plural \"writers\" and add an apostrophe: writers'. Step 2: \"which face the sea\" is extra information. It has a comma in front, so it needs one behind it too. Result: \"The writers' rooms, which face the sea, are small.\""
+  },
+  "watchOut": "Before adding an apostrophe, ask two questions: does something belong to this noun, and is there one owner or more than one?"
+ },
+ "linear-equations-psat": {
+  "title": "Linear equations in one variable",
+  "lessons": [
+   "sat-linear-equations-solving",
+   "sat-linear-models-word-problems"
+  ],
+  "points": [
+   "Distribute to every term in the parentheses, combine like terms, then get the variable on one side.",
+   "Undo operations in reverse order. For $\\frac{x}{4} + 3 = 9$, subtract $3$ first and then multiply by $4$.",
+   "Solving for a letter in a formula uses the same steps: divide **every** term on the other side.",
+   "In word problems, a one-time fee stands alone and a rate multiplies the variable.",
+   "No solution means the $x$ terms match but the constants differ. Reread the question, since it may ask for $4x$ and not $x$."
+  ],
+  "example": {
+   "problem": "If $4(x - 3) + 2x = 3x + 9$, what is the value of $x + 1$?",
+   "solution": "Distribute: $4x - 12 + 2x = 3x + 9$. Combine: $6x - 12 = 3x + 9$. Subtract $3x$ and add $12$: $3x = 21$, so $x = 7$. The question asks for $x + 1$, which is $8$. Check $x = 7$: the left side is $4(4) + 14 = 30$, and the right side is $21 + 9 = 30$."
+  },
+  "watchOut": "A minus sign in front of parentheses changes the sign of **every** term inside: $-(x - 4) = -x + 4$."
+ },
+ "linear-functions-psat": {
+  "title": "Linear functions and slope",
+  "lessons": [
+   "sat-lines-slope-forms",
+   "sat-linear-models-word-problems"
+  ],
+  "points": [
+   "Slope is the change in $y$ divided by the change in $x$: $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+   "In $y = mx + b$, $m$ is the rate and $b$ is the starting value, where $x = 0$.",
+   "For the $x$-intercept, set $y = 0$. For the $y$-intercept, set $x = 0$.",
+   "Parallel lines have equal slopes. Perpendicular slopes are negative reciprocals, such as $2$ and $-\\frac{1}{2}$.",
+   "Horizontal lines have slope $0$. Vertical lines have undefined slope."
+  ],
+  "example": {
+   "problem": "A tank holds $90$ liters and drains at a steady rate. After $4$ minutes it holds $62$ liters. How much does it hold after $10$ minutes?",
+   "solution": "Rate: $\\frac{62 - 90}{4 - 0} = -7$ liters per minute. Starting value: $90$. The function is $f(t) = 90 - 7t$. Then $f(10) = 90 - 70 = 20$ liters. The negative slope makes sense because the tank is losing water."
+  },
+  "watchOut": "Put the $y$ values on top and the $x$ values on the bottom, and subtract in the same order in both places."
+ },
+ "systems-psat": {
+  "title": "Systems of linear equations",
+  "lessons": [
+   "sat-systems-of-equations",
+   "sat-systems-linear-equations"
+  ],
+  "points": [
+   "**Substitution** is quick when a variable is already alone, such as $y = 2x$. **Elimination** is quick when adding or subtracting cancels a variable.",
+   "The solution is the point where the lines cross. It works in both equations.",
+   "Same slope, different intercepts: no solution ($0 = 5$). Same line: infinitely many solutions ($0 = 0$).",
+   "For word problems, write one equation for the count and one for the money.",
+   "If the question asks for $x + y$, try adding or subtracting the equations first."
+  ],
+  "example": {
+   "problem": "Pens cost $\\$2$ and notebooks cost $\\$5$. Lena buys $11$ items for $\\$37$. How many notebooks does she buy?",
+   "solution": "Let $n$ be the number of notebooks. The other $11 - n$ items are pens. Cost: $5n + 2(11 - n) = 37$. Distribute: $5n + 22 - 2n = 37$, so $3n = 15$ and $n = 5$. Check: $5$ notebooks cost $\\$25$ and $6$ pens cost $\\$12$, for a total of $\\$37$."
+  },
+  "watchOut": "Answer the question that was asked. The other variable is almost always one of the wrong options, so label yours before you solve."
+ },
+ "inequalities-psat": {
+  "title": "Linear inequalities",
+  "lessons": [
+   "sat-linear-inequalities",
+   "sat-linear-inequalities-graphs"
+  ],
+  "points": [
+   "Solve an inequality like an equation, with one extra rule: when you multiply or divide by a **negative** number, flip the sign.",
+   "\"At most\" and \"no more than\" mean $\\leq$. \"At least\" and \"no less than\" mean $\\geq$.",
+   "For a three-part inequality, do the same step to all three parts.",
+   "A dashed boundary means $<$ or $>$. A solid one means $\\leq$ or $\\geq$.",
+   "A solution to a system must make every inequality true, so test a point in each one."
+  ],
+  "example": {
+   "problem": "A van can carry at most $900$ kg. The driver weighs $80$ kg, and each crate weighs $35$ kg. What is the greatest number of crates it can carry?",
+   "solution": "Write the limit: $80 + 35c \\leq 900$. Subtract $80$: $35c \\leq 820$. Divide by $35$, which is positive, so the sign stays: $c \\leq 23.4$. Crates come in whole numbers, so the van can carry $23$. Check: $80 + 35(23) = 885$ fits, but $24$ crates would bring it to $920$."
+  },
+  "watchOut": "Subtracting a number never flips the sign. Only multiplying or dividing by a negative does."
+ },
+ "quadratics-psat": {
+  "title": "Quadratic equations and parabolas",
+  "lessons": [
+   "sat-quadratics-solving",
+   "sat-quadratics-graphs",
+   "sat-quadratic-equations"
+  ],
+  "points": [
+   "To solve by factoring, set one side equal to $0$, factor, and set each factor equal to $0$. The roots have the opposite signs from the factors.",
+   "$x^2 = 9$ has two solutions, $3$ and $-3$.",
+   "The discriminant $b^2 - 4ac$ counts real solutions: positive gives two, zero gives one, negative gives none.",
+   "The vertex of $y = a(x - h)^2 + k$ is $(h, k)$. In standard form, its $x$-value is $-\\frac{b}{2a}$.",
+   "The roots add to $-\\frac{b}{a}$ and multiply to $\\frac{c}{a}$."
+  ],
+  "example": {
+   "problem": "Solve $x^2 - 3x = 10$, and find the $x$-value of the vertex of $y = x^2 - 3x - 10$.",
+   "solution": "Move everything to one side: $x^2 - 3x - 10 = 0$. Find numbers that multiply to $-10$ and add to $-3$: they are $-5$ and $2$. So $(x - 5)(x + 2) = 0$, and $x = 5$ or $x = -2$. The vertex is halfway between the roots: $\\frac{5 + (-2)}{2} = 1.5$."
+  },
+  "watchOut": "Don't factor until one side is $0$. From $(x - 5)(x + 2) = 8$ you cannot set each factor equal to $8$."
+ },
+ "expressions-psat": {
+  "title": "Equivalent expressions and exponents",
+  "lessons": [
+   "sat-polynomial-operations-factoring",
+   "sat-exponent-rules-scientific-notation",
+   "sat-radicals-rational-exponents"
+  ],
+  "points": [
+   "Multiply powers of the same base by adding exponents, and divide by subtracting: $x^3 \\cdot x^4 = x^7$.",
+   "For a power of a power, multiply exponents and raise the coefficient too: $(3x^2)^3 = 27x^6$.",
+   "$x^0 = 1$ and $x^{-2} = \\frac{1}{x^2}$ when $x \\neq 0$.",
+   "$(a + b)^2 = a^2 + 2ab + b^2$, and $a^2 - b^2 = (a - b)(a + b)$.",
+   "Factor out a common number first. For roots, pull out the largest perfect square: $\\sqrt{48} = 4\\sqrt{3}$."
+  ],
+  "example": {
+   "problem": "Write $(x + 3)^2 - (x - 1)(x + 1)$ in simplest form.",
+   "solution": "Expand the square: $(x + 3)^2 = x^2 + 6x + 9$. The product is a difference of squares: $(x - 1)(x + 1) = x^2 - 1$. Subtract the whole product: $x^2 + 6x + 9 - x^2 + 1$. The $x^2$ terms cancel, which leaves $6x + 10$. Check with $x = 0$: $9 - (-1) = 10$."
+  },
+  "watchOut": "$(x + 5)^2$ is not $x^2 + 25$. Write it as $(x + 5)(x + 5)$ so you don't lose the middle term $10x$."
+ },
+ "nonlinear-functions-psat": {
+  "title": "Nonlinear functions and graphs",
+  "lessons": [
+   "sat-exponential-growth-decay",
+   "sat-function-transformations-graphs",
+   "sat-exponential-graphs-models"
+  ],
+  "points": [
+   "Exponential: $y = a \\cdot b^x$, where $a$ is the starting value. Growth has $b > 1$, and decay has $0 < b < 1$.",
+   "A growth of $5\\%$ uses the factor $1.05$. A factor of $0.9$ keeps $90\\%$, so it loses $10\\%$.",
+   "If the change happens every $5$ years, the exponent is $\\frac{t}{5}$.",
+   "$f(x - 3)$ moves a graph right $3$. $f(x) + 5$ moves it up $5$.",
+   "Squares are never negative, and $\\sqrt{x}$ needs $x \\geq 0$."
+  ],
+  "example": {
+   "problem": "A town of $4{,}000$ people grows $10\\%$ every $2$ years. How many people live there after $6$ years?",
+   "solution": "The growth factor is $1.1$, and it applies once every $2$ years. In $6$ years that happens $\\frac{6}{2} = 3$ times. So $P = 4000(1.1)^3$. Since $1.1^3 = 1.331$, the population is $5{,}324$. Using the exponent $6$ would treat the growth as $10\\%$ every year."
+  },
+  "watchOut": "Adding the same amount each time is linear. Multiplying by the same factor each time is exponential. Check which one the problem describes."
+ },
+ "equations-psat": {
+  "title": "Radical, rational, and exponential equations",
+  "lessons": [
+   "sat-exponential-radical-equations",
+   "sat-polynomial-rational-expressions",
+   "sat-quadratics-solving"
+  ],
+  "points": [
+   "**Radical:** get the root alone, square both sides, then check every answer in the original equation.",
+   "**Rational:** cross-multiply or multiply by the denominator. Throw out any value that makes a denominator $0$.",
+   "**Exponential:** write both sides with the same base and set the exponents equal.",
+   "**Quadratic:** move everything to one side and factor. Dividing both sides by $x$ loses the solution $x = 0$.",
+   "To simplify a fraction like $\\frac{x^2 - 9}{x - 3}$, factor first and then cancel a whole factor."
+  ],
+  "example": {
+   "problem": "Solve $\\sqrt{x + 7} = x - 5$.",
+   "solution": "Square both sides: $x + 7 = x^2 - 10x + 25$. Set it equal to zero: $x^2 - 11x + 18 = 0$, so $(x - 2)(x - 9) = 0$. Check $x = 9$: $\\sqrt{16} = 4$ and $9 - 5 = 4$, which works. Check $x = 2$: $\\sqrt{9} = 3$ but $2 - 5 = -3$, which fails. The only solution is $9$."
+  },
+  "watchOut": "Squaring can create answers that are not real solutions. Plug every answer back into the **original** equation."
+ },
+ "ratios-psat": {
+  "title": "Ratios, rates, and units",
+  "lessons": [
+   "sat-ratios-rates-conversions",
+   "sat-ratios-proportions-percents"
+  ],
+  "points": [
+   "A ratio of $3:5$ has $8$ parts in all. Find the size of one part, then multiply.",
+   "For a proportion, keep the same units in the same places: $\\frac{4 \\text{ pens}}{6 \\text{ dollars}} = \\frac{10 \\text{ pens}}{x \\text{ dollars}}$.",
+   "A unit rate is the amount for **one**: miles per $1$ hour, dollars per $1$ pen.",
+   "To convert units, multiply by fractions equal to $1$ so that the old unit cancels.",
+   "If lengths scale by $k$, areas scale by $k^2$ and volumes by $k^3$."
+  ],
+  "example": {
+   "problem": "A runner goes $9$ meters every $2$ seconds. How many kilometers does she cover in $1$ hour at this speed?",
+   "solution": "Unit rate: $\\frac{9}{2} = 4.5$ meters per second. One hour is $60 \\cdot 60 = 3600$ seconds. Distance: $4.5 \\cdot 3600 = 16{,}200$ meters. Divide by $1000$ to change to kilometers: $16.2$ kilometers."
+  },
+  "watchOut": "Check whether a ratio compares part to part or part to whole. With cats to dogs $3:5$, dogs are $\\frac{5}{8}$ of the animals, not $\\frac{5}{3}$."
+ },
+ "percentages-psat": {
+  "title": "Percentages",
+  "lessons": [
+   "sat-percents-variation-mixtures",
+   "sat-ratios-proportions-percents"
+  ],
+  "points": [
+   "Turn a percent into a multiplier: $25\\%$ off means times $0.75$, and $8\\%$ tax means times $1.08$.",
+   "Percent change is the change divided by the **original** value.",
+   "For changes in a row, multiply the factors: up $10\\%$, then down $10\\%$ is $1.1 \\cdot 0.9 = 0.99$.",
+   "To find the original, divide by the multiplier.",
+   "For \"what percent of,\" divide the part by the whole. Doubling is an increase of $100\\%$."
+  ],
+  "example": {
+   "problem": "A bike costs $\\$230$ after a $15\\%$ price increase. What did it cost before?",
+   "solution": "An increase of $15\\%$ means the old price was multiplied by $1.15$. So $1.15p = 230$, and $p = \\frac{230}{1.15} = 200$. The old price was $\\$200$. Check: $15\\%$ of $\\$200$ is $\\$30$, and $200 + 30 = 230$. Taking $15\\%$ off $\\$230$ gives $\\$195.50$, which is wrong because the percent was taken of the old price."
+  },
+  "watchOut": "An increase and a decrease of the same percent do not cancel, because the second percent is taken of a new amount."
+ },
+ "statistics-psat": {
+  "title": "Data, center, spread, and sampling",
+  "lessons": [
+   "sat-center-spread",
+   "sat-sampling-study-design",
+   "sat-scatterplots-best-fit"
+  ],
+  "points": [
+   "Mean is the sum divided by the count, so sum $=$ mean $\\times$ count. Median is the middle of the **ordered** list, or the average of the two middle values.",
+   "Range is maximum minus minimum. Standard deviation measures how spread out the values are.",
+   "An outlier pulls the mean and the range. The median barely moves.",
+   "To describe a whole population, you need a random sample from it. Margin of error measures sampling uncertainty.",
+   "A line of best fit shows a trend. It does not prove a cause."
+  ],
+  "example": {
+   "problem": "Five numbers have a mean of $12$. Four of them are $7$, $10$, $13$, and $14$. What is the fifth number, and what is the median?",
+   "solution": "The total must be $5 \\cdot 12 = 60$. The four known numbers add to $44$, so the fifth is $60 - 44 = 16$. Put the list in order: $7, 10, 13, 14, 16$. The middle value is $13$, so the median is $13$."
+  },
+  "watchOut": "Always put the numbers in order before finding the median. The middle of an unsorted list means nothing."
+ },
+ "probability-psat": {
+  "title": "Probability",
+  "lessons": [
+   "sat-tables-probability",
+   "sat-probability-two-way-tables"
+  ],
+  "points": [
+   "Probability is the number of outcomes you want divided by the number of possible outcomes. It is always from $0$ to $1$.",
+   "The chance that something does **not** happen is $1$ minus the chance that it does.",
+   "In a table, the words \"from the sophomores\" or \"given that\" change the denominator to that group only.",
+   "For two independent events, multiply: two heads is $\\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{4}$.",
+   "Mutually exclusive events cannot happen together."
+  ],
+  "example": {
+   "problem": "A survey has $40$ adults and $60$ teens. $30$ adults and $24$ teens drink tea. If a tea drinker is chosen at random, what is the probability that the person is a teen?",
+   "solution": "The person is chosen from tea drinkers, so the denominator is all tea drinkers: $30 + 24 = 54$. The teens among them number $24$. The probability is $\\frac{24}{54} = \\frac{4}{9}$. Dividing by $60$ would answer a different question: the chance that a teen drinks tea."
+  },
+  "watchOut": "Find the group being chosen **from** before you do anything else. That group's total is the denominator."
+ },
+ "area-volume-psat": {
+  "title": "Area, perimeter, and volume",
+  "lessons": [
+   "sat-area-volume",
+   "sat-geometry-basics"
+  ],
+  "points": [
+   "Area: rectangle $lw$, triangle $\\frac{1}{2}bh$, trapezoid $\\frac{1}{2}(b_1 + b_2)h$, circle $\\pi r^2$.",
+   "Around the edge: rectangle $2(l + w)$, circle $2\\pi r$.",
+   "Volume: box $lwh$, cylinder $\\pi r^2 h$. A cone is one third of the cylinder with the same base and height.",
+   "A cube with edge $s$ has volume $s^3$ and surface area $6s^2$.",
+   "If every length is multiplied by $k$, area is multiplied by $k^2$ and volume by $k^3$."
+  ],
+  "example": {
+   "problem": "A cylinder has a diameter of $10$ cm and a volume of $150\\pi$ cubic cm. What is its height?",
+   "solution": "The diameter is $10$, so the radius is $5$. Use $V = \\pi r^2 h$: $150\\pi = \\pi (5)^2 h$, which is $150\\pi = 25\\pi h$. Divide both sides by $25\\pi$: $h = 6$ cm. Using $10$ as the radius would give $1.5$ cm."
+  },
+  "watchOut": "Check whether you were given a radius or a diameter, and whether the question wants area, perimeter, or volume."
+ },
+ "lines-angles-psat": {
+  "title": "Lines, angles, and triangles",
+  "lessons": [
+   "sat-angles-triangles"
+  ],
+  "points": [
+   "Complementary angles add to $90^\\circ$. Supplementary angles add to $180^\\circ$. Vertical angles are equal.",
+   "With parallel lines and a transversal, corresponding angles are equal, and same-side interior angles add to $180^\\circ$.",
+   "A triangle's angles add to $180^\\circ$, and an exterior angle equals the two far interior angles added together.",
+   "The interior angles of an $n$-sided polygon add to $(n - 2) \\cdot 180^\\circ$. The exterior angles add to $360^\\circ$.",
+   "Similar triangles have equal angles and proportional sides."
+  ],
+  "example": {
+   "problem": "In an isosceles triangle, the angle between the two equal sides measures $(2x + 4)^\\circ$, and each base angle measures $(x + 8)^\\circ$. Find $x$.",
+   "solution": "The base angles are equal, so count $(x + 8)$ twice. All three angles add to $180$: $(2x + 4) + 2(x + 8) = 180$. Simplify: $4x + 20 = 180$, so $4x = 160$ and $x = 40$. Check: the angles are $84^\\circ$, $48^\\circ$, and $48^\\circ$, which add to $180^\\circ$."
+  },
+  "watchOut": "Before writing an equation, decide whether the two angles are equal or add to $180^\\circ$. That choice is where most errors start."
+ },
+ "right-triangles-psat": {
+  "title": "Right triangles and trigonometry",
+  "lessons": [
+   "sat-trigonometry",
+   "sat-geometry-trigonometry"
+  ],
+  "points": [
+   "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse, the longest side. Common triples are 3-4-5, 5-12-13, and their multiples.",
+   "$\\sin = \\frac{\\text{opposite}}{\\text{hypotenuse}}$, $\\cos = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$, and $\\tan = \\frac{\\text{opposite}}{\\text{adjacent}}$.",
+   "$45$-$45$-$90$ sides are $x, x, x\\sqrt{2}$. $30$-$60$-$90$ sides are $x, x\\sqrt{3}, 2x$.",
+   "If two acute angles add to $90^\\circ$, the sine of one equals the cosine of the other."
+  ],
+  "example": {
+   "problem": "In a right triangle, $\\tan\\theta = \\frac{8}{15}$. What is $\\sin\\theta$?",
+   "solution": "Tangent is opposite over adjacent, so call the opposite side $8$ and the adjacent side $15$. The hypotenuse is $\\sqrt{8^2 + 15^2} = \\sqrt{289} = 17$. Sine is opposite over hypotenuse, so $\\sin\\theta = \\frac{8}{17}$."
+  },
+  "watchOut": "Opposite and adjacent depend on which angle you use. Mark the angle first, then label the sides."
+ },
+ "circles-psat": {
+  "title": "Circles",
+  "lessons": [
+   "sat-circles-coordinate-geometry",
+   "sat-circles"
+  ],
+  "points": [
+   "$(x - h)^2 + (y - k)^2 = r^2$ has center $(h, k)$ and radius $r$. The signs flip, and the right side is $r$ **squared**.",
+   "Arc length and sector area are fractions of the circle: $\\frac{\\text{angle}}{360}$ times $2\\pi r$ or $\\pi r^2$.",
+   "An inscribed angle is half of its arc, so an angle that cuts off a diameter is $90^\\circ$.",
+   "A tangent line is perpendicular to the radius at the point where it touches.",
+   "Use the distance formula to find a radius from the center and a point."
+  ],
+  "example": {
+   "problem": "A circle has equation $(x + 1)^2 + (y - 4)^2 = 81$. What is the length of the arc cut off by a $40^\\circ$ central angle?",
+   "solution": "The right side is $r^2 = 81$, so $r = 9$. The circumference is $2\\pi(9) = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circle. Arc length: $\\frac{1}{9} \\cdot 18\\pi = 2\\pi$. The center, $(-1, 4)$, is not needed here."
+  },
+  "watchOut": "Take the square root of the right side to get the radius. If the equation ends in $= 25$, the radius is $5$, not $25$."
+ }
+}

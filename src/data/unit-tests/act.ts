@@ -4,6 +4,8 @@ import { actScienceQuestionBank } from '@/data/competitive-questions/act-science
 import { ACT_SUPPLEMENT } from '@/data/unit-tests/act-supplement'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
 import { ACT_REBUILD_LIVE, ACT_REBUILD_TOPICS, type ActSection } from '@/lib/act-rebuild-topics'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/act-prep.json'
 
 /** A unit's topics: the rebuilt one-hour topics once that course is live, else the old lessons. */
 const unitTopics = (section: ActSection, old: string[]) =>
@@ -71,6 +73,5 @@ export const ACT_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'ACT',
   unitTestRoute: '/act-unit-tests',
   units: ACT_UNITS,
-  pool,
-  reviewHrefBase: '/act',
+  pool: [...pool, ...asAdded(added)],
 }

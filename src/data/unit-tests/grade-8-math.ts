@@ -1,4 +1,7 @@
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/grade-8-math.json'
+import explanations from '@/data/unit-tests/explanations/grade-8-math.json'
 
 /**
  * Grade 8 Math unit tests.
@@ -30,7 +33,7 @@ const pool: UnitPoolQuestion[] = [
   ns('rational-irrational', 'Which is NOT a perfect square?', ['$50$', '$49$', '$64$', '$81$'], '$\\sqrt{50}$ is irrational.'),
   ns('exponents-grade8', 'Simplify $3^4 \\times 3^2$.', ['$3^6$', '$3^8$', '$9^6$', '$3^2$'], 'Same base: add exponents.'),
   ns('exponents-grade8', 'Simplify $\\frac{5^7}{5^3}$.', ['$5^4$', '$5^{10}$', '$1^4$', '$5^{2.3}$'], 'Same base: subtract exponents.'),
-  ns('exponents-grade8', 'Simplify $(2^3)^2$.', ['$2^6$', '$2^5$', '$4^3$', '$2^9$'], 'Power of a power: multiply exponents.'),
+  ns('exponents-grade8', 'Simplify $(2^3)^2$.', ['$2^6$', '$2^5$', '$4^5$', '$2^9$'], 'Power of a power: multiply exponents.'),
   ns('exponents-grade8', 'What is $7^0$?', ['$1$', '$0$', '$7$', 'Undefined'], 'Any non-zero base to the zero power is 1.'),
   ns('exponents-grade8', 'What is $2^{-3}$?', ['$\\frac{1}{8}$', '$-8$', '$-6$', '$8$'], 'A negative exponent gives the reciprocal.'),
   ns('exponents-grade8', 'Solve $x^2 = 49$.', ['$x = 7$ or $x = -7$', '$x = 7$ only', '$x = 24.5$', '$x = 2401$'], 'Square roots give both signs.'),
@@ -47,7 +50,7 @@ const pool: UnitPoolQuestion[] = [
   ns('rational-irrational', 'Which is between $\\sqrt{16}$ and $\\sqrt{25}$?', ['$\\sqrt{20}$', '$\\sqrt{15}$', '$\\sqrt{26}$', '$\\sqrt{9}$'], '$16 < 20 < 25$.'),
   ns('exponents-grade8', 'Simplify $(3x^2)^3$.', ['$27x^6$', '$9x^6$', '$27x^5$', '$3x^6$'], 'Cube the coefficient, multiply exponents.'),
   ns('exponents-grade8', 'What is $\\sqrt{0.25}$?', ['$0.5$', '$0.05$', '$0.125$', '$5$'], '$0.5^2 = 0.25$.'),
-  ns('scientific-notation', 'Which is written correctly in scientific notation?', ['$7.1 \\times 10^5$', '$71 \\times 10^4$', '$0.71 \\times 10^6$', '$7.1 \\times 10$'], 'Only the first has a coefficient in $[1,10)$.'),
+  ns('scientific-notation', 'Which is written correctly in scientific notation?', ['$7.1 \\times 10^5$', '$71 \\times 10^4$', '$0.71 \\times 10^6$', '$7.1 \\times 5^{10}$'], 'Only the first has a coefficient in $[1,10)$.'),
   ns('rational-irrational', 'The square root of a non-perfect square is:', ['Irrational', 'Rational', 'An integer', 'Undefined'], 'It cannot be expressed as a ratio of integers.'),
   ns('exponents-grade8', 'Simplify $\\frac{x^8}{x^8}$ for $x \\neq 0$.', ['$1$', '$0$', '$x$', '$x^{16}$'], 'Anything non-zero divided by itself is 1.'),
   ns('scientific-notation', 'Convert $9.4 \\times 10^{-2}$ to standard form.', ['$0.094$', '$94$', '$0.0094$', '$940$'], 'Shift 2 places left.'),
@@ -144,7 +147,7 @@ const pool: UnitPoolQuestion[] = [
   fn('comparing-functions', 'Which increases faster for large $x$: $y = 10x$ or $y = x^2$?', ['$y = x^2$', '$y = 10x$', 'They are equal', 'Neither'], 'Quadratic growth eventually overtakes linear.'),
   fn('function-basics-grade8', 'If $f(x) = x + 4$, what is $f(f(1))$?', ['$9$', '$5$', '$6$', '$10$'], '$f(1) = 5$, then $f(5) = 9$.'),
   fn('linear-nonlinear', 'A graph passing through $(0,0)$ with a constant slope is:', ['Linear and proportional', 'Non-linear', 'Exponential', 'Undefined'], 'Both conditions are met.'),
-  fn('comparing-functions', 'Function A gains $\\$5$/hr; Function B gains $\\$7$/hr. After 10 hours, B has:', ['$\\$20$ more', '$\\$2$ more', '$\\$70$ more', 'The same'], '$(7-5) \\times 10$.'),
+  fn('comparing-functions', 'Function A gains $\\$5$/hr; Function B gains $\\$7$/hr. After 10 hours, both starting from the same amount, B has:', ['$\\$20$ more', '$\\$2$ more', '$\\$70$ more', 'The same'], '$(7-5) \\times 10$.'),
   fn('function-basics-grade8', 'If $f(x) = -x$, what is $f(-6)$?', ['$6$', '$-6$', '$0$', '$36$'], 'The negative of $-6$.'),
   fn('linear-nonlinear', 'Which table shows a non-linear pattern? $y:$', ['$1, 4, 9, 16$', '$2, 4, 6, 8$', '$5, 10, 15, 20$', '$0, 3, 6, 9$'], 'Differences 3, 5, 7 are not constant.'),
   fn('comparing-functions', 'A line with slope 0 represents a function that is:', ['Constant', 'Increasing', 'Decreasing', 'Non-linear'], 'The output never changes.'),
@@ -166,7 +169,7 @@ const pool: UnitPoolQuestion[] = [
   fn('comparing-functions', 'Between $y = x + 100$ and $y = 5x$, which is greater at $x = 1$?', ['$y = x + 100$', '$y = 5x$', 'Equal', 'Cannot tell'], '$101 > 5$.'),
   fn('function-basics-grade8', 'A function’s output is also called the:', ['Dependent variable', 'Independent variable', 'Domain', 'Input'], 'It depends on the input.'),
   fn('linear-nonlinear', 'Which is a linear function of $x$?', ['$y = \\frac{x}{3} + 1$', '$y = x^2 + 1$', '$y = \\sqrt{x}$', '$y = 3^x$'], 'Dividing by a constant keeps it degree 1.'),
-  fn('comparing-functions', 'If two functions have the same slope, their graphs are:', ['Parallel', 'Intersecting once', 'Perpendicular', 'Identical'], 'Equal slopes never converge (unless identical).'),
+  fn('comparing-functions', 'If two functions have the same slope but different y-intercepts, their graphs are:', ['Parallel', 'Intersecting once', 'Perpendicular', 'Identical'], 'Equal slopes never converge (unless identical).'),
   fn('function-basics-grade8', 'Given $f(x) = 6 - 2x$, what is $f(2)$?', ['$2$', '$4$', '$10$', '$8$'], '$6 - 4$.'),
 
   // ═══════════ UNIT 4: Geometry ═══════════
@@ -240,10 +243,10 @@ const pool: UnitPoolQuestion[] = [
   stat('data-displays-grade8', 'Which display best compares parts of a whole?', ['Circle graph', 'Line graph', 'Scatter plot', 'Histogram'], 'Sectors represent proportions.'),
   stat('data-displays-grade8', 'An outlier most affects the:', ['Mean', 'Median', 'Mode', 'Count'], 'The mean uses every value.'),
   stat('data-displays-grade8', 'The mean of 4 numbers is 10. Their sum is:', ['$40$', '$10$', '$14$', '$2.5$'], 'Sum $=$ mean $\\times$ count.'),
-  stat('probability-grade8', 'A fair die is rolled. P(rolling a 2)?', ['$\\frac{1}{6}$', '$\\frac{1}{2}$', '$\\frac{2}{6}$', '$\\frac{1}{3}$'], 'One favorable of six.'),
+  stat('probability-grade8', 'A fair die is rolled. P(rolling a 2)?', ['$\\frac{1}{6}$', '$\\frac{1}{2}$', '$\\frac{2}{3}$', '$\\frac{1}{3}$'], 'One favorable of six.'),
   stat('probability-grade8', 'A coin is flipped twice. P(two tails)?', ['$\\frac{1}{4}$', '$\\frac{1}{2}$', '$\\frac{1}{3}$', '$\\frac{3}{4}$'], 'Independent events multiply.'),
   stat('probability-grade8', 'If $P(A) = 0.4$, then $P(\\text{not }A)$ is:', ['$0.6$', '$0.4$', '$1.4$', '$0$'], 'Complement rule.'),
-  stat('probability-grade8', 'A bag has 5 red and 15 blue marbles. P(red)?', ['$\\frac{1}{4}$', '$\\frac{1}{3}$', '$\\frac{5}{15}$', '$\\frac{3}{4}$'], '$\\frac{5}{20}$ reduces.'),
+  stat('probability-grade8', 'A bag has 5 red and 15 blue marbles. P(red)?', ['$\\frac{1}{4}$', '$\\frac{1}{3}$', '$\\frac{1}{5}$', '$\\frac{3}{4}$'], '$\\frac{5}{20}$ reduces.'),
   stat('probability-grade8', 'Rolling a die and flipping a coin gives how many outcomes?', ['$12$', '$8$', '$6$', '$2$'], '$6 \\times 2$.'),
   stat('probability-grade8', 'An event with probability 0 is:', ['Impossible', 'Certain', 'Likely', 'Even odds'], 'Zero means it cannot occur.'),
   stat('probability-grade8', 'A spinner has 5 equal sections. P(landing on a given one)?', ['$\\frac{1}{5}$', '$\\frac{1}{4}$', '$\\frac{5}{5}$', '$\\frac{1}{10}$'], 'One of five equally likely.'),
@@ -284,6 +287,5 @@ export const GRADE_8_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Grade 8 Math',
   unitTestRoute: '/grade8-math-unit-tests',
   units: GRADE_8_UNITS,
-  pool,
-  reviewHrefBase: '/courses/grade-8-math',
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

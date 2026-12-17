@@ -1,0 +1,380 @@
+{
+ "kinetic-theory": {
+  "title": "Ideal gases and kinetic theory",
+  "lessons": [
+   "kinetic-theory",
+   "temperature-thermal-expansion"
+  ],
+  "points": [
+   "Gas pressure comes from molecules hitting the walls. Hotter means faster molecules, so the hits are harder and more frequent.",
+   "Ideal gas law: $PV = nRT$, with $T$ in kelvin and $P$ as absolute pressure. For a fixed sample, $\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}$.",
+   "Average kinetic energy per molecule is $\\frac{3}{2}k_BT$. It depends only on temperature, so any two gases at the same $T$ match.",
+   "$v_{rms} \\propto \\sqrt{\\frac{T}{m}}$: doubling $T$ multiplies the speed by $\\sqrt{2}$, and lighter molecules move faster.",
+   "Real molecules have a spread of speeds, the Maxwell-Boltzmann distribution."
+  ],
+  "example": {
+   "problem": "A sealed rigid tank of gas at $27^\\circ\\text{C}$ is heated to $327^\\circ\\text{C}$. How do its pressure and rms speed change?",
+   "solution": "In kelvin: $300\\text{ K}$ to $600\\text{ K}$, so $T$ doubles. Volume and amount are fixed, so $P \\propto T$ and the pressure doubles. Average kinetic energy also doubles, and since it goes as $v^2$, the rms speed grows by $\\sqrt{2} \\approx 1.4$."
+  },
+  "watchOut": "Never use Celsius in a gas ratio. Going from $20^\\circ\\text{C}$ to $40^\\circ\\text{C}$ is only about a 7% rise in kelvin, not a doubling."
+ },
+ "heat-specific-heat": {
+  "title": "Heat, specific heat, and energy transfer",
+  "lessons": [
+   "heat-specific-heat",
+   "laws-of-thermodynamics"
+  ],
+  "points": [
+   "Heat is energy moving from hot to cold because of a temperature difference. Two objects stop exchanging net energy when their temperatures match.",
+   "$Q = mc\\Delta T$. A large $c$ means a small temperature change for the same energy. $Q$ is positive for the object that warms.",
+   "Insulated mixing: $m_1c_1\\Delta T_1 + m_2c_2\\Delta T_2 = 0$. The final temperature is closer to the object with the larger $mc$.",
+   "Conduction rate: $\\frac{Q}{\\Delta t} = \\frac{kA\\Delta T}{L}$. Thicker means slower; layers in series carry the same rate.",
+   "Convection moves warm fluid. Radiation needs no medium and goes as $AT^4$ (kelvin)."
+  ],
+  "example": {
+   "problem": "A $0.30\\text{ kg}$ block at $90^\\circ\\text{C}$ with $c = 700\\text{ J/(kg·°C)}$ goes into $0.20\\text{ kg}$ of water ($c = 4200$) at $20^\\circ\\text{C}$. Find the final temperature.",
+   "solution": "Find each $mc$: the block has $210\\text{ J/°C}$ and the water $840\\text{ J/°C}$. Set energy lost equal to energy gained: $210(90 - T) = 840(T - 20)$. Then $35{,}700 = 1050T$, so $T = 34^\\circ\\text{C}$, closer to the water as expected."
+  },
+  "watchOut": "The final temperature is not the plain average unless both objects have the same $mc$. Weigh each starting temperature by its $mc$."
+ },
+ "laws-of-thermodynamics": {
+  "title": "Laws of thermodynamics",
+  "lessons": [
+   "laws-of-thermodynamics",
+   "kinetic-theory"
+  ],
+  "points": [
+   "First law: $\\Delta U = Q + W$, with $W$ the work done **on** the gas. At constant pressure $W = -P\\Delta V$, so expansion makes $W$ negative.",
+   "Work size is the area under a PV graph. A clockwise cycle does net work on the surroundings; a full cycle has $\\Delta U = 0$.",
+   "For a monatomic ideal gas $U = \\frac{3}{2}nRT = \\frac{3}{2}PV$.",
+   "Isothermal: $\\Delta U = 0$. Adiabatic: $Q = 0$. Constant volume: $W = 0$. Isobaric: constant pressure.",
+   "Second law: the entropy of an isolated system never decreases. One part can lose entropy if the rest gains at least as much."
+  ],
+  "example": {
+   "problem": "A monatomic gas at a constant $200\\text{ kPa}$ expands from $1.0\\text{ L}$ to $3.0\\text{ L}$. Find $W$, $\\Delta U$, and $Q$.",
+   "solution": "$W = -P\\Delta V = -(2.0\\times10^5)(2.0\\times10^{-3}) = -400\\text{ J}$. $\\Delta U = \\frac{3}{2}P\\Delta V = +600\\text{ J}$. Then $Q = \\Delta U - W = 600 + 400 = +1000\\text{ J}$. The added heat pays for both the warming and the work done."
+  },
+  "watchOut": "Watch whose work you are given. 'The gas does $400\\text{ J}$' means $W = -400\\text{ J}$ in $\\Delta U = Q + W$."
+ },
+ "temperature-thermal-expansion": {
+  "title": "Temperature and the gas laws",
+  "lessons": [
+   "temperature-thermal-expansion",
+   "kinetic-theory"
+  ],
+  "points": [
+   "Temperature measures average kinetic energy per molecule, $\\frac{3}{2}k_BT$, not total energy. A cup of hot tea is hotter than a warm bath even though the bath holds more energy.",
+   "Objects in thermal equilibrium with the same thermometer are at the same temperature.",
+   "In $PV = nRT$, use kelvin. At constant volume, a graph of $P$ against $T$ is a line with slope $\\frac{nR}{V}$, so a smaller container makes it steeper.",
+   "Wall pressure comes from momentum changes: each elastic hit changes a molecule's momentum by $2mv_\\perp$.",
+   "Near condensation, attractions matter and real gases stop obeying the ideal gas law."
+  ],
+  "example": {
+   "problem": "A constant-volume gas thermometer reads $90\\text{ kPa}$ at $300\\text{ K}$. What temperature makes it read $120\\text{ kPa}$, and by what factor does the rms speed change?",
+   "solution": "At constant volume $\\frac{P}{T}$ is constant: $T = 300\\left(\\frac{120}{90}\\right) = 400\\text{ K}$. Speed goes as $\\sqrt{T}$, so it grows by $\\sqrt{\\frac{400}{300}} \\approx 1.15$."
+  },
+  "watchOut": "Heavier molecules are not more energetic at the same temperature. They move more slowly, and the average kinetic energy comes out equal."
+ },
+ "electric-charge-coulombs-law": {
+  "title": "Electric charge and Coulomb's law",
+  "lessons": [
+   "electric-charge-coulombs-law",
+   "electric-fields-potential"
+  ],
+  "points": [
+   "Charge is conserved and comes in multiples of $e = 1.6\\times10^{-19}\\text{ C}$. Objects become charged by gaining or losing **electrons**.",
+   "$F = \\frac{k|q_1q_2|}{r^2}$: like charges repel and unlike attract. Triple the distance and the force is one ninth. Both charges feel equal forces.",
+   "Net force is a vector sum, so draw each force first.",
+   "Identical conducting spheres that touch split the total charge evenly.",
+   "A charged object attracts neutral ones by polarization. Grounding a conductor near a charged rod, then removing the ground first, leaves the opposite charge."
+  ],
+  "example": {
+   "problem": "Identical spheres carry $+6\\ \\mu\\text{C}$ and $-2\\ \\mu\\text{C}$ and attract with force $F$. They touch and return to the same separation. Find the new force.",
+   "solution": "The total is $+4\\ \\mu\\text{C}$, so each sphere ends with $+2\\ \\mu\\text{C}$. The product of charges goes from $6\\cdot2 = 12$ to $2\\cdot2 = 4$. The force is $\\frac{4}{12}F = \\frac{1}{3}F$, and it is now repulsive because the signs match."
+  },
+  "watchOut": "Use only the sizes of the charges in Coulomb's law, then get the direction from attract or repel. Mixing signs into vector sums causes errors."
+ },
+ "electric-fields-potential": {
+  "title": "Electric fields and potential",
+  "lessons": [
+   "electric-fields-potential",
+   "electric-charge-coulombs-law"
+  ],
+  "points": [
+   "Field: $\\vec{E} = \\frac{\\vec{F}}{q}$, a vector. For a point charge $E = \\frac{kQ}{r^2}$, pointing away from positive. Negative charges feel a force opposite to $\\vec{E}$.",
+   "Potential: $V = \\frac{kQ}{r}$, a scalar. Add the values with their signs, no directions needed.",
+   "Energy: $\\Delta U = q\\Delta V$. A charge moved freely by the field gains $|q\\Delta V|$ of kinetic energy.",
+   "Between parallel plates $E = \\frac{\\Delta V}{d}$, and it is uniform.",
+   "Equipotentials are perpendicular to $\\vec{E}$, which points toward lower $V$. Inside a conductor at equilibrium $E = 0$."
+  ],
+  "example": {
+   "problem": "Charges of $+4\\text{ nC}$ and $-4\\text{ nC}$ sit $0.40\\text{ m}$ apart. Find $V$ and $E$ at the midpoint.",
+   "solution": "Each charge is $0.20\\text{ m}$ away. Potentials: $+180\\text{ V}$ and $-180\\text{ V}$, so $V = 0$. Fields: each is $\\frac{(9\\times10^9)(4\\times10^{-9})}{0.04} = 900\\text{ N/C}$, and both point toward the negative charge. They add: $E = 1800\\text{ N/C}$."
+  },
+  "watchOut": "Zero potential does not mean zero field, and zero field does not mean zero potential. Work them out separately."
+ },
+ "capacitance": {
+  "title": "Capacitors",
+  "lessons": [
+   "capacitance",
+   "electric-fields-potential"
+  ],
+  "points": [
+   "$C = \\frac{Q}{V}$ is set by the build: $C = \\frac{\\kappa\\varepsilon_0A}{d}$. Bigger plates, a smaller gap, or a dielectric raise $C$.",
+   "Stored energy: $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C}$.",
+   "Parallel capacitors add: $C_1 + C_2$. In series, $\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2}$, smaller than either one.",
+   "**Still connected** to the battery: $V$ is fixed, so $Q$ follows $C$. **Disconnected**: $Q$ is fixed, so $V = \\frac{Q}{C}$ changes instead."
+  ],
+  "example": {
+   "problem": "A capacitor is charged to $12\\text{ V}$ and disconnected. The gap between its plates is then tripled. What happens to $C$, $V$, and $U$?",
+   "solution": "$C \\propto \\frac{1}{d}$, so $C$ falls to $\\frac{1}{3}$. The charge is trapped, so $V = \\frac{Q}{C}$ triples to $36\\text{ V}$. Energy $\\frac{Q^2}{2C}$ also triples. The extra energy came from the work done pulling the plates apart."
+  },
+  "watchOut": "Capacitors combine the opposite way from resistors: parallel capacitors add directly. Also decide whether $V$ or $Q$ is fixed before changing anything."
+ },
+ "current-resistance-ohms-law": {
+  "title": "Current, resistance, and power",
+  "lessons": [
+   "current-resistance-ohms-law",
+   "series-parallel-circuits"
+  ],
+  "points": [
+   "Current is $I = \\frac{\\Delta Q}{\\Delta t}$, and it is not used up as it goes around.",
+   "$V = IR$. A device is ohmic only if its $I$-$V$ graph is a straight line through the origin.",
+   "$R = \\frac{\\rho L}{A}$. Resistivity $\\rho$ belongs to the material. Tripling the diameter makes the area 9 times as large.",
+   "$P = IV = I^2R = \\frac{V^2}{R}$. At fixed $V$, a smaller resistance uses more power.",
+   "A real battery supplies $V = \\varepsilon - Ir$. On a graph of $V$ against $I$, the intercept is $\\varepsilon$ and the slope is $-r$."
+  ],
+  "example": {
+   "problem": "A battery with $\\varepsilon = 10\\text{ V}$ and $r = 1\\ \\Omega$ drives a $4\\ \\Omega$ resistor. Find the current, terminal voltage, and power in the resistor.",
+   "solution": "Total resistance is $4 + 1 = 5\\ \\Omega$, so $I = \\frac{10}{5} = 2\\text{ A}$. Terminal voltage: $10 - 2(1) = 8\\text{ V}$. Power in the resistor: $I^2R = 4(4) = 16\\text{ W}$. The battery wastes another $4\\text{ W}$ inside."
+  },
+  "watchOut": "Pick the power formula whose other quantity is fixed. For devices across the same voltage use $\\frac{V^2}{R}$, not $I^2R$, to compare."
+ },
+ "rc-circuits": {
+  "title": "RC circuits",
+  "lessons": [
+   "rc-circuits",
+   "capacitance"
+  ],
+  "points": [
+   "The time constant is $\\tau = RC$. A larger $R$ or $C$ makes charging and discharging slower.",
+   "Just after the switch closes, an **uncharged** capacitor acts like a plain wire, so $I_0 = \\frac{\\varepsilon}{R}$.",
+   "A long time later the capacitor is full and acts like a gap: no current flows in its branch.",
+   "While charging, the capacitor's voltage reaches 63% of its final value after $1\\tau$. The current starts at its maximum and decays exponentially.",
+   "While discharging, charge, voltage, and current all drop to 37% after $1\\tau$."
+  ],
+  "example": {
+   "problem": "A $20\\ \\mu\\text{F}$ capacitor, a $5\\text{ k}\\Omega$ resistor, and a $10\\text{ V}$ battery are in series. Find the starting current, the time constant, and the capacitor's voltage after one time constant.",
+   "solution": "Starting current: $\\frac{10}{5000} = 2\\text{ mA}$. Time constant: $(5000)(20\\times10^{-6}) = 0.10\\text{ s}$. After $0.10\\text{ s}$ the capacitor has $0.63(10) = 6.3\\text{ V}$, so the resistor has only $3.7\\text{ V}$ left."
+  },
+  "watchOut": "Current and capacitor voltage move in opposite directions during charging. The current is greatest at the very start, when the capacitor voltage is zero."
+ },
+ "series-parallel-circuits": {
+  "title": "Series and parallel circuits",
+  "lessons": [
+   "series-parallel-circuits",
+   "current-resistance-ohms-law",
+   "kirchhoffs-laws"
+  ],
+  "points": [
+   "**Series:** same current, voltages add, $R_{eq} = R_1 + R_2$. The larger resistor takes more voltage.",
+   "**Parallel:** same voltage, currents add, $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$. The smaller resistor takes more current.",
+   "Solve mixed circuits by collapsing them to one resistance, finding the battery current, then working back outward.",
+   "Opening a parallel branch raises the total resistance and lowers the battery current.",
+   "Capacitors do the reverse: in parallel they add. In series they hold equal charge, and the smaller one gets more voltage."
+  ],
+  "example": {
+   "problem": "A $2\\ \\Omega$ resistor is in series with a parallel pair, $3\\ \\Omega$ and $6\\ \\Omega$, across $12\\text{ V}$. Find the current in the $6\\ \\Omega$ resistor.",
+   "solution": "The pair: $\\frac{3\\cdot6}{3+6} = 2\\ \\Omega$. Total: $4\\ \\Omega$, so the battery gives $3\\text{ A}$. The pair has $3(2) = 6\\text{ V}$ across it. The current in the $6\\ \\Omega$ resistor is $\\frac{6}{6} = 1\\text{ A}$."
+  },
+  "watchOut": "Do not put the full battery voltage across a parallel pair that has another resistor in series with it. Subtract that resistor's drop first."
+ },
+ "kirchhoffs-laws": {
+  "title": "Kirchhoff's laws",
+  "lessons": [
+   "kirchhoffs-laws",
+   "series-parallel-circuits",
+   "rc-circuits"
+  ],
+  "points": [
+   "**Junction rule** (charge is conserved): current in equals current out.",
+   "**Loop rule** (energy is conserved): voltage changes around a closed loop add to zero.",
+   "Signs: crossing a resistor with the current is $-IR$, against it is $+IR$. Crossing a battery from $-$ to $+$ is $+\\varepsilon$.",
+   "Opposing batteries subtract. Current forced into the $+$ end of a battery charges it.",
+   "Ammeters go in series with nearly zero resistance; voltmeters go in parallel with huge resistance. After a long time, no current passes a charged capacitor."
+  ],
+  "example": {
+   "problem": "A loop has a $10\\text{ V}$ battery and a $4\\text{ V}$ battery opposing each other, plus $1\\ \\Omega$ and $2\\ \\Omega$ resistors. Find the current and the power absorbed by the $4\\text{ V}$ battery.",
+   "solution": "Go around the loop with the current: $+10 - 4 - I(1) - I(2) = 0$. So $I = 2\\text{ A}$. The current enters the positive end of the $4\\text{ V}$ battery, so it absorbs $P = 2(4) = 8\\text{ W}$."
+  },
+  "watchOut": "A negative current in your answer is fine. It only means the real current flows opposite to the direction you guessed."
+ },
+ "magnetic-fields-forces": {
+  "title": "Magnetic fields and forces",
+  "lessons": [
+   "magnetic-fields-forces",
+   "electromagnetic-induction"
+  ],
+  "points": [
+   "Moving charge: $F = qvB\\sin\\theta$. Wire: $F = BIL\\sin\\theta$. Both are zero when the motion or current is parallel to $\\vec{B}$.",
+   "Right-hand rule: fingers along $\\vec{v}$, curl toward $\\vec{B}$, thumb gives the force on a **positive** charge. Flip it for electrons.",
+   "The force is always perpendicular to $\\vec{v}$, so it does no work. Speed stays the same and the path is a circle with $r = \\frac{mv}{qB}$.",
+   "A long wire makes $B = \\frac{\\mu_0I}{2\\pi r}$ in circles around it. Parallel currents attract; opposite currents repel.",
+   "Magnetic field lines are closed loops."
+  ],
+  "example": {
+   "problem": "An electron moves to the right through a field that points into the page. Which way is the force, and what path does it follow?",
+   "solution": "For a positive charge, $\\vec{v}$ right and $\\vec{B}$ into the page give a force toward the top of the page. The electron is negative, so its force points toward the bottom. The force stays perpendicular to the velocity, so it moves in a circle, turning clockwise."
+  },
+  "watchOut": "After using your right hand, check the sign of the charge. Most direction errors come from forgetting to reverse the answer for an electron."
+ },
+ "electromagnetic-induction": {
+  "title": "Electromagnetic induction",
+  "lessons": [
+   "electromagnetic-induction",
+   "magnetic-fields-forces"
+  ],
+  "points": [
+   "Magnetic flux: $\\Phi = BA\\cos\\theta$, where $\\theta$ is between $\\vec{B}$ and the **normal** to the loop.",
+   "Only **changing** flux induces an emf: $|\\varepsilon| = N\\frac{\\Delta\\Phi}{\\Delta t}$. A faster change gives a bigger emf. A strong but steady field gives none.",
+   "Lenz's law: the induced current makes its own field that opposes the **change** in flux. Growing flux gets an opposing field; shrinking flux gets a supporting one.",
+   "A rod moving across a field has $\\varepsilon = BLv$. The magnetic force on its current always opposes the motion."
+  ],
+  "example": {
+   "problem": "A 20-turn coil of area $0.010\\text{ m}^2$ faces a field that drops from $0.60\\text{ T}$ to $0.20\\text{ T}$ in $0.10\\text{ s}$. Its resistance is $4.0\\ \\Omega$. Find the current.",
+   "solution": "Flux change per turn: $(0.40)(0.010) = 0.0040\\text{ Wb}$. Emf: $20\\left(\\frac{0.0040}{0.10}\\right) = 0.80\\text{ V}$. Current: $\\frac{0.80}{4.0} = 0.20\\text{ A}$. Since the flux is shrinking, the induced field points the **same** way as the original field."
+  },
+  "watchOut": "The induced field opposes the change, not the field itself. When flux decreases, the induced field points along the original one."
+ },
+ "reflection-refraction": {
+  "title": "Reflection, refraction, and mirrors",
+  "lessons": [
+   "reflection-refraction",
+   "lenses"
+  ],
+  "points": [
+   "Reflection: the two angles are equal, measured from the **normal**.",
+   "Index $n = \\frac{c}{v}$. Entering a higher $n$, light slows, its wavelength shrinks to $\\frac{\\lambda}{n}$, and its frequency stays the same.",
+   "Snell's law: $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$. Light bends toward the normal in the higher-index material.",
+   "Total internal reflection happens only going from higher $n$ to lower $n$, beyond $\\sin\\theta_c = \\frac{n_2}{n_1}$.",
+   "Mirrors: $\\frac{1}{s_o} + \\frac{1}{s_i} = \\frac{1}{f}$, $M = -\\frac{s_i}{s_o}$. A convex mirror has $f < 0$, so its image is virtual, upright, and smaller."
+  ],
+  "example": {
+   "problem": "A ray in glass ($n=1.50$) hits a surface with air at $35^\\circ$ from the normal. Does it get out, and at what angle?",
+   "solution": "Critical angle: $\\sin\\theta_c = \\frac{1.00}{1.50}$, so $\\theta_c = 41.8^\\circ$. Since $35^\\circ$ is smaller, it escapes. Snell: $1.50\\sin35^\\circ = 0.860 = \\sin\\theta$, so $\\theta \\approx 59^\\circ$, bent away from the normal."
+  },
+  "watchOut": "Angles are measured from the normal, not from the surface. If you are told a ray makes $20^\\circ$ with a mirror, use $70^\\circ$."
+ },
+ "lenses": {
+  "title": "Lenses",
+  "lessons": [
+   "lenses",
+   "reflection-refraction"
+  ],
+  "points": [
+   "$\\frac{1}{s_o} + \\frac{1}{s_i} = \\frac{1}{f}$. Converging: $f > 0$. Diverging: $f < 0$. A positive $s_i$ is a real image on the far side; a negative one is virtual.",
+   "$M = -\\frac{s_i}{s_o}$. Negative means inverted.",
+   "Converging lens: beyond $2f$, the image is real, inverted, and smaller. Between $f$ and $2f$, it is real, inverted, and larger. Inside $f$, it is virtual, upright, and larger.",
+   "At $s_o = f$ the rays come out parallel.",
+   "A diverging lens always gives a virtual, upright, smaller image. Only real images show on a screen."
+  ],
+  "example": {
+   "problem": "An object is $30\\text{ cm}$ from a converging lens with $f = 20\\text{ cm}$. Locate and describe the image.",
+   "solution": "$\\frac{1}{s_i} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$, so $s_i = +60\\text{ cm}$. Magnification: $M = -\\frac{60}{30} = -2$. The image is real, inverted, and twice as tall, on the far side of the lens."
+  },
+  "watchOut": "After solving for $\\frac{1}{s_i}$, remember to flip it. Then check your answer against a quick ray sketch."
+ },
+ "interference-diffraction": {
+  "title": "Interference and diffraction",
+  "lessons": [
+   "interference-diffraction",
+   "wave-properties"
+  ],
+  "points": [
+   "In phase sources: path difference $m\\lambda$ gives a bright spot; $(m+\\frac{1}{2})\\lambda$ gives a dark one. If the sources start out of phase, swap the two.",
+   "Double slit or grating: $d\\sin\\theta = m\\lambda$. Fringe spacing is about $\\frac{\\lambda L}{d}$, so closer slits or a longer wavelength spread the pattern. More slits make sharper lines.",
+   "Single slit of width $a$: the central band is twice as wide as the others, with full width $\\frac{2\\lambda L}{a}$. A narrower slit spreads it more.",
+   "Thin films: reflection off a **higher** index flips the wave by half a cycle."
+  ],
+  "example": {
+   "problem": "Light of $600\\text{ nm}$ hits slits $0.20\\text{ mm}$ apart. The screen is $1.0\\text{ m}$ away. Find the fringe spacing.",
+   "solution": "$\\Delta y = \\frac{\\lambda L}{d} = \\frac{(600\\times10^{-9})(1.0)}{0.20\\times10^{-3}}$. That is $3.0\\times10^{-3}\\text{ m}$, or $3.0\\text{ mm}$. Doubling the slit separation would cut the spacing to $1.5\\text{ mm}$."
+  },
+  "watchOut": "In thin films, count the half-cycle flips at both surfaces before choosing a formula, and use the wavelength inside the film, $\\frac{\\lambda}{n}$."
+ },
+ "wave-properties": {
+  "title": "Wave properties",
+  "lessons": [
+   "wave-properties",
+   "standing-waves"
+  ],
+  "points": [
+   "$v = f\\lambda$ and $T = \\frac{1}{f}$. The source sets the frequency; the **medium** sets the speed. On a string, $v = \\sqrt{\\frac{F_T}{\\mu}}$.",
+   "When a wave enters a new medium, $f$ stays the same while $v$ and $\\lambda$ change.",
+   "A wave carries energy, not matter. Energy goes as amplitude squared. From a small source, intensity is $\\frac{P}{4\\pi r^2}$.",
+   "Transverse waves can be polarized; longitudinal ones, like sound, cannot.",
+   "Overlapping pulses add. A pulse reflects inverted from a fixed end or a heavier rope, and upright from a free end."
+  ],
+  "example": {
+   "problem": "A graph of displacement against time for one point on a rope shows crests $0.25\\text{ s}$ apart. The rope carries waves at $6.0\\text{ m/s}$. Find the wavelength.",
+   "solution": "The time graph gives the period: $T = 0.25\\text{ s}$, so $f = 4.0\\text{ Hz}$. Then $\\lambda = \\frac{v}{f} = \\frac{6.0}{4.0} = 1.5\\text{ m}$. A graph against position would have shown the wavelength directly."
+  },
+  "watchOut": "Shaking a rope faster does not make the wave travel faster. It only shortens the wavelength, unless the tension or the rope changes."
+ },
+ "sound-waves": {
+  "title": "Sound waves",
+  "lessons": [
+   "sound-waves",
+   "wave-properties"
+  ],
+  "points": [
+   "Sound is a longitudinal pressure wave that needs a medium. It is faster in solids than in air.",
+   "Loudness goes with amplitude, pitch with frequency, and timbre with the mix of harmonics.",
+   "Intensity from a small source is $\\frac{P}{4\\pi r^2}$: three times as far means one ninth as strong.",
+   "**Doppler:** moving closer raises the pitch, moving apart lowers it. A moving source changes the wavelength; a moving listener does not.",
+   "**Beats:** two close frequencies pulse at $|f_1 - f_2|$. Change one slightly to tell which is higher."
+  ],
+  "example": {
+   "problem": "A tuning fork of $300\\text{ Hz}$ and a string make 4 beats per second. Tightening the string makes the beats slower. What was the string's frequency?",
+   "solution": "The string was at $296$ or $304\\text{ Hz}$. Tightening raises its frequency. If the beats slow down, the string moved **closer** to $300\\text{ Hz}$, so it started below. It was at $296\\text{ Hz}$."
+  },
+  "watchOut": "As a siren approaches at steady speed, its pitch is high but steady. It drops as it passes; it does not keep rising."
+ },
+ "standing-waves": {
+  "title": "Standing waves and resonance",
+  "lessons": [
+   "standing-waves",
+   "sound-waves"
+  ],
+  "points": [
+   "A standing wave has nodes that never move and antinodes that move most. Neighboring nodes are $\\frac{\\lambda}{2}$ apart.",
+   "String fixed at both ends, or pipe open at both ends: $f_n = \\frac{nv}{2L}$ with every whole number $n$.",
+   "Pipe closed at one end: $f_n = \\frac{nv}{4L}$ with **odd** $n$ only. The closed end is a displacement node.",
+   "Neighboring resonances differ by $\\frac{v}{2L}$ in either case.",
+   "The string's wave speed depends on tension: $v = \\sqrt{\\frac{F_T}{\\mu}}$. Resonance means driving at a natural frequency."
+  ],
+  "example": {
+   "problem": "A pipe resonates at $250\\text{ Hz}$ and $350\\text{ Hz}$, with nothing between. Is it open at both ends or closed at one end?",
+   "solution": "The gap is $100\\text{ Hz}$. If the pipe were open, its fundamental would be $100\\text{ Hz}$, but $250$ is not a multiple of $100$. A closed pipe has gaps of twice the fundamental, so $f_1 = 50\\text{ Hz}$, and $250$ and $350$ are harmonics 5 and 7. It is closed at one end."
+  },
+  "watchOut": "The gap between resonances equals the fundamental only for strings and open pipes. For a closed pipe it is twice the fundamental."
+ },
+ "photons-atomic-nuclear": {
+  "title": "Photons, atoms, and nuclei",
+  "lessons": [
+   "photons-atomic-nuclear"
+  ],
+  "points": [
+   "Photon energy: $E = hf = \\frac{hc}{\\lambda}$, with $hc = 1240\\text{ eV·nm}$.",
+   "Photoelectric effect: $K_{max} = hf - \\phi$, and the stopping potential is $\\frac{K_{max}}{e}$. Brighter light frees more electrons, not faster ones; below threshold it frees none.",
+   "Atoms have fixed levels, and a photon's energy equals the gap between two of them. Matter waves: $\\lambda = \\frac{h}{p}$.",
+   "Decays: alpha lowers $Z$ by 2 and $A$ by 4; beta-minus raises $Z$ by 1. Balance $A$ and $Z$.",
+   "Each half-life halves the sample. Energy released is $E = \\Delta m\\,c^2$."
+  ],
+  "example": {
+   "problem": "Light of $248\\text{ nm}$ shines on a metal with a work function of $3.2\\text{ eV}$. Find the stopping potential.",
+   "solution": "Photon energy: $\\frac{1240}{248} = 5.0\\text{ eV}$. Subtract the work function: $K_{max} = 5.0 - 3.2 = 1.8\\text{ eV}$. An electron with $1.8\\text{ eV}$ is stopped by $1.8\\text{ V}$. Making the light brighter would not change this."
+  },
+  "watchOut": "Keep intensity and frequency apart. Frequency sets the energy of each photon; intensity sets how many photons arrive."
+ }
+}

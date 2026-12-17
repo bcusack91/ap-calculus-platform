@@ -6,11 +6,11 @@ import { AP_PHYSICS_C_MECH_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-physic
 export const metadata: Metadata = {
   title: 'AP Physics C: Mechanics Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any AP Physics C: Mechanics unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any AP Physics C: Mechanics unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-physics-c-mech-unit-tests' },
   openGraph: {
     title: 'AP Physics C: Mechanics Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP Physics C: Mechanics. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP Physics C: Mechanics. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-physics-c-mech-unit-tests',
   },
 }

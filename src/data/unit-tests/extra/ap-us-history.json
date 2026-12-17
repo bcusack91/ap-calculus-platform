@@ -1,0 +1,847 @@
+[
+ {
+  "question": "Archaeologists at Cahokia have found copper from the Great Lakes region and seashells from the Gulf of Mexico. What do these finds best support?",
+  "options": [
+   "Mississippian towns were linked by long-distance trade networks.",
+   "Mississippian armies ruled an empire from Canada to the Gulf.",
+   "Mississippian towns were cut off from peoples in other regions.",
+   "Mississippian traders acquired these goods from Spanish sailors."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cahokia sat near the meeting of major rivers, and goods from hundreds of miles away show regular exchange with distant peoples. Trade goods alone do not prove conquest, so an empire is too big a claim. Cahokia had declined well before the Spanish arrived.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "In 1542 the Spanish Crown issued the New Laws, which limited the encomienda. Settlers in Peru rebelled, the viceroy sent to enforce the laws was killed, and the Crown ended up repealing key parts. What does this episode best show about the Spanish empire?",
+  "options": [
+   "Catholic clergy commanded the armies that controlled the Spanish colonies.",
+   "Colonists who profited from Native labor could block royal reforms.",
+   "Native leaders in Peru had convinced settlers to give up forced labor.",
+   "The Crown had no interest in how Native workers in its colonies were treated."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Crown tried to protect Native people, partly because of critics such as Bartolomé de Las Casas, but settlers whose wealth depended on tribute and labor fought back. Issuing the laws shows that the Crown did take an interest. Enforcing them across an ocean was the problem.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "John White left the English colony at Roanoke in 1587 to get supplies from England. He could not return until 1590, and by then the colonists had vanished. What most directly delayed him?",
+  "options": [
+   "Parliament had outlawed colonies that lacked a charter.",
+   "French warships had closed the English Channel to trade.",
+   "England needed its ships for the war against Spain.",
+   "The Virginia Company had run out of money to pay him."
+  ],
+  "correctAnswer": 2,
+  "explanation": "England and Spain were at war, and ships were held back to meet the Spanish Armada of 1588. The delay shows how European rivalries shaped early colonization. The Virginia Company was not chartered until 1606, so it had no role at Roanoke.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "In January 1492 Ferdinand and Isabella completed the Christian conquest of Granada, the last Muslim state in Spain. How did this campaign most directly influence Spanish colonization in the Americas?",
+  "options": [
+   "It led Spain to leave the colonization of the Americas to Portugal.",
+   "It convinced Spain that trade alone was better than taking territory.",
+   "It left Spain with a policy of tolerating other faiths in its colonies.",
+   "It gave Spain a model that joined conquest with spreading Catholicism."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Reconquista linked military victory, rewards of land and labor for conquerors, and the spread of the Church, and Spaniards carried those habits to the Americas. Toleration was not the result. In the same year the monarchs expelled Jews who refused to convert.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "In the early 1600s Africans who had escaped slavery lived in the mountains near Veracruz, Mexico, under a leader named Gaspar Yanga. They fought off Spanish troops, and Spain later recognized their town. This episode best illustrates that enslaved Africans",
+  "options": [
+   "were freed once they agreed to become Catholics",
+   "used escape and armed resistance to win self-rule",
+   "were rarely held in Spain's mainland colonies",
+   "relied on Spanish courts as their only path to freedom"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Communities of people who had escaped slavery, called maroon communities, formed in many parts of the Americas, and some forced colonial governments to bargain. Conversion to Catholicism did not bring freedom. The town existed because its people escaped and defended themselves.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "In 1584 the English writer Richard Hakluyt urged Elizabeth I to plant colonies in North America. He argued that they would supply goods England bought from rivals, give work to the poor, spread Protestantism, and weaken Spain. Which development best explains his argument?",
+  "options": [
+   "England's growing rivalry with a wealthy Catholic Spain",
+   "England's alliance with Spain to divide up North America",
+   "England's success with tobacco plantations in the Chesapeake",
+   "England's discovery of silver mines on the Atlantic coast"
+  ],
+  "correctAnswer": 0,
+  "explanation": "By the 1580s Spain had grown rich from American silver, and Protestant England saw it as a religious and military threat. Colonies offered a way to compete. Tobacco came later, since Jamestown was founded in 1607 and began growing it for export in the 1610s.",
+  "domain": "period-1",
+  "topicSlug": "apush-native-societies-exploration"
+ },
+ {
+  "question": "In the 1600s most settlers in New England came in family groups, while most settlers in the Chesapeake were young single men who faced deadly diseases. Which result for Chesapeake society followed most directly?",
+  "options": [
+   "Its churches and schools were stronger than those of the New England colonies.",
+   "Its settlers lived longer and raised larger families than New Englanders.",
+   "Its population depended for decades on a steady flow of newcomers.",
+   "Its towns became more crowded than any of the towns in New England."
+  ],
+  "correctAnswer": 2,
+  "explanation": "With few women and short lives, Chesapeake settlers had fewer children who survived, so growth relied on new servants arriving from England. New England had a healthier climate and a more balanced sex ratio, and its population grew quickly through births.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-america"
+ },
+ {
+  "question": "Georgia was founded in 1733. Its trustees banned slavery in the colony, but settlers pushed to end the ban, and it was lifted by the early 1750s. Which reason for the ban reflects Georgia's location?",
+  "options": [
+   "Officials hoped to sell the colony to Spain once its first towns were built.",
+   "Officials knew that rice could not be grown in the warm coastal lowlands.",
+   "Officials feared that enslaved workers would move to nearby Pennsylvania.",
+   "Officials wanted a colony of armed settlers to guard against Spanish Florida."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Georgia was a military buffer between South Carolina and Spanish Florida, and Spain offered freedom to people who escaped slavery in British colonies. A large enslaved population would have been a security risk. Rice grew well on the coast, which is why planters wanted the ban lifted.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-america"
+ },
+ {
+  "question": "William Penn usually bought land from the Lenape through negotiated agreements. In the Walking Purchase of 1737, Penn's sons used a doubtful old deed to claim far more land than the Lenape believed they had agreed to give. Which development best explains this change?",
+  "options": [
+   "Growing numbers of settlers raised the demand for land.",
+   "Parliament had canceled all earlier land deals in Pennsylvania.",
+   "The Lenape had asked to move west to join the fur trade.",
+   "Quaker leaders had taken a vow to expel Native peoples."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Pennsylvania's toleration and good soil drew many immigrants, including Germans and Scots-Irish, and the Penn family profited by selling them land. That pressure wore away the earlier policy of fair dealing. The Lenape protested the purchase, so they had not asked to leave.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-america"
+ },
+ {
+  "question": "By 1750 many colonists bought British cloth, ceramics, and tea, read London books, and copied English fashions. In the same years their elected assemblies gained power over taxes and governors' salaries. Which conclusion do these facts best support?",
+  "options": [
+   "Colonists copied British fashions because Parliament required it by law.",
+   "Colonists rejected British culture as their assemblies gained more authority.",
+   "Colonists gave up power in their assemblies in return for cheaper goods.",
+   "Colonists became more British in culture while growing more self-governing."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The two trends happened together. Historians call the spread of British tastes anglicization, and it did not stop colonists from defending local control. In fact, seeing themselves as English subjects made many of them more protective of their rights.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-america"
+ },
+ {
+  "question": "Virginia's slave code of 1705 allowed harsh punishment of enslaved people and let officials seize their livestock. The same laws guaranteed goods to white servants when their terms ended. What was the most important effect of treating the two groups so differently?",
+  "options": [
+   "It encouraged servants and enslaved people to join together against planters.",
+   "It moved Virginia toward ending slavery once all the servants' terms were up.",
+   "It gave poor white people a reason to side with planters along racial lines.",
+   "It made white servants and enslaved Africans equal under the colony's laws."
+  ],
+  "correctAnswer": 2,
+  "explanation": "After Bacon's Rebellion, in which servants and enslaved people had fought on the same side, Virginia's leaders drew a sharper legal line based on race. Giving poor white people a higher status made another alliance like that less likely. The code strengthened slavery and did nothing to end it.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-society-conflicts"
+ },
+ {
+  "question": "On the rice plantations of coastal South Carolina and Georgia, enslaved Africans developed the Gullah language and kept many West African crafts and beliefs. Which condition best explains why African traditions stayed especially strong there?",
+  "options": [
+   "Few new captives arrived from Africa after the first rice plantations began.",
+   "Africans formed a large majority and had limited contact with white people.",
+   "Planters taught African languages so that workers would stay on the land.",
+   "Most enslaved people there lived in ports and worked as hired servants."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Rice plantations were large, the population was mostly Black, and ships kept bringing people from Africa, so languages and customs could blend and survive. In the Chesapeake, smaller farms and closer contact with white people made that harder. Planters did not encourage African culture.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-society-conflicts"
+ },
+ {
+  "question": "In 1701 the Haudenosaunee (Iroquois) made peace with the French while keeping their ties to the English. For decades afterward, each empire courted them with gifts and trade. What does this policy best illustrate?",
+  "options": [
+   "Native nations were unable to make agreements with more than one empire.",
+   "The Haudenosaunee had given up their independence to the French governor.",
+   "Native nations used European rivalries to protect their own interests.",
+   "European empires had stopped competing for trade in the Great Lakes region."
+  ],
+  "correctAnswer": 2,
+  "explanation": "By staying neutral between two rivals, the Haudenosaunee got better terms and kept room to act on their own. The strategy depended on having two empires to play against each other, so it became much harder once France lost its North American lands in 1763.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-society-conflicts"
+ },
+ {
+  "question": "In 1746 Presbyterians who supported the Great Awakening founded the College of New Jersey, later called Princeton. Which goal best explains why they wanted a new college?",
+  "options": [
+   "Defending the older ministers who opposed the revivals",
+   "Replacing religious study with training in farm methods",
+   "Preparing young men to run the British customs service",
+   "Training ministers who shared their revivalist beliefs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "New Light supporters felt that existing colleges were too cold toward the revivals, so they built their own to educate ministers. Several other colleges also grew out of the Awakening. The ministers who opposed the revivals were the Old Lights, the other side of the split.",
+  "domain": "period-2",
+  "topicSlug": "apush-colonial-society-conflicts"
+ },
+ {
+  "question": "Most of the first state constitutions, written after 1776, gave governors little power and required legislators to face election every year. Pennsylvania had no single governor at all. What best explains these choices?",
+  "options": [
+   "Experience with royal governors made Americans distrust executive power.",
+   "Orders from the Continental Congress set one form for all the states.",
+   "Success under strong governors made Americans trust a single leader.",
+   "Fear of popular rule made Americans want leaders who served for life."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Colonists blamed the king and his appointed governors for abusing power, so they put authority in elected legislatures and kept those legislatures on a short leash. Yearly elections show trust in voters, not fear of them. Each state wrote its own constitution.",
+  "domain": "period-3",
+  "topicSlug": "apush-revolution-independence"
+ },
+ {
+  "question": "In 1777 Prince Hall and other Black residents of Massachusetts petitioned the state legislature to end slavery. They argued that they had a natural right to the same freedom for which Americans were fighting Britain. What does the petition best illustrate?",
+  "options": [
+   "Massachusetts leaders had promised freedom to all who petitioned.",
+   "African Americans used revolutionary ideals to challenge slavery.",
+   "Loyalists wrote antislavery appeals to weaken the Patriot cause.",
+   "African Americans largely ignored the debates of the Revolution."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The petitioners took the language of natural rights and applied it to their own condition, pointing out the contradiction in fighting for liberty while holding people in slavery. The legislature did not grant their request. Slavery in Massachusetts was undermined by court cases in the early 1780s.",
+  "domain": "period-3",
+  "topicSlug": "apush-revolution-independence"
+ },
+ {
+  "question": "During the Revolutionary War, British forces captured New York, Philadelphia, and Charleston at different times, yet they could not win the war. Which explanation is best?",
+  "options": [
+   "They refused to fight in any colony where Loyalists made up a minority.",
+   "They could take cities but not control the countryside or destroy the army.",
+   "They lost every major battle of the war from Bunker Hill to Yorktown.",
+   "They had fewer trained soldiers and warships than the Americans started with."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The population was spread across a large area, and the Continental Army survived its defeats, so holding a port did not end resistance. Britain actually had the stronger navy and army and won many battles. It could not turn those wins into control, especially after France joined the war in 1778.",
+  "domain": "period-3",
+  "topicSlug": "apush-revolution-independence"
+ },
+ {
+  "question": "The Tea Act of 1773 lowered the price colonists would pay for legally imported tea. Why did many colonists still protest it?",
+  "options": [
+   "The act ended the sale of tea from any British merchant company.",
+   "The lower price was open only to colonists who were still Loyalists.",
+   "The act required each family to buy a set amount of tea every year.",
+   "Buying the tea meant accepting Parliament's right to tax them."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The tax on tea left over from the Townshend Acts was still in place, so cheap tea looked like a trick to get colonists to accept taxation without consent. The act also let the East India Company undercut local merchants. The fight was over principle and power, not a higher price.",
+  "domain": "period-3",
+  "topicSlug": "apush-revolution-independence"
+ },
+ {
+  "question": "In 1790 Alexander Hamilton proposed paying the full value of old government bonds to whoever now held them. James Madison objected that many soldiers had already sold their bonds cheaply to speculators. Why did Hamilton insist on paying the current holders?",
+  "options": [
+   "He wanted investors to trust the credit of the new government.",
+   "He wanted the states to keep paying their own debts from the war.",
+   "He wanted the national debt erased by canceling most of the bonds.",
+   "He wanted soldiers to receive the land that Congress had promised."
+  ],
+  "correctAnswer": 0,
+  "explanation": "If the government paid bonds in full to their legal owners, lenders would trust it in the future, and wealthy creditors would have a stake in its success. Madison's point was about fairness to the soldiers. Hamilton also wanted the national government to take over state debts, not leave them with the states.",
+  "domain": "period-3",
+  "topicSlug": "apush-constitution-early-republic"
+ },
+ {
+  "question": "In 1793 Edmond Genêt, the French envoy, recruited Americans to attack British ships even though President Washington had declared the nation neutral. Even Thomas Jefferson, who favored France, agreed that Genêt should be recalled. Which problem did this episode expose?",
+  "options": [
+   "Keeping France from joining Britain in an attack on American ports",
+   "Repaying war debts to France without raising any taxes on imports",
+   "Avoiding Europe's war while bound by a 1778 alliance with France",
+   "Winning French support for American settlement west of the Mississippi"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The 1778 treaty had helped win independence, but by 1793 France was at war with Britain, and joining in could have ruined the young nation. Genêt's actions threatened to drag it in. Both parties wanted to stay out of the fighting, even though they disagreed about which side to favor.",
+  "domain": "period-3",
+  "topicSlug": "apush-constitution-early-republic"
+ },
+ {
+  "question": "In 1800 Thomas Jefferson defeated John Adams 73 to 65 in the Electoral College. Some Federalists complained that the three-fifths clause had made the difference. What was the basis of their complaint?",
+  "options": [
+   "Southern states counted three votes for every five that Northern voters cast.",
+   "Enslaved people in the South had been made to cast their ballots for Jefferson.",
+   "Northern states lost three-fifths of their electors by ending slavery gradually.",
+   "Southern states had extra electors because enslaved people were partly counted."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Each state's electors equal its House seats plus its two senators, and the clause added House seats to states with many enslaved people. Those people could not vote, so the added weight went to white Southern voters. Most of the extra electors backed Jefferson, himself a Virginia slaveholder.",
+  "domain": "period-3",
+  "topicSlug": "apush-constitution-early-republic"
+ },
+ {
+  "question": "In 1791 a confederacy of Native nations in the Ohio country killed more than 600 American soldiers under Arthur St. Clair. Washington's government then raised a larger, better trained army, which defeated the confederacy at Fallen Timbers in 1794. What do these events best show?",
+  "options": [
+   "The Constitution kept the national government from raising an army in peacetime.",
+   "Native resistance pushed the new government to build up its military power.",
+   "State militias had enough strength to defend the frontier without federal help.",
+   "Native nations in the Ohio country gave up their lands without any resistance."
+  ],
+  "correctAnswer": 1,
+  "explanation": "St. Clair's defeat was one of the worst losses the army ever suffered against Native forces, and it persuaded Congress to pay for a stronger force. That army's victory led to the Treaty of Greenville in 1795. The earlier defeat, with poorly trained troops and militia, is what showed the weakness.",
+  "domain": "period-3",
+  "topicSlug": "apush-constitution-early-republic"
+ },
+ {
+  "question": "In 1798 Congressman Matthew Lyon of Vermont was jailed under the Sedition Act for criticizing President Adams. Voters reelected him while he was still in jail. What does his case best suggest about the Sedition Act?",
+  "options": [
+   "It was struck down by the Supreme Court soon after Lyon was arrested.",
+   "It was used mainly against Federalists who had criticized their own party.",
+   "It turned critics into popular symbols and strengthened the opposition.",
+   "It silenced the opposition party until after the election of 1800 was over."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Republicans pointed to prosecutions like Lyon's as proof that Federalists were threatening free speech, and the backlash helped Jefferson win in 1800. The act targeted Republican critics. The Supreme Court never ruled on it, and it expired in 1801.",
+  "domain": "period-3",
+  "topicSlug": "apush-constitution-early-republic"
+ },
+ {
+  "question": "In Gibbons v. Ogden (1824), the Supreme Court struck down a New York law that gave one company the only right to run steamboats between New York and New Jersey. What was the most important effect of the decision?",
+  "options": [
+   "It strengthened federal control of interstate trade and opened a national market.",
+   "It gave the Supreme Court power to set the rates charged by private companies.",
+   "It let each state decide which companies could carry goods across its borders.",
+   "It ended all government regulation of the steamboat and railroad industries."
+  ],
+  "correctAnswer": 0,
+  "explanation": "John Marshall's Court read the Commerce Clause broadly, so a state could not block competition on routes between states. That helped commerce flow freely during the Market Revolution. The case limited state power over interstate trade, but it did not stop Congress from regulating it.",
+  "domain": "period-4",
+  "topicSlug": "apush-democracy-expansion"
+ },
+ {
+  "question": "Around 1810 the Shawnee leader Tecumseh urged Native nations from the Great Lakes to the Gulf to act together and argued that no single nation could sell land that belonged to all. Which development was he responding to most directly?",
+  "options": [
+   "The division of reservations into farms owned by single families",
+   "Treaties in which a few leaders gave up large areas of land",
+   "The forced march of the Cherokee from Georgia to Indian Territory",
+   "Federal laws that granted citizenship to individual Native people"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Agreements such as the Treaty of Fort Wayne in 1809 transferred millions of acres with the approval of only some Native leaders. Tecumseh wanted a united front to stop this. The Cherokee removal came in the late 1830s, and the division of reservations came with the Dawes Act of 1887.",
+  "domain": "period-4",
+  "topicSlug": "apush-democracy-expansion"
+ },
+ {
+  "question": "Between 1800 and 1860 roughly one million enslaved people were moved from the Upper South to states such as Alabama, Mississippi, and Louisiana. Which pair of developments best explains this forced migration?",
+  "options": [
+   "The spread of cotton and the 1808 ban on importing enslaved people",
+   "The decline of cotton and the growth of textile mills in the Deep South",
+   "The rise of tobacco and the opening of new ports on the Atlantic coast",
+   "The Missouri Compromise and a federal ban on selling enslaved people"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cotton planters in the Deep South wanted more workers, and after 1808 they could not legally import them from Africa. Enslavers in states such as Virginia, where tobacco had worn out the soil, sold people south for profit. This domestic trade was legal and tore apart huge numbers of families.",
+  "domain": "period-4",
+  "topicSlug": "apush-democracy-expansion"
+ },
+ {
+  "question": "From 1836 to 1844 the House of Representatives followed a gag rule that set aside all antislavery petitions without discussion. How did the rule affect the antislavery cause in the North?",
+  "options": [
+   "It persuaded most Northern voters to demand immediate emancipation.",
+   "It moved the debate over slavery out of Congress until the Civil War.",
+   "It won sympathy by making slavery seem a threat to white people's rights.",
+   "It ended the petition campaign and broke up most antislavery societies."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Even Northerners who disliked abolitionists objected to losing the right to petition, and former President John Quincy Adams fought the rule until it was repealed. Petitions increased instead of stopping. Most white Northerners still did not support immediate emancipation, so that claim goes too far.",
+  "domain": "period-4",
+  "topicSlug": "apush-reform-movements"
+ },
+ {
+  "question": "In the 1820s temperance reformers mostly asked individuals to pledge not to drink. In 1851 Maine banned the sale of alcohol, and about a dozen other states soon passed similar laws. Which change in reform strategy do these facts show?",
+  "options": [
+   "A shift from legal bans to voluntary personal pledges",
+   "A shift from political parties to armed local protest",
+   "A shift from federal action to private charity work",
+   "A shift from moral persuasion to the use of state law"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Pledges relied on changing people's hearts, while the Maine Law used government power to change behavior. Abolitionists made a similar move when some of them turned from moral appeals to party politics. The order of events matters here, because the pledges came before the bans.",
+  "domain": "period-4",
+  "topicSlug": "apush-reform-movements"
+ },
+ {
+  "question": "At the Seneca Falls Convention in 1848, the resolutions passed easily except for one, which was approved narrowly after Frederick Douglass spoke in its favor. What did that resolution demand?",
+  "options": [
+   "An end to the sale of alcohol",
+   "The right of women to vote",
+   "Equal access to education",
+   "The right to preach in church"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Even among reformers, woman suffrage seemed so radical that some feared it would make the whole movement look foolish. Elizabeth Cady Stanton insisted on it, and Douglass argued that women needed the vote to win every other right. Calls for equal education and a public role in religion drew far less dispute.",
+  "domain": "period-4",
+  "topicSlug": "apush-reform-movements"
+ },
+ {
+  "question": "In 1816 Richard Allen and other Black Methodists in Philadelphia founded the African Methodist Episcopal Church after years of mistreatment in white-run congregations. What does this development best illustrate?",
+  "options": [
+   "White reformers set up churches to prepare Black families to leave for Liberia.",
+   "Northern states required Black and white worshippers to attend the same churches.",
+   "Free Black Northerners accepted second-class treatment to keep the peace.",
+   "Free Black Northerners built their own institutions in response to racism."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Independent churches gave free Black communities control over worship, schooling, and organizing, and they became centers of antislavery work. The founders were Black leaders, not white reformers. Allen's community also strongly opposed plans to resettle free Black Americans in Africa.",
+  "domain": "period-4",
+  "topicSlug": "apush-reform-movements"
+ },
+ {
+  "question": "In the 1820s and 1830s Thomas Cole and other Hudson River School artists painted dramatic views of American mountains, rivers, and forests. Their work most directly reflected",
+  "options": [
+   "a belief that scientific drawings should replace emotion in painting",
+   "a demand that artists expose the conditions of urban factory workers",
+   "a wish for a national culture based on America's own landscape",
+   "a wish to copy the portraits and court scenes of European painters"
+  ],
+  "correctAnswer": 2,
+  "explanation": "These painters shared the Romantic interest in nature and emotion and treated wilderness as something that set the United States apart from Europe. That fit the cultural nationalism of the years after the War of 1812. Art exposing urban poverty is linked to a much later period.",
+  "domain": "period-4",
+  "topicSlug": "apush-reform-movements"
+ },
+ {
+  "question": "In the 1850s many white Northerners who showed little concern for the rights of Black Americans still joined the Republican Party to keep slavery out of the western territories. Which belief best explains their position?",
+  "options": [
+   "Slavery in the West would shut out free white farmers and workers.",
+   "Popular sovereignty was the fairest way to settle the slavery question.",
+   "Slavery would have to be abolished at once in the Southern states.",
+   "The territories should be set aside for Native nations and freedpeople."
+  ],
+  "correctAnswer": 0,
+  "explanation": "This is free labor ideology: the West should offer ordinary people a chance to own land and rise, and they could not compete with planters who used enslaved labor. Most Republicans were not calling for immediate abolition in the South. Popular sovereignty was the position of Stephen Douglas, a Democrat.",
+  "domain": "period-5",
+  "topicSlug": "apush-civil-war"
+ },
+ {
+  "question": "Black soldiers of the 54th Massachusetts Regiment refused to accept any pay for more than a year instead of taking less than white soldiers earned. Congress approved equal pay in 1864. The soldiers' protest is best understood as",
+  "options": [
+   "a refusal to fight for a government that allowed slavery",
+   "a claim to equal citizenship based on military service",
+   "a demand to serve under white officers from Massachusetts",
+   "a rejection of the Union's decision to enlist Black troops"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The men kept fighting while refusing unequal wages, which made the point that they were soldiers and citizens equal to any others. About 180,000 Black men served in the Union army, and their service strengthened the case for the Reconstruction amendments. They wanted to serve, but on equal terms.",
+  "domain": "period-5",
+  "topicSlug": "apush-civil-war"
+ },
+ {
+  "question": "In January 1865 General Sherman set aside coastal land in South Carolina, Georgia, and Florida for freed families in plots of up to 40 acres. By the end of that year President Johnson had ordered most of it returned to former owners. What was the most important long-term effect of Johnson's decision?",
+  "options": [
+   "Most freedpeople moved to the West to claim farms under the Homestead Act.",
+   "Congress passed a law that gave every freed family a farm in another state.",
+   "Most freedpeople were left without the land they needed for independence.",
+   "Former planters lost interest in farming and sold their land to Northerners."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Without land, many freedpeople had to work for the same planters through wage contracts, tenancy, or sharecropping, which often trapped them in debt. A few did reach western homesteads, but most could not. Congress never carried out a broad redistribution of land.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In 1871 President Grant used the new Ku Klux Klan Act to send troops to parts of South Carolina and arrest hundreds of suspected Klan members. The Klan there quickly fell apart. Which conclusion does this best support?",
+  "options": [
+   "Federal troops stayed in every Southern county until the end of the century.",
+   "Klan violence was too limited to have any effect on elections in the South.",
+   "Southern state courts were able to stop the Klan without any outside help.",
+   "Federal force could protect Black rights when the government chose to use it."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Enforcement Acts worked when there was the will to carry them out, which makes the later Northern retreat so important. Local courts had mostly failed to convict Klansmen. Once federal enforcement faded in the mid-1870s, other violent groups helped end Republican rule.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In 1873 a white mob in Colfax, Louisiana, killed dozens of Black men in a dispute over an election. In United States v. Cruikshank (1876), the Supreme Court threw out the convictions of three attackers, ruling that the 14th Amendment limited states, not private individuals. What was the main effect?",
+  "options": [
+   "Federal officials had much less power to punish racial violence.",
+   "The 14th Amendment was repealed by the states a few years later.",
+   "Black voters gained a stronger claim to protection by the Army.",
+   "State governments in the South began to prosecute racial violence."
+  ],
+  "correctAnswer": 0,
+  "explanation": "If the amendment reached only actions by states, then crimes by mobs were left to state courts, which rarely convicted white attackers. That gave groups using terror much more freedom. The amendment stayed in the Constitution, but the Court had narrowed what it could do.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "Which achievement of the Republican state governments in the Reconstruction South lasted longest after those governments fell from power?",
+  "options": [
+   "Black majorities in state legislatures",
+   "Equal access to hotels and restaurants",
+   "Large grants of farmland to freedpeople",
+   "Statewide systems of public schools"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Before the war most Southern states had weak public school systems or none. Reconstruction constitutions created them, and they survived, though segregated and unequally funded. Black officeholding shrank quickly under renewed Democratic control, and large-scale land grants never took place.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In 1869 the women's rights movement split into two rival groups, one led by Elizabeth Cady Stanton and Susan B. Anthony and the other by Lucy Stone. What issue divided them?",
+  "options": [
+   "Whether to back the 15th Amendment, which left out women",
+   "Whether to accept a federal ban on the sale of alcohol",
+   "Whether women should be allowed to attend public colleges",
+   "Whether to keep slavery legal in the loyal border states"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Stanton and Anthony opposed an amendment that protected Black men's votes but ignored women, while Stone's group supported it and planned to win woman suffrage separately. Slavery had already been abolished in 1865. The two groups did not reunite until 1890.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In 1872 a group called the Liberal Republicans broke with President Grant. They attacked corruption, favored pardoning former Confederates, and wanted federal troops out of the South. Their campaign is best seen as a sign that",
+  "options": [
+   "most Northerners wanted military rule of the South to expand",
+   "most Republicans wanted to repeal the three new amendments",
+   "many Northerners were losing interest in protecting Black rights",
+   "many Southerners had come to accept Black men as voters"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The group put good government and reconciliation ahead of enforcing rights in the South. Grant won reelection easily, but the same fatigue spread after the Panic of 1873 and helped bring Reconstruction to an end. The group accepted the amendments. It was the enforcement that it opposed.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In the years after emancipation, many freedpeople walked long distances, wrote letters, and placed newspaper notices asking for information about people sold away years before. These actions best show that freedpeople placed a high priority on",
+  "options": [
+   "securing land of their own before seeking wages",
+   "obtaining pensions owed to Black Union soldiers",
+   "moving to Northern cities ahead of the Great Migration",
+   "rebuilding families that slavery had broken apart"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Enslaved people's marriages had no legal protection, and sales had split up huge numbers of families. Finding relatives and legalizing marriages were among the first uses people made of freedom. Land was also a major goal, but newspaper notices about people sold away were searches for kin.",
+  "domain": "period-5",
+  "topicSlug": "apush-reconstruction"
+ },
+ {
+  "question": "In 1894 Jacob Coxey led a march of unemployed men from Ohio to Washington, D.C. They asked Congress to hire the jobless to build roads. The march is most significant because it",
+  "options": [
+   "brought the American Federation of Labor and the Populists into one party",
+   "led Congress to pass the first federal limits on working hours",
+   "persuaded President Cleveland to abandon the gold standard",
+   "pressed the federal government to take responsibility for unemployment"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Panic of 1893 had thrown huge numbers of people out of work, and Coxey wanted the national government to respond with public works. Congress refused, and he was arrested at the Capitol. Cleveland held to the gold standard, and the idea of federal jobs was not adopted on a large scale until the New Deal.",
+  "domain": "period-6",
+  "topicSlug": "apush-gilded-age"
+ },
+ {
+  "question": "In 1889 and 1890 a group of Hispano villagers in New Mexico known as Las Gorras Blancas cut fences and destroyed railroad ties at night. What were they chiefly trying to protect?",
+  "options": [
+   "Cattle drives that ran north from Texas through their land",
+   "Gold claims that they had staked out in nearby mountains",
+   "Grazing land that their communities had long shared",
+   "Jobs on the railroad that were going to new immigrants"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Villages had used common lands under old Spanish and Mexican grants, and ranchers and speculators were fencing those lands off. The United States had promised to respect property rights in the treaty that ended the Mexican-American War, but many of these claims were lost. The raids were a defense of community land.",
+  "domain": "period-6",
+  "topicSlug": "apush-gilded-age"
+ },
+ {
+  "question": "Between 1870 and the mid-1890s, U.S. wheat production roughly doubled while the price of a bushel fell by about half. Many farmers responded to low prices by planting even more wheat. Why did this response fail to solve their problem?",
+  "options": [
+   "Federal law limited how many acres each family could plant.",
+   "The larger total supply pushed prices down even further.",
+   "Railroads refused to carry any crop except cotton by then.",
+   "Foreign buyers would pay only with silver and not with gold."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Growing more made sense for one farmer with debts to pay, but when everyone did it, the market was flooded. This trap helps explain why farmers turned to collective action through the Alliances and the Populist Party. Federal limits on planting did not arrive until the New Deal.",
+  "domain": "period-6",
+  "topicSlug": "apush-gilded-age"
+ },
+ {
+  "question": "Frances Willard, president of the Woman's Christian Temperance Union from 1879, argued that women should have the vote so they could defend their homes from the harm caused by alcohol. How did her argument help the suffrage movement?",
+  "options": [
+   "It persuaded Congress to pass national Prohibition within a decade.",
+   "It rejected the idea that women had any special duty to the family.",
+   "It showed that most saloon owners were in favor of woman suffrage.",
+   "It linked voting to women's accepted role as guardians of the home."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Willard called her approach home protection. It made the vote seem like an extension of duties that society already gave women, which drew in many who found equal rights arguments too radical. National Prohibition did not come until the 18th Amendment was ratified in 1919.",
+  "domain": "period-6",
+  "topicSlug": "apush-gilded-age"
+ },
+ {
+  "question": "In Muller v. Oregon (1908), the Supreme Court upheld a law limiting women's workdays to ten hours, partly because it accepted the argument that long hours harmed women's health and ability to bear children. Why did some later women's rights advocates see the decision as a mixed victory?",
+  "options": [
+   "It took away the vote from women who worked in factories.",
+   "It let employers require women to work as long as men did.",
+   "It helped women who had office jobs but not laundry workers.",
+   "It protected workers by treating women as weaker than men."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Progressives won a limit on hours, but the reasoning rested on the idea that women were physically dependent and needed special protection. That logic could also justify keeping women out of jobs. The case itself involved a laundry, so laundry workers were exactly the people it covered.",
+  "domain": "period-7",
+  "topicSlug": "apush-progressivism-wwi"
+ },
+ {
+  "question": "During the 1902 coal strike, Theodore Roosevelt called mine owners and union leaders to the White House and pushed both sides to accept arbitration. How did this differ from the federal response to the Pullman Strike of 1894?",
+  "options": [
+   "The government acted as a mediator instead of simply breaking the strike.",
+   "The government took permanent ownership of the mines instead of the railroads.",
+   "The government sent troops to arrest the leaders instead of asking for talks.",
+   "The government stayed out of the dispute instead of taking the workers' side."
+  ],
+  "correctAnswer": 0,
+  "explanation": "In 1894 President Cleveland used troops and a court order against the strikers. Roosevelt treated labor as a legitimate side in the dispute and even threatened to have the army run the mines if the owners would not cooperate. Miners won higher pay and shorter hours, though not recognition of their union.",
+  "domain": "period-7",
+  "topicSlug": "apush-progressivism-wwi"
+ },
+ {
+  "question": "In the early 1900s San Francisco wanted to dam the Hetch Hetchy Valley in Yosemite National Park for its water supply. Gifford Pinchot supported the dam, and John Muir opposed it. Their disagreement was mainly about whether",
+  "options": [
+   "Native nations should control the national parks",
+   "cities should stop growing to protect farmland",
+   "nature should be managed for use or left untouched",
+   "the states or private firms should own the forests"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Pinchot was a conservationist who wanted resources used wisely for the greatest public benefit. Muir was a preservationist who valued wilderness for its own sake. Both favored a government role in protecting land, so the split was over the purpose of protection. Congress approved the dam in 1913.",
+  "domain": "period-7",
+  "topicSlug": "apush-progressivism-wwi"
+ },
+ {
+  "question": "In September 1918 President Wilson, who had long left woman suffrage to the states, urged the Senate to pass a suffrage amendment as a measure vital to winning the war. Which development best explains his change?",
+  "options": [
+   "A Supreme Court ruling had already given women the vote in every state.",
+   "Women's war work and protests made refusing the vote harder to defend.",
+   "Germany had offered peace if the United States would let women vote.",
+   "Southern Democrats had made woman suffrage their top goal for the war."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Women filled war jobs and sold bonds while activists picketed the White House, asking how a war for democracy could leave out half the country. Both kinds of pressure mattered. Many Southern Democrats actually opposed the amendment, which was ratified in 1920.",
+  "domain": "period-7",
+  "topicSlug": "apush-progressivism-wwi"
+ },
+ {
+  "question": "In the summer of 1919 white mobs attacked Black neighborhoods in Chicago, Washington, D.C., and many other places, and Black residents often fought back. Which set of conditions best explains the violence in Northern cities that year?",
+  "options": [
+   "The arrival of large numbers of immigrants admitted under new quotas",
+   "Anger over the stock market crash and the closing of many of the banks",
+   "Federal orders that required Northern cities to integrate public schools",
+   "Competition for jobs and housing after the Great Migration and the war"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Hundreds of thousands of Black Southerners had moved north for war work, and returning white veterans saw them as rivals for jobs and homes. Black veterans who had fought for democracy were also less willing to accept abuse. The stock market crash came ten years later.",
+  "domain": "period-7",
+  "topicSlug": "apush-progressivism-wwi"
+ },
+ {
+  "question": "When it was passed, the Social Security Act of 1935 did not cover farm laborers or household servants. What was the main effect of leaving these workers out?",
+  "options": [
+   "Most Black workers in the South were left without its protections.",
+   "Most Southern Democrats in Congress voted to reject the final bill.",
+   "Most factory workers in the North were left without its protections.",
+   "Most farm owners were required to pay their workers higher wages."
+  ],
+  "correctAnswer": 0,
+  "explanation": "A large share of Black Southerners worked in fields or in other people's homes, so a rule that never mentioned race still left most of them out. Industrial workers were the main group covered. Historians use the exclusion to show how the New Deal could expand security and reinforce inequality at once.",
+  "domain": "period-7",
+  "topicSlug": "apush-depression-wwii"
+ },
+ {
+  "question": "In 1932 President Hoover backed the Reconstruction Finance Corporation, which lent money to banks and railroads, but he opposed direct federal payments to the unemployed. Which belief best explains his position?",
+  "options": [
+   "Deficit spending on public jobs would raise demand and so end the Depression quickly.",
+   "Direct relief would weaken self-reliance, while loans to businesses would restore jobs.",
+   "Banks had caused the crash, so the government should take them over from their owners.",
+   "Federal action of any kind was unconstitutional, so only the states could make loans."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Hoover thought that charity and local government should care for the needy and that help for key institutions would spread through the economy. He was not against every federal action, since the agency itself was one. Using deficits to raise demand is the Keynesian idea he resisted.",
+  "domain": "period-7",
+  "topicSlug": "apush-depression-wwii"
+ },
+ {
+  "question": "In 1944 delegates from 44 nations met at Bretton Woods, New Hampshire, and planned the International Monetary Fund and the World Bank. Which lesson from the years before the war most influenced them?",
+  "options": [
+   "The League of Nations had failed because it held too much power over world trade.",
+   "Large loans to poor countries had been the main cause of the stock market crash.",
+   "Tariff wars and unstable currencies had deepened the Depression and fed conflict.",
+   "Free trade among nations had allowed Germany and Japan to build up their armies."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Planners remembered how nations had raised tariffs and devalued currencies in the 1930s, shrinking trade and fueling extremism. Stable exchange rates and lending were meant to prevent a repeat. The meeting also marked a sharp change from American policy after World War I, when the Senate kept the country out of the League.",
+  "domain": "period-7",
+  "topicSlug": "apush-depression-wwii"
+ },
+ {
+  "question": "From 1942 on, Joseph Stalin pressed the United States and Britain to invade France and open a second front against Germany. The invasion did not come until June 1944. How did this delay affect relations among the Allies?",
+  "options": [
+   "It caused the United States to end its Lend-Lease shipments to the Soviet Union.",
+   "It convinced Stalin that the Western Allies would not oppose him in Eastern Europe.",
+   "It led the Soviet Union to sign a separate peace treaty with Germany during 1943.",
+   "It fed Soviet suspicion that its partners were letting it carry the heaviest losses."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Soviet forces faced most of the German army for three years and suffered enormous casualties, so the delay looked like bad faith to Stalin. That distrust carried into the arguments over postwar Europe. Lend-Lease aid continued through the fighting, and the alliance held until Germany was defeated.",
+  "domain": "period-7",
+  "topicSlug": "apush-depression-wwii"
+ },
+ {
+  "question": "Between 1969 and 1972 the number of American troops in Vietnam fell from more than 500,000 to fewer than 50,000, while the United States expanded bombing and gave more weapons to South Vietnam's army. Nixon's main goal was to",
+  "options": [
+   "win the war by sending a larger American army to the North",
+   "turn over the fighting to a United Nations peacekeeping force",
+   "cut American casualties without letting South Vietnam fall",
+   "unite Vietnam under the government that was based in Hanoi"
+  ],
+  "correctAnswer": 2,
+  "explanation": "This was Vietnamization: South Vietnamese troops would take over ground combat while American air power and supplies kept them going. It eased pressure at home as fewer Americans were drafted and killed. South Vietnam still fell in 1975, two years after American forces left.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In November 1969 Americans learned that U.S. soldiers had killed hundreds of unarmed villagers at My Lai in March 1968. The news had the greatest effect on the public debate by",
+  "options": [
+   "convincing most Americans that the war was nearly won",
+   "raising moral doubts about the war and about official honesty",
+   "leading Congress to declare war on North Vietnam at last",
+   "ending the draft within weeks of the first press reports"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The killings shocked the public, and the fact that they had been hidden for more than a year and a half added to the credibility gap. Support for the war was already falling after the Tet Offensive. The draft continued until 1973, and Congress never declared war.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In June 1969 patrons of the Stonewall Inn, a gay bar in New York City, fought back during a police raid, and protests continued for several nights. How did the event change the gay rights movement?",
+  "options": [
+   "It spurred a larger movement based on open protest and pride.",
+   "It persuaded activists to give up protest and work in secret.",
+   "It marked the founding of the country's first gay rights group.",
+   "It led Congress to ban job discrimination against gay workers."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Within a year there were many new activist groups and the first pride marches. Earlier organizations, such as the Mattachine Society founded around 1950, had worked more quietly, so Stonewall was a turning point and not the beginning. Congress did not pass a job discrimination law for gay workers in response.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In November 1969 Native activists occupied Alcatraz Island, citing an 1868 treaty and offering to buy the island for \\$24 in glass beads and cloth. They stayed for about 19 months. What was the occupation chiefly meant to do?",
+  "options": [
+   "Persuade the government to divide up the remaining reservations",
+   "Draw attention to broken treaties and demand self-determination",
+   "Win support for a federal plan to move Native people into cities",
+   "Protest the drafting of Native men to serve in the Vietnam War"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The mocking offer of beads pointed to the long history of unfair deals for Native land. The activists rejected the termination and relocation policies of the 1950s, which had tried to dissolve tribes and move people to cities. In 1975 the Indian Self-Determination Act gave tribes more control over federal programs.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In Griswold v. Connecticut (1965), the Supreme Court struck down a state law that banned the use of birth control, even by married couples. Why was this decision important for later cases?",
+  "options": [
+   "It recognized a constitutional right to privacy.",
+   "It ended all state laws about marriage and divorce.",
+   "It required states to pay for family planning clinics.",
+   "It banned sex discrimination by private employers."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The justices found that several parts of the Bill of Rights together protect a zone of privacy, even though the word does not appear in the Constitution. Roe v. Wade relied on that idea in 1973. Job discrimination by private employers was covered by the Civil Rights Act of 1964 instead.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "The 26th Amendment, which lowered the voting age to 18, was ratified in about three months in 1971. Which argument did the most to win such fast approval?",
+  "options": [
+   "A lower voting age would help end segregation in the South.",
+   "Students should vote before they begin to pay income taxes.",
+   "Men old enough to be drafted should be allowed to vote.",
+   "Younger voters would be sure to support the war in Vietnam."
+  ],
+  "correctAnswer": 2,
+  "explanation": "During the Vietnam War, 18-year-olds could be sent into combat but in most states could not vote for the leaders who sent them. That argument won support from both parties. Nobody could promise that young voters would back the war, since many were protesting against it.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In the 1968 presidential election Richard Nixon won 43.4 percent of the popular vote, Hubert Humphrey won 42.7 percent, and George Wallace, a segregationist running as an independent, won 13.5 percent and carried five Southern states. What do these results best show?",
+  "options": [
+   "The voters had approved of President Johnson's handling of the Vietnam War.",
+   "The Republican Party had won a clear majority of the national popular vote.",
+   "The South had returned to the solid Democratic voting of the early 1900s.",
+   "The Democratic coalition was splitting over race, the war, and social unrest."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Lyndon Johnson had won about 61 percent of the vote in 1964, so falling below 43 percent was a collapse. Wallace drew many white Southerners and some Northern workers away from the Democrats. Nixon won with well under half the vote, so there was no clear Republican majority yet.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "In March 1968 thousands of Mexican American students walked out of high schools in East Los Angeles. They demanded bilingual education, Mexican American teachers, and courses on their own history. The walkouts are best understood as part of",
+  "options": [
+   "the farm workers' campaign to win union contracts from grape growers",
+   "the New Right's effort to return control of schools to local taxpayers",
+   "the Bracero Program's effort to bring seasonal farm workers from Mexico",
+   "the Chicano movement's effort to win equal treatment and cultural pride"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The students protested poor schools while taking pride in an identity that those schools ignored, two main themes of the Chicano movement. The grape boycott is related but was about farm labor in the fields. The Bracero Program had ended in 1964.",
+  "domain": "period-8",
+  "topicSlug": "apush-vietnam-social-change"
+ },
+ {
+  "question": "The Affordable Care Act of 2010 required most Americans to have health insurance and gave many of them subsidies to buy private plans. It also expanded Medicaid. How did its approach to private insurance differ from that of Medicare, created in 1965?",
+  "options": [
+   "It relied on private insurers to cover many more people.",
+   "It left the question of health insurance entirely to the states.",
+   "It covered only Americans who were over the age of 65 at the time.",
+   "It ended private insurance and replaced it with one federal plan."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Medicare began as a federal program that directly insured older Americans. The 2010 law kept the private insurance market and used rules and subsidies to bring more people into it. Opponents said that the requirement to buy insurance went too far, but the Supreme Court upheld it in 2012 as a use of the taxing power.",
+  "domain": "period-9",
+  "topicSlug": "apush-reagan-to-present"
+ },
+ {
+  "question": "In Obergefell v. Hodges (2015), the Supreme Court ruled that same-sex couples have a constitutional right to marry. On which part of the Constitution did the Court mainly rely?",
+  "options": [
+   "The First Amendment's protection of the free exercise of religion",
+   "The 14th Amendment's due process and equal protection clauses",
+   "The 19th Amendment's guarantee against sex bias in voting laws",
+   "The 10th Amendment's promise of powers reserved to the states"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Court held that marriage is a fundamental liberty that states cannot deny to same-sex couples. The decision built on earlier cases that used the 14th Amendment, such as Loving v. Virginia (1967). The 10th Amendment was closer to the dissenters' view that states should decide the question.",
+  "domain": "period-9",
+  "topicSlug": "apush-reagan-to-present"
+ },
+ {
+  "question": "The table shows where the foreign-born population of the United States came from, in approximate percentages.\n\n| Region of birth | 1970 | 2010 |\n|---|---|---|\n| Europe | 60% | 12% |\n| Latin America | 19% | 53% |\n| Asia | 9% | 28% |\n\nWhich earlier change did the most to make this shift possible?",
+  "options": [
+   "The creation of national-origins quotas in the 1920s",
+   "The start of the North American free trade zone in 1994",
+   "The end of national-origins quotas in 1965",
+   "The passage of the Chinese Exclusion Act in 1882"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Immigration and Nationality Act of 1965 dropped a system that had heavily favored northern and western Europe and gave preference to family ties and job skills instead. The quotas of the 1920s would have worked against this trend. The free trade agreement dealt with goods and investment, and the shift was well under way by 1994.",
+  "domain": "period-9",
+  "topicSlug": "apush-reagan-to-present"
+ },
+ {
+  "question": "In 1987 the Senate rejected Robert Bork, President Reagan's nominee to the Supreme Court, by a vote of 58 to 42 after a fierce public campaign over his views on privacy and civil rights. The fight is most significant because it",
+  "options": [
+   "ended conservative efforts to change the federal court system",
+   "signaled that court nominations had become ideological battles",
+   "proved that interest groups had no influence over the Senate",
+   "showed that presidents no longer needed approval for justices"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Opponents focused on Bork's legal philosophy instead of his qualifications, and groups on both sides ran national campaigns. Later nominations have often followed the same pattern. Conservatives did not give up on the courts. They put more effort into choosing and supporting judges who shared their views.",
+  "domain": "period-9",
+  "topicSlug": "apush-reagan-to-present"
+ }
+]

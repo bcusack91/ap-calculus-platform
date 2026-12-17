@@ -1,0 +1,406 @@
+{
+ "englit-short-fiction-1": {
+  "title": "Short fiction: character, setting and detail",
+  "lessons": [
+   "englit-character-setting",
+   "englit-prose-style-analysis"
+  ],
+  "points": [
+   "Short stories are compressed, so an odd detail usually means something. Ask why the author kept it.",
+   "Indirect characterization shows a person through actions, words and belongings. You make the inference.",
+   "Setting includes social rules as well as place. It can limit choices or force a confrontation.",
+   "A dynamic character changes inside, while a static one stays the same. A foil's contrast highlights the main character.",
+   "An ending can change how earlier scenes read, so go back and reread them with it in mind."
+  ],
+  "example": {
+   "problem": "\"Before his brother arrived, Owen took down the sailing trophies and left their nails in the wall.\" What does this suggest about Owen?",
+   "solution": "1. Action: he hides the trophies only because his brother is coming.\n2. So they matter between the two of them. Perhaps his winning still hurts his brother.\n3. He leaves the nails, so he plans to put them back.\n4. Inference: he wants peace for the visit but has not given up his pride."
+  },
+  "watchOut": "Choose the inference the detail supports, not the most dramatic one. If you cannot point to words that show it, leave it out."
+ },
+ "englit-short-fiction-2": {
+  "title": "Short fiction: conflict, structure and irony",
+  "lessons": [
+   "englit-plot-conflict-theme",
+   "englit-narrative-complexity"
+  ],
+  "points": [
+   "The inciting incident starts the conflict. Rising action raises the stakes, the climax turns it, and falling action shows the results.",
+   "Conflict can be with oneself, another person, society or nature.",
+   "Situational irony is an outcome opposite to what you expect. Verbal irony says the opposite of what is meant. In dramatic irony, readers know what a character does not.",
+   "An epiphany is a sudden new understanding.",
+   "With an open ending, claim what the text supports and admit what it leaves open."
+  ],
+  "example": {
+   "problem": "A locksmith who brags that no door can keep him out spends the last scene outside his daughter's house, waiting for her to let him in. What kind of irony is this, and what does it show?",
+   "solution": "1. We expect a locksmith to open any door.\n2. The outcome is the reverse: this one he cannot open. That is situational irony.\n3. The real barrier is his daughter's choice, not a lock.\n4. So the irony shows that skill and pride cannot force forgiveness."
+  },
+  "watchOut": "Bad luck is not automatically irony. Look for a gap between what is expected, said or known and what is true."
+ },
+ "englit-short-fiction-3": {
+  "title": "Short fiction: motif, tone and theme",
+  "lessons": [
+   "englit-symbol-motif-fiction",
+   "englit-plot-conflict-theme"
+  ],
+  "points": [
+   "A motif is an image, phrase or idea that keeps coming back and gains meaning. Track how it changes each time.",
+   "A theme is a full statement about life, not a topic. \"Pride\" is a topic. \"Pride can keep people from accepting help\" is a theme.",
+   "A shift in sentence length or word choice signals a shift in tone.",
+   "If the same words return in a new situation, ask what has changed around them.",
+   "For \"function\" questions, say what the paragraph does for the whole text."
+  ],
+  "example": {
+   "problem": "A red scarf is a birthday gift in scene one, a bandage in scene two, and lies folded in a drawer at the end. What motif reading fits all three?",
+   "solution": "1. Gift: the scarf stands for affection.\n2. Bandage: the affection becomes care in a crisis.\n3. Drawer: it is kept but no longer used.\n4. A reading that covers all three: love in this family becomes most active in trouble, and is then put away again."
+  },
+  "watchOut": "A theme that explains only the first scene is too small. Test it against the ending before you choose it."
+ },
+ "englit-character-setting": {
+  "title": "Character and setting in fiction and drama",
+  "lessons": [
+   "englit-character-setting"
+  ],
+  "points": [
+   "The best evidence of values is a choice that costs the character something.",
+   "In a play there is usually no narrator, so look at speech, action, props and stage directions.",
+   "When what a character says and what we see disagree, trust what we see and explain the gap.",
+   "Setting can add pressure, limit options or mirror a state of mind. Watch for what changes between acts.",
+   "Mood is the feeling a place gives the reader. A foil brings out a trait by contrast."
+  ],
+  "example": {
+   "problem": "Stage direction: \"Each time the phone rings, Dora turns up the radio.\" She tells her son, \"No one ever calls.\" What does the scene reveal?",
+   "solution": "1. The speech says nobody calls.\n2. The stage direction shows that somebody does, often.\n3. She covers the sound, so she is hiding the calls from her son.\n4. The contrast reveals secrecy and worry, not loneliness."
+  },
+  "watchOut": "Do not treat setting as background. Ask what would change in the conflict if it happened somewhere else."
+ },
+ "englit-narration-pov": {
+  "title": "Narration and point of view",
+  "lessons": [
+   "englit-narration-pov"
+  ],
+  "points": [
+   "First person uses \"I.\" Second person uses \"you.\" Third limited follows one mind, omniscient enters many, and objective reports only what can be seen and heard.",
+   "Point of view controls what readers can know. Ask what is left out and why.",
+   "An unreliable narrator gives an account that the story's own details contradict.",
+   "An older narrator looking back adds a second view to the young self in the scene.",
+   "A child narrator can report facts exactly and still miss what they mean."
+  ],
+  "example": {
+   "problem": "\"I never listen at doors,\" said Ruth. \"The conversation about the will simply happened to be very long, and my knees were quite sore after it.\" Is Ruth reliable?",
+   "solution": "1. Her claim: she does not listen at doors.\n2. Her details: she knows the topic and the length, and her knees hurt from kneeling.\n3. The details show she listened at the keyhole.\n4. She is unreliable about herself, and the gap is comic."
+  },
+  "watchOut": "A narrator can be wrong without lying. Children, grieving people and proud people often believe their own version."
+ },
+ "englit-narrative-perspective": {
+  "title": "Perspective, focalization and reliability",
+  "lessons": [
+   "englit-narrative-perspective",
+   "englit-narration-pov"
+  ],
+  "points": [
+   "Focalization means whose eyes and mind filter the events. A third-person story can still be limited to one character's view.",
+   "The filter shapes everything: a jealous character makes ordinary looks seem guilty.",
+   "To spot unreliability, compare the narrator's claims with the facts the story shows.",
+   "What a narrator skips or mentions only in passing can be the real subject.",
+   "The distance between the narrator's account and the truth is the interpretive gap. Explain what it reveals."
+  ],
+  "example": {
+   "problem": "A mill owner narrates a fire: \"We lost eleven looms and, I am told, a night watchman.\" What does the perspective reveal?",
+   "solution": "1. He counts the looms exactly.\n2. The man's death comes second, with \"I am told,\" as if it were a minor report.\n3. The order shows what he values.\n4. The story does not need to accuse him. His own sentence exposes his indifference, which is the story's point."
+  },
+  "watchOut": "The narrator's opinion is not the author's. When a narrator is cold or biased, the story may be criticizing exactly that."
+ },
+ "englit-symbol-motif-fiction": {
+  "title": "Symbol, motif and allegory",
+  "lessons": [
+   "englit-symbol-motif-fiction"
+  ],
+  "points": [
+   "A symbol is a concrete thing that also carries an idea. Its meaning comes from this story, not from a fixed list.",
+   "A motif repeats. When a symbol keeps coming back, its meaning can grow or change.",
+   "To read one, note each appearance, what is happening at the time, and what is different.",
+   "The best interpretation explains the whole pattern, including the final scene.",
+   "In an allegory, characters and events consistently stand for ideas."
+  ],
+  "example": {
+   "problem": "A widower winds his wife's clock every night. In the last chapter he forgets, and sleeps until noon. What does the clock suggest?",
+   "solution": "1. First pattern: winding it nightly keeps her routine alive.\n2. Change: he forgets.\n3. What surrounds the change: he finally sleeps well, so it is relief and not failure.\n4. Reading: the clock stands for his duty to grief, and letting it stop shows that the duty is easing."
+  },
+  "watchOut": "Rain does not always mean sadness. Use what happens around the object in this text to decide what it means."
+ },
+ "englit-prose-style-analysis": {
+  "title": "Analyzing prose style",
+  "lessons": [
+   "englit-prose-style-analysis"
+  ],
+  "points": [
+   "Style means diction, syntax, imagery and detail. Name the choice, quote it, then say what it does.",
+   "Connotation carries judgment: \"miserly\" blames, \"thrifty\" praises.",
+   "Repeated \"and\"s (polysyndeton) make effort feel endless. A short sentence after long ones sounds final. A delayed main clause lands with force.",
+   "Clinical words about suffering sound cold. Praise for something bad is usually ironic.",
+   "The prose essay is worth 6 points: 1 thesis, 4 evidence and commentary, 1 sophistication."
+  ],
+  "example": {
+   "problem": "\"The aunt dispensed affection on Sundays, between the soup and the fish.\" Analyze the style.",
+   "solution": "1. Diction: \"dispensed\" suits medicine or coins, not love.\n2. Detail: \"between the soup and the fish\" gives affection a fixed slot at the table.\n3. Together they make it look measured and scheduled.\n4. Commentary: the dry, exact wording presents a woman who treats love as a small duty."
+  },
+  "watchOut": "\"The author uses imagery\" is only a label. Say which image it is, and what it makes the reader understand."
+ },
+ "englit-poetry-1": {
+  "title": "Poetry: speaker, diction and imagery",
+  "lessons": [
+   "englit-figurative-language",
+   "englit-tone-speaker"
+  ],
+  "points": [
+   "The speaker is a voice the poet creates. Write \"the speaker,\" not the poet's name.",
+   "Diction carries connotation. \"Weathered\" suggests endurance, while \"wrinkled\" only describes.",
+   "Imagery appeals to the senses. Tactile images are about touch.",
+   "Look for patterns: when several images share a quality, say what they add up to.",
+   "When the words change, for example from bright to dim or from grand to plain, explain what that change shows about the speaker."
+  ],
+  "example": {
+   "problem": "\"The kitchen kept its yellow light, / its kettle hum, its steam; / I stood outside in borrowed boots / and did not break the dream.\" What do the images suggest?",
+   "solution": "1. Inside: yellow light, hum and steam are warm and alive.\n2. Outside: \"borrowed boots\" suggests the speaker has little and does not belong.\n3. \"Dream\" makes the room seem perfect and out of reach.\n4. Together the images show longing for a home the speaker feels shut out of."
+  },
+  "watchOut": "Paraphrase the lines first. Many wrong answers name a real device but misread what is literally happening."
+ },
+ "englit-poetry-2": {
+  "title": "Poetry: syntax, tone and shifts",
+  "lessons": [
+   "englit-tone-speaker",
+   "englit-sound-devices"
+  ],
+  "points": [
+   "Syntax is how words are arranged. Fragments can show stress, and a delayed main clause builds pressure.",
+   "Tone is the speaker's attitude. Find it in connotations, then choose an exact word, such as \"bitterly ironic\" instead of \"negative.\"",
+   "Too much reassurance or praise may mean the opposite.",
+   "Apostrophe is speaking to something that cannot answer, such as the sea.",
+   "When images conflict, treat it as a real tension. Both feelings can be true."
+  ],
+  "example": {
+   "problem": "\"The house is fine without you. / The stairs are fine. The sink is fine. / I have not been upstairs.\" What is the tone?",
+   "solution": "1. \"Fine\" three times sounds like someone trying to convince herself.\n2. The last line breaks the pattern: if she has not been upstairs, she cannot know the stairs are fine.\n3. So the calm is an act.\n4. The tone is falsely composed, with grief under it."
+  },
+  "watchOut": "Do not stop at the surface meaning of cheerful words. Check whether the details agree with them."
+ },
+ "englit-poetic-structure-form": {
+  "title": "Poetic structure and form",
+  "lessons": [
+   "englit-poetic-structure-form"
+  ],
+  "points": [
+   "The volta is the turn in thought or feeling. In many sonnets it comes at line 9 or at the final couplet. \"But\" and \"yet\" are clues.",
+   "Enjambment runs past the line end, and the break can briefly suggest a different meaning. A caesura is a pause inside a line.",
+   "A refrain means something new when the situation around it changes.",
+   "When a poem breaks its own pattern of rhyme, meter or line length, ask what is happening at that point.",
+   "Always connect form to content."
+  ],
+  "example": {
+   "problem": "\"My father taught me how to leave / the light on for the late.\" How does the line break affect the meaning?",
+   "solution": "1. Stop at the break: \"how to leave\" sounds as if he taught the speaker to go away.\n2. Read on: it is how to leave the light on, an act of welcome.\n3. The break makes us feel abandonment and then corrects it.\n4. Both ideas stay in the lines, so care and absence are linked."
+  },
+  "watchOut": "Naming the form earns little. Explain why a strict or broken form suits this subject."
+ },
+ "englit-sound-devices": {
+  "title": "Sound devices and rhythm",
+  "lessons": [
+   "englit-sound-devices"
+  ],
+  "points": [
+   "Alliteration repeats first consonants. Assonance repeats vowel sounds inside words. Consonance repeats consonants, often at the ends.",
+   "Onomatopoeia imitates a noise, as in \"hiss.\"",
+   "Hard sounds (k, t, g) can feel harsh. Soft ones (l, m, s) can feel calm or sly, depending on the subject.",
+   "Iambic meter goes unstressed, stressed. A line that breaks the meter draws attention to its moment.",
+   "Listen for sound, not spelling. Commentary links the sound to what the line describes."
+  ],
+  "example": {
+   "problem": "\"The tick and tack of the track ran on, / then low and slow came the morning home.\" What does the change in sound do?",
+   "solution": "1. Line one is full of short, hard t and k sounds. It copies the rattle of a train.\n2. Line two has long o sounds: low, slow, home.\n3. The pace drops as the trip ends.\n4. So the sound moves from noisy travel to rest."
+  },
+  "watchOut": "A sound has no fixed meaning. An s can be gentle at the beach and threatening near a snake, so use the context."
+ },
+ "englit-figurative-language": {
+  "title": "Figurative language",
+  "lessons": [
+   "englit-figurative-language"
+  ],
+  "points": [
+   "A simile uses \"like\" or \"as.\" A metaphor says one thing is another. Personification gives human traits to things.",
+   "A conceit is one elaborate comparison carried through many lines. An allusion refers to a known person, story or event. Synecdoche uses a part for the whole.",
+   "To interpret, list what the image suggests, then match those qualities to the subject.",
+   "When a comparison changes later on, the change shows a new attitude.",
+   "Commentary explains why this comparison and not another."
+  ],
+  "example": {
+   "problem": "\"Her apology was a coat two sizes too large.\" What does the metaphor suggest?",
+   "solution": "1. A coat covers and warms, so the apology does offer something.\n2. \"Two sizes too large\" means it does not fit. It was bigger than the situation needed, or made for someone else.\n3. The speaker wears it awkwardly.\n4. Reading: the apology is generous but feels excessive or not quite sincere."
+  },
+  "watchOut": "Use all of the image. If your reading ignores an important word, such as \"too large,\" it is incomplete."
+ },
+ "englit-tone-speaker": {
+  "title": "Tone, speaker and attitude",
+  "lessons": [
+   "englit-tone-speaker"
+  ],
+  "points": [
+   "Tone is the speaker's attitude. Mood is what the reader feels.",
+   "Ask who is speaking, to whom, and how they are related. A guard, a child and a widow would each tell the same event differently.",
+   "Precise tone words often hold two feelings, such as \"guilty yet defiant.\"",
+   "Look for a shift at \"but,\" \"still\" or \"yet,\" or where the sentences change shape. Say what it moves from and to.",
+   "Polite words about something terrible usually signal irony."
+  ],
+  "example": {
+   "problem": "\"Thank you for the flowers, Captain. / They arrived the same week he did not.\" What is the tone?",
+   "solution": "1. Line one is polite and formal.\n2. Line two sets the flowers' arrival against a man who never came home.\n3. The matching structure turns the thanks into an accusation.\n4. The tone is controlled and bitter: courteous words over anger and grief."
+  },
+  "watchOut": "Choose the tone word that fits both the opening and the ending. A word that fits only the first lines misses the shift."
+ },
+ "englit-complex-poetic-analysis": {
+  "title": "Analyzing a whole poem",
+  "lessons": [
+   "englit-complex-poetic-analysis"
+  ],
+  "points": [
+   "Work in order: paraphrase who speaks, to whom and about what. Then notice devices, then ask \"so what?\"",
+   "Apostrophe addresses something absent or unable to answer. Metonymy names a thing by something linked to it. A paradox seems contradictory but holds a truth.",
+   "Stress, pauses and harsh or smooth sounds can act out the meaning.",
+   "In a dramatic monologue, the speaker is a character, and his words may reveal more than he intends.",
+   "The best thesis joins technique, effect and meaning."
+  ],
+  "example": {
+   "problem": "A speaker boasts, \"I keep no grudge. I keep a list.\" Write a claim that joins technique, effect and meaning.",
+   "solution": "1. Technique: two short parallel sentences, with \"grudge\" replaced by \"list.\"\n2. Effect: the second sentence undoes the first, since a list of wrongs is a grudge.\n3. Meaning: he does not see his own bitterness.\n4. Claim: \"The parallel denial and admission let the speaker expose the resentment he claims to have outgrown.\""
+  },
+  "watchOut": "If your sentence would still be true of a hundred other poems, it is not analysis yet. Name what happens in this one."
+ },
+ "englit-longer-fiction": {
+  "title": "Novels: character arcs and structure",
+  "lessons": [
+   "englit-plot-conflict-theme",
+   "englit-character-setting"
+  ],
+  "points": [
+   "A character arc is how someone's values change across the whole book. Compare choices at the beginning, middle and end. No change can also be the point.",
+   "A theme must fit the pattern of the entire novel, not one chapter.",
+   "Structure shapes meaning: alternating narrators correct each other, and starting with the ending adds irony.",
+   "Know these terms: Bildungsroman (growing up), epistolary (letters), frame narrative (a story inside a story), archetype (a figure found in many cultures).",
+   "In essays, use specific scenes."
+  ],
+  "example": {
+   "problem": "In chapter 2, Teo refuses to lend his bike. In chapter 20 he gives it away, then walks home in the rain, smiling. How would you describe his arc?",
+   "solution": "1. Early choice: he protects what he owns.\n2. Late choice: he gives up the same object, at a cost.\n3. His smile shows that he values the giving.\n4. Arc: from guarding his things to finding worth in generosity. The repeated bike makes the change visible."
+  },
+  "watchOut": "Plot summary is not analysis. Say what a scene shows about the character's values, not only what happened."
+ },
+ "englit-longer-fiction-2": {
+  "title": "Novels: subplots, foreshadowing and motif",
+  "lessons": [
+   "englit-narrative-complexity",
+   "englit-symbol-motif-fiction"
+  ],
+  "points": [
+   "A subplot echoes, contrasts with or complicates the main plot. Compare the characters' motives.",
+   "Foreshadowing hints at later events. A red herring is a clue that misleads on purpose.",
+   "If we already know what will happen, the tension moves to how and why.",
+   "Each time a motif returns, ask what is new. A change in the last chapter often marks a change in the character.",
+   "An ending can settle things by an action instead of words, and it may settle only part of them."
+  ],
+  "example": {
+   "problem": "A banker hides his losses from his wife. In a subplot, the cook admits to the family that she broke an old bowl, and she is forgiven. What does the subplot do?",
+   "solution": "1. Shared idea: both characters have something to confess.\n2. Difference: the cook tells the truth about a small loss, and the banker hides a large one.\n3. The forgiveness shows what honesty might have brought him.\n4. So the subplot is a contrast that makes his silence look like a choice."
+  },
+  "watchOut": "Do not treat a subplot as filler. Ask what the main plot would lose if it were cut."
+ },
+ "englit-dramatic-structure": {
+  "title": "Dramatic structure and stage terms",
+  "lessons": [
+   "englit-dramatic-structure"
+  ],
+  "points": [
+   "Exposition gives the background, the turning point changes everything after it, and the resolution settles the conflict.",
+   "A soliloquy is spoken alone onstage. An aside is a short remark that other characters do not hear.",
+   "Dramatic irony comes from the audience knowing more than a character. It creates dread or comedy.",
+   "Hamartia is the hero's flaw or error. Catharsis is the release of pity and fear at the end.",
+   "Stage directions and props carry meaning, so read them closely."
+  ],
+  "example": {
+   "problem": "The audience sees Lena burn her brother's letter. In the next scene he says, \"At least you would never keep anything from me.\" What is the effect?",
+   "solution": "1. The audience saw the burning, but the brother did not.\n2. His line shows complete trust that we know is misplaced.\n3. That is dramatic irony.\n4. The line becomes painful, and the tension shifts to when he will find out."
+  },
+  "watchOut": "Do not mix up an aside and a soliloquy. If others are onstage and cannot hear a brief remark, it is an aside."
+ },
+ "englit-narrative-complexity": {
+  "title": "Ambiguity and complexity",
+  "lessons": [
+   "englit-narrative-complexity"
+  ],
+  "points": [
+   "Ambiguity means the text supports more than one reasonable reading. Argue for one and admit what stays open.",
+   "When a character's words and actions disagree, explain the conflict instead of picking one side.",
+   "Several versions of one event suggest that truth depends on who is telling it.",
+   "A paradox seems to contradict itself but makes sense when you think about it.",
+   "To add complexity, use \"though\" or \"may\": \"Though he resents her, he keeps her letters.\""
+  ],
+  "example": {
+   "problem": "At the end, Ines packs a suitcase, sets it by the door, and then waters the plants. Write a careful claim about the ending.",
+   "solution": "1. The suitcase points to leaving.\n2. Watering the plants points to staying, or at least to caring for the place.\n3. The text never shows her go.\n4. Claim: \"Though the packed suitcase suggests Ines is ready to leave, her care for the plants shows how strongly the house still holds her.\""
+  },
+  "watchOut": "Ambiguous does not mean anything goes. Every reading still needs details from the text to support it."
+ },
+ "englit-plot-conflict-theme": {
+  "title": "Plot, conflict and theme",
+  "lessons": [
+   "englit-plot-conflict-theme"
+  ],
+  "points": [
+   "Plot is events linked by cause: exposition, rising action, climax, falling action, resolution.",
+   "An outside conflict often forces an inside one. Ask what the character must choose.",
+   "What a character gives up, and what happens next, points to the theme.",
+   "A theme is a claim about people, specific enough to argue about. Avoid sayings such as \"hard work pays off.\"",
+   "Order matters. A fact held back until late can change how we judge what came before."
+  ],
+  "example": {
+   "problem": "A runner trains for years to beat her sister. She wins, and her sister moves away. The trophy stays in its box. State a theme.",
+   "solution": "1. Conflict: she wants to beat her sister.\n2. Outcome: she wins but loses the person the race was about.\n3. The boxed trophy shows the win gives her no joy.\n4. Theme: winning a rivalry can destroy the relationship that gave it meaning."
+  },
+  "watchOut": "A victory is not always a happy ending. Check the last image before deciding what the story says about winning."
+ },
+ "englit-social-commentary-drama": {
+  "title": "Satire and social commentary",
+  "lessons": [
+   "englit-social-commentary-drama"
+  ],
+  "points": [
+   "Satire uses irony and exaggeration to criticize people or institutions. Ask who or what is the target.",
+   "Parody makes fun of a style by imitating it.",
+   "Staging shows power: who sits, who speaks, who holds the key, who is ignored.",
+   "Two scenes placed side by side can expose a gap between public words and private acts.",
+   "When a character with little power starts to answer back, the balance is shifting. Say what the play suggests about society."
+  ],
+  "example": {
+   "problem": "In a play, a hospital director celebrates \"zero complaints\" while a nurse seals the complaint box with tape. What is being criticized?",
+   "solution": "1. The boast: there are no complaints.\n2. The staging: people are kept from making any.\n3. The gap between them is ironic, and it is exaggerated for effect.\n4. Target: leaders who control the numbers instead of fixing the problems."
+  },
+  "watchOut": "Satire rarely means what it says. If a speaker praises something cruel or silly, look for what the writer is attacking."
+ },
+ "englit-essay-writing": {
+  "title": "Writing the AP Lit essays",
+  "lessons": [
+   "englit-essay-writing"
+  ],
+  "points": [
+   "You have 120 minutes for three essays: poetry, prose and literary argument. Plan about 40 minutes each, starting with reading and planning.",
+   "Each is worth 6 points: thesis 1, evidence and commentary 4, sophistication 1.",
+   "A thesis must be a claim someone could dispute, not a fact or a summary.",
+   "Use short quotations, introduce them, and explain each one. Build your claims in a logical order.",
+   "Sophistication comes from complexity throughout the essay, not one grand final sentence."
+  ],
+  "example": {
+   "problem": "Passage detail: a father irons a shirt for a job interview that he does not get. Turn \"The father irons a shirt\" into a thesis.",
+   "solution": "1. The sentence is plot, so nobody could dispute it.\n2. Ask what the act shows: care, hope and dignity.\n3. Add the outcome: he keeps that dignity even though he fails.\n4. Thesis: \"Through the father's careful ironing, the passage presents dignity as something he makes for himself, not something a job gives him.\""
+  },
+  "watchOut": "If time runs short, write a thesis and one explained paragraph for the last essay. A blank essay earns nothing."
+ }
+}

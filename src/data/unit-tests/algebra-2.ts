@@ -1,4 +1,7 @@
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/algebra-2.json'
+import explanations from '@/data/unit-tests/explanations/algebra-2.json'
 
 /**
  * Algebra 2 unit tests.
@@ -65,7 +68,7 @@ const pool: UnitPoolQuestion[] = [
   eq('linear-systems-alg2', 'Adult tickets cost $\\$10$, child $\\$6$. 20 tickets sold for $\\$152$. Adults?', ['$8$', '$12$', '$10$', '$6$'], '$10a + 6(20-a) = 152$.'),
   eq('inequalities-alg2', 'The region above a dashed line $y = x$ represents:', ['$y > x$', '$y \\geq x$', '$y < x$', '$y \\leq x$'], 'Dashed excludes the boundary.'),
   eq('absolute-value-alg2', 'The graph of $y = -|x|$ opens:', ['Downward', 'Upward', 'Left', 'Right'], 'The negative reflects it over the $x$-axis.'),
-  eq('linear-systems-alg2', 'Solve: $5x + 2y = 20$, $x = 2y$.', ['$x = 5, y = 2.5$', '$x = 4, y = 2$', '$x = 2, y = 1$', '$x = 10, y = 5$'], '$5(2y) + 2y = 20$ gives $y = 2.5$.'),
+  eq('linear-systems-alg2', 'Solve: $5x + 2y = 20$, $x = 2y$.', ['$x = \\frac{10}{3}, y = \\frac{5}{3}$', '$x = 4, y = 2$', '$x = 5, y = \\frac{5}{2}$', '$x = 10, y = 5$'], '$5(2y) + 2y = 12y = 20$ gives $y = \\frac{5}{3}$.'),
   eq('inequalities-alg2', 'Which value satisfies $2x - 3 < 7$?', ['$4$', '$5$', '$6$', '$7$'], 'The solution is $x < 5$.'),
 
   // ═══════ UNIT 2: Quadratics & Complex Numbers ═══════
@@ -334,6 +337,5 @@ export const ALGEBRA_2_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Algebra 2',
   unitTestRoute: '/algebra2-unit-tests',
   units: ALGEBRA_2_UNITS,
-  pool,
-  reviewHrefBase: '/courses/algebra-2',
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

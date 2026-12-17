@@ -1,0 +1,547 @@
+{
+ "lipids": {
+  "title": "Lipids",
+  "lessons": [
+   "lipids",
+   "cell-membrane-transport"
+  ],
+  "points": [
+   "Lipids are grouped by one property: they are hydrophobic. They are not true polymers.",
+   "A triglyceride is 1 glycerol plus 3 fatty acids. It takes 3 water molecules to break it apart. Fats hold more energy per gram than carbohydrates and also insulate.",
+   "Saturated tails have no C=C bonds, are straight, pack tightly, and are solid at room temperature. Unsaturated tails are kinked and stay fluid.",
+   "Phospholipids have a polar head and two nonpolar tails, so they form bilayers in water.",
+   "Steroids, such as cholesterol and some hormones, pass through membranes."
+  ],
+  "example": {
+   "problem": "A fish species lives in two lakes, one at 4 °C and one at 22 °C. Which population likely has more unsaturated fatty acids in its membranes?",
+   "solution": "Cold makes membranes stiff, because tails move less and pack closer. Unsaturated tails have kinks that keep them apart. So the fish at 4 °C needs more unsaturated tails to keep its membranes fluid enough to work."
+  },
+  "watchOut": "Unsaturated means the tail has C=C double bonds, so it holds fewer hydrogens. It does not mean \"missing\" something that makes it solid. Kinks make it more liquid."
+ },
+ "carbohydrates": {
+  "title": "Carbohydrates",
+  "lessons": [
+   "carbohydrates",
+   "lipids"
+  ],
+  "points": [
+   "Monosaccharides like glucose (C₆H₁₂O₆) join by dehydration synthesis, which releases one water per bond. Hydrolysis adds one water per bond to break them.",
+   "A chain of $n$ sugars has $n - 1$ bonds, so full hydrolysis uses $n - 1$ waters.",
+   "Storage: starch in plants, glycogen in animals. Glycogen is highly branched, so glucose comes off many ends fast.",
+   "Structure: cellulose in plant walls, chitin in fungi and insects. Their straight chains bundle into fibers.",
+   "Enzymes fit a certain bond shape, which is why we digest starch but not cellulose."
+  ],
+  "example": {
+   "problem": "An unbranched chain of 250 glucose units is cut into pieces that are 2 units long. How many water molecules are used?",
+   "solution": "The chain has 249 bonds. The result is 125 pairs, and each pair still has 1 bond, so 125 bonds remain. Broken bonds: 249 − 125 = 124. Each broken bond uses 1 water, so 124 water molecules."
+  },
+  "watchOut": "Starch and cellulose are both made only of glucose. The difference is how the glucose units are linked, not which monomer they use."
+ },
+ "water-properties": {
+  "title": "Water and the molecules of life",
+  "lessons": [
+   "water-properties",
+   "proteins",
+   "enzymes-metabolism"
+  ],
+  "points": [
+   "Water is polar, so its molecules form hydrogen bonds. Cohesion is water sticking to water. Adhesion is water sticking to other surfaces.",
+   "Transpiration from leaves pulls a connected column of water up the xylem. Guard cells open and close stomata.",
+   "High specific heat keeps temperature steady. High heat of vaporization means evaporation cools.",
+   "Water dissolves ions and polar molecules. Its oxygen side faces positive ions.",
+   "Dehydration synthesis builds polymers and releases water. Hydrolysis breaks them. Proteins contain N, and nucleic acids contain N and P."
+  ],
+  "example": {
+   "problem": "A 50 g block of metal and 50 g of water each absorb the same heat. The metal warms by 40 °C and the water by 4 °C. Why?",
+   "solution": "In water, much of the added energy goes into breaking hydrogen bonds before the molecules can speed up. Temperature measures how fast molecules move, so it rises only a little. That is high specific heat. The metal has no hydrogen bonds to break."
+  },
+  "watchOut": "Hydrogen bonds are between water molecules. The bonds inside one water molecule are polar covalent, and evaporation does not break those."
+ },
+ "proteins": {
+  "title": "Proteins",
+  "lessons": [
+   "proteins",
+   "enzymes-metabolism",
+   "translation"
+  ],
+  "points": [
+   "Amino acids join by peptide bonds. A chain of $n$ amino acids has $n - 1$ peptide bonds.",
+   "Primary is the sequence. Secondary is helices and sheets from backbone hydrogen bonds. Tertiary is the 3D fold from R-group interactions. Quaternary is two or more chains together.",
+   "Nonpolar R groups hide from water. Charged and polar ones face it, or form ionic and hydrogen bonds.",
+   "Heat, pH and salt disrupt the fold (denaturation) but leave the sequence alone.",
+   "The sequence sets the fold, and the fold sets the function."
+  ],
+  "example": {
+   "problem": "A mutation swaps a nonpolar amino acid in the core of an enzyme for a different nonpolar one of similar size. Is the enzyme likely to lose function?",
+   "solution": "Probably not. The core is held together by nonpolar R groups staying away from water. The new R group is also nonpolar and fits the same space, so the fold and the active site should stay about the same. A charged R group there would be much more harmful."
+  },
+  "watchOut": "Denaturing a protein does not break peptide bonds. Only hydrolysis or a mutation changes the primary structure."
+ },
+ "nucleic-acids": {
+  "title": "Nucleic acids",
+  "lessons": [
+   "nucleic-acids",
+   "dna-replication"
+  ],
+  "points": [
+   "A nucleotide is a five-carbon sugar, a phosphate and a nitrogenous base. DNA has deoxyribose and T. RNA has ribose and U.",
+   "Double-stranded DNA: A = T and G = C. If A and T differ, the DNA is single-stranded.",
+   "The strands run in opposite directions. Write the complement, then read it backward to get 5′ to 3′.",
+   "New nucleotides are added to the 3′ end.",
+   "mRNA carries a copy of the message, tRNA brings amino acids, and rRNA makes up ribosomes."
+  ],
+  "example": {
+   "problem": "A double-stranded DNA sample is 23% guanine. What percent is adenine?",
+   "solution": "G pairs with C, so C is also 23%. Together they make 46%. The remaining 54% is split evenly between A and T, so adenine is 27%."
+  },
+  "watchOut": "When you write a complementary strand, check the direction. The partner of 5′-ATG-3′ is 5′-CAT-3′, not 5′-TAC-3′."
+ },
+ "cell-organelles": {
+  "title": "Organelles",
+  "lessons": [
+   "cell-organelles",
+   "prokaryotic-eukaryotic-cells"
+  ],
+  "points": [
+   "Secretion path: rough ER, Golgi, vesicle, plasma membrane. Free ribosomes make proteins that stay in the cytosol.",
+   "Smooth ER makes lipids and detoxifies. Lysosomes digest. The nucleolus makes rRNA. The large central vacuole keeps plant cells firm.",
+   "Folded inner mitochondrial membranes add surface for ATP synthesis. The light reactions are on thylakoids.",
+   "Nucleus, mitochondria and chloroplasts have two membranes.",
+   "All cells have ribosomes, cytoplasm, DNA and a plasma membrane. Prokaryotes have no nucleus."
+  ],
+  "example": {
+   "problem": "A toxin stops vesicles from leaving the Golgi. What happens to an antibody the cell normally secretes?",
+   "solution": "Antibodies are made on the rough ER and moved to the Golgi, so those steps still happen. They cannot be packed into vesicles that reach the plasma membrane. The antibody builds up in the Golgi and none is released."
+  },
+  "watchOut": "Mitochondria and chloroplasts are not part of the endomembrane system. They have their own DNA and ribosomes, and they do not trade vesicles with the ER."
+ },
+ "cell-membrane-transport": {
+  "title": "Membrane transport and water potential",
+  "lessons": [
+   "cell-membrane-transport",
+   "cell-organelles"
+  ],
+  "points": [
+   "Small nonpolar molecules (O₂, CO₂) cross the bilayer directly. Ions and polar molecules need a protein.",
+   "Passive transport goes down the gradient with no ATP. Active transport goes against it. Secondary active transport uses an ion gradient that a pump built.",
+   "Water moves toward the hypertonic side, or from higher to lower $\\Psi$. $\\Psi = \\Psi_s + \\Psi_p$ and $\\Psi_s = -iCRT$.",
+   "Carrier rates level off when all carriers are busy. Diffusion through the bilayer does not.",
+   "Endocytosis and exocytosis use vesicles and energy."
+  ],
+  "example": {
+   "problem": "A plant cell has $\\Psi_s = -0.9$ MPa and $\\Psi_p = 0.3$ MPa. It sits in an open beaker of solution with $\\Psi_s = -0.4$ MPa. Which way does water move?",
+   "solution": "Cell: $\\Psi = -0.9 + 0.3 = -0.6$ MPa. An open beaker has no pressure, so its $\\Psi = -0.4$ MPa. Water moves from higher to lower water potential. Since $-0.4$ is higher than $-0.6$, water moves into the cell."
+  },
+  "watchOut": "With negative numbers, the one closer to zero is higher. $-0.3$ MPa is higher than $-0.8$ MPa, so water leaves the $-0.3$ side."
+ },
+ "transcription-rna-processing": {
+  "title": "Transcription and RNA processing",
+  "lessons": [
+   "transcription-rna-processing",
+   "translation",
+   "dna-replication"
+  ],
+  "points": [
+   "RNA polymerase reads the template strand 3′ to 5′ and builds mRNA 5′ to 3′, with U in place of T. It needs no primer.",
+   "Eukaryotes add a 5′ cap and poly-A tail, which protect the mRNA and help ribosomes bind. Introns are cut out and exons joined.",
+   "Alternative splicing keeps different exons, so one gene can give several proteins.",
+   "Silent: same amino acid. Missense: one changed. Nonsense: early stop. Frameshift: insertion or deletion not in threes.",
+   "Retroviruses copy RNA into DNA with reverse transcriptase."
+  ],
+  "example": {
+   "problem": "The coding strand of a gene reads 5′-ATGGCT-3′. Write the mRNA.",
+   "solution": "The coding strand has the same sequence as the mRNA, except that T becomes U. So the mRNA is 5′-AUGGCU-3′. To check, the template is 3′-TACCGA-5′, and pairing RNA bases with it gives the same answer."
+  },
+  "watchOut": "Find out which strand you were given. Template strand: take the complement. Coding strand: just change T to U."
+ },
+ "prokaryotic-eukaryotic-cells": {
+  "title": "Cell size, prokaryotes and endosymbiosis",
+  "lessons": [
+   "prokaryotic-eukaryotic-cells",
+   "cell-organelles"
+  ],
+  "points": [
+   "For a cube with side $s$, SA:V is $\\frac{6s^2}{s^3} = \\frac{6}{s}$. Bigger cells have lower ratios. Halving the side doubles the ratio.",
+   "A high ratio moves materials faster, and loses heat faster in small animals. Flat or folded shapes raise it.",
+   "Compartments let eukaryotic cells keep different conditions, such as acid in lysosomes, in separate places.",
+   "Endosymbiosis: mitochondria and chloroplasts came from engulfed bacteria. Evidence: own circular DNA, bacteria-like ribosomes, double membrane.",
+   "Archaea are prokaryotes without peptidoglycan, and are closer to eukaryotes than bacteria are."
+  ],
+  "example": {
+   "problem": "Compare the SA:V ratio of a cube-shaped cell with 3 μm sides to one with 12 μm sides.",
+   "solution": "Use $\\frac{6}{s}$. For 3 μm the ratio is $\\frac63 = 2$. For 12 μm it is $\\frac{6}{12} = 0.5$. The small cell has 4 times the ratio, so each part of its volume has more membrane to serve it."
+  },
+  "watchOut": "A larger cell does have more surface area. The ratio is what falls, because volume grows faster than surface."
+ },
+ "cellular-respiration": {
+  "title": "Cellular respiration",
+  "lessons": [
+   "cellular-respiration",
+   "photosynthesis"
+  ],
+  "points": [
+   "Glycolysis (cytoplasm): 2 net ATP, NADH, pyruvate. Citric acid cycle (matrix): CO₂, NADH, FADH₂, a little ATP.",
+   "The electron transport chain (inner membrane) passes electrons to O₂, forming water, and pumps H⁺ into the intermembrane space.",
+   "H⁺ flows back through ATP synthase, which makes most of the ATP.",
+   "No oxygen: fermentation remakes NAD⁺ so glycolysis can continue, with only 2 ATP per glucose.",
+   "Anaerobic respiration still uses a chain, but with another final acceptor such as nitrate."
+  ],
+  "example": {
+   "problem": "A chemical makes the inner mitochondrial membrane leaky to H⁺. Electron transport still runs. What happens to ATP, oxygen use and heat?",
+   "solution": "H⁺ leaks back without passing through ATP synthase, so ATP production drops. The chain no longer pushes against a steep gradient, so it keeps running and O₂ use stays high or rises. The energy in the gradient is released as heat."
+  },
+  "watchOut": "Oxygen does not make ATP directly, and it is not used in glycolysis or the citric acid cycle. Its job is to take electrons at the end of the chain."
+ },
+ "photosynthesis": {
+  "title": "Photosynthesis",
+  "lessons": [
+   "photosynthesis",
+   "cellular-respiration"
+  ],
+  "points": [
+   "Light reactions (thylakoid membrane): split water, release O₂, make ATP and NADPH.",
+   "Calvin cycle (stroma): uses ATP and NADPH to turn CO₂ into sugar, then returns ADP and NADP⁺.",
+   "Electron flow pumps H⁺ into the thylakoid space. ATP synthase uses that gradient. Photosystem I makes NADPH.",
+   "Plants also respire all the time. Gross photosynthesis = net + respiration.",
+   "The rate levels off when another factor, such as CO₂, becomes limiting. High heat denatures enzymes. Chlorophyll absorbs blue and red best."
+  ],
+  "example": {
+   "problem": "In the dark a leaf takes up 3 μmol O₂ per hour. In bright light it gives off 11 μmol O₂ per hour. What is its gross rate of O₂ production?",
+   "solution": "The light value is net: photosynthesis minus respiration. Respiration uses 3 μmol per hour the whole time. So gross = 11 + 3 = 14 μmol O₂ per hour."
+  },
+  "watchOut": "The O₂ comes from water, not from CO₂. The carbon in sugar comes from CO₂. Keep those two paths separate."
+ },
+ "enzymes-metabolism": {
+  "title": "How enzymes work",
+  "lessons": [
+   "enzymes-metabolism",
+   "enzyme-kinetics"
+  ],
+  "points": [
+   "Enzymes lower activation energy. They add no energy, are not used up, and do not change how much product there is at equilibrium.",
+   "The substrate must match the active site in shape and charge.",
+   "Cofactors (metal ions like Zn²⁺) and coenzymes (organic, like NAD⁺, often from vitamins) are needed by some enzymes.",
+   "Feedback inhibition: the end product shuts off an early enzyme, so nothing is wasted on intermediates.",
+   "If one enzyme is missing, its substrate builds up and everything after it is not made."
+  ],
+  "example": {
+   "problem": "In the pathway P → Q → R → S, S inhibits the enzyme that makes Q. A mutation stops the enzyme that turns R into S. What happens to R?",
+   "solution": "No S is made, so nothing inhibits the first enzyme and it keeps running. Q and R keep being produced, but R cannot be used. R builds up to a high level."
+  },
+  "watchOut": "On an energy diagram, only the peak changes with an enzyme. The energy of the reactants and products, and the difference between them, stays the same."
+ },
+ "cell-cycle-mitosis": {
+  "title": "Cell cycle and mitosis",
+  "lessons": [
+   "cell-cycle-mitosis",
+   "meiosis",
+   "cell-signaling"
+  ],
+  "points": [
+   "G₁ growth, S copies DNA, G₂ prepares, then M. Cells can leave for G₀.",
+   "After S phase, the chromosome number is the same but each has 2 chromatids. In anaphase the chromatids separate, so the count doubles for a moment.",
+   "Metaphase: line up. Anaphase: pull apart. Cytokinesis: furrow in animals, cell plate in plants.",
+   "Cyclin levels rise and fall and turn on Cdks, which phosphorylate targets. Checkpoints stop damaged cells.",
+   "Cancer: overactive growth genes (oncogenes) or lost brakes such as p53."
+  ],
+  "example": {
+   "problem": "In a tissue, 12 of 300 cells are in mitosis. The whole cell cycle takes 25 hours. About how long is mitosis?",
+   "solution": "The fraction of cells in a phase matches the fraction of time spent there. $\\frac{12}{300} = 0.04$. So mitosis takes about $0.04 \\times 25 = 1$ hour."
+  },
+  "watchOut": "Count chromosomes by centromeres, not chromatids. A 2n = 12 cell in G₂ has 12 chromosomes and 24 chromatids."
+ },
+ "cell-signaling": {
+  "title": "Cell signaling and feedback",
+  "lessons": [
+   "cell-signaling",
+   "cell-cycle-mitosis"
+  ],
+  "points": [
+   "Reception, transduction, response. Only cells with the right receptor respond.",
+   "Hydrophobic signals (steroids) enter the cell and change transcription. Others bind surface receptors and use relays such as G proteins, cAMP and kinases.",
+   "Cascades amplify: multiply the numbers at each step. Phosphatases and the breakdown of cAMP turn signals off.",
+   "To find where a mutation acts, ask what comes after it. A drug before a stuck-on step does nothing.",
+   "Negative feedback returns toward a set point. Positive feedback pushes further from it."
+  ],
+  "example": {
+   "problem": "A cell has a relay kinase that is always on. A drug blocks the hormone from binding its receptor. Does the response stop?",
+   "solution": "No. The kinase acts after the receptor, so it no longer needs a signal from it. Blocking the receptor changes only the steps before the kinase. To stop the response you would need a drug that acts on the kinase or on a later step."
+  },
+  "watchOut": "Positive feedback does not mean \"good.\" It means the response increases the original change, as in fruit ripening."
+ },
+ "meiosis": {
+  "title": "Meiosis",
+  "lessons": [
+   "meiosis",
+   "chromosomal-inheritance"
+  ],
+  "points": [
+   "Meiosis I separates homologous pairs, so cells become haploid. Meiosis II separates sister chromatids. The result is 4 haploid cells.",
+   "Crossing over (prophase I) swaps segments between homologs. Independent assortment (metaphase I) lines up each pair at random.",
+   "There are $2^n$ chromosome combinations per gamete, and $2^n \\times 2^n$ for a zygote.",
+   "Nondisjunction in meiosis I: all 4 gametes are abnormal ($n+1, n+1, n-1, n-1$). In one meiosis II cell: $n, n, n+1, n-1$.",
+   "Crossing over makes new combinations, not new alleles."
+  ],
+  "example": {
+   "problem": "A species has 2n = 14. What does a cell contain just after meiosis I, and how many chromosome combinations can its gametes have?",
+   "solution": "Here n = 7. After meiosis I each cell has 7 chromosomes, each still made of 2 chromatids, so it is haploid. The number of combinations is $2^7 = 128$, ignoring crossing over."
+  },
+  "watchOut": "Cells become haploid after meiosis I, not meiosis II. Meiosis II halves the DNA but leaves the chromosome number at n."
+ },
+ "mendelian-genetics": {
+  "title": "Mendelian genetics and data analysis",
+  "lessons": [
+   "mendelian-genetics",
+   "non-mendelian-genetics",
+   "chromosomal-inheritance"
+  ],
+  "points": [
+   "Aa × Aa gives 1:2:1 genotypes and 3:1 phenotypes. A test cross uses a homozygous recessive partner.",
+   "For unlinked genes, work out each gene alone, then multiply. \"At least one\" is 1 minus the chance of none.",
+   "Two affected parents with an unaffected child means the trait is dominant. X-linked recessive traits show up mostly in males.",
+   "$\\chi^2 = \\sum\\frac{(o-e)^2}{e}$. Below the critical value, do not reject the null.",
+   "In experiments, you change the independent variable, measure the dependent variable, and compare to a control."
+  ],
+  "example": {
+   "problem": "In the cross AaBb × AaBb, with unlinked genes, what fraction of offspring are A_bb in appearance (dominant for A, recessive for B)?",
+   "solution": "Do one gene at a time. Aa × Aa gives a dominant phenotype $\\frac34$ of the time. Bb × Bb gives bb $\\frac14$ of the time. Multiply: $\\frac34 \\times \\frac14 = \\frac{3}{16}$."
+  },
+  "watchOut": "If you already know the offspring looks dominant, drop aa from the count. The chance it is a carrier is $\\frac23$, not $\\frac12$."
+ },
+ "chromosomal-inheritance": {
+  "title": "Linkage, sex linkage and chromosome changes",
+  "lessons": [
+   "chromosomal-inheritance",
+   "meiosis",
+   "mendelian-genetics"
+  ],
+  "points": [
+   "Linked genes give many parental types and few recombinants. Map distance (cM) is $\\frac{\\text{recombinants}}{\\text{total}} \\times 100$.",
+   "To predict one recombinant class, take half the recombination frequency.",
+   "X-linked recessive: sons get their X from their mother. An affected father gives the allele to all daughters and no sons.",
+   "Mitochondrial and chloroplast genes come from the egg parent.",
+   "An extra chromosome gives about 1.5 times the gene product. Moving a gene can change how much it is expressed."
+  ],
+  "example": {
+   "problem": "A test cross gives 215 AB, 205 ab, 38 Ab and 42 aB offspring. How far apart are the genes?",
+   "solution": "The two big classes, AB and ab, are parental. The recombinants are 38 + 42 = 80. The total is 500. So the recombination frequency is $\\frac{80}{500} = 16\\%$, or 16 cM."
+  },
+  "watchOut": "The parental classes are the two largest ones, not always AB and ab. If the parent carried Ab on one chromosome, then Ab and aB are parental."
+ },
+ "non-mendelian-genetics": {
+  "title": "Beyond simple dominance",
+  "lessons": [
+   "non-mendelian-genetics",
+   "mendelian-genetics",
+   "chromosomal-inheritance"
+  ],
+  "points": [
+   "Incomplete dominance: the heterozygote is in between. Codominance: both traits show fully, like AB blood.",
+   "Epistasis: one gene hides another. Look for changed 9:3:3:1 ratios such as 9:3:4 or 12:3:1.",
+   "Polygenic: many genes add up. With $n$ genes, each with two additive alleles, there are $2n + 1$ phenotype classes.",
+   "Pleiotropy: one gene, several traits.",
+   "If the cross gives different results when you switch which parent is the mother, think organelle DNA or sex linkage. Environment can also change phenotype."
+  ],
+  "example": {
+   "problem": "A woman with type B blood (father type O) and a man with type AB blood have a child. What blood types are possible?",
+   "solution": "She got an i allele from her father, so she is Iᴮi. He is IᴬIᴮ. The children can be IᴬIᴮ (AB), Iᴬi (A), IᴮIᴮ (B) or Iᴮi (B). So the types are A, B and AB, but not O."
+  },
+  "watchOut": "In codominance you see both traits, not a blend. Pink from red and white is incomplete dominance. Red and white patches is codominance."
+ },
+ "gene-regulation": {
+  "title": "Gene regulation and biotechnology",
+  "lessons": [
+   "gene-regulation",
+   "transcription-rna-processing"
+  ],
+  "points": [
+   "lac operon: lactose removes the repressor, and low glucose lets CAP help. Highest when lactose is present and glucose is absent. trp operon: tryptophan turns the repressor on.",
+   "Eukaryotes: activators bind enhancers, often far away. Genes that share an enhancer sequence turn on together.",
+   "DNA methylation silences. Histone acetylation opens chromatin. The DNA sequence does not change.",
+   "miRNA blocks or destroys mRNA after transcription.",
+   "Biotech: PCR copies DNA, restriction enzymes cut it, gels separate by size, plasmids carry genes."
+  ],
+  "example": {
+   "problem": "An E. coli mutant makes a lac repressor that cannot bind lactose. How much does it transcribe the lac genes when only lactose is present?",
+   "solution": "Normally lactose changes the repressor so it falls off the operator. This repressor cannot bind lactose, so it stays on the operator. RNA polymerase is blocked, and the genes stay off even with lactose present and no glucose."
+  },
+  "watchOut": "Sort mutations into two kinds. A broken DNA site (operator, enhancer) affects only its own gene. A broken protein affects every gene it controls, and a good copy can replace it."
+ },
+ "dna-replication": {
+  "title": "DNA replication and DNA tools",
+  "lessons": [
+   "dna-replication",
+   "nucleic-acids",
+   "transcription-rna-processing"
+  ],
+  "points": [
+   "Semiconservative: each new molecule has one old strand and one new strand. After $g$ generations from 1 heavy molecule, 2 of the $2^g$ molecules still have an old strand.",
+   "DNA polymerase adds only to a 3′ end, so it needs an RNA primer. The leading strand is continuous. The lagging strand is made in Okazaki fragments, which ligase joins.",
+   "More G-C pairs means more heat to separate the strands.",
+   "PCR copies a target using primers and heating cycles. In a gel, DNA moves to the positive end and small pieces go farther."
+  ],
+  "example": {
+   "problem": "Ten heavy (¹⁵N) double-stranded DNA molecules replicate for 3 generations in ¹⁴N. What fraction of the molecules contain a heavy strand?",
+   "solution": "Ten molecules have 20 heavy strands, and each ends up in its own molecule, so 20 molecules contain one. The total is $10 \\times 2^3 = 80$. The fraction is $\\frac{20}{80} = \\frac14$."
+  },
+  "watchOut": "New strands always grow 5′ to 3′, on both the leading and lagging strands. The lagging strand is made in pieces, not in the other direction."
+ },
+ "translation": {
+  "title": "Translation",
+  "lessons": [
+   "translation",
+   "transcription-rna-processing",
+   "proteins"
+  ],
+  "points": [
+   "Ribosomes start at AUG and read three bases at a time to a stop codon. The stop codon adds no amino acid.",
+   "Number of amino acids = (bases from the A of AUG through the stop, divided by 3) minus 1.",
+   "A tRNA anticodon pairs antiparallel with the codon. The ribosome checks the anticodon, not the amino acid.",
+   "Redundant code: several codons can mean one amino acid, but each codon means only one.",
+   "Secreted proteins go rough ER, Golgi, vesicle. Chaperones help folding, and phosphate groups switch proteins on or off."
+  ],
+  "example": {
+   "problem": "The coding region of an mRNA, from AUG through the stop codon, is 456 nucleotides. How many amino acids are in the protein? What if codon 60 becomes a stop?",
+   "solution": "$456 \\div 3 = 152$ codons. One is the stop, so there are 151 amino acids. If codon 60 becomes a stop, translation ends there and only the first 59 amino acids are made."
+  },
+  "watchOut": "Do not count the stop codon as an amino acid. A premature stop at codon 60 gives 59 amino acids, not 60."
+ },
+ "natural-selection": {
+  "title": "Natural selection and Hardy-Weinberg",
+  "lessons": [
+   "natural-selection",
+   "natural-selection-adaptation",
+   "population-dynamics"
+  ],
+  "points": [
+   "Selection acts on phenotypes. Only inherited traits evolve. Fitness is reproductive success: survival × offspring.",
+   "Directional favors one extreme, stabilizing favors the middle, disruptive favors both extremes.",
+   "Drift (bottleneck, founder effect) is chance, and is strongest in small populations. Gene flow makes populations more alike.",
+   "Hardy-Weinberg: $p + q = 1$ and $p^2 + 2pq + q^2 = 1$. Start with the recessive phenotype: $q = \\sqrt{q^2}$.",
+   "Helping relatives can spread shared alleles. Taxis is directed movement, and kinesis is undirected."
+  ],
+  "example": {
+   "problem": "In a population in Hardy-Weinberg equilibrium, 9 of 225 mice show a recessive trait. About how many are heterozygous?",
+   "solution": "$q^2 = \\frac{9}{225} = 0.04$, so $q = 0.2$ and $p = 0.8$. Heterozygotes: $2pq = 2(0.8)(0.2) = 0.32$. Then $0.32 \\times 225 = 72$ mice."
+  },
+  "watchOut": "Individuals do not change because they need to. Mutations are random, and selection changes how common alleles are in the population."
+ },
+ "phylogeny-classification": {
+  "title": "Evidence for evolution and phylogenetic trees",
+  "lessons": [
+   "phylogeny-classification",
+   "speciation",
+   "natural-selection-adaptation"
+  ],
+  "points": [
+   "A node is a common ancestor. Two species are closer if their shared node is more recent. Branches can rotate at nodes without changing the tree.",
+   "Group by shared derived traits. A trait the out-group also has tells you nothing.",
+   "Fewest DNA differences means most closely related. Clock: differences ÷ time gives a rate, if the rate is constant.",
+   "Homologous: same ancestor. Analogous: similar from convergent evolution.",
+   "Early life: Miller-Urey made organic molecules, RNA can store information and catalyze, and organelles came from endosymbiosis."
+  ],
+  "example": {
+   "problem": "Species J and K split 12 million years ago and differ at 18 sites in a gene. J and L differ at 6 sites. When did J and L split, with a constant rate?",
+   "solution": "The rate is $\\frac{18}{12} = 1.5$ differences per million years. For 6 differences, $\\frac{6}{1.5} = 4$. So J and L split about 4 million years ago."
+  },
+  "watchOut": "Species next to each other at the tips are not always close relatives. Trace back to the shared node and see how recent it is."
+ },
+ "speciation": {
+  "title": "Speciation",
+  "lessons": [
+   "speciation",
+   "phylogeny-classification",
+   "natural-selection-adaptation"
+  ],
+  "points": [
+   "Biological species: groups that can interbreed in nature and leave fertile offspring. It does not work for asexual organisms or fossils.",
+   "Allopatric: a barrier splits the population. Sympatric: no barrier, as with polyploidy.",
+   "Prezygotic barriers stop mating or fertilization (habitat, timing, behavior, mechanical, gametic). Postzygotic barriers make hybrids weak or sterile.",
+   "A sterile hybrid can become fertile if its chromosomes double. Its gametes then have half the new number.",
+   "Adaptive radiation: one lineage quickly fills many open niches."
+  ],
+  "example": {
+   "problem": "Species A (2n = 12) and species B (2n = 20) form a hybrid whose chromosomes later double. How many chromosomes are in its body cells and its gametes?",
+   "solution": "The gametes have 6 and 10 chromosomes, so the hybrid has 16. Doubling gives 32 in body cells. Now every chromosome has a partner, so meiosis works, and each gamete has 16."
+  },
+  "watchOut": "Separation alone does not make new species. If the groups meet again and their hybrids are healthy and fertile, they are still one species."
+ },
+ "ecosystems-energy": {
+  "title": "Energy flow and nutrient cycles",
+  "lessons": [
+   "ecosystems-energy",
+   "community-ecology"
+  ],
+  "points": [
+   "About 10% of energy passes to each higher level, and the rest is lost mostly as heat. Efficiency = energy in the upper level ÷ energy in the lower level.",
+   "NPP = GPP − respiration. Light and dark bottles: light minus dark gives GPP.",
+   "Energy flows one way. Matter cycles. Decomposers return nutrients.",
+   "Bacteria fix N₂ into ammonia, and others turn it into nitrate. Phosphorus has no gas stage. Extra nutrients cause eutrophication.",
+   "Small endotherms use more energy per gram than large ones."
+  ],
+  "example": {
+   "problem": "Producers store 30,000 kJ/m² per year. The efficiency from producers to herbivores is 12%, and from herbivores to carnivores 8%. How much reaches the carnivores?",
+   "solution": "Herbivores: $30{,}000 \\times 0.12 = 3{,}600$. Carnivores: $3{,}600 \\times 0.08 = 288$. So 288 kJ/m² per year."
+  },
+  "watchOut": "Count transfers, not levels. Tertiary consumers are the fourth level, which is three transfers above producers."
+ },
+ "population-ecology": {
+  "title": "Population growth",
+  "lessons": [
+   "population-ecology",
+   "population-dynamics",
+   "community-ecology"
+  ],
+  "points": [
+   "Exponential: $\\frac{dN}{dt} = rN$. The per capita rate $r$ stays the same, and the curve is J-shaped.",
+   "Logistic: $\\frac{dN}{dt} = r_{max}N\\left(\\frac{K-N}{K}\\right)$. Growth is fastest at $N = \\frac{K}{2}$ and zero at $N = K$.",
+   "$r$ = (births − deaths) ÷ $N$. A negative $r$ means the population shrinks.",
+   "Density-dependent: disease, competition, food. Density-independent: freezes, fires, floods.",
+   "More resources raise $K$. Overshooting $K$ leads to a crash. Species with the same niche cannot coexist forever."
+  ],
+  "example": {
+   "problem": "A population has $r_{max} = 0.5$ per year and $K = 800$. Find its growth rate at $N = 200$.",
+   "solution": "$\\frac{dN}{dt} = 0.5(200)\\left(\\frac{800 - 200}{800}\\right) = 100(0.75) = 75$ individuals per year. Since 200 is below $\\frac{K}{2} = 400$, the growth rate is still going up."
+  },
+  "watchOut": "Do not confuse $r$ with $\\frac{dN}{dt}$. A big population with a small $r$ can add more individuals than a small one with a large $r$."
+ },
+ "community-ecology": {
+  "title": "Community interactions and diversity",
+  "lessons": [
+   "community-ecology",
+   "population-ecology",
+   "ecosystems-energy"
+  ],
+  "points": [
+   "Mutualism +/+, commensalism +/0, parasitism and predation +/−, competition −/−.",
+   "Removal experiments: if B spreads when A is removed, A was limiting B. If nothing changes, something else limits it.",
+   "Keystone species have a large effect for their numbers. Removing one usually lowers diversity. Effects can pass down the food chain.",
+   "Simpson: $D = 1 - \\sum\\left(\\frac{n}{N}\\right)^2$. Higher $D$ means more species or more even numbers.",
+   "Diverse communities and gene pools recover better. Invasive species often lack predators."
+  ],
+  "example": {
+   "problem": "A plot has 50 plants of species A, 30 of B and 20 of C. Find Simpson's diversity index.",
+   "solution": "The proportions are 0.5, 0.3 and 0.2. Squares: 0.25 + 0.09 + 0.04 = 0.38. So $D = 1 - 0.38 = 0.62$. That means two plants picked at random have a 62% chance of being different species."
+  },
+  "watchOut": "More species does not always mean higher $D$. One species making up most of the community pulls $D$ down, so check evenness too."
+ },
+ "enzyme-kinetics": {
+  "title": "Enzyme rates and inhibitors",
+  "lessons": [
+   "enzyme-kinetics",
+   "enzymes-metabolism"
+  ],
+  "points": [
+   "Initial rate is the slope at the start: product formed ÷ time. It slows later as substrate runs out.",
+   "More substrate raises the rate until all active sites are busy. After that only more enzyme helps.",
+   "Warming speeds up collisions until the enzyme denatures. Each enzyme has its own best temperature and pH.",
+   "Competitive inhibitors sit in the active site, and lots of substrate overcomes them. Noncompetitive inhibitors bind elsewhere and lower the maximum rate.",
+   "In experiments, change one variable and hold the rest constant."
+  ],
+  "example": {
+   "problem": "An enzyme runs at 20 μmol/min with excess substrate. With inhibitor Z it runs at 20 with excess substrate, but at low substrate it drops from 8 to 3. What kind of inhibitor is Z?",
+   "solution": "At low substrate, Z slows the enzyme. At high substrate, the rate is back to the full 20. Extra substrate beats the inhibitor, so they compete for the active site. Z is competitive."
+  },
+  "watchOut": "A flat rate at high substrate does not mean the enzyme stopped working. Every active site is full and working at top speed."
+ }
+}

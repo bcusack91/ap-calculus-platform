@@ -16,6 +16,8 @@
 import { apPhysicsCEMQuestionPool } from '@/data/exit-quizzes/ap-physics-c-em'
 import { AP_PHYSICS_C_EM_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-physics-c-em-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-physics-c-em.json'
 
 export const AP_PHYSICS_C_EM_UNIT_ASSIGNMENT: UnitAssignment = {
   topics: {
@@ -116,6 +118,6 @@ export const AP_PHYSICS_C_EM_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Physics C: E&M',
   unitTestRoute: '/ap-physics-c-em-unit-tests',
   units: AP_PHYSICS_C_EM_UNITS,
-  pool: [...assignUnits(apPhysicsCEMQuestionPool, AP_PHYSICS_C_EM_UNIT_ASSIGNMENT), ...AP_PHYSICS_C_EM_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(apPhysicsCEMQuestionPool, AP_PHYSICS_C_EM_UNIT_ASSIGNMENT), ...AP_PHYSICS_C_EM_UNIT_SUPPLEMENT, ...asAdded(added)],
   slugLabels: AP_PHYSICS_C_EM_SLUG_LABELS,
 }

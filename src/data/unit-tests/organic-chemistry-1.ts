@@ -1,4 +1,7 @@
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/organic-chemistry-1.json'
+import explanations from '@/data/unit-tests/explanations/organic-chemistry-1.json'
 
 /**
  * Organic Chemistry 1 unit tests.
@@ -98,7 +101,7 @@ const pool: UnitPoolQuestion[] = [
   ster('conformations', 'Cis-1,2-dimethylcyclohexane has one methyl:', ['Axial and one equatorial', 'Both axial', 'Both equatorial', 'Neither'], 'Cis on adjacent carbons forces one of each.'),
   ster('chirality-basics', 'Constitutional isomers differ from stereoisomers because they differ in:', ['Bonding connectivity', 'Only 3D arrangement', 'Molecular formula', 'Optical rotation only'], 'Stereoisomers share connectivity.'),
   ster('rs-configuration', 'Swapping any two groups on a stereocenter:', ['Inverts the configuration', 'Keeps it the same', 'Creates a meso compound', 'Removes chirality'], 'One swap flips R to S.'),
-  ster('optical-activity', 'Specific rotation depends on all EXCEPT:', ['The R/S label', 'Concentration', 'Path length', 'Wavelength'], 'R/S is a naming convention, not a physical determinant.'),
+  ster('optical-activity', 'The observed rotation of a sample of one enantiomer depends on all EXCEPT:', ['The melting point of the compound', 'Concentration', 'Path length', 'Wavelength'], 'R/S is a naming convention, not a physical determinant.'),
   ster('conformations', 'Angle strain arises when bond angles deviate from:', ['The ideal for that hybridization', 'Exactly 90°', 'Exactly 180°', 'Zero'], 'Cyclopropane is highly strained for this reason.'),
   ster('chirality-basics', 'How many stereoisomers does a compound with 2 stereocenters have (no meso)?', ['$4$', '$2$', '$3$', '$8$'], '$2^2$.'),
   ster('rs-configuration', 'Priority of –COOH versus –CH$_2$OH:', ['–COOH is higher', '–CH$_2$OH is higher', 'Equal', 'Neither'], 'Duplicated oxygens from the C=O outrank.'),
@@ -198,7 +201,7 @@ const pool: UnitPoolQuestion[] = [
   alk('radicals-ochem', 'Radical termination involves:', ['Two radicals combining', 'A radical attacking a molecule', 'Bond homolysis', 'Ionization'], 'It removes radicals from the chain.'),
   alk('alkene-addition', 'A carbocation rearrangement during alkene hydration indicates:', ['A carbocation intermediate', 'A concerted mechanism', 'Radical conditions', 'No intermediate'], 'Only stepwise ionic paths rearrange.'),
   alk('alkene-stability', 'The pi bond in an alkene is:', ['Weaker than the sigma bond', 'Stronger than sigma', 'Equal', 'Ionic'], 'Side-on overlap is less effective.'),
-  alk('alkyne-chemistry', 'An internal alkyne hydrated under Markovnikov conditions gives:', ['A mixture of ketones', 'A single aldehyde', 'An alcohol', 'An alkane'], 'Both carbons are similarly substituted.'),
+  alk('alkyne-chemistry', 'An unsymmetrical internal alkyne hydrated under Markovnikov conditions gives:', ['A mixture of ketones', 'A single aldehyde', 'An alcohol', 'An alkane'], 'Both carbons are similarly substituted.'),
   alk('radicals-ochem', 'Radicals are:', ['Electron-deficient with an unpaired electron', 'Anionic', 'Fully paired', 'Always aromatic'], 'They seek to pair the odd electron.'),
   alk('alkene-addition', 'Halohydrin formation places OH on:', ['The more substituted carbon', 'The less substituted carbon', 'Both carbons', 'Neither'], 'Water attacks the more positive carbon of the halonium ion.'),
   alk('alkene-stability', 'Which is the most stable alkene isomer of butene?', ['trans-2-butene', 'cis-2-butene', '1-butene', 'They are equal'], 'More substituted and less strained.'),
@@ -222,8 +225,8 @@ const pool: UnitPoolQuestion[] = [
   alc('alcohols-reactions', 'Oxidation of a primary alcohol with chromic acid gives:', ['A carboxylic acid', 'An aldehyde', 'A ketone', 'An ester'], 'Strong oxidants proceed past the aldehyde.'),
   alc('alcohols-reactions', 'Oxidation of a secondary alcohol gives:', ['A ketone', 'An aldehyde', 'A carboxylic acid', 'An alkane'], 'No further oxidation is possible.'),
   alc('alcohols-reactions', 'Tertiary alcohols resist oxidation because:', ['There is no H on the carbinol carbon', 'They are too bulky', 'They are acidic', 'They are aromatic'], 'Oxidation requires removing that hydrogen.'),
-  alc('alcohols-reactions', 'Dehydration of an alcohol with concentrated H$_2$SO$_4$ gives:', ['An alkene', 'An ether only', 'A ketone', 'An alkane'], 'E1 elimination via a carbocation.'),
-  alc('alcohols-reactions', 'Alcohols react with SOCl$_2$ to give:', ['Alkyl chlorides with inversion', 'Alkenes', 'Ethers', 'Aldehydes'], 'It converts OH to a good leaving group.'),
+  alc('alcohols-reactions', 'Heating an alcohol strongly (about 180 °C) with concentrated H$_2$SO$_4$ gives:', ['An alkene', 'An ether only', 'A ketone', 'An alkane'], 'E1 elimination via a carbocation.'),
+  alc('alcohols-reactions', 'Alcohols react with SOCl$_2$ and pyridine to give:', ['Alkyl chlorides with inversion', 'Alkenes', 'Ethers', 'Aldehydes'], 'It converts OH to a good leaving group.'),
   alc('alcohols-reactions', 'Alcohols are converted to alkyl bromides by:', ['PBr$_3$', 'NaBr', 'Br$_2$', 'NaOH'], 'PBr$_3$ activates the OH group.'),
   alc('alcohols-reactions', 'Grignard reagents react with formaldehyde to give:', ['Primary alcohols', 'Secondary alcohols', 'Tertiary alcohols', 'Ketones'], 'Formaldehyde has no other carbon substituent.'),
   alc('alcohols-reactions', 'Grignard reagents react with ketones to give:', ['Tertiary alcohols', 'Primary alcohols', 'Aldehydes', 'Esters'], 'Two existing R groups plus the new one.'),
@@ -282,6 +285,5 @@ export const OCHEM_1_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Organic Chemistry 1',
   unitTestRoute: '/ochem1-unit-tests',
   units: OCHEM_1_UNITS,
-  pool,
-  reviewHrefBase: '/courses/organic-chemistry-1',
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

@@ -1,0 +1,316 @@
+{
+ "rational-irrational": {
+  "title": "Rational and irrational numbers",
+  "lessons": [
+   "rational-irrational-numbers-grade8",
+   "radicals-integer-exponents-grade8"
+  ],
+  "points": [
+   "A **rational** number can be written as a fraction of integers. That includes integers, decimals that end, and decimals that repeat.",
+   "An **irrational** number has a decimal that never ends and never repeats, such as $\\pi$ or the square root of a whole number that is not a perfect square.",
+   "To estimate a root, find the perfect squares on each side. $\\sqrt{40}$ is between $\\sqrt{36} = 6$ and $\\sqrt{49} = 7$. Then square tenths to get closer.",
+   "To turn a repeating decimal into a fraction, multiply by 10 (or 100 for two repeating digits) and subtract."
+  ],
+  "example": {
+   "problem": "Write $0.\\overline{45}$ as a fraction in simplest form.",
+   "solution": "Let $x = 0.4545...$. Two digits repeat, so $100x = 45.4545...$. Subtract: $100x - x = 45$, so $99x = 45$. Then $x = \\frac{45}{99} = \\frac{5}{11}$."
+  },
+  "watchOut": "Thinking every root sign means irrational. Simplify first: $\\sqrt{81} = 9$ is rational. And a decimal that goes on forever is still rational if it repeats."
+ },
+ "exponents-grade8": {
+  "title": "Exponent rules and roots",
+  "lessons": [
+   "laws-of-exponents-grade8",
+   "integer-exponents",
+   "radicals-integer-exponents-grade8"
+  ],
+  "points": [
+   "Same base: multiply means add exponents, $x^a \\cdot x^b = x^{a+b}$. Divide means subtract, $\\frac{x^a}{x^b} = x^{a-b}$.",
+   "Power of a power means multiply: $(x^a)^b = x^{ab}$. With a coefficient, raise it too: $(5x^3)^2 = 25x^6$.",
+   "$x^0 = 1$ and $x^{-n} = \\frac{1}{x^n}$ when $x \\neq 0$. A negative exponent makes a reciprocal, not a negative number.",
+   "$x^2 = 64$ has two solutions, $8$ and $-8$. $x^3 = 64$ has only one, $4$."
+  ],
+  "example": {
+   "problem": "Simplify $\\frac{(3^2)^4}{3^5 \\cdot 3^6}$ and write the answer without exponents.",
+   "solution": "Top: $(3^2)^4 = 3^8$. Bottom: $3^5 \\cdot 3^6 = 3^{11}$. Divide: $3^{8-11} = 3^{-3} = \\frac{1}{3^3} = \\frac{1}{27}$."
+  },
+  "watchOut": "Mixing up when to add and when to multiply exponents. If you forget, write it out: $(x^2)^3 = x^2 \\cdot x^2 \\cdot x^2$, which is 6 factors of $x$."
+ },
+ "scientific-notation": {
+  "title": "Scientific notation",
+  "lessons": [
+   "scientific-notation-grade8",
+   "operations-scientific-notation"
+  ],
+  "points": [
+   "The form is $a \\times 10^n$, where $a$ is at least 1 and less than 10.",
+   "Big numbers have positive exponents. Numbers between 0 and 1 have negative exponents. The exponent counts the places the decimal moves.",
+   "To multiply, multiply the front numbers and add the exponents. To divide, divide the front numbers and subtract the exponents.",
+   "To add or subtract, rewrite the numbers with the same power of 10 first.",
+   "To compare, look at the exponents first, then the front numbers."
+  ],
+  "example": {
+   "problem": "Find $\\frac{3 \\times 10^4}{6 \\times 10^{-3}}$ in scientific notation.",
+   "solution": "Divide the front numbers: $3 \\div 6 = 0.5$. Subtract the exponents: $4 - (-3) = 7$. That gives $0.5 \\times 10^7$. The front number must be at least 1, so move the decimal one place: $5 \\times 10^6$."
+  },
+  "watchOut": "Forgetting to fix the front number. If it becomes 10 or more, make it smaller and raise the exponent by 1. If it drops below 1, make it bigger and lower the exponent by 1."
+ },
+ "linear-equations-grade8": {
+  "title": "Solving linear equations",
+  "lessons": [
+   "solving-linear-equations-grade8",
+   "two-step-equations-grade8",
+   "linear-equations"
+  ],
+  "points": [
+   "Distribute first, then get the $x$ terms on one side and the numbers on the other, then divide.",
+   "Do the same thing to both sides each time. Undo adding or subtracting before multiplying or dividing.",
+   "Clear a fraction by multiplying both sides by its denominator.",
+   "If the $x$ terms cancel, look at what is left. A true statement like $6 = 6$ means infinitely many solutions. A false one like $4 = 9$ means no solution.",
+   "In a word problem, the one-time amount is the constant, and the \"per\" amount multiplies $x$."
+  ],
+  "example": {
+   "problem": "Solve $5(x - 2) = 3x + 8$.",
+   "solution": "Distribute: $5x - 10 = 3x + 8$. Subtract $3x$: $2x - 10 = 8$. Add 10: $2x = 18$. Divide by 2: $x = 9$. Check: $5(7) = 35$ and $3(9) + 8 = 35$."
+  },
+  "watchOut": "Losing a negative sign or distributing to only one term. In $-2(x - 5)$ the result is $-2x + 10$. Plug your answer back in to catch the slip."
+ },
+ "slope-grade8": {
+  "title": "Slope, intercepts and proportional lines",
+  "lessons": [
+   "slope-rate-of-change",
+   "slope-linear-functions-grade8"
+  ],
+  "points": [
+   "Slope is change in $y$ over change in $x$: $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Rising lines are positive and falling lines are negative.",
+   "In $y = mx + b$, $m$ is the slope and $b$ is the $y$-intercept, the value when $x = 0$. Keep their signs.",
+   "Horizontal lines ($y = 3$) have slope 0. Vertical lines ($x = 3$) have undefined slope.",
+   "A proportional relationship is $y = mx$. It passes through the origin, and $m$ is the unit rate.",
+   "The steepest line has the slope with the largest absolute value."
+  ],
+  "example": {
+   "problem": "A line passes through $(3, 2)$ and $(7, -10)$. Find its equation.",
+   "solution": "Slope: $\\frac{-10 - 2}{7 - 3} = \\frac{-12}{4} = -3$. Put $(3, 2)$ into $y = -3x + b$: $2 = -9 + b$, so $b = 11$. The equation is $y = -3x + 11$. Check: $-3(7) + 11 = -10$."
+  },
+  "watchOut": "Putting the $x$ change on top, or subtracting in a different order on top and bottom. Write $y$ over $x$, and start with the same point both times."
+ },
+ "systems-grade8": {
+  "title": "Systems of linear equations",
+  "lessons": [
+   "systems-linear-equations",
+   "linear-equations"
+  ],
+  "points": [
+   "A solution is an $(x, y)$ pair that makes both equations true. On a graph it is where the lines cross.",
+   "**Substitution**: if one equation says $y = ...$ or $x = ...$, put that expression into the other one.",
+   "**Elimination**: add or subtract the equations so one variable cancels.",
+   "Different slopes: one solution. Same slope and different intercepts: none. Same line: infinitely many.",
+   "In a word problem, write one equation for the number of items and another for the total cost."
+  ],
+  "example": {
+   "problem": "Solve $x + y = 14$ and $3x - y = 10$.",
+   "solution": "The $y$ terms are opposites, so add the equations: $4x = 24$, which gives $x = 6$. Put it back: $6 + y = 14$, so $y = 8$. Check the other equation: $3(6) - 8 = 10$."
+  },
+  "watchOut": "Stopping after one variable, or checking only one equation. Many wrong answers fit one equation, so test your pair in both."
+ },
+ "function-basics-grade8": {
+  "title": "Functions and function notation",
+  "lessons": [
+   "understanding-functions-grade8",
+   "introduction-to-functions-grade8"
+  ],
+  "points": [
+   "A function gives each input exactly one output. Two inputs may share an output, but one input cannot have two outputs.",
+   "**Vertical line test**: if any vertical line hits a graph twice, it is not a function.",
+   "$f(3)$ means \"the output when $x = 3$.\" Replace every $x$ with 3. If you are told $f(x) = 7$, the 7 is the output, so solve for $x$.",
+   "The point $(a, b)$ on the graph means $f(a) = b$.",
+   "Domain is all the inputs, the independent variable. Range is all the outputs, the dependent variable."
+  ],
+  "example": {
+   "problem": "Let $f(x) = x^2 - 3x$. Find $f(-2)$.",
+   "solution": "Replace each $x$ with $(-2)$, using parentheses: $(-2)^2 - 3(-2)$. Square first: $4$. Then $-3(-2) = 6$. So $f(-2) = 4 + 6 = 10$."
+  },
+  "watchOut": "Sign mistakes with negative inputs. Put the input in parentheses every time: $(-3)^2 = 9$, and $5 - (-2) = 7$."
+ },
+ "linear-nonlinear": {
+  "title": "Linear and nonlinear functions",
+  "lessons": [
+   "slope-linear-functions-grade8",
+   "understanding-functions-grade8"
+  ],
+  "points": [
+   "A linear function has a constant rate of change. Its graph is a straight line, and its equation can be written as $y = mx + b$.",
+   "It is nonlinear if $x$ is squared or cubed, is in a denominator, is under a root, or is an exponent.",
+   "In a table, divide the change in $y$ by the change in $x$ between rows. If every answer matches, it is linear.",
+   "Adding the same amount each step is linear. Multiplying by the same amount is exponential.",
+   "A linear graph through $(0, 0)$ is also proportional."
+  ],
+  "example": {
+   "problem": "A table has the points $(1, 5)$, $(3, 11)$ and $(6, 20)$. Is the function linear?",
+   "solution": "From $(1, 5)$ to $(3, 11)$ the rate is $\\frac{6}{2} = 3$. From $(3, 11)$ to $(6, 20)$ it is $\\frac{9}{3} = 3$. The rates match, so it is linear, with slope 3."
+  },
+  "watchOut": "Looking only at the changes in $y$. If the $x$-values skip by different amounts, you must divide by the change in $x$ before you compare."
+ },
+ "comparing-functions": {
+  "title": "Comparing functions",
+  "lessons": [
+   "slope-linear-functions-grade8",
+   "understanding-functions-grade8",
+   "slope-rate-of-change"
+  ],
+  "points": [
+   "Compare two things: the **rate of change** (slope) and the **initial value** (output at $x = 0$).",
+   "Equation: in $y = mx + b$, read $m$ and $b$. Table: slope is change in $y$ over change in $x$. Graph: use two points, and read where it crosses the $y$-axis.",
+   "The larger slope grows faster. For steepness, compare absolute values.",
+   "A function that starts lower can pass one that starts higher if its slope is greater. Set them equal to find where.",
+   "Same slope and different intercepts means parallel graphs. Over time, $x^2$ outgrows any line."
+  ],
+  "example": {
+   "problem": "Plan A costs $y = 12x + 40$ dollars for $x$ months. Plan B costs $\\$65$ after 1 month and $\\$95$ after 4 months, at a constant rate. Which has the lower monthly rate?",
+   "solution": "Plan A's rate is the slope, $\\$12$ per month. Plan B's rate is $\\frac{95 - 65}{4 - 1} = \\frac{30}{3} = \\$10$ per month. Plan B has the lower monthly rate, even though it starts higher, at $\\$55$."
+  },
+  "watchOut": "Reading a table's starting row as the initial value. The initial value is at $x = 0$. If the table starts later, use the slope to step back to 0."
+ },
+ "pythagorean-grade8": {
+  "title": "The Pythagorean theorem",
+  "lessons": [
+   "pythagorean-theorem-grade8",
+   "distance-formula"
+  ],
+  "points": [
+   "In a right triangle, $a^2 + b^2 = c^2$. The hypotenuse $c$ is the longest side, across from the right angle.",
+   "Finding the hypotenuse: add the squares and take the root. Finding a leg: subtract the squares and take the root.",
+   "To check whether three sides make a right triangle, see whether the two smaller squares add to the largest square.",
+   "For the distance between two points, use the change in $x$ and the change in $y$ as legs.",
+   "Ladders, screens and diagonals are all hypotenuses."
+  ],
+  "example": {
+   "problem": "Find the distance between $(-3, 2)$ and $(5, 17)$.",
+   "solution": "Change in $x$: $5 - (-3) = 8$. Change in $y$: $17 - 2 = 15$. These are the legs, so the distance is $\\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17$."
+  },
+  "watchOut": "Forgetting the square root at the end, or adding when the hypotenuse is already known. Ask: is the missing side the longest one? If not, subtract."
+ },
+ "transformations-grade8": {
+  "title": "Transformations on the coordinate plane",
+  "lessons": [
+   "geometric-transformations-grade8",
+   "translations-reflections",
+   "rotations-dilations"
+  ],
+  "points": [
+   "Translations (slides), reflections (flips) and rotations (turns) keep size and shape, so the image is **congruent**.",
+   "A dilation multiplies every length by the scale factor, so the image is **similar**. A factor over 1 enlarges, and a factor between 0 and 1 shrinks.",
+   "Reflect over the $x$-axis: $(x, y) \\to (x, -y)$. Over the $y$-axis: $(x, y) \\to (-x, y)$.",
+   "Rotate about the origin: $90°$ counterclockwise is $(-y, x)$, and $180°$ is $(-x, -y)$.",
+   "Dilate from the origin: multiply both coordinates by the factor."
+  ],
+  "example": {
+   "problem": "Point $(5, 2)$ is rotated $90°$ counterclockwise about the origin and then moved down 3. Where does it land?",
+   "solution": "A $90°$ counterclockwise rotation sends $(x, y)$ to $(-y, x)$, so $(5, 2) \\to (-2, 5)$. Moving down 3 subtracts 3 from $y$: $(-2, 2)$."
+  },
+  "watchOut": "Changing the wrong sign in a reflection. The axis you flip over keeps its own coordinate: over the $x$-axis, $x$ stays the same and $y$ changes."
+ },
+ "angles-grade8": {
+  "title": "Angles in triangles and parallel lines",
+  "lessons": [
+   "congruence-similarity"
+  ],
+  "points": [
+   "The angles of a triangle add to $180°$. An exterior angle equals the sum of the two interior angles not next to it.",
+   "Vertical angles are equal. Two angles that form a straight line are supplementary and add to $180°$.",
+   "With parallel lines and a transversal, corresponding angles and alternate interior angles are equal. Same-side interior angles add to $180°$.",
+   "If two angles of one triangle match two angles of another, the triangles are similar. Their angles are equal and their sides are proportional.",
+   "In any triangle, the largest angle is across from the longest side."
+  ],
+  "example": {
+   "problem": "A triangle has angles of $(2x)°$, $(x + 30)°$ and $(3x)°$. Find the largest angle.",
+   "solution": "Add to $180$: $2x + x + 30 + 3x = 180$, so $6x + 30 = 180$ and $x = 25$. The angles are $50°$, $55°$ and $75°$. The largest is $75°$."
+  },
+  "watchOut": "Giving the value of $x$ when the question asks for an angle. After you solve, put $x$ back into the expression, then check that the angles have the right total."
+ },
+ "volume-grade8": {
+  "title": "Volume of cylinders, cones and spheres",
+  "lessons": [
+   "volume-cylinders-cones-spheres"
+  ],
+  "points": [
+   "Cylinder: $V = \\pi r^2 h$. Cone: $V = \\frac{1}{3}\\pi r^2 h$. Sphere: $V = \\frac{4}{3}\\pi r^3$.",
+   "A cone is one third of a cylinder with the same radius and height.",
+   "If you are given the diameter, halve it first. Square or cube the radius before you multiply by anything else.",
+   "Doubling the height doubles the volume. Doubling the radius of a cylinder makes the volume 4 times as big, because the radius is squared.",
+   "To find a missing radius or height, put in what you know and solve backward."
+  ],
+  "example": {
+   "problem": "A cone has a volume of $75\\pi$ and a radius of $5$. Find its height.",
+   "solution": "Substitute: $\\frac{1}{3}\\pi(5)^2 h = 75\\pi$. Divide both sides by $\\pi$: $\\frac{25}{3}h = 75$. Multiply by 3: $25h = 225$. Divide by 25: $h = 9$."
+  },
+  "watchOut": "Leaving out the $\\frac{1}{3}$ for a cone or using the diameter as the radius. Write the formula before any numbers, and write $r = $ on its own line."
+ },
+ "scatter-plots-grade8": {
+  "title": "Scatter plots and lines of best fit",
+  "lessons": [
+   "scatter-plots-trend-lines-grade8",
+   "scatter-plots"
+  ],
+  "points": [
+   "Points rising to the right show a positive association. Falling points show a negative one, and no pattern means no association.",
+   "An outlier is far from the pattern. A cluster is a group of points close together.",
+   "In a line of best fit $y = mx + b$, the slope is the predicted change in $y$ for each 1 unit of $x$. The intercept is the predicted $y$ when $x = 0$.",
+   "Residual = actual minus predicted. Predicting far outside the data is extrapolation, which is risky.",
+   "An association does not prove that one thing causes the other."
+  ],
+  "example": {
+   "problem": "A model for a plant's height in centimeters is $y = 1.5x + 6$, where $x$ is days. On day 8 the plant is 17 cm tall. Find the residual.",
+   "solution": "Predicted height: $1.5(8) + 6 = 18$ cm. Residual is actual minus predicted: $17 - 18 = -1$ cm. The plant is 1 cm shorter than the model predicts."
+  },
+  "watchOut": "Saying the trend proves a cause. A third factor could be behind both. Use words like \"is associated with\" or \"tends to\" instead of \"causes.\""
+ },
+ "two-way-tables": {
+  "title": "Two-way tables",
+  "lessons": [
+   "two-way-tables"
+  ],
+  "points": [
+   "A two-way table sorts people by two categories. Inside cells are **joint** frequencies (both at once). Row and column totals are **marginal** frequencies.",
+   "Joint or marginal relative frequency: divide by the **grand total**.",
+   "**Conditional** relative frequency: divide by one row or column total. Words like \"of the seventh graders\" tell you which total to use.",
+   "Fill in missing cells by subtracting from the totals.",
+   "To look for an association, compare conditional percents, not counts. Clearly different percents show an association; about equal percents show none."
+  ],
+  "example": {
+   "problem": "Of 50 cat owners, 20 are under age 30. Of 70 dog owners, 42 are under 30. Is age associated with type of pet?",
+   "solution": "Compare the percents for each group. Cat owners: $\\frac{20}{50} = 40\\%$ are under 30. Dog owners: $\\frac{42}{70} = 60\\%$ are under 30. The percents are quite different, so there is an association."
+  },
+  "watchOut": "Dividing by the grand total every time. Find the group named after \"of\" or \"among\" and use that group's total as the denominator."
+ },
+ "data-displays-grade8": {
+  "title": "Mean, median and choosing a data display",
+  "lessons": [],
+  "points": [
+   "**Mean**: the sum divided by how many. So sum $=$ mean $\\times$ count. **Median**: the middle value in order, or the average of the two middle ones. **Mode**: the most common. **Range**: maximum minus minimum.",
+   "An outlier pulls the mean but barely moves the median. With a long right tail, the mean is usually greater than the median.",
+   "Line graph: change over time. Circle graph: parts of a whole. Histogram: numbers grouped into intervals."
+  ],
+  "example": {
+   "problem": "The mean of 6 numbers is 15. One number, 25, is removed. What is the mean of the other 5?",
+   "solution": "Total of the 6 numbers: $6 \\cdot 15 = 90$. Take away 25: $90 - 25 = 65$. Divide by the 5 that are left: $65 \\div 5 = 13$."
+  },
+  "watchOut": "Finding the median without putting the numbers in order. Sort them first, every time. With an even count, average the two middle numbers."
+ },
+ "probability-grade8": {
+  "title": "Probability",
+  "lessons": [],
+  "points": [
+   "Probability is the number of favorable outcomes over the total number of equally likely outcomes. It runs from 0 (impossible) to 1 (certain).",
+   "The chance something does not happen is $1 - P$.",
+   "For two things in a row, multiply. Outcomes multiply too: 6 die results and 2 coin results make 12.",
+   "If you do not put an item back, both the top and bottom numbers drop for the next draw.",
+   "Mutually exclusive events cannot happen together. With more trials, experimental results get closer to the theoretical probability."
+  ],
+  "example": {
+   "problem": "A bag has 3 red, 5 blue and 4 green marbles. You draw one, put it back and draw again. What is the probability of getting red and then green?",
+   "solution": "There are $3 + 5 + 4 = 12$ marbles. $P(\\text{red}) = \\frac{3}{12} = \\frac{1}{4}$ and $P(\\text{green}) = \\frac{4}{12} = \\frac{1}{3}$. The marble goes back, so multiply: $\\frac{1}{4} \\cdot \\frac{1}{3} = \\frac{1}{12}$."
+  },
+  "watchOut": "Comparing part to part. With 5 red and 15 blue, the chance of red is $\\frac{5}{20}$, not $\\frac{5}{15}$. The denominator is everything in the bag."
+ }
+}

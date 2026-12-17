@@ -3,6 +3,8 @@ import { calcBCQuestionPool } from '@/data/exit-quizzes/ap-calculus-bc'
 import { CALC_AB_UNIT_ASSIGNMENT } from '@/data/unit-tests/ap-calculus-ab'
 import { CALC_BC_UNIT_NAMES } from '@/lib/course-includes'
 import { assignUnits, isDroppedByAssignment, type CourseUnitTestConfig, type UnitAssignment, type UnitDef, type UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import addedAb from '@/data/unit-tests/extra/ap-calculus-ab.json'
 
 /**
  * The 10 units of the AP Calculus BC CED. BC includes everything in AB, so the
@@ -71,5 +73,5 @@ export const AP_CALCULUS_BC_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Calculus BC',
   unitTestRoute: '/ap-calcbc-unit-tests',
   units: AP_CALCULUS_BC_UNITS,
-  pool: POOL,
+  pool: [...POOL, ...asAdded(addedAb)],
 }

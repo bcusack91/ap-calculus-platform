@@ -1,0 +1,80 @@
+[
+ {
+  "question": "What is printed by the following code?\npublic class Meter {\n    private int total;\n    private int last;\n    public Meter(int start) {\n        total = start;\n    }\n    public void log(int amt) {\n        total += amt - last;\n        last = amt;\n    }\n    public int getTotal() { return total; }\n}\n// in another class\nMeter m = new Meter(10);\nm.log(4);\nm.log(9);\nm.log(7);\nSystem.out.println(m.getTotal());",
+  "options": [
+   "14",
+   "30",
+   "21",
+   "17"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The field last starts at 0. The calls make total 10 + 4 = 14, then 14 + (9 - 4) = 19, then 19 + (7 - 9) = 17. The answer 30 comes from adding every argument and ignoring the subtraction of last.",
+  "domain": "class-creation",
+  "topicSlug": "csa-writing-classes"
+ },
+ {
+  "question": "The class Jar should never hold more than capacity marbles, and add should return the number of marbles that did not fit.\npublic class Jar {\n    private int count;\n    private int capacity;\n    public Jar(int capacity) {\n        this.capacity = capacity;\n    }\n    public int add(int n) {\n        int room = capacity - count;\n        if (n <= room) {\n            count += n;\n            return 0;\n        }\n        /* missing code */\n    }\n}\nWhich replacement for /* missing code */ makes add work as intended?",
+  "options": [
+   "return n - room; count = capacity;",
+   "count = capacity; return n - room;",
+   "count = capacity; return n - count;",
+   "count += room; return room - n;"
+  ],
+  "correctAnswer": 1,
+  "explanation": "When n is too large, the jar fills up and the part that did not fit is n - room, where room was found before count changed. Returning n - count uses the new, full count, so it is wrong unless the jar started empty. Putting the return first leaves a statement that can never run, which does not compile.",
+  "domain": "class-creation",
+  "topicSlug": "csa-writing-classes"
+ },
+ {
+  "question": "Consider the following class.\npublic class Song {\n    private String title;\n    private int plays;\n    public Song(String t) {\n        title = t;\n    }\n    public Song(String t, int p) {\n        title = t;\n        plays = p;\n    }\n    public void play() { plays++; }\n    public boolean beats(Song other) {\n        return plays > other.plays;\n    }\n}\nWhat is printed by the following code segment in another class?\nSong a = new Song(\"Tide\");\nSong b = new Song(\"Ember\", 2);\na.play();\na.play();\nSystem.out.print(a.beats(b) + \" \");\na.play();\nSystem.out.print(a.beats(b));",
+  "options": [
+   "false true",
+   "false false",
+   "true false",
+   "true true"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The one-argument constructor leaves plays at 0, so after two calls to play, a has 2 and b has 2. Since 2 > 2 is false, the first print is false. A third play gives 3 > 2, which is true. Reading > as \"at least\" leads to true true.",
+  "domain": "class-creation",
+  "topicSlug": "csa-writing-classes"
+ },
+ {
+  "question": "What is printed by the following code?\npublic class Seat {\n    private static int open = 5;\n    private boolean taken;\n    public void take() {\n        if (!taken) {\n            taken = true;\n            open--;\n        }\n    }\n    public static int getOpen() { return open; }\n}\n// in another class\nSeat a = new Seat();\nSeat b = new Seat();\nSeat c = a;\na.take();\nc.take();\nb.take();\nSystem.out.println(Seat.getOpen());",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The static variable open is shared, and a and c refer to the same Seat. The call a.take() lowers open to 4, c.take() does nothing because that seat is already taken, and b.take() lowers it to 3. Getting 2 means c was treated as a separate object.",
+  "domain": "class-creation",
+  "topicSlug": "csa-class-design"
+ },
+ {
+  "question": "What is printed by the following code?\npublic class Cup {\n    private int oz;\n    public Cup(int oz) { this.oz = oz; }\n    public void pour(Cup other, int amt) {\n        oz -= amt;\n        other.oz += amt;\n        amt = 0;\n    }\n    public int getOz() { return oz; }\n}\n// in another class\nCup x = new Cup(8);\nCup y = new Cup(3);\nint n = 2;\nx.pour(y, n);\ny.pour(x, n + 1);\nSystem.out.println(x.getOz() + \" \" + y.getOz() + \" \" + n);",
+  "options": [
+   "6 5 2",
+   "9 2 2",
+   "7 4 2",
+   "9 2 0"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The first call moves 2 from x to y, giving x = 6 and y = 5. The second moves n + 1 = 3 from y to x, giving x = 9 and y = 2. The parameter amt is only a copy, so setting it to 0 leaves n at 2, and 9 2 0 makes the mistake of thinking n changed.",
+  "domain": "class-creation",
+  "topicSlug": "csa-class-design"
+ },
+ {
+  "question": "A class Invoice has the private instance variables int quantity and double unitPrice, and other classes already call its public method getTotal(), which returns quantity * unitPrice. The programmer decides to store the price in cents as an int instead. Which change keeps the code in other classes working?",
+  "options": [
+   "Rename getTotal() to getTotalCents() so that the name matches the new way of storing the price",
+   "Replace the field with an int for cents and have getTotal() return quantity * cents / 100",
+   "Replace the field with an int for cents and have getTotal() return quantity * cents / 100.0",
+   "Make the new int field public so that other classes can divide it by 100 whenever they need it"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Because the fields are private, only the class itself has to change, as long as getTotal() still returns the same double amount. Dividing by 100.0 does that. Dividing by 100 is int division, so a total of 250 cents would come back as 2.0 instead of 2.5.",
+  "domain": "class-creation",
+  "topicSlug": "csa-class-design"
+ }
+]

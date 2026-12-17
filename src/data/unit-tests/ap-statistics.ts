@@ -1,5 +1,7 @@
 import { apStatsQuestionPool } from '@/data/exit-quizzes/ap-statistics'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-statistics.json'
 
 /**
  * The 5 units of the 2026-27 AP Statistics CED (first exam May 2027), which
@@ -73,5 +75,5 @@ export const AP_STATISTICS_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Statistics',
   unitTestRoute: '/ap-stats-unit-tests',
   units: AP_STATISTICS_UNITS,
-  pool: assignUnits(apStatsQuestionPool, AP_STATISTICS_UNIT_ASSIGNMENT),
+  pool: [...assignUnits(apStatsQuestionPool, AP_STATISTICS_UNIT_ASSIGNMENT), ...asAdded(added)],
 }

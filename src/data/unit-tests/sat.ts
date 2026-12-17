@@ -61,7 +61,4 @@ export const SAT_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   unitTestRoute: '/sat-unit-tests',
   units: SAT_UNITS,
   pool,
-  // Skill slugs aren't curriculum topics, so review links would 404 — point
-  // students at the SAT hub instead.
-  reviewHrefBase: '/sat',
 }

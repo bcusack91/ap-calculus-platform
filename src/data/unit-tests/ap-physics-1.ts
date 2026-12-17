@@ -15,6 +15,8 @@
 import { apPhysics1QuestionPool } from '@/data/exit-quizzes/ap-physics-1'
 import { AP_PHYSICS1_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-physics-1-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-physics-1.json'
 
 export const AP_PHYSICS1_UNIT_ASSIGNMENT: UnitAssignment = {
   domains: {
@@ -170,6 +172,6 @@ export const AP_PHYSICS1_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Physics 1',
   unitTestRoute: '/ap-physics1-unit-tests',
   units: AP_PHYSICS1_UNITS,
-  pool: [...assignUnits(apPhysics1QuestionPool, AP_PHYSICS1_UNIT_ASSIGNMENT), ...AP_PHYSICS1_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(apPhysics1QuestionPool, AP_PHYSICS1_UNIT_ASSIGNMENT), ...AP_PHYSICS1_UNIT_SUPPLEMENT, ...asAdded(added)],
   slugLabels: AP_PHYSICS1_TOPIC_LABELS,
 }

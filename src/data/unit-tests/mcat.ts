@@ -1,5 +1,7 @@
 import { MCAT_SECTIONS, getMcatQuestions } from '@/data/competitive-questions/mcat-bank'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/mcat-prep.json'
 
 /**
  * MCAT unit tests — one "unit" per subject AREA (the AAMC "subcourses":
@@ -37,6 +39,9 @@ const pool: UnitPoolQuestion[] = areas.flatMap(({ area }) =>
     domain: area.slug,
     topicSlug: q.topicSlug,
   }))
+  // The bank hands them over shuffled. A fixed order keeps each version the
+  // same test from one page build to the next.
+  .sort((a, b) => (a.question < b.question ? -1 : a.question > b.question ? 1 : 0))
 )
 
 export const MCAT_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
@@ -46,8 +51,6 @@ export const MCAT_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   naming: { plural: 'Subject Tests', singular: 'subject test', unit: 'subject', exam: 'MCAT' },
   unitTestRoute: '/mcat-unit-tests',
   units: MCAT_UNITS,
-  pool,
-  // Bank subtopic slugs are not 1:1 with curriculum topic slugs (see
-  // mcat-topic-map.ts), so send review links to the MCAT hub rather than 404.
-  reviewHrefBase: '/mcat',
+  pool: [...pool, ...asAdded(added)],
+  layout1Varied: true,
 }

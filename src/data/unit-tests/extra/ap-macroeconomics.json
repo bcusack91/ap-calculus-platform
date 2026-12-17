@@ -1,0 +1,730 @@
+[
+ {
+  "question": "With constant opportunity costs, a country can produce at most 240 tons of wheat or 80 looms. A new factory method raises the most looms it can make to 120, while its maximum wheat output stays at 240 tons. How do its opportunity costs change?",
+  "options": [
+   "Each loom costs 3 tons of wheat instead of 2, so wheat now costs fewer looms",
+   "Neither cost changes, since the country has the same amount of resources as before",
+   "Each loom costs 2 tons of wheat instead of 3, and the cost of wheat is unchanged",
+   "Each loom costs 2 tons of wheat instead of 3, so wheat now costs more looms"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A loom cost $240 \\div 80 = 3$ tons of wheat before and $240 \\div 120 = 2$ tons after. The two costs are reciprocals, so a ton of wheat rises from $\\frac{1}{3}$ loom to $\\frac{1}{2}$ loom. Wheat technology did not change, but the looms given up for each ton did.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-scarcity-opportunity-cost"
+ },
+ {
+  "question": "A city can build a swimming pool for \\$9 million in construction costs on land it already owns. If it does not build the pool, it can sell the land for \\$4 million. What is the opportunity cost of building the pool?",
+  "options": [
+   "\\$9 million",
+   "\\$5 million",
+   "\\$4 million",
+   "\\$13 million"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Building uses up \\$9 million that could go to something else and also gives up the \\$4 million sale, so the cost is $9 + 4 = 13$ million dollars. Stopping at \\$9 million treats the land as free because the city already owns it, but using it still means losing the sale.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-scarcity-opportunity-cost"
+ },
+ {
+  "question": "During a recession an economy produces 40 machines and 60 tons of food. A year later, with the same resources and technology, it produces 50 machines and 70 tons of food on its production possibilities curve. What was the opportunity cost of the 10 additional machines?",
+  "options": [
+   "Zero tons of food, because idle resources were put back to work",
+   "10 tons of food, because food output changed by that amount",
+   "1 ton of food per machine, because both outputs rose equally",
+   "70 tons of food, because that is the output on the new curve"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Opportunity cost is what must be given up, and here food output rose along with machines. The economy moved from a point inside its curve to a point on it by using idle workers and factories. Once it is on the curve, making more machines will cost some food.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-scarcity-opportunity-cost"
+ },
+ {
+  "question": "Country J needs 3 labor hours to catch a ton of fish and 6 hours to make a bolt of cloth. Country K needs 4 hours for either one. K specializes in cloth and trades it to J. Which terms of trade benefit both countries but give K the larger share of the gains?",
+  "options": [
+   "1 bolt of cloth for 2.3 tons of fish",
+   "1 bolt of cloth for 1.1 tons of fish",
+   "1 bolt of cloth for 0.8 tons of fish",
+   "1 bolt of cloth for 1.8 tons of fish"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A bolt costs J $6 \\div 3 = 2$ tons of fish and costs K $4 \\div 4 = 1$ ton, so both gain only at a price between 1 and 2. K sells cloth, so it gains most when the price is close to 2, which makes 1.8 better for K than 1.1. At 2.3 tons, J would rather make its own cloth.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "Using all its resources, Country X can make 120 tons of corn or 60 tons of steel, with constant opportunity costs. It specializes in corn and trades 45 tons of corn for 30 tons of steel. Compared with making 30 tons of steel itself, how much more corn does X have to consume?",
+  "options": [
+   "15 tons",
+   "45 tons",
+   "30 tons",
+   "75 tons"
+  ],
+  "correctAnswer": 0,
+  "explanation": "With trade, X keeps $120 - 45 = 75$ tons of corn along with 30 tons of steel. Making the steel itself uses half its resources and leaves only 60 tons of corn, so the gain is $75 - 60 = 15$ tons. The 75 tons is X's total corn after trade, not the gain.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "In one day a worker in Country S can make 40 shirts or 20 hats, and a worker in Country T can make 30 shirts or 10 hats. New machines then let a worker in T make 30 hats a day, with shirt output unchanged. What happens to the pattern of comparative advantage in hats?",
+  "options": [
+   "It moves from S to T, where a hat now costs 1 shirt",
+   "It stays with T, which already had the lower cost of a hat",
+   "It moves from T to S, where a hat now costs 2 shirts",
+   "It stays with S, where a hat still costs 2 shirts"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At first a hat costs S $40 \\div 20 = 2$ shirts and costs T $30 \\div 10 = 3$ shirts, so S has the comparative advantage in hats. After the change a hat costs T only $30 \\div 30 = 1$ shirt. S's own cost is still 2 shirts, but comparative advantage depends on which country's cost is lower.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "In a day, an architect can draft 4 plans or process 20 invoices. Her assistant can draft 1 plan or process 10 invoices. Which statement is correct?",
+  "options": [
+   "The architect has the comparative advantage in invoices, at 0.2 plan per invoice",
+   "The assistant has the comparative advantage in invoices, at 0.1 plan per invoice",
+   "The architect has the comparative advantage in both tasks, since she is faster at each",
+   "The assistant has the comparative advantage in plans, at 10 invoices per plan"
+  ],
+  "correctAnswer": 1,
+  "explanation": "An invoice costs the architect $4 \\div 20 = 0.2$ plan and costs the assistant $1 \\div 10 = 0.1$ plan, so the assistant gives up less. Being faster at both tasks is absolute advantage. Nobody can have the comparative advantage in both, because the two opportunity costs are reciprocals.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "Two countries have straight-line production possibilities curves drawn on identical axes, with food on the vertical axis and clothing on the horizontal axis. Country A's curve is steeper than Country B's. What can be concluded?",
+  "options": [
+   "A has the comparative advantage in clothing",
+   "B has the absolute advantage in both goods",
+   "B has the comparative advantage in clothing",
+   "A has the absolute advantage in both goods"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The slope shows how much food is given up for one more unit of clothing. A's steeper curve means clothing costs more food there, so B is the lower-cost clothing producer and A should specialize in food. Absolute advantage depends on the size of the intercepts, and slope alone does not reveal that.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "Country L needs 3 labor hours to make a radio and 2 hours to make a chair. Country M needs 2 hours for a radio and 4 hours for a chair. Each country has 120 labor hours and specializes completely according to comparative advantage. What is total output?",
+  "options": [
+   "40 radios and 30 chairs",
+   "60 radios and 60 chairs",
+   "50 radios and 45 chairs",
+   "100 radios and 90 chairs"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A chair costs L $2 \\div 3 = \\frac{2}{3}$ radio and costs M $4 \\div 2 = 2$ radios, so L makes chairs and M makes radios. That gives $120 \\div 2 = 60$ chairs and $120 \\div 2 = 60$ radios. Specializing the wrong way round gives 40 radios and 30 chairs, and 100 and 90 would require each country to spend all its hours twice.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "With all its resources, Country P can make 12 cars or 24 boats, and Country Q can make 10 cars or 40 boats. Opportunity costs are constant. Which change would remove the basis for trade between them?",
+  "options": [
+   "Q's maximum car output rises to 20, with boats unchanged",
+   "P's maximum boat output falls to 12, with cars unchanged",
+   "Q's maximum output of both cars and boats doubles",
+   "P's maximum output of both cars and boats doubles"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A car costs P $24 \\div 12 = 2$ boats and costs Q $40 \\div 10 = 4$ boats. If Q could make 20 cars, its cost would fall to $40 \\div 20 = 2$ boats, the same as P's, so neither could gain by trading. Doubling both outputs leaves opportunity costs unchanged, and cutting P's boats to 12 makes the two costs even further apart.",
+  "domain": "basic-concepts",
+  "topicSlug": "macro-comparative-advantage"
+ },
+ {
+  "question": "A U.S. automaker builds a \\$30,000 car in December 2025, and the car is still unsold at the end of the year. A household buys it in January 2026 for \\$30,000. How does the January sale affect U.S. GDP for 2026?",
+  "options": [
+   "An increase of \\$60,000, since both the purchase and the production are counted",
+   "No net change, since consumption rises and inventories fall by the same amount",
+   "A decrease of \\$30,000, since the car is removed from the automaker's inventory",
+   "An increase of \\$30,000, since the household's purchase counts as consumption"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The car was counted in 2025 as \\$30,000 of inventory investment, the year it was made. In 2026 consumption rises by \\$30,000 and inventory investment falls by \\$30,000, so the two cancel. Counting the purchase alone would put the same car into GDP twice.",
+  "domain": "measurement",
+  "topicSlug": "macro-gdp-growth"
+ },
+ {
+  "question": "A country has nominal GDP of \\$2,200 billion, a GDP deflator of 110, and a population of 40 million. What is its real GDP per capita?",
+  "options": [
+   "\\$50,000",
+   "\\$55,000",
+   "\\$5,000",
+   "\\$60,500"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Real GDP is $\\frac{2{,}200}{110} \\times 100 = 2{,}000$ billion dollars. Dividing by 40 million people gives \\$50,000 each. Skipping the price adjustment gives \\$55,000, which is nominal GDP per capita.",
+  "domain": "measurement",
+  "topicSlug": "macro-gdp-growth"
+ },
+ {
+  "question": "Nominal GDP rises from \\$800 billion in Year 1 to \\$840 billion in Year 2, while the GDP deflator rises from 100 to 112. Which statement is correct?",
+  "options": [
+   "Real GDP fell to \\$750 billion because prices rose faster than nominal GDP",
+   "Real GDP rose by 5 percent because output grew while prices were also rising",
+   "Real GDP rose to \\$840 billion because total spending in the economy went up",
+   "Real GDP stayed at \\$800 billion because the base-year deflator equals 100"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Year 2 real GDP is $\\frac{840}{112} \\times 100 = 750$ billion dollars, which is below Year 1's 800. Nominal GDP grew 5 percent but prices grew 12 percent, so the economy produced less. The 5 percent figure measures growth in dollar value, not growth in output.",
+  "domain": "measurement",
+  "topicSlug": "macro-gdp-growth"
+ },
+ {
+  "question": "A U.S. store imports a phone from South Korea for \\$600 and sells it to a U.S. shopper for \\$900 in the same year. How much do these transactions add to U.S. GDP?",
+  "options": [
+   "\\$0",
+   "\\$600",
+   "\\$900",
+   "\\$300"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Consumption rises by \\$900, but net exports fall by the \\$600 import, so GDP rises by $900 - 600 = 300$ dollars. That \\$300 is the value the store added inside the United States. The \\$600 was produced in South Korea and belongs in South Korea's GDP.",
+  "domain": "measurement",
+  "topicSlug": "macro-gdp-growth"
+ },
+ {
+  "question": "Hana puts her savings into a one-year certificate that pays 5 percent, expecting prices to rise by 3 percent. Prices actually rise by 7 percent. What real interest rates did she expect and actually receive?",
+  "options": [
+   "Expected $2\\%$ and received $-2\\%$",
+   "Expected $8\\%$ and received $12\\%$",
+   "Expected $2\\%$ and received $12\\%$",
+   "Expected $8\\%$ and received $-2\\%$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The real rate is the nominal rate minus inflation, so she expected $5 - 3 = 2$ percent and received $5 - 7 = -2$ percent. The negative result means that her savings plus interest buy less than her savings did a year ago. Adding inflation to the nominal rate produces the 8 and 12 percent mistakes.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "A country has an adult population of 200 million, a labor force participation rate of 65 percent, and an unemployment rate of 6 percent. How many people are employed?",
+  "options": [
+   "122.2 million",
+   "118 million",
+   "130 million",
+   "188 million"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The labor force is $0.65 \\times 200 = 130$ million. Of these, $0.06 \\times 130 = 7.8$ million are unemployed, which leaves 122.2 million employed. Taking 6 percent of the whole adult population gives 118 million, but the unemployment rate is a share of the labor force only.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "An economy has 2 percent frictional unemployment and 3 percent structural unemployment. Its actual unemployment rate is 4 percent. Which statement describes this economy?",
+  "options": [
+   "Output is below potential, because some workers have no jobs",
+   "Output equals potential, because the rate is under 5 percent",
+   "Output is below potential, and cyclical unemployment is 4 percent",
+   "Output is above potential, and cyclical unemployment is negative"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The natural rate is $2 + 3 = 5$ percent. Actual unemployment of 4 percent is below that, so cyclical unemployment is $-1$ percent and the economy is in an inflationary gap. Having some people out of work does not mean a recession, since frictional and structural unemployment never disappear.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "Ines earned \\$24,000 in a year when the consumer price index was 80. The index is now 240. What salary today would have the same purchasing power?",
+  "options": [
+   "\\$8,000",
+   "\\$48,000",
+   "\\$57,600",
+   "\\$72,000"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Prices are $\\frac{240}{80} = 3$ times as high, so she would need $3 \\times 24{,}000 = 72{,}000$ dollars. Multiplying by 2.4 gives \\$57,600, but that works only if the index had been 100 when she earned the money. Dividing by 3 goes the wrong way in time.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "In one spring, employment in a country rises by 400,000, yet the unemployment rate goes up from 5.0 percent to 5.2 percent. Which explanation is most likely?",
+  "options": [
+   "Many discouraged workers stopped searching and were no longer counted",
+   "Many part-time workers moved into full-time jobs at the same employers",
+   "More people retired, so a smaller labor force was counted in the survey",
+   "More people began looking for work, so the labor force grew faster than jobs"
+  ],
+  "correctAnswer": 3,
+  "explanation": "When hiring improves, people who had given up start searching again and count as unemployed until they find work. Jobs grew, but the number of searchers grew even faster. Discouraged workers leaving the labor force would push the measured rate down, not up.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "In one year the price of imported coffee beans sold to households rises sharply, while the price of domestically built military aircraft falls. All other prices are unchanged. What happens to the CPI and the GDP deflator?",
+  "options": [
+   "Both the CPI and the GDP deflator rise",
+   "The CPI rises, and the GDP deflator falls",
+   "The CPI falls, and the GDP deflator rises",
+   "The CPI rises, and the deflator is unchanged"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The CPI tracks what typical households buy, including imports, so the coffee raises it. The GDP deflator covers only goods produced inside the country, so it ignores imported beans and falls with the price of the aircraft. Households do not buy military aircraft, so the CPI does not pick up that drop.",
+  "domain": "measurement",
+  "topicSlug": "macro-unemployment-inflation"
+ },
+ {
+  "question": "A bank has \\$400,000 in demand deposits and \\$60,000 in reserves, and the reserve requirement is 10 percent. A customer then deposits \\$20,000 in cash. What are the bank's excess reserves immediately afterward?",
+  "options": [
+   "\\$40,000",
+   "\\$20,000",
+   "\\$18,000",
+   "\\$38,000"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Deposits rise to \\$420,000, so required reserves are \\$42,000. Actual reserves rise to \\$80,000, which leaves $80{,}000 - 42{,}000 = 38{,}000$ dollars of excess. The \\$18,000 figure counts only the excess from the new deposit and ignores the \\$20,000 the bank already had.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-money-banking"
+ },
+ {
+  "question": "A customer moves \\$3,000 from a checking account into a small-denomination certificate of deposit. What is the immediate effect on the money supply?",
+  "options": [
+   "M1 does not change, and M2 rises by \\$3,000",
+   "M1 and M2 both fall by \\$3,000",
+   "M1 falls by \\$3,000, and M2 rises by \\$3,000",
+   "M1 falls by \\$3,000, and M2 does not change"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Checking deposits are part of M1, and M2 includes everything in M1 plus assets such as small certificates of deposit. The \\$3,000 leaves M1 but was in M2 before and is still in M2 after, so M2 stays the same. Saying that M2 rises forgets that checking deposits were already counted there.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-money-banking"
+ },
+ {
+  "question": "A bond will make a single payment of \\$1,100 one year from now. When the interest rate on similar bonds is 10 percent, it sells for \\$1,000. If the interest rate on similar bonds jumps to 25 percent, the bond's price will be closest to",
+  "options": [
+   "\\$880",
+   "\\$1,250",
+   "\\$1,000",
+   "\\$850"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A buyer will pay only an amount that grows to \\$1,100 at 25 percent, so the price is $\\frac{1{,}100}{1.25} = 880$ dollars. Bond prices move in the opposite direction from interest rates. Subtracting the 15-point rise from \\$1,000 gives \\$850, but the rate applies to the amount the buyer pays.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-money-banking"
+ },
+ {
+  "question": "A central bank holds its nominal policy rate at 5 percent while expected inflation falls from 4 percent to 2 percent. What has happened to the stance of monetary policy?",
+  "options": [
+   "It has eased, because the real interest rate fell from 3 to 1 percent",
+   "It has tightened, because the real interest rate rose from 1 to 3 percent",
+   "It has eased, because lower expected inflation increases investment",
+   "It is unchanged, because the nominal policy rate has stayed the same"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The real rate is the nominal rate minus expected inflation, so it went from $5 - 4 = 1$ percent to $5 - 2 = 3$ percent. Borrowing became more expensive in real terms, which discourages investment. An unchanged nominal rate can hide a real change like this one.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "New phone payment apps let households hold less cash and smaller checking balances for everyday purchases. The money supply does not change. What happens in the money market?",
+  "options": [
+   "Quantity demanded falls along the curve, and the interest rate rises",
+   "Money demand shifts right, and the nominal interest rate rises",
+   "Money demand shifts left, and the nominal interest rate falls",
+   "The money supply shifts right, and the nominal interest rate falls"
+  ],
+  "correctAnswer": 2,
+  "explanation": "People want to hold less money at every interest rate, so the demand curve itself shifts left. They use the extra balances to buy bonds, which raises bond prices and lowers interest rates. A movement along the curve would need the interest rate to change first.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "An economy has a \\$160 billion recessionary gap and a marginal propensity to consume of 0.75. Each cut of 0.5 percentage points in the interest rate raises investment spending by \\$20 billion. If the interest rate is now 4 percent, what rate would close the gap?",
+  "options": [
+   "3 percent",
+   "2 percent",
+   "3.5 percent",
+   "0 percent"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The multiplier is $\\frac{1}{1 - 0.75} = 4$, so investment must rise by $160 \\div 4 = 40$ billion dollars. That takes two cuts of 0.5 points, which brings the rate from 4 to 3 percent. Cutting all the way to 0 would be trying to raise investment by the full \\$160 billion and would ignore the multiplier.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "In a deep recession a central bank cuts its policy rate from 2 percent to 0.25 percent, yet business investment hardly changes. Which explanation is most likely?",
+  "options": [
+   "Firms expect weak sales, so even cheap loans are not worth taking",
+   "Investment spending depends only on the level of government purchases",
+   "Lower interest rates raise the cost of borrowing for new equipment",
+   "The rate cut shifted money demand to the left and canceled the policy"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A low rate makes borrowing cheaper, but a firm with idle machines and few customers has little reason to expand. This is one limit of monetary policy in a severe slump, especially once rates are near zero and cannot be cut much further. The claim that lower rates raise borrowing costs has the relationship backward.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "In an economy with limited reserves, unemployment is 7.5 percent, the natural rate is 4.5 percent, and inflation is 0.8 percent, below the central bank's 2 percent target. Which action is most appropriate?",
+  "options": [
+   "Selling bonds to reduce bank reserves and raise interest rates",
+   "Raising the reserve requirement to enlarge the money multiplier",
+   "Buying bonds to increase bank reserves and lower interest rates",
+   "Raising the discount rate to encourage banks to lend more"
+  ],
+  "correctAnswer": 2,
+  "explanation": "High unemployment and low inflation both call for more aggregate demand, so the central bank should expand the money supply. Buying bonds adds reserves and pushes rates down. Raising the discount rate or the reserve requirement would discourage lending, which is the wrong direction here.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A central bank with ample reserves sells so many bonds that the supply of reserves moves from the flat part of the reserve demand curve back to its downward-sloping part. What will additional bond sales now do?",
+  "options": [
+   "Leave the overnight lending rate unchanged, as earlier sales did",
+   "Shift the reserve demand curve left until the rate reaches zero",
+   "Push the overnight lending rate up, since reserves have become scarce",
+   "Push the overnight lending rate down, since banks hold fewer bonds"
+  ],
+  "correctAnswer": 2,
+  "explanation": "On the flat part, banks have more reserves than they need, so small changes in supply do not move the rate. On the sloped part each lost dollar of reserves matters, and banks bid up the rate to borrow from one another. The earlier pattern no longer applies once reserves stop being plentiful.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A central bank pays 4 percent interest on the reserve balances that banks keep with it. Another bank offers to borrow those reserves overnight at 3.6 percent. What will a profit-seeking bank do, and why does this matter for policy?",
+  "options": [
+   "Accept the offer, so the overnight rate settles below the rate on reserves",
+   "Refuse the offer, so the rate paid on reserves acts as a ceiling on market rates",
+   "Refuse the offer, so the rate paid on reserves helps hold up market rates",
+   "Accept the offer, so the central bank has to buy bonds to replace the reserves"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Lending at 3.6 percent makes no sense when leaving the money at the central bank earns 4 percent with no risk. That is how raising the rate on reserves pulls other short-term rates up. It works from below, as a floor, while the discount rate is the one that acts as a ceiling.",
+  "domain": "financial-sector",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A country's nominal GDP is \\$24 trillion and its money supply is \\$6 trillion. What is the velocity of money, and what does it mean?",
+  "options": [
+   "0.25, so one quarter of all money is spent on final output each year",
+   "18, so spending is greater than the money supply by \\$18 trillion",
+   "4, so the average dollar is spent four times a year on final output",
+   "4, so prices are four times as high as they were in the base year"
+  ],
+  "correctAnswer": 2,
+  "explanation": "From $MV = PY$, velocity is nominal GDP divided by the money supply, or $24 \\div 6 = 4$. Velocity measures how often money changes hands, not how high prices are. Dividing the wrong way gives 0.25, which is the money supply as a share of nominal GDP.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "Real output in a country grows by 3 percent a year, and the velocity of money is constant. If the central bank wants inflation of 2 percent a year in the long run, how fast should the money supply grow?",
+  "options": [
+   "2 percent a year",
+   "1 percent a year",
+   "3 percent a year",
+   "5 percent a year"
+  ],
+  "correctAnswer": 3,
+  "explanation": "With velocity constant, money growth equals inflation plus real growth, so the target is $2 + 3 = 5$ percent. Growing the money supply by only 2 percent would fall short of the 3 percent growth in output, and prices would drop by about 1 percent a year.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "During a slump the central bank raises the money supply by 10 percent, but nominal GDP grows by only 2 percent. According to the equation of exchange, what must have happened?",
+  "options": [
+   "Real output fell by about 10 percent while prices held steady",
+   "Velocity fell by about 7 percent as people held on to more money",
+   "The price level rose by 10 percent, matching the money supply",
+   "Velocity rose by about 12 percent as people spent money faster"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Since $MV = PY$, velocity is nominal GDP divided by the money supply: $\\frac{1.02}{1.10} \\approx 0.93$, a drop of about 7 percent. (Subtracting growth rates, $2 - 10 = -8$, gives a rough version of the same answer.) In a slump, households and banks often sit on extra money instead of spending it. Nominal GDP rose only 2 percent, which leaves no room for a 10 percent jump in prices unless output collapsed.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "An economy is at full employment when its central bank permanently doubles the money supply. Once all wages and prices have adjusted, how will the economy compare with before?",
+  "options": [
+   "Nominal wages and real wages are both about twice as high",
+   "Nominal wages are twice as high, and real wages are unchanged",
+   "Nominal wages are unchanged, and real wages are half as high",
+   "Nominal wages are twice as high, and real output has doubled"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In the long run money is neutral: it changes prices and nominal wages but not real output, employment, or real wages. Both the price level and pay double, so a paycheck buys what it did before. Real output depends on labor, capital, and technology, and none of those changed.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "At the same time, a government increases its spending and the central bank reduces the money supply. Which effect can be predicted with certainty?",
+  "options": [
+   "The price level falls",
+   "Real output rises",
+   "Interest rates rise",
+   "Unemployment rises"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Extra government borrowing raises interest rates, and so does a smaller money supply, so both policies push the same way. Their effects on aggregate demand pull in opposite directions, so output, prices, and unemployment depend on which policy is stronger.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A government wants to keep aggregate demand at its current level while encouraging more private investment in factories. Which combination of policies fits this goal best?",
+  "options": [
+   "Raise government spending and reduce the money supply",
+   "Raise government spending and increase the money supply",
+   "Cut government spending and increase the money supply",
+   "Cut income taxes and reduce the money supply"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Less government borrowing and more money both lower interest rates, which encourages firms to invest, and the effects on aggregate demand can offset each other. Raising spending while shrinking the money supply could also leave demand unchanged, but higher interest rates would discourage investment.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A jump in oil prices pushes an economy into stagflation. If the central bank responds by increasing the money supply enough to bring output back to potential, what is the result compared with before the oil shock?",
+  "options": [
+   "The price level is higher, and output is the same",
+   "The price level is lower, and output is higher",
+   "The price level is the same, and output is lower",
+   "The price level is the same, and output is the same"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The oil shock shifts short-run aggregate supply left, which raises prices and cuts output. The extra money shifts aggregate demand right, which restores output but raises prices a second time. Aggregate demand policy can fix the output loss or the inflation from a supply shock, but not both at once.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "The central banks of two countries announce that they will cut money growth from 9 percent to 3 percent. Workers in Country A believe the announcement, and workers in Country B do not. Which outcome is most likely?",
+  "options": [
+   "Unemployment rises equally, since money growth falls by the same amount",
+   "Unemployment rises less in A, since expected inflation falls sooner",
+   "Unemployment falls in both, since lower inflation raises real output",
+   "Unemployment rises less in B, since wages there keep increasing"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Workers in A accept smaller raises right away, so the short-run Phillips curve shifts left quickly and inflation drops with little lost output. In B wages keep climbing as if inflation were still high, so firms facing weak demand lay off more workers until expectations catch up.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A government facing a large deficit has its central bank create new money to cover the gap. The money supply triples in a year while real output stays flat, and people begin to expect prices to soar. What happens to velocity and inflation?",
+  "options": [
+   "Velocity rises, so the extra money turns into higher real output",
+   "Velocity is constant, so prices go up by the same amount as output",
+   "Velocity falls, so prices go up more slowly than the money supply",
+   "Velocity rises, so prices go up even faster than the money supply"
+  ],
+  "correctAnswer": 3,
+  "explanation": "When money loses value daily, people rush to spend it, so each unit changes hands more often. Since $MV = PY$ and output is flat, a rise in both money and velocity pushes prices up more than money alone would. This loop is how deficits paid for with new money can turn into hyperinflation.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "An economy has real output growth of 1 percent, a real interest rate of 2 percent, and constant velocity. The central bank permanently raises money growth from 4 percent to 7 percent. What happens to the nominal interest rate in the long run?",
+  "options": [
+   "It stays at 2 percent, the real rate",
+   "It rises from 6 percent to 9 percent",
+   "It falls from 5 percent to 2 percent",
+   "It rises from 5 percent to 8 percent"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Inflation is money growth minus output growth, so it goes from $4 - 1 = 3$ percent to $7 - 1 = 6$ percent. The nominal rate is the real rate plus inflation, so it goes from $2 + 3 = 5$ to $2 + 6 = 8$ percent. Faster money growth can lower the nominal rate at first, but in the long run higher expected inflation raises it. Adding money growth itself to the real rate gives 6 and 9.",
+  "domain": "stabilization",
+  "topicSlug": "macro-monetary-policy"
+ },
+ {
+  "question": "A government collects \\$5.0 trillion in revenue and spends \\$4.8 trillion on everything except interest. Its debt is \\$20 trillion, with an average interest rate of 3 percent. What is its budget balance for the year?",
+  "options": [
+   "A surplus of \\$0.8 trillion",
+   "A deficit of \\$0.6 trillion",
+   "A deficit of \\$0.4 trillion",
+   "A surplus of \\$0.2 trillion"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Interest costs $0.03 \\times 20 = 0.6$ trillion dollars, so total spending is $4.8 + 0.6 = 5.4$ trillion, which is 0.4 trillion more than revenue. Leaving out interest makes it look like a \\$0.2 trillion surplus. The \\$0.6 trillion is only the interest bill.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "A country's constitution requires a balanced budget every year. If the economy enters a recession, following this rule will most likely",
+  "options": [
+   "shorten the recession, because lower debt raises household incomes",
+   "have no effect, because automatic stabilizers do not change the budget",
+   "deepen the recession, because taxes must rise or spending must fall",
+   "deepen the recession, because the central bank must cut interest rates"
+  ],
+  "correctAnswer": 2,
+  "explanation": "In a recession tax revenue drops and transfer payments rise, which opens a deficit. Closing it requires higher taxes or lower spending, and both reduce aggregate demand when it is already weak. The rule cancels the automatic stabilizers, which work precisely because they let the budget go into deficit.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "With a marginal propensity to consume of 0.8, a government raises its purchases by \\$60 billion and pays for them by borrowing. Interest rates rise, and private investment falls by \\$20 billion as a result. What is the maximum net increase in real GDP?",
+  "options": [
+   "\\$40 billion",
+   "\\$200 billion",
+   "\\$300 billion",
+   "\\$280 billion"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The net first-round change in spending is $60 - 20 = 40$ billion dollars, and the multiplier is $\\frac{1}{1 - 0.8} = 5$, so GDP rises by at most $40 \\times 5 = 200$ billion. Ignoring the lost investment gives \\$300 billion. Subtracting the \\$20 billion only at the end gives \\$280 billion, but lost investment is multiplied too.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "Two governments borrow the same amount at the same interest rate, and both crowd out some private investment. One spends the money on ports and roads, and the other on one-time payments to households. Why might long-run growth be higher in the first country?",
+  "options": [
+   "Borrowing for public projects lowers the real interest rate for private firms",
+   "Public capital can raise future productivity and offset lost private capital",
+   "Payments to households shift the long-run aggregate supply curve to the left",
+   "Spending on ports and roads does not add to the national debt over time"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Crowding out hurts growth because it leaves the economy with less private capital. New ports and roads add productive capital of another kind, while one-time payments mostly raise current consumption. Both countries still add to their debt, and both face higher interest rates from the borrowing.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "A country's annual budget deficit falls from \\$900 billion to \\$400 billion. What happens to its national debt during the second year?",
+  "options": [
+   "It shrinks by \\$500 billion",
+   "It grows by \\$1,300 billion",
+   "It grows by \\$400 billion",
+   "It shrinks by \\$400 billion"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Any deficit adds to the debt, so the debt still rises by that year's \\$400 billion, just more slowly than before. The \\$500 billion change is in the deficit, not in the debt. Debt shrinks only when the government runs a surplus.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "A government runs a large deficit while the economy is at full employment, and political leaders press the central bank to keep interest rates from rising. If the central bank does what they want, what is the most likely long-run result?",
+  "options": [
+   "Lower inflation, because the central bank must sell bonds to the public",
+   "Lower national debt, because the central bank pays back what is owed",
+   "Higher real output, because crowding out has been prevented for good",
+   "Higher inflation, because the central bank must expand the money supply"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Government borrowing pushes rates up, so holding them down means buying bonds and creating money. With output already at potential, the added demand ends up in prices. Real output returns to potential in the long run, since neither policy has added labor, capital, or technology.",
+  "domain": "stabilization",
+  "topicSlug": "macro-fiscal-policy"
+ },
+ {
+  "question": "In a country, private saving is \\$900 billion, the government runs a budget deficit of \\$300 billion, and the net capital inflow from abroad is \\$200 billion. How much can be spent on private investment?",
+  "options": [
+   "\\$1,400 billion",
+   "\\$600 billion",
+   "\\$1,000 billion",
+   "\\$800 billion"
+  ],
+  "correctAnswer": 3,
+  "explanation": "National saving is private saving minus the deficit, or $900 - 300 = 600$ billion dollars. Adding foreign saving gives $600 + 200 = 800$ billion available for investment. Stopping at \\$600 billion treats the economy as closed and leaves out the capital inflow.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "In the loanable funds market, households decide to save less at the same time that firms plan more investment projects. What happens to the real interest rate and the equilibrium quantity of loanable funds?",
+  "options": [
+   "The rate rises, and the quantity could change in either direction",
+   "The rate falls, and the quantity could change in either direction",
+   "The rate rises, and the quantity rises because investment demand is up",
+   "The quantity rises, and the rate could change in either direction"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Less saving shifts supply left and more investment shifts demand right. Both push the real interest rate up. The supply shift lowers the quantity while the demand shift raises it, so the change in quantity depends on which shift is larger.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "Country A has a nominal interest rate of 9 percent and expected inflation of 7 percent. Country B has a nominal interest rate of 5 percent and expected inflation of 1 percent. With equal risk and free capital movement, where will financial capital tend to flow?",
+  "options": [
+   "Toward B, where the real interest rate is 4 percent",
+   "Toward A, where the real interest rate is 16 percent",
+   "Toward A, where the nominal interest rate is 9 percent",
+   "Toward neither, since the two real returns are equal"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Investors care about returns after inflation, which are $9 - 7 = 2$ percent in A and $5 - 1 = 4$ percent in B. A's higher nominal rate mostly makes up for money that is losing value, and A's currency would tend to lose value as well.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "Political unrest leads foreign and domestic investors to pull their funds out of Country Z. What happens to Z's real interest rate and to the international value of its currency?",
+  "options": [
+   "The real interest rate rises, and the currency appreciates",
+   "The real interest rate rises, and the currency depreciates",
+   "The real interest rate falls, and the currency appreciates",
+   "The real interest rate falls, and the currency depreciates"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Money leaving the country reduces the supply of loanable funds, which raises the real interest rate. Investors also sell Z's currency as they leave, so it depreciates. Higher rates usually attract capital and strengthen a currency, but here capital is leaving because of risk, and the higher rate is a result of that.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "The European Central Bank lowers interest rates while U.S. interest rates stay the same. What is the most likely effect on the U.S. dollar and on U.S. exports to Europe?",
+  "options": [
+   "The dollar depreciates against the euro, and U.S. exports rise",
+   "The dollar appreciates against the euro, and U.S. exports rise",
+   "The dollar appreciates against the euro, and U.S. exports fall",
+   "The dollar depreciates against the euro, and U.S. exports fall"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Investors move funds toward the higher U.S. return and need dollars to do so, which raises the dollar's value. A stronger dollar makes American goods cost more euros, so Europeans buy fewer of them. A policy change abroad can reduce U.S. net exports even when nothing changes at home.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "The United States reduces its money supply, and U.S. interest rates rise. Working only through the exchange rate, what is the effect on Mexico's net exports to the United States?",
+  "options": [
+   "They fall, because the peso depreciates against the dollar",
+   "They rise, because the peso depreciates against the dollar",
+   "They rise, because the peso appreciates against the dollar",
+   "They fall, because the peso appreciates against the dollar"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Higher U.S. rates pull capital out of Mexico and into dollars, so the peso loses value. Mexican goods then cost Americans fewer dollars, and U.S. goods cost Mexicans more pesos, so Mexico sells more and buys less. A country's net exports tend to rise when its currency weakens.",
+  "domain": "international",
+  "topicSlug": "macro-open-economy"
+ },
+ {
+  "question": "A coat sells for \\$120 in the United States and for 9,000 rupees in India. The exchange rate is 80 rupees per dollar. Ignoring shipping costs, where is the coat cheaper, and by how much?",
+  "options": [
+   "In the United States, by \\$7.50",
+   "In India, by \\$7.50",
+   "In India, by \\$32.50",
+   "In the United States, by \\$5.00"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Indian price in dollars is $9{,}000 \\div 80 = 112.50$ dollars, which is \\$7.50 less than \\$120. Another way to check is that \\$120 equals 9,600 rupees, which is 600 rupees above the Indian price. Always convert both prices into the same currency before you compare.",
+  "domain": "international",
+  "topicSlug": "macro-international-trade-finance"
+ },
+ {
+  "question": "In one year, a U.S. company receives \\$4 million in dividends from a factory it owns in Ireland, and a U.S. investor buys a \\$10 million office building in Dublin. How do these transactions affect the U.S. balance of payments?",
+  "options": [
+   "Current account down by \\$6 million, financial account not affected",
+   "Current account down by \\$10 million, financial account up by \\$4 million",
+   "Current account up by \\$4 million, financial account down by \\$10 million",
+   "Current account not affected, financial account down by \\$6 million"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Dividends are income earned from an asset abroad, so they add to the current account. Buying the building is a purchase of a foreign asset, so money leaves through the financial account. It is tempting to put the dividends in the financial account, but that account records only buying and selling the assets themselves.",
+  "domain": "international",
+  "topicSlug": "macro-international-trade-finance"
+ },
+ {
+  "question": "The United States places a large tariff on imported steel, and Americans buy less foreign steel. In the foreign exchange market, what happens to the dollar, and how does this affect the tariff's impact on the trade deficit?",
+  "options": [
+   "The demand for dollars rises, the dollar depreciates, and the impact is made larger",
+   "The supply of dollars falls, the dollar appreciates, and the impact is partly offset",
+   "The demand for dollars falls, the dollar appreciates, and the impact is partly offset",
+   "The supply of dollars falls, the dollar depreciates, and the impact is made larger"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Americans who import less supply fewer dollars in exchange for foreign currency, and a smaller supply raises the dollar's value. The stronger dollar then makes U.S. exports more expensive abroad, which reduces the improvement in the trade balance. A fall in supply cannot cause a depreciation.",
+  "domain": "international",
+  "topicSlug": "macro-international-trade-finance"
+ },
+ {
+  "question": "Which event would increase the supply of Canadian dollars in the foreign exchange market?",
+  "options": [
+   "Interest rates in Canada rise above those in other countries",
+   "More American companies buy lumber from Canadian mills",
+   "More Canadian families book beach vacations in Mexico",
+   "Foreign students enroll at Canadian universities in larger numbers"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Canadians going to Mexico must trade their own dollars for pesos, which puts more Canadian dollars on the market. American lumber buyers and foreign students need Canadian dollars, so they add to demand. Higher Canadian interest rates also raise demand, and they give Canadians less reason to send money abroad.",
+  "domain": "international",
+  "topicSlug": "macro-international-trade-finance"
+ }
+]

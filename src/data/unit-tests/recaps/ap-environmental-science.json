@@ -1,0 +1,423 @@
+{
+ "apes-ecosystem-structure": {
+  "title": "Energy flow, productivity, and food webs",
+  "lessons": [
+   "apes-ecosystem-structure",
+   "apes-biogeochemical-cycles"
+  ],
+  "points": [
+   "Levels go from population (one species) to community (all species) to ecosystem (community plus nonliving parts) to biome.",
+   "Net primary productivity is what plants keep after respiration: $NPP = GPP - R$. It is the food available to consumers.",
+   "About 10% of energy moves up each trophic level. The rest mostly leaves as heat from respiration.",
+   "Energy flows one way. Nutrients are recycled, because decomposers return them to the soil.",
+   "A keystone species has a large effect for its numbers. A predator with several kinds of prey copes better when one declines."
+  ],
+  "example": {
+   "problem": "Producers in a pond have a GPP of 12,000 kcal/m²/yr and respire 7,000. By the 10% rule, how much energy reaches secondary consumers?",
+   "solution": "Find NPP: $12{,}000 - 7{,}000 = 5{,}000$ kcal/m²/yr. Primary consumers get 10% of that, 500. Secondary consumers get 10% of 500, which is **50 kcal/m²/yr**."
+  },
+  "watchOut": "Counting transfers wrong. Producers to tertiary consumers is three transfers, not four or two. Write out the chain and multiply by 0.1 once per arrow."
+ },
+ "apes-biogeochemical-cycles": {
+  "title": "Carbon, nitrogen, phosphorus, and water cycles",
+  "lessons": [
+   "apes-biogeochemical-cycles",
+   "apes-water-pollution"
+  ],
+  "points": [
+   "Nitrogen: fixation ($N_2$ to ammonia), nitrification (ammonia to nitrate), assimilation (roots take it in), ammonification (decay back to ammonia), denitrification (nitrate to $N_2$ in mud with little oxygen).",
+   "Phosphorus has no gas phase. It comes from slowly weathering rock, so its cycle is slow.",
+   "Burning fossil fuels moves carbon from long-term storage into the air. Oceans absorb some of it and become more acidic.",
+   "Eutrophication: nutrients enter, algae bloom, algae die, decomposers use up oxygen, fish die.",
+   "Clearing a forest cuts transpiration and increases runoff."
+  ],
+  "example": {
+   "problem": "Nitrate washes from a field into a marsh, and much of it never reaches the river. Where did the nitrogen go?",
+   "solution": "Marsh mud has little oxygen. Denitrifying bacteria there change nitrate into $N_2$ gas, which escapes to the air. Marsh plants also assimilate some nitrate into their tissue. So the nitrogen went into the **air and the plants**."
+  },
+  "watchOut": "Mixing up nitrification and denitrification. Nitrification makes nitrate that plants can use. Denitrification removes nitrate from the soil as gas."
+ },
+ "apes-biomes-succession": {
+  "title": "Biomes and ecological succession",
+  "lessons": [
+   "apes-biomes-succession",
+   "apes-ecosystem-structure"
+  ],
+  "points": [
+   "Temperature and precipitation decide the biome. Under about 25 cm of rain a year is desert, and permafrost with a very short summer means tundra.",
+   "Savanna is warm with a long dry season. Boreal forest has long, cold winters and conifers. Shrubland has wet winters and dry summers.",
+   "Aquatic life depends on light, salinity, temperature, and oxygen.",
+   "Primary succession starts on bare rock, where lichens begin building soil. Secondary succession starts with soil in place, so it is faster.",
+   "As the climate warms, biomes shift toward the poles and upslope."
+  ],
+  "example": {
+   "problem": "A fire burns a forest to the ground. Nearby, a glacier melts back and exposes bare rock. Which site becomes forest sooner?",
+   "solution": "The burned site still has soil, seeds, and roots, so it goes through secondary succession: weeds, shrubs, then trees. The glacier site has no soil, so lichens and mosses must build it first. **The burned site** recovers sooner, often by centuries."
+  },
+  "watchOut": "Choosing primary succession because the damage looks total. Ask only one thing: is there still soil? If yes, it is secondary, however bad the fire or flood was."
+ },
+ "apes-biodiversity": {
+  "title": "Biodiversity, ecosystem services, and island biogeography",
+  "lessons": [
+   "apes-biodiversity-conservation",
+   "apes-ecosystem-structure",
+   "apes-sustainability"
+  ],
+  "points": [
+   "Richness is the number of species. Evenness is how equal their numbers are. Diversity needs both.",
+   "Low genetic diversity leaves a population open to one disease. Growth after a bottleneck does not bring lost alleles back.",
+   "Services: provisioning (products), regulating (flood control, water filtering), cultural (recreation), supporting (soil, nutrient cycling).",
+   "Larger islands have lower extinction rates. Islands closer to the mainland have higher immigration rates.",
+   "Each species has a range of tolerance: best in the middle, stressed near the limits, dead beyond them."
+  ],
+  "example": {
+   "problem": "Forest A has 5 tree species with 20 trees each. Forest B has 8 species, but 93 of its 100 trees are one species. Compare them.",
+   "solution": "Richness: B is higher (8 versus 5). Evenness: A is far higher, since its species are equally common. In B, two trees picked at random are almost always the same species, so **A is more diverse overall**, even though B is richer."
+  },
+  "watchOut": "Counting individuals instead of species for richness. Ten thousand ants of one species still count as a richness of 1."
+ },
+ "apes-biodiversity-conservation": {
+  "title": "Habitat loss, invasive species, and conservation",
+  "lessons": [
+   "apes-biodiversity-conservation",
+   "apes-sustainability"
+  ],
+  "points": [
+   "HIPPCO lists the threats: habitat loss (the largest), invasive species, population growth, pollution, climate change, and overexploitation.",
+   "Breaking up habitat creates edge, which is drier, windier, and easier to invade. Corridors reconnect populations so genes can flow.",
+   "The Endangered Species Act protects listed species inside the United States. CITES controls trade in wildlife between countries.",
+   "Captive breeding fails if the original threat remains. Preventing an invasion costs far less than removing one.",
+   "Bioremediation uses living things to break down pollution."
+  ],
+  "example": {
+   "problem": "A square reserve is 8 km on each side. Edge effects reach 1 km in from every side. What percent of it is interior habitat?",
+   "solution": "Edge comes in from both sides, so each dimension loses 2 km: $8 - 2 = 6$ km. Interior area is $6 \\times 6 = 36$ km², and the total is 64 km². $36 / 64 \\approx$ **56%**."
+  },
+  "watchOut": "Subtracting the edge from only one side. Edge effects reach in from opposite sides, so take twice the edge depth off both the length and the width."
+ },
+ "apes-sustainability": {
+  "title": "Sustainable use of resources",
+  "lessons": [
+   "apes-sustainability",
+   "apes-agriculture-land",
+   "apes-solid-hazardous-waste"
+  ],
+  "points": [
+   "Use is sustainable when a resource is taken no faster than it is replaced. Overshoot can damage the carrying capacity itself.",
+   "Ecological footprint is the productive area a lifestyle needs. Total footprint = people × footprint per person.",
+   "Tragedy of the commons: each user gains from taking more, but everyone shares the loss. Limits and shares fix this.",
+   "Waste choices, best to worst: reduce, reuse, recycle or compost, burn, bury.",
+   "For money questions, include both starting and yearly costs. Carbon taxes and tradable permits put a price on pollution."
+  ],
+  "example": {
+   "problem": "A country of 20 million people has a footprint of 4 global hectares (gha) each and a biocapacity of 50 million gha. Is it living within its means?",
+   "solution": "Total footprint: $20 \\times 4 = 80$ million gha. Compare with 50 million gha of biocapacity: $80 - 50 = 30$. It runs a **deficit of 30 million gha**, so it must import resources or draw down its own."
+  },
+  "watchOut": "Judging by one number alone. A small population can still have a huge footprint, and a renewable resource can still run out. Always compare the total use with the total renewal."
+ },
+ "apes-population-ecology": {
+  "title": "Population growth, limits, and species interactions",
+  "lessons": [
+   "apes-population-ecology",
+   "apes-ecosystem-structure"
+  ],
+  "points": [
+   "Exponential growth (J-shaped) has no limit. Logistic growth (S-shaped) levels off at carrying capacity $K$ and is fastest at $K/2$.",
+   "Density-dependent factors, such as disease and competition, hit harder in a crowd. Storms and frost do not depend on density.",
+   "r-selected species have many young and little care. K-selected species have few young, long lives, and much care.",
+   "Survivorship: Type I dies old, Type II at a steady rate, Type III mostly young.",
+   "Two species cannot share one niche for long, but splitting resources lets them coexist."
+  ],
+  "example": {
+   "problem": "A population has $K = 500$, $N = 400$, and $r = 0.5$ per year. How fast is it growing?",
+   "solution": "Use $\\frac{dN}{dt} = rN\\frac{K-N}{K}$. The fraction of room left is $(500 - 400)/500 = 0.2$. Then $0.5 \\times 400 \\times 0.2 =$ **40 individuals per year**. Without limits it would add 200."
+  },
+  "watchOut": "Saying growth is fastest near carrying capacity because the population is biggest there. Growth per year peaks at half of $K$ and falls to zero at $K$."
+ },
+ "apes-human-population": {
+  "title": "Human population growth and the demographic transition",
+  "lessons": [
+   "apes-human-population",
+   "apes-population-ecology"
+  ],
+  "points": [
+   "Growth rate (%) = (births − deaths per 1,000) ÷ 10, before counting migration.",
+   "Rule of 70: doubling time in years = 70 ÷ percent growth rate.",
+   "Transition stages: 1, both rates high; 2, death rate falls and growth is fast; 3, birth rate falls; 4, both low; 5, births fall below deaths.",
+   "Replacement fertility is about 2.1. A wide-based age structure keeps growing for decades even at 2.1, because many young people have yet to have children.",
+   "Educating girls and lowering infant deaths bring birth rates down."
+  ],
+  "example": {
+   "problem": "A country has 33 births and 8 deaths per 1,000 people each year. How long until its population doubles?",
+   "solution": "Subtract: $33 - 8 = 25$ per 1,000. Divide by 10 to get a percent: 2.5% a year. Rule of 70: $70 / 2.5 =$ **28 years**."
+  },
+  "watchOut": "Putting the per-1,000 number or a decimal into the rule of 70. Use the percent itself: for 2.5%, divide by 2.5, not by 25 or 0.025."
+ },
+ "apes-earth-systems": {
+  "title": "Plates, soil, atmosphere, and global winds",
+  "lessons": [
+   "apes-geology-soil",
+   "apes-atmosphere-climate"
+  ],
+  "points": [
+   "Plates that slide past each other cause earthquakes but few volcanoes. A sinking ocean plate makes a trench, volcanoes, and deep earthquakes.",
+   "Sand drains fast and holds few nutrients. Clay drains slowly and holds many. Loam balances both.",
+   "Temperature falls with height in the troposphere and rises in the stratosphere, where ozone absorbs UV.",
+   "Air rises at the equator and sinks dry near 30°, which makes deserts. Earth's spin bends winds to the right in the north.",
+   "El Niño weakens trade winds and stops upwelling off Peru. La Niña does the reverse."
+  ],
+  "example": {
+   "problem": "Moist wind blows from the ocean over a tall mountain range. Which side is wetter, and why?",
+   "solution": "On the side facing the wind, air is pushed up, expands, and cools. Cool air holds less water vapor, so rain falls there. The air then sinks on the far side, warms, and dries the land. **The windward side is wetter**, and the far side is a rain shadow."
+  },
+  "watchOut": "Explaining the seasons by distance from the sun. Earth's tilt causes them: summer brings more direct sunlight and longer days. Earth is actually closest to the sun in early January."
+ },
+ "apes-geology-soil": {
+  "title": "Plate boundaries, weathering, and soil",
+  "lessons": [
+   "apes-geology-soil",
+   "apes-agriculture-land"
+  ],
+  "points": [
+   "Plates moving apart make new crust. An ocean plate sinking makes volcanoes. Plates sliding past make earthquakes.",
+   "Weathering breaks rock down, erosion carries it off, and deposition drops it. Heat and water speed up chemical weathering.",
+   "Soil depends on parent material, climate, organisms, topography, and time. Young soil has few horizons.",
+   "Topsoil takes centuries to rebuild. No-till, terraces, contour plowing, and windbreaks protect it.",
+   "Lime raises the pH of acidic soil. Compost helps sandy soil hold nutrients. Irrigating dry land can leave salt behind."
+  ],
+  "example": {
+   "problem": "A field has 180 mm of topsoil. It loses 2.6 mm a year to erosion and gains 0.2 mm a year from new soil. How long will the topsoil last?",
+   "solution": "Net loss is $2.6 - 0.2 = 2.4$ mm a year. Divide the depth by the net loss: $180 / 2.4 =$ **75 years**. Cutting erosion to 0.2 mm a year would make the soil last indefinitely."
+  },
+  "watchOut": "Mixing up weathering and erosion. If the rock changes or breaks in place, it is weathering. If the pieces move somewhere else, it is erosion."
+ },
+ "apes-agriculture-land": {
+  "title": "Farming practices and their effects",
+  "lessons": [
+   "apes-agriculture-land",
+   "apes-geology-soil"
+  ],
+  "points": [
+   "No-till, terraces, contour plowing, and cover crops all reduce erosion by slowing water or covering soil.",
+   "Rotating corn with legumes restores nitrogen and breaks pest cycles.",
+   "Too much irrigation can leave salt behind (salinization) or drown roots (waterlogging).",
+   "Spraying one pesticide for years selects for resistant pests. Integrated pest management uses natural controls first and sprays only when needed.",
+   "Bioaccumulation is buildup in one animal over its life. Biomagnification is the rise in concentration up the food chain."
+  ],
+  "example": {
+   "problem": "An insecticide killed 95% of a pest in its first year but only 40% after ten years of use. What happened?",
+   "solution": "A few pests already carried genes for resistance. Spraying killed the rest, so resistant pests had most of the offspring. Repeated over many generations, resistance became common. The fix is to **rotate methods**: natural predators, crop rotation, and limited spraying."
+  },
+  "watchOut": "Saying that individual pests got used to the poison. Individuals do not change. The population changes, because resistant ones survive and reproduce."
+ },
+ "apes-water-resources": {
+  "title": "Using and protecting fresh water",
+  "lessons": [
+   "apes-water-resources",
+   "apes-water-pollution"
+  ],
+  "points": [
+   "Less than 1% of Earth's water is fresh and easy to reach. Farming uses about 70% of what people withdraw.",
+   "An aquifer is overdrawn when pumping is faster than recharge. A cone of depression can dry up nearby wells.",
+   "Point sources come from one place, such as a pipe. Nonpoint sources are spread out, which makes them hard to regulate.",
+   "Sewage treatment: primary settles solids, secondary uses microbes, tertiary removes nitrogen and phosphorus.",
+   "Warm water holds less oxygen. Sediment clouds water and buries eggs."
+  ],
+  "example": {
+   "problem": "An aquifer holds 48 m of water. Pumping lowers it 1.5 m a year, and recharge adds 0.3 m a year. How long will it last? What if pumping is halved?",
+   "solution": "Net drop now: $1.5 - 0.3 = 1.2$ m a year, so $48 / 1.2 =$ **40 years**. At half the pumping: $0.75 - 0.3 = 0.45$ m a year, so $48 / 0.45 \\approx$ **107 years**."
+  },
+  "watchOut": "Forgetting recharge. Divide by the net loss (pumping minus recharge), not by the pumping rate alone."
+ },
+ "apes-fossil-fuels-nuclear": {
+  "title": "Fossil fuels and nuclear power",
+  "lessons": [
+   "apes-fossil-fuels-nuclear",
+   "apes-renewable-energy"
+  ],
+  "points": [
+   "Coal formed from swamp plants, and oil from marine plankton. For each kWh, coal gives off the most $CO_2$, then oil, then natural gas.",
+   "Methane leaks shrink the climate advantage of natural gas.",
+   "Mountaintop removal buries streams. Underground mines bring black lung and explosions. Old mines can leak acid.",
+   "Coal and nuclear plants both make steam to spin a turbine. Nuclear heat comes from splitting uranium-235.",
+   "Nuclear power gives off very little $CO_2$, but its waste stays radioactive for thousands of years."
+  ],
+  "example": {
+   "problem": "A cask holds 640 g of an isotope with a half-life of 30 years. How much remains after 150 years?",
+   "solution": "Count the half-lives: $150 / 30 = 5$. Halve five times: 640, 320, 160, 80, 40, **20 g**. As a check, $640 \\times (1/2)^5 = 640 / 32 = 20$ g."
+  },
+  "watchOut": "Dividing by the number of half-lives. Three half-lives leave one-eighth, not one-third, because the amount is cut in half each time."
+ },
+ "apes-renewable-energy": {
+  "title": "Renewable energy sources and trade-offs",
+  "lessons": [
+   "apes-renewable-energy",
+   "apes-sustainability"
+  ],
+  "points": [
+   "Photovoltaic panels turn light straight into electricity. Concentrated solar makes steam. Passive solar uses windows and building materials.",
+   "Wind and solar come and go, so grids need storage such as batteries or water pumped uphill. Geothermal is steady but works only in certain places.",
+   "Dams flood land, block migrating fish, and trap sediment. Flooded plants give off methane.",
+   "Biomass is close to carbon-neutral only if the plants regrow.",
+   "Yearly output = power × hours in a year × capacity factor."
+  ],
+  "example": {
+   "problem": "A 3 MW wind turbine has a capacity factor of 40%. How many homes using 10 MWh a year can it supply?",
+   "solution": "Yearly output: $3 \\times 8{,}760 \\times 0.40 = 10{,}512$ MWh. Divide by use per home: $10{,}512 / 10 \\approx$ **1,050 homes** on average. Storage or backup is still needed for calm days."
+  },
+  "watchOut": "Calling hydrogen a clean source because only water comes out. Hydrogen is made using energy, so it is only as clean as the way it was produced."
+ },
+ "apes-energy": {
+  "title": "Energy efficiency, conservation, and net energy",
+  "lessons": [
+   "apes-fossil-fuels-nuclear",
+   "apes-renewable-energy",
+   "apes-sustainability"
+  ],
+  "points": [
+   "Energy is never destroyed, but every conversion loses some as heat.",
+   "Efficiency = useful output ÷ input. For several steps in a row, multiply the efficiencies.",
+   "Conservation means using less (turning off lights). Efficiency means doing the same job with less energy (LEDs).",
+   "EROI = energy delivered ÷ energy invested. Net energy = delivered − invested.",
+   "kWh = watts × hours ÷ 1,000. Cogeneration captures waste heat. About 80% of the world's energy still comes from fossil fuels."
+  ],
+  "example": {
+   "problem": "A plant is 40% efficient, and its power lines deliver 95% of the electricity. How much fuel energy is needed to deliver 760 kWh to homes?",
+   "solution": "Multiply the steps: $0.40 \\times 0.95 = 0.38$. Useful output is 38% of the input, so divide: $760 / 0.38 =$ **2,000 kWh** of fuel energy. The other 1,240 kWh is lost as heat."
+  },
+  "watchOut": "Multiplying when you should divide. If you know the output and want the fuel, divide by the efficiency. The fuel needed is always more than the energy delivered."
+ },
+ "apes-atmospheric-pollution": {
+  "title": "Types of air pollution and acid rain",
+  "lessons": [
+   "apes-air-pollution",
+   "apes-ozone-indoor-air"
+  ],
+  "points": [
+   "Primary pollutants come straight from a source ($CO$, $SO_2$, soot). Secondary pollutants form in the air (ground-level ozone, sulfuric acid).",
+   "Photochemical smog needs sunlight, $NO_x$, and VOCs. Gray smog comes from burning coal.",
+   "In a temperature inversion, warm air sits above cool air and traps pollution.",
+   "Each step down in pH means 10 times more acid. Limestone bedrock buffers lakes.",
+   "The six criteria pollutants are $CO$, $SO_2$, $NO_2$, ozone, particulates, and lead. Carbon monoxide blocks oxygen in the blood."
+  ],
+  "example": {
+   "problem": "Rain at one site has a pH of 4.6. Clean rain has a pH of 5.6, and fog at the site has a pH of 2.6. Compare their acidity.",
+   "solution": "Each pH unit is a factor of 10. The rain is 1 unit below clean rain, so it is **10 times** as acidic. The fog is 3 units below, so it is $10^3 =$ **1,000 times** as acidic as clean rain."
+  },
+  "watchOut": "Thinking ozone comes out of tailpipes. Cars give off $NO_x$ and VOCs, and sunlight turns them into ozone hours later. That is why ozone peaks in the afternoon."
+ },
+ "apes-air-pollution": {
+  "title": "Smog, acid deposition, and pollution controls",
+  "lessons": [
+   "apes-air-pollution",
+   "apes-ozone-indoor-air"
+  ],
+  "points": [
+   "Sulfur dioxide from coal becomes sulfuric acid in the air and can fall hundreds of kilometers away.",
+   "Acid strips calcium from soil, and weathering replaces it slowly, so forests recover slowly.",
+   "Match the control to the pollutant: scrubbers for $SO_2$, electrostatic precipitators for soot, catalytic converters for car exhaust.",
+   "Ozone smog peaks in hot, sunny weather. Trapped winter smog comes from inversions.",
+   "Cap and trade limits total emissions and lets plants trade allowances. Noise is pollution too: it masks animal calls."
+  ],
+  "example": {
+   "problem": "A region gives off 8,000 tonnes of $SO_2$ a year, 6,000 of it from one plant. A scrubber removes 80% of that plant's $SO_2$. By what percent does the region's total fall?",
+   "solution": "Tonnes removed: $0.80 \\times 6{,}000 = 4{,}800$. Compare with the whole region: $4{,}800 / 8{,}000 = 0.60$. The total falls by **60%**."
+  },
+  "watchOut": "Giving the device's removal rate as the answer. If the question asks about a whole region, divide the tonnes removed by the region's total, not by the plant's share."
+ },
+ "apes-ozone-indoor-air": {
+  "title": "Ozone depletion and indoor air quality",
+  "lessons": [
+   "apes-ozone-indoor-air",
+   "apes-air-pollution"
+  ],
+  "points": [
+   "Ozone high in the atmosphere blocks harmful UV. Ground-level ozone harms lungs. It is the same molecule in two places.",
+   "Chlorine from CFCs destroys ozone over and over. The Antarctic hole opens in spring, when sunlight returns. The Montreal Protocol phased out CFCs. HFCs spare ozone but trap heat.",
+   "Radon seeps from rock and causes lung cancer. Fix it with a sub-slab fan.",
+   "Carbon monoxide comes from burning fuel and blocks oxygen in the blood.",
+   "Formaldehyde and other VOCs come from new furniture and paint. Asbestos is dangerous when disturbed."
+  ],
+  "example": {
+   "problem": "A sealed sample of radon reads 80 pCi/L. Radon's half-life is 3.8 days. What will it read after 11.4 days?",
+   "solution": "Count the half-lives: $11.4 / 3.8 = 3$. Halve three times: 80, 40, 20, **10 pCi/L**. A real basement would not drop like this, because new radon keeps seeping in from the ground."
+  },
+  "watchOut": "Saying the ozone hole causes global warming. The hole lets in more UV, which raises skin cancer risk. Warming comes mainly from greenhouse gases trapping infrared heat."
+ },
+ "apes-water-pollution": {
+  "title": "Water pollution and how it is measured",
+  "lessons": [
+   "apes-water-pollution",
+   "apes-water-resources"
+  ],
+  "points": [
+   "Nutrients feed algal blooms. When the algae die, decomposers use up oxygen and create dead zones. Sewage and manure use up oxygen too.",
+   "Warm water holds less oxygen while raising fish's need for it.",
+   "Fat-soluble, long-lasting chemicals such as DDT and methylmercury biomagnify. Endocrine disruptors upset hormones at low doses.",
+   "LD50 and LC50 are the dose or concentration that kills half. A lower number means more toxic.",
+   "Clean Water Act: discharges into rivers and lakes. Safe Drinking Water Act: tap water."
+  ],
+  "example": {
+   "problem": "A lab grows 18 E. coli colonies from 30 mL of lake water. The swimming guideline is about 126 per 100 mL. Is the lake within it?",
+   "solution": "Scale up to 100 mL: $18 \\times (100 / 30) = 60$ colonies per 100 mL. Since 60 is less than 126, the lake is **within the guideline**. Comparing 18 with 126 directly would be wrong, because the volumes differ."
+  },
+  "watchOut": "Thinking algae themselves remove the oxygen. Living algae add oxygen by day. The big drop comes after they die, when bacteria decompose them."
+ },
+ "apes-solid-hazardous-waste": {
+  "title": "Solid waste, recycling, and hazardous waste",
+  "lessons": [
+   "apes-solid-hazardous-waste",
+   "apes-sustainability"
+  ],
+  "points": [
+   "The waste hierarchy, best first: reduce, reuse, recycle or compost, burn for energy, landfill.",
+   "Landfills use liners to stop leachate from reaching groundwater and wells to collect methane. Buried trash rots slowly because it gets little air or water.",
+   "Burning cuts trash volume by about 90% but leaves toxic ash and gives off pollutants.",
+   "RCRA tracks hazardous waste from creation to disposal. CERCLA (Superfund) cleans up abandoned sites.",
+   "E-waste can release lead and mercury. Siting waste in poor areas is an environmental justice issue."
+  ],
+  "example": {
+   "problem": "A city makes 90,000 tons of trash, recycles 20,000, and composts 7,000. It burns half of the rest, which cuts that part's weight by 75%. How much is buried?",
+   "solution": "Left after recycling and composting: $90{,}000 - 27{,}000 = 63{,}000$ tons. Half is burned: 31,500 tons leaves 25% as ash, 7,875 tons. Buried: $31{,}500 + 7{,}875 =$ **39,375 tons**."
+  },
+  "watchOut": "Swapping RCRA and CERCLA. RCRA handles waste being made now, from cradle to grave. CERCLA handles old, abandoned sites."
+ },
+ "apes-atmosphere-climate": {
+  "title": "The greenhouse effect and climate feedbacks",
+  "lessons": [
+   "apes-atmosphere-climate",
+   "apes-climate-change"
+  ],
+  "points": [
+   "Greenhouse gases let sunlight in, then absorb infrared heat leaving the surface and send some of it back.",
+   "$CO_2$ matters most because there is so much of it and it lasts so long. Methane is stronger but breaks down faster. Fertilized soil gives off nitrous oxide.",
+   "Positive feedback adds to a change (melting ice, thawing permafrost). Negative feedback works against it.",
+   "Sea level rises as water warms and expands and as land ice melts.",
+   "Extra $CO_2$ makes the ocean more acidic, so shells are harder to build."
+  ],
+  "example": {
+   "problem": "Sea level rises 4 mm a year. How much will it rise in 75 years, and why is that probably too low?",
+   "solution": "Multiply: $4 \\times 75 = 300$ mm. Convert: 300 mm = **30 cm**. This assumes a constant rate. As the oceans keep warming and land ice melts faster, the rate grows, so the real rise will likely be larger."
+  },
+  "watchOut": "Blaming melting sea ice for sea level rise. Floating ice already displaces its own weight in water. Ice on land, plus water expanding as it warms, raises the level."
+ },
+ "apes-climate-change": {
+  "title": "Evidence, effects, and responses to climate change",
+  "lessons": [
+   "apes-climate-change",
+   "apes-atmosphere-climate"
+  ],
+  "points": [
+   "Air $CO_2$ keeps rising as long as emissions exceed what oceans and plants absorb, even if emissions dip.",
+   "Many independent records agree on warming. One place or one season cannot overturn them.",
+   "Albedo is the share of sunlight reflected. Melting snow and ice lower it, so the poles warm fastest.",
+   "In hot water, corals expel their algae and bleach. Some species move toward the poles.",
+   "Mitigation cuts the cause (fewer emissions). Adaptation copes with the effects (raised homes). Cutting methane works quickly, because it lasts only about a decade."
+  ],
+  "example": {
+   "problem": "Snow reflects 80% of sunlight and open water reflects 10%. How many times as much energy does the water absorb?",
+   "solution": "Absorbed share is 1 minus albedo. Snow: $1 - 0.80 = 0.20$. Water: $1 - 0.10 = 0.90$. Ratio: $0.90 / 0.20 =$ **4.5 times**. That is why losing ice speeds up warming."
+  },
+  "watchOut": "Dividing the albedos. Albedo is what bounces off, so subtract it from 1 to get what is absorbed before you compare two surfaces."
+ }
+}

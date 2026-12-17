@@ -1,0 +1,1497 @@
+[
+ {
+  "question": "A tropical forest has a gross primary productivity (GPP) of 8,000 kcal/m²/yr and its plants respire 5,600 kcal/m²/yr. A salt marsh has a GPP of 6,000 kcal/m²/yr and its plants respire 2,700 kcal/m²/yr. Which ecosystem can support more herbivores per square meter, and why?",
+  "options": [
+   "The marsh, because its gross productivity is 3,300 kcal/m²/yr higher",
+   "The forest, because its plant respiration is 2,900 kcal/m²/yr higher",
+   "The forest, because its gross productivity is 2,000 kcal/m²/yr higher",
+   "The marsh, because its net productivity is 900 kcal/m²/yr higher"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Herbivores can only eat what is left after plants respire, so compare net productivity. The forest has 8,000 − 5,600 = 2,400 and the marsh has 6,000 − 2,700 = 3,300, a difference of 900 kcal/m²/yr. Picking the forest for its higher gross productivity forgets that most of that energy is burned by the trees themselves.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-ecosystem-structure"
+ },
+ {
+  "question": "In one ocean food chain, phytoplankton are eaten by zooplankton, zooplankton by anchovies, anchovies by mackerel, and mackerel by tuna. Using the 10% rule, about how many times more food energy could people harvest from this chain as anchovies than as tuna?",
+  "options": [
+   "1,000 times",
+   "10 times",
+   "20 times",
+   "100 times"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Tuna feed two steps above anchovies (anchovies to mackerel, then mackerel to tuna). Each step keeps about 10% of the energy, so tuna hold about $0.1 \\times 0.1 = 0.01$ of the anchovies' energy, a 100-fold difference. Answering 10 counts only one of the two transfers.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-ecosystem-structure"
+ },
+ {
+  "question": "A student sets up three identical enclosures in a pond. She adds nitrate to one, phosphate to another, and nothing to the third. After six weeks the algae measure 5, 31, and 4 micrograms of chlorophyll per liter, in that order. Which conclusion is best supported?",
+  "options": [
+   "Light, not nutrients, was limiting algal growth",
+   "Both nutrients limited algal growth about equally",
+   "Nitrogen was limiting algal growth in this pond",
+   "Phosphorus was limiting algal growth in this pond"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A limiting nutrient is the one whose addition lets growth take off. Phosphate raised algae from about 4 to 31, while nitrate barely changed them (5 versus 4), so phosphorus was in shortest supply. If light had been limiting, neither nutrient would have made much difference.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biogeochemical-cycles"
+ },
+ {
+  "question": "In a simplified yearly carbon budget, fossil fuels add 10.0 billion tonnes of carbon to the atmosphere and land clearing adds 1.0 billion tonnes. Oceans take up 2.9 billion tonnes and land plants take up 3.2 billion tonnes. If all four rates hold steady, what happens to the carbon in the atmosphere?",
+  "options": [
+   "It rises by 11.0 billion tonnes every year",
+   "It stays constant, since the rates are steady",
+   "It rises by 4.9 billion tonnes every year",
+   "It falls by 6.1 billion tonnes every year"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Add the sources and subtract the sinks: 11.0 − 6.1 = 4.9 billion tonnes gained each year. Steady emissions do not mean a steady atmosphere. As long as the sources are bigger than the sinks, the amount in the air keeps climbing.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biogeochemical-cycles"
+ },
+ {
+  "question": "Boreal forest conifers keep each needle for several years instead of growing a full set of new leaves every spring. Given the biome's short growing season and acidic, nutrient-poor soil, what is the main advantage of this trait?",
+  "options": [
+   "It raises the soil's pH, which speeds up decomposition of the litter",
+   "It lets the needles fix nitrogen, which the soil below cannot supply",
+   "It spares the trees the nutrient cost of replacing all their leaves",
+   "It lets the trees keep growing at full speed throughout the winter"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Building leaves takes nitrogen and other nutrients that are scarce in boreal soil, so keeping needles for years saves them, and the trees can start photosynthesis as soon as it warms. Conifer litter makes soil more acidic, not less, and needles do not fix nitrogen. Growth nearly stops in winter because water is frozen.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Fires and grazing animals sweep through temperate grassland often. Grasses regrow within weeks, but tree seedlings are usually killed. Which trait of grasses best explains the difference?",
+  "options": [
+   "Their roots fix the nitrogen released by burning plants",
+   "Their leaves hold more water than seedling leaves do",
+   "Their growing points sit at or below the soil surface",
+   "Their seeds open only after being heated by a fire"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A grass grows from its base, with most of its living tissue underground, so losing its tops does little harm. A tree seedling grows from its tips, which fire and grazers destroy. Seeds that open only after heating are an adaptation of some pines, and it would not explain regrowth within weeks.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Three weather stations report the data below.\n\n| Station | Coolest month | Warmest month | Precipitation |\n|---|---|---|---|\n| 1 | 25 °C | 27 °C | 260 cm, spread over all months |\n| 2 | 8 °C | 24 °C | 55 cm, nearly all in winter |\n| 3 | −28 °C | 15 °C | 40 cm, mostly in summer |\n\nWhich list names the biomes at stations 1, 2, and 3, in that order?",
+  "options": [
+   "Tropical savanna, shrubland, boreal forest",
+   "Tropical rainforest, temperate grassland, tundra",
+   "Tropical savanna, temperate grassland, tundra",
+   "Tropical rainforest, shrubland, boreal forest"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Station 1 is hot and wet in every month, so it is rainforest; a savanna would have a long dry season. Station 2 has the mild wet winters and dry summers of shrubland (chaparral). Station 3 is bitterly cold in winter but reaches 15 °C in summer, warm enough for conifers, while tundra summers stay too cool for trees.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "On a mountain near the equator, treeless tundra begins at about 4,500 m. On a mountain at 60° N, it begins at about 1,000 m. Which explanation best accounts for the difference?",
+  "options": [
+   "Precipitation is lower at 60° N, so trees run out of water a short way up",
+   "The base is already colder at 60° N, so the tree limit comes at a lower height",
+   "Permafrost covers every mountain at 60° N, so no trees can take root there",
+   "Air pressure is lower at 60° N, so air cools much faster with each meter climbed"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Air cools by roughly the same amount per meter on both mountains, but the climb at 60° N starts from a much colder base, so the temperature that stops tree growth is reached sooner. Trees do grow below 1,000 m there, so permafrost cannot be covering the whole mountain.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A temperate rainforest and a tropical rainforest each get 300 cm of rain a year. The temperate forest floor is buried in deep litter and fallen logs, while the tropical floor has only a thin layer of litter. Which explanation is best?",
+  "options": [
+   "Shorter food chains leave fewer animals to eat the dead wood",
+   "Higher productivity drops more litter than can be broken down",
+   "Cooler temperatures slow decomposers, so litter builds up",
+   "Heavier leaching removes the nutrients that decomposers need"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Decomposition speeds up with warmth, so tropical litter vanishes within months while logs in a cool forest can last for centuries. Tropical rainforest actually has the higher productivity and drops more litter. Rainfall is equal here, and tropical soils are the ones known for heavy leaching.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A shrubland and a temperate grassland both average 50 cm of precipitation a year and have similar average temperatures. Which difference best explains why tough-leaved evergreen shrubs dominate the shrubland?",
+  "options": [
+   "Its rain falls mostly in winter, so its summers are hot and dry",
+   "Its winters are colder, so grass roots freeze before spring comes",
+   "Its fires are rarer, so woody plants have centuries to spread",
+   "Its soil holds more humus, so shrubs can outgrow all the grasses"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The timing of rain matters as much as the amount. Shrubland (chaparral) gets its water in the mild winter, and tough, waxy leaves help shrubs get through the dry summer. Grasslands get much of their rain in the warm growing season. Shrubland burns often, and it is grassland that is known for humus-rich soil.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A dam halves the river flow into an estuary, and average salinity there climbs from 14 to 24 parts per thousand (ppt). The estuary's oysters grow best between 12 and 20 ppt. A snail that preys on them cannot survive below 18 ppt. What is the best prediction for the oysters?",
+  "options": [
+   "They increase, because oysters grow faster as salinity goes up",
+   "They increase, because the snails are now kept out by the salt",
+   "They decline, because the snails now live outside their own tolerance",
+   "They decline, because salt stresses them and snails can now move in"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At 24 ppt the oysters are above their best range, and the water is now salty enough for the snails, which need at least 18 ppt. At the old 14 ppt, low salinity had protected the oysters. Reading the snail's limit backward, as an upper limit, leads to the opposite prediction.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "In midsummer, a student measures light and dissolved oxygen in a deep lake.\n\n| Depth | Light (% of surface) | Dissolved oxygen (mg/L) |\n|---|---|---|\n| 2 m | 60 | 9 |\n| 8 m | 10 | 8 |\n| 25 m | 0 | 3 |\n\nWhich lake zone is the 25 m sample from, and why is its oxygen so low?",
+  "options": [
+   "Limnetic; nutrients sinking from above react with the oxygen",
+   "Profundal; decomposers use oxygen, and no photosynthesis replaces it",
+   "Profundal; cold, deep water can hold less oxygen than warm water can",
+   "Limnetic; phytoplankton there use more oxygen than they give off"
+  ],
+  "correctAnswer": 1,
+  "explanation": "With no light at 25 m, this is the profundal zone. Dead material sinks there, decomposers use oxygen to break it down, and nothing photosynthesizes to replace it. Cold water can actually hold more oxygen than warm water, so temperature is not the reason.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A conservation group wants to start a new reef with reef-building corals at one of four sites.\n\n| Site | Water temperature | Depth | Sediment in water | Nitrate |\n|---|---|---|---|---|\n| North Bay | 26 °C | 8 m | high | low |\n| East Shoal | 26 °C | 9 m | low | high |\n| Long Bank | 27 °C | 80 m | low | low |\n| West Cay | 24 °C | 12 m | low | low |\n\nWhich site is most suitable?",
+  "options": [
+   "East Shoal",
+   "North Bay",
+   "Long Bank",
+   "West Cay"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Corals depend on algae living in their tissue, so they need warm, clear, sunlit water, and they do best where nutrients are low. West Cay meets every condition even though it is the coolest site. Sediment blocks light at North Bay, high nitrate lets seaweed overgrow corals at East Shoal, and too little light reaches 80 m at Long Bank.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A region has cold winters and warm summers and gets 90 cm of precipitation a year, most of it in early summer. Its temperatures and rainy season stay the same, but precipitation falls to 40 cm a year for several centuries. Which biome would most likely replace its deciduous forest?",
+  "options": [
+   "Shrubland, because 40 cm a year is within the range for that biome",
+   "Tundra, because low precipitation is what keeps trees from growing there",
+   "Boreal forest, because conifers replace broadleaf trees in drier areas",
+   "Temperate grassland, because there is too little water for closed forest"
+  ],
+  "correctAnswer": 3,
+  "explanation": "About 40 cm a year with cold winters and early-summer rain fits temperate grassland. Shrubland can get similar totals, but it needs mild, wet winters and dry summers. Boreal forest and tundra are set by long, cold winters and short summers, and the temperature here has not changed.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Two sites on the same river are sampled on one July day.\n\n| Site | Temperature | Dissolved oxygen | Turbidity |\n|---|---|---|---|\n| 1 | 11 °C | 10.5 mg/L | 2 NTU |\n| 2 | 22 °C | 7.0 mg/L | 30 NTU |\n\nWhich site is the mountain headwater, and what best explains its dissolved oxygen?",
+  "options": [
+   "Site 2; warm water there has room for oxygen to keep dissolving",
+   "Site 1; cold, tumbling water takes in and holds more oxygen",
+   "Site 1; dense algae there release oxygen into the water",
+   "Site 2; suspended sediment adds oxygen as it is carried along"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Headwaters are cold and clear, and water tumbling over rocks mixes in air. Cold water also holds more oxygen. Headwater streams are often shaded and low in nutrients, so they have few algae. Site 2, which is warm and cloudy, is the lowland reach, and its oxygen is lower.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Researchers kept fire, elephants, or both out of savanna plots for 40 years. All plots got the same rainfall.\n\n| Plot | Tree cover after 40 years |\n|---|---|\n| Fire and elephants present | 15% |\n| Fire only | 35% |\n| Elephants only | 40% |\n| Neither | 80% |\n\nWhich conclusion do the data best support?",
+  "options": [
+   "Elephants alone limit trees more strongly than fire alone does here",
+   "Each disturbance alone limits trees, and the two together limit them most",
+   "Fire limits trees, but elephants matter only in plots that also burn",
+   "Rainfall sets tree cover here, and disturbance changes it very little"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Compare each plot with the one that had neither disturbance (80%). Fire alone held trees to 35%, elephants alone to 40%, and both together to 15%. Fire alone had a slightly stronger effect than elephants alone. Rainfall was the same everywhere, so it cannot explain a range from 15% to 80%.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Use the table to compare the total net primary productivity (NPP) of two biomes.\n\n| Biome | NPP (g/m²/yr) | Area (million km²) |\n|---|---|---|\n| Tropical rainforest | 2,200 | 17 |\n| Boreal forest | 800 | 12 |\n\nThe rainforest's total NPP is about how many times the boreal forest's?",
+  "options": [
+   "3.9 times",
+   "2.8 times",
+   "4.2 times",
+   "1.4 times"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Total NPP is the rate multiplied by the area: $2{,}200 \\times 17 = 37{,}400$ and $800 \\times 12 = 9{,}600$, and $37{,}400 / 9{,}600 \\approx 3.9$. Answering 2.8 compares only the rates per square meter and ignores that the rainforest also covers more land. Adding the two ratios instead of multiplying them gives 4.2.",
+  "domain": "ecosystems",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "A land trust can buy one 100 km² forest block or four 25 km² blocks in four separate valleys. A wide-ranging carnivore in the area needs at least 60 km² of unbroken forest. Each valley has its own endemic plants. Which claim is best supported?",
+  "options": [
+   "Four blocks suit the carnivore, because more edge gives it more places to hunt",
+   "One block suits both, because a larger reserve holds more species of every kind",
+   "One block suits the carnivore, but four blocks may protect more plant species",
+   "Four blocks suit both, because the total protected area is the same either way"
+  ],
+  "correctAnswer": 2,
+  "explanation": "No 25 km² block is big enough for the carnivore, so only the single block works for it. Endemic plants live in just one valley each, so a single block would miss most of them. The best design depends on the species being protected, which is why larger is usually better but not always.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "A planted corridor now joins two forest reserves that had been cut off from each other for 60 years. Which finding would be the best evidence that the corridor is improving the genetic health of the bobcats?",
+  "options": [
+   "Cameras record more bobcats inside the corridor every year",
+   "Bobcat numbers in each reserve have reached carrying capacity",
+   "Kittens in each reserve carry alleles once found only in the other",
+   "Bobcats in both reserves now eat the same mix of prey species"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Genetic health improves only if animals cross and then breed, and new alleles in the kittens show exactly that. Cameras prove that bobcats use the corridor, but not that they mate on the other side. A population can be at carrying capacity and still be badly inbred.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "An isolated population of 24 wild cats shows heart defects and low fertility caused by inbreeding. Biologists plan to release eight females there. Which source would do the most to restore genetic diversity?",
+  "options": [
+   "Another isolated population that has about 20 cats remaining",
+   "A related species that has a larger and healthier population",
+   "A captive group bred from cats taken out of this population",
+   "A large wild population of the same species in similar habitat"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The aim is to bring in alleles this population has lost, and a large population of the same species carries the most variation. Captive cats descended from this group have the same few alleles, and another tiny population has probably lost much of its own variation. A different species may not produce fertile young with these cats.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "As a rule of thumb, each tenfold cut in habitat area eventually halves the number of species it holds. A 10,000 km² forest with 240 bird species is cleared until only 100 km² remains. About how many bird species will the remnant eventually hold?",
+  "options": [
+   "24",
+   "120",
+   "60",
+   "80"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Going from 10,000 to 100 km² is two tenfold cuts (10,000 to 1,000 to 100), so halve the species twice: 240 to 120 to 60. Stopping at 120 counts only one cut. Getting 24 treats species as if they dropped in step with area.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "Two nature reserves each cover 36 km². One is a 6 km by 6 km square, and the other is a strip 2 km wide and 18 km long. Edge effects reach 1 km in from every side. How much interior habitat does each reserve have?",
+  "options": [
+   "25 km² in the square and none in the strip",
+   "16 km² in the square and none in the strip",
+   "25 km² in the square and 17 km² in the strip",
+   "16 km² in the square and 16 km² in the strip"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Edge effects come in from both sides, so take 2 km off each dimension. The square keeps $4 \\times 4 = 16$ km², while the strip is only 2 km wide, so the edges meet and nothing is left. Subtracting 1 km instead of 2 km gives the wrong values of 25 and 17.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "Wood thrush nests succeeded 12% of the time in 5-hectare forest patches, 31% in 50-hectare patches, and 62% in 500-hectare patches. Most failed nests had been raided by animals that enter from nearby fields. Which new reserve would probably have the highest nesting success?",
+  "options": [
+   "Six round patches of 50 hectares joined by hedges",
+   "Three round patches of 100 hectares near each other",
+   "One round patch of 300 hectares",
+   "One long strip of 300 hectares along a river"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Raiders come in from the edge, so the best reserve has the least edge for its area: one large, round patch. A strip has the same area but is nearly all edge. Splitting the land into smaller patches also adds edge, and hedges help animals move between patches without creating any interior.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "New highways will cut a forest into blocks of about 50 km². Each species' food will stay common in every block.\n\n| Species | Young per year | Diet | Territory |\n|---|---|---|---|\n| W | 1 | broad | 400 km² |\n| X | 6 | one plant | 2 km² |\n| Y | 1 | broad | 5 km² |\n| Z | 12 | broad | 30 km² |\n\nWhich species is at the greatest risk of disappearing from the forest?",
+  "options": [
+   "Species Z",
+   "Species X",
+   "Species Y",
+   "Species W"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A 400 km² territory no longer fits in any block, so species W must keep crossing highways, and with one young a year it replaces losses slowly. Species X is a specialist, which is often a warning sign, but its food plant stays common and its small territory still fits. Y breeds slowly too, but a block has room for it.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "A national forest supplies lumber, filters a city's drinking water, draws weekend campers, and slowly builds new soil. Which list gives the categories of these ecosystem services in the same order?",
+  "options": [
+   "Provisioning, regulating, cultural, supporting",
+   "Regulating, provisioning, supporting, cultural",
+   "Supporting, regulating, cultural, provisioning",
+   "Provisioning, supporting, cultural, regulating"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Lumber is a product we take (provisioning), water filtering is a process that keeps conditions healthy (regulating), camping is recreation (cultural), and soil building keeps every other service going (supporting). The common mix-up is swapping regulating and supporting.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Each year a hectare of mangrove gives local people \\$400 in fish and wood and prevents \\$1,900 in storm damage. Cleared for a shrimp farm, the same hectare would earn \\$1,200 a year in profit. What is the net yearly effect on society of clearing one hectare?",
+  "options": [
+   "A gain of \\$800",
+   "A loss of \\$1,100",
+   "A loss of \\$2,300",
+   "A gain of \\$1,200"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The mangrove provides \\$400 + \\$1,900 = \\$2,300 a year, all of which is lost, and the farm brings in \\$1,200, so society ends up \\$1,100 worse off. The \\$800 gain comes from counting only what is sold and leaving out storm protection, which is how such clearing gets justified.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "In which case does damage to a REGULATING service lead to the loss of a PROVISIONING service?",
+  "options": [
+   "Erosion strips topsoil, and a trail is closed to weekend hikers",
+   "Insecticide kills wild bees, and an orchard's apple harvest falls",
+   "Trawlers overfish cod, and coastal towns have less seafood to sell",
+   "Road noise drives off songbirds, and a park gets fewer birdwatchers"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Pollination is a regulating service, and apples are a product, so this case links the two. Overfishing harms a provisioning service directly. Birdwatching and hiking are cultural services, and soil formation is a supporting one, so those cases end or begin in the wrong category.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Coffee can be grown in full sun or under native shade trees.\n\n| | Sun farm | Shade farm |\n|---|---|---|\n| Harvest (kg/ha) | 1,600 | 1,100 |\n| Fertilizer and pesticide cost (\\$/ha) | 1,900 | 500 |\n| Bird species | 12 | 46 |\n\nBoth farms sell coffee for \\$3 per kg. Counting only these costs, which conclusion is best supported?",
+  "options": [
+   "Shade farms give up about 31% of profit but keep far more bird species",
+   "Shade farms earn about 5% more profit and keep far more bird species",
+   "Shade farms earn about 45% more profit and keep far more bird species",
+   "Shade farms give up about 3% of profit and keep far more bird species"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The sun farm earns $1{,}600 \\times 3 - 1{,}900 = 2{,}900$ dollars per hectare, and the shade farm earns $1{,}100 \\times 3 - 500 = 2{,}800$, which is about 3% less. The 31% figure is the drop in harvest, not profit. Shade trees support birds and other insect eaters, which helps explain the lower pesticide cost.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A city must secure clean water for the next 20 years. A filtration plant costs \\$500 million to build and \\$30 million a year to run. Protecting the forested watershed costs \\$120 million at the start and \\$8 million a year after that. How much does protecting the watershed save over 20 years?",
+  "options": [
+   "\\$440 million",
+   "\\$1,380 million",
+   "\\$820 million",
+   "\\$380 million"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The plant costs $500 + 20 \\times 30 = 1{,}100$ million dollars, and the watershed costs $120 + 20 \\times 8 = 280$ million, so the saving is 820 million dollars. Comparing only the starting costs gives 380, and comparing only the running costs gives 440.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A county values its ecosystems by adding up yearly sales of fish, lumber, and park tickets. Which ecosystem service does this method leave out, even though all three of those depend on it?",
+  "options": [
+   "Timber growth, a provisioning service",
+   "Nutrient cycling, a regulating service",
+   "Nutrient cycling, a supporting service",
+   "Outdoor recreation, a cultural service"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nutrient cycling keeps soil and water productive, so fish, forests, and parks all rely on it, yet nobody sells it. It is a supporting service because other services are built on it. Regulating services, such as flood control, keep conditions steady. Recreation and timber are already counted through tickets and lumber.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Breeders used a wild tomato to create a crop that tolerates salty soil, and they now keep frozen seeds of the wild plant. Which is the strongest argument for also protecting the wild population where it grows?",
+  "options": [
+   "Frozen seeds lose most of their alleles within the first few years of storage",
+   "Wild plants have fewer harmful mutations than plants grown from stored seeds",
+   "Wild plants keep evolving as pests and climate change, and frozen seeds do not",
+   "Frozen seeds can no longer be crossed with crop plants after they are thawed"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A seed bank saves the alleles that existed on the day the seeds were collected. A living population stays under natural selection, so it can build new defenses against new pests and heat that breeders may need later. Well-stored seeds keep their alleles for decades and can be crossed, so seed banks are useful, just not a full replacement.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Over 30 years, a pine plantation grows 300 m³ of wood per hectare. A mixed stand of eight species in equal shares, one of them the same pine, grows 255 m³. Just before harvest, a beetle kills 60% of the pine in both stands and nothing else. About how much living wood is left per hectare?",
+  "options": [
+   "236 m³ in the mix and 120 m³ in the plantation",
+   "236 m³ in the mix and 180 m³ in the plantation",
+   "255 m³ in the mix and 120 m³ in the plantation",
+   "102 m³ in the mix and 120 m³ in the plantation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The plantation keeps 40% of 300, or 120 m³. Only one-eighth of the mix is pine, about 32 m³, and 60% of that is about 19 m³, so 236 m³ is left. Taking 60% off the whole mixed stand gives 102. The mix grew less wood, but its diversity limited the damage.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "On a coffee farm, researchers covered some branches with netting that kept birds out but let insects in. Beetles damaged 26% of the berries on netted branches and 14% on open branches. Which ecosystem service does this show, and how strong is it?",
+  "options": [
+   "Regulating; birds cut beetle damage by nearly half",
+   "Regulating; netting cut beetle damage by nearly half",
+   "Provisioning; birds raised the coffee harvest by 40%",
+   "Supporting; birds cut beetle damage by about 12%"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Natural pest control is a regulating service. With birds present, damage fell from 26% to 14%, and $12 / 26 \\approx 46\\%$, which is nearly half. The netted branches had more damage, so the netting did not help. Reporting 12% confuses percentage points with percent change.",
+  "domain": "biodiversity",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Country A has 330 million people with an average ecological footprint of 7.5 global hectares (gha). Country B has 1,400 million people with an average footprint of 1.2 gha. Which country has the larger total footprint?",
+  "options": [
+   "Country A, by about 6.3 million gha",
+   "Country A, by about 800 million gha",
+   "Country B, by about 800 million gha",
+   "Country B, by about 1,070 million gha"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Total footprint is people times footprint per person. Country A uses $330 \\times 7.5 = 2{,}475$ million gha and Country B uses $1{,}400 \\times 1.2 = 1{,}680$ million gha, so A's is larger by about 795 million. Country B has over four times the people, but population alone does not set the total.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Over 35 years a country's population doubles and its average ecological footprint per person grows by 50%. By what factor does the country's total footprint grow?",
+  "options": [
+   "2 times",
+   "2.5 times",
+   "3 times",
+   "1.5 times"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Total footprint is population times footprint per person, so multiply the two factors: $2 \\times 1.5 = 3$. Getting 2.5 comes from adding the increases instead of multiplying, and 2 ignores that each person is also using more.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Suppose farms can supply 2,400 million tonnes of grain a year. A mostly plant-based diet uses 240 kg of grain per person each year, and a meat-heavy diet uses 800 kg because the animals eat grain too. How many people could be fed on each diet, and what does this show about Earth's carrying capacity for humans?",
+  "options": [
+   "3 billion or 10 billion, so eating meat feeds more people",
+   "10 billion or 3 billion, so it depends on how people live",
+   "10 billion or 3 billion, so it depends on the birth rate",
+   "1 billion or 0.3 billion, so it depends on how people live"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Divide the supply by use per person: $2.4 \\times 10^{12} / 240 = 10$ billion people and $2.4 \\times 10^{12} / 800 = 3$ billion. The land and harvest are the same, so consumption sets the limit, which is one reason published estimates differ so much. Birth rates affect how soon a limit is reached, not how many people a harvest can feed.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "An island's only fresh water is an aquifer that rain refills at 900,000 m³ a year. Each resident uses 60 m³ a year. If conservation cut use to 45 m³ per person, how many more people could the aquifer support without being drawn down?",
+  "options": [
+   "5,000",
+   "3,750",
+   "15,000",
+   "20,000"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At 60 m³ each, $900{,}000 / 60 = 15{,}000$ people. At 45 m³ each, $900{,}000 / 45 = 20{,}000$ people, so 5,000 more. The total of 20,000 is not the increase, and taking 25% of 15,000 to get 3,750 is wrong because a 25% cut in use raises the number supported by a third.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A country's population has held steady at 40 million for 20 years. The table shows its ecological footprint per person, in global hectares.\n\n| Part of footprint | 20 years ago | Today |\n|---|---|---|\n| Carbon | 1.6 | 2.5 |\n| Food | 1.0 | 1.0 |\n| Housing and goods | 0.4 | 0.4 |\n\nWhich policy aims most directly at the cause of the growing footprint?",
+  "options": [
+   "Raising grain yields with improved seed",
+   "Replacing coal power plants with wind farms",
+   "Requiring new houses to use less lumber",
+   "Expanding access to family planning services"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The whole increase, from 3.0 to 3.9 global hectares, is in the carbon part, which comes mainly from burning fossil fuels. Replacing coal with wind cuts it directly. Family planning works on the number of people, and that number has not changed. Food and housing stayed flat, so they did not cause the growth.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A valley's farms can feed 10 million people now, and improvements add enough food for 2 million more every 25 years. The valley has 4 million people, and the population doubles every 25 years. When does the population first outgrow the food supply?",
+  "options": [
+   "Between 25 and 50 years from now",
+   "Between 50 and 75 years from now",
+   "Between 75 and 100 years from now",
+   "Within the first 25 years"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At 25 years there are 8 million people and food for 12 million, so food is ahead. At 50 years there are 16 million people and food for only 14 million. The crossover falls between those dates. This is Malthus's point: doubling soon overtakes growth that adds the same amount each time.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A region's farmland stays fixed while its population grows from 3.0 billion to 7.5 billion. If diets and trade do not change, what must happen to crop yield per hectare to keep food per person the same?",
+  "options": [
+   "It must rise to 2.5 times its old level",
+   "It must stay the same as its old level",
+   "It must fall to 0.4 times its old level",
+   "It must rise to 4.5 times its old level"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The same land has to feed $7.5 / 3.0 = 2.5$ times as many people, so each hectare must yield 2.5 times as much. Using 4.5 takes the difference in billions as if it were a ratio. The 0.4 figure is what happens to farmland per person, not to yield.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A lake has a carrying capacity of 6,000 perch. The population grows fastest at 3,000 fish, when it adds 300 fish a year. Starting at 3,000 fish, managers allow 360 to be caught every year. What will happen if this limit never changes?",
+  "options": [
+   "The population will fall a little, then settle at a new steady size",
+   "The population will rise, since fishing reduces the crowding",
+   "The population will hold at 3,000, since growth is at its peak",
+   "The population will fall, and faster each year as growth shrinks"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The catch of 360 is more than the 300 fish added, so the population drops. Below 3,000 fish, yearly growth is even smaller, so the gap widens and the decline speeds up. It cannot settle, because at no population size does this lake produce 360 fish a year.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A country's population grows 1% a year, and its energy use per person grows 3% a year. Using the rule of 70, about how long will it take its total energy use to double?",
+  "options": [
+   "About 35 years",
+   "About 70 years",
+   "About 18 years",
+   "About 23 years"
+  ],
+  "correctAnswer": 2,
+  "explanation": "When two factors are multiplied, their small growth rates add, so total use grows about 1% + 3% = 4% a year, and $70 / 4 = 17.5$ years. Using only the 3% growth per person gives 23 years, and averaging the two rates to 2% gives 35.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Deer newly brought to a predator-free island double in number about every 3 years. The island can support about 300 of them. Which plan would best keep the herd from overshooting that limit?",
+  "options": [
+   "Start a yearly hunt when the herd reaches about 300",
+   "Start a yearly hunt when the herd reaches about 150",
+   "Let food shortages slow the herd as it nears 300",
+   "Supply winter feed once the herd passes about 300"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A herd growing this fast goes from 150 to 300 in only about 3 years, and births do not stop the moment food runs short, so waiting until 300 invites an overshoot. Starting early holds the herd safely below the limit. Extra feed lets even more deer damage the plants that set the carrying capacity.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "One estimate says humanity uses each year what 1.7 Earths could renew in a year. Which statement explains how this can go on, at least for a while?",
+  "options": [
+   "People in low-income countries use less than their share of biocapacity",
+   "People have used technology to raise Earth's carrying capacity by 70%",
+   "People trade, so countries with too little import what they need",
+   "People draw down stocks such as forests while carbon dioxide builds up"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Using more than is renewed means spending savings: cutting forests and catching fish faster than they regrow, and adding carbon dioxide faster than it is absorbed. Trade and uneven use are real, but they only move resources around within one planet, so they cannot explain a worldwide total above 1.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A simple model says environmental impact = population × affluence × technology, where technology means the impact of each dollar spent. If population rises 20%, affluence rises 50%, and better technology halves the impact per dollar, how does total impact change?",
+  "options": [
+   "It rises by 80%",
+   "It falls by 10%",
+   "It rises by 20%",
+   "It falls by 50%"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Multiply the factors: $1.2 \\times 1.5 \\times 0.5 = 0.9$, which is 10% lower than before. Adding the percentages (20 + 50 − 50) gives the wrong answer of 20% higher, and leaving out technology gives 80% higher.",
+  "domain": "populations",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "At noon on an equinox, sunlight of 1,000 W/m² falls straight down on the equator. At 60° N the same beam arrives at a low slant and covers twice as much ground. Ignoring losses in the air, how strong is the sunlight on level ground at 60° N, and why?",
+  "options": [
+   "About 250 W/m², because a slanted beam spreads out",
+   "About 1,000 W/m², because every place gets equal sun",
+   "About 500 W/m², because a slanted beam spreads out",
+   "About 500 W/m², because 60° N is farther from the sun"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The same energy spread over twice the area gives half the intensity, so about 500 W/m². This is why high latitudes are colder. Distance is not the cause: the extra distance to 60° N is tiny next to the 150 million km between Earth and the sun.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-earth-systems"
+ },
+ {
+  "question": "Climbers find fossil seashells in limestone near the top of a tall mountain range that is still rising. The range has frequent earthquakes, has almost no active volcanoes, and lies deep inside a landmass. Which process best explains the range?",
+  "options": [
+   "Two continents collided and pushed old seafloor upward",
+   "Two plates pulled apart and let magma reach the surface",
+   "Two plates slid sideways past each other along a fault",
+   "An ocean plate sank beneath the edge of a continent"
+  ],
+  "correctAnswer": 0,
+  "explanation": "When two continents collide, neither sinks easily, so the rock between them, including old seafloor with its fossils, is folded and lifted. A sinking ocean plate also builds mountains, but it feeds a line of active volcanoes near a coast, and this range has almost none.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "A student shakes soil and water in a tall jar and lets it settle into layers: 8.4 cm of sand, 2.4 cm of silt, and 1.2 cm of clay. What percent of the sample is silt, and how will this soil behave?",
+  "options": [
+   "24%; it drains slowly and often gets waterlogged",
+   "20%; it drains slowly and often gets waterlogged",
+   "24%; it drains quickly and holds few nutrients",
+   "20%; it drains quickly and holds few nutrients"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The layers total 12 cm, so silt is $2.4 / 12 = 20\\%$. Sand is $8.4 / 12 = 70\\%$, so large particles and large pores control how the soil behaves: water runs through fast and carries nutrients with it. Getting 24% treats the total as if it were 10 cm.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "Three test plots on the same slope lost soil in one year as follows: bare soil 40 tonnes per hectare, straw mulch 8 tonnes per hectare, and grass 1 tonne per hectare. Which conclusion do the data support?",
+  "options": [
+   "Mulch cut soil loss by 80%, and grass cut it by even more",
+   "Mulch and grass protected the soil about equally well",
+   "Mulch cut soil loss by 20%, and grass cut it by even more",
+   "Grass stopped erosion fully, and mulch cut it by 32%"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Compared with bare soil, mulch prevented 40 − 8 = 32 tonnes, and $32 / 40 = 80\\%$. Grass prevented 39 of 40 tonnes, or 97.5%, which is close to all but not all. The 20% figure is the share still lost under mulch, not the share saved.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "A chain of volcanic islands lies far from any plate boundary. The active island at one end has rock less than 0.1 million years old. An extinct island 300 km away has rock 4 million years old. About how fast is the plate moving over the hot spot?",
+  "options": [
+   "About 1.3 cm per year",
+   "About 75 cm per year",
+   "About 7.5 cm per year",
+   "About 0.75 cm per year"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The old island has traveled 300 km in about 4 million years. That is 30,000,000 cm over 4,000,000 years, or 7.5 cm a year, about as fast as fingernails grow or a little faster. Answers of 0.75 or 75 come from slipping a decimal place when changing km to cm.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "A steep hillside with clay-rich soil is logged. Four years later, heavy rain sets off a landslide there, while the forested slope next to it holds. Which explanation is best?",
+  "options": [
+   "The loss of living roots and transpiration left the soil wetter and weaker",
+   "The loss of trees let all of the rain run off, so the deeper soil dried out",
+   "The loss of the O horizon let the bedrock weather into clay in four years",
+   "The loss of shade raised the soil's permeability, so it drained too quickly"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Living roots bind soil to a slope, and trees pull water out of it through transpiration. As the cut roots rot, the soil holds together less well, and it also stays wetter and heavier. Clay has low permeability, so it does not drain quickly, and bedrock weathers over thousands of years, not four.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "Years of heavy tractor traffic reduce a field's infiltration rate from 30 mm per hour to 6 mm per hour. A storm drops 24 mm of rain per hour for 2 hours. How much water runs off the compacted field, and how much would have run off before?",
+  "options": [
+   "36 mm now and 12 mm before",
+   "48 mm now and none before",
+   "36 mm now and none before",
+   "18 mm now and none before"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Runoff is rain that falls faster than soil can take it in. Now that is $(24 - 6) \\times 2 = 36$ mm. Before, the soil could absorb 30 mm an hour, more than the storm delivered, so nothing ran off. The 18 mm answer forgets that the storm lasted 2 hours.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "Rock on the ocean floor is youngest at an underwater ridge. Rock 400 km east of the ridge is 20 million years old, and so is rock 400 km west of it. What kind of plate boundary is this, and how fast is the ocean getting wider?",
+  "options": [
+   "Divergent; about 4 cm per year",
+   "Convergent; about 4 cm per year",
+   "Transform; about 2 cm per year",
+   "Divergent; about 2 cm per year"
+  ],
+  "correctAnswer": 0,
+  "explanation": "New crust forms at the ridge and moves away on both sides, so this is a divergent boundary. Each side moved 40,000,000 cm in 20,000,000 years, or 2 cm a year. Both sides are moving, so the ocean widens by 4 cm a year. Answering 2 counts only one plate.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "On one hillside, a soil pit on the steep middle slope has an A horizon 4 cm thick. A pit on the valley floor has an A horizon 35 cm thick, with thin layers of sand buried in it. Which explanation best fits both pits?",
+  "options": [
+   "Decay is slower on the slope, so humus stays in the O horizon on top",
+   "Weathering is faster in the valley, so bedrock there turns into A horizon",
+   "Erosion thins the A horizon on the slope, and deposition thickens it below",
+   "Leaching carries the slope's A horizon down into the B horizon beneath it"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Runoff strips topsoil from the steep slope and drops it on the flat floor, and the buried sand layers record separate storms. Weathering bedrock would not leave neat layers of sand inside the topsoil. Leaching moves dissolved minerals and clay downward, not the whole A horizon.",
+  "domain": "earth-systems",
+  "topicSlug": "apes-geology-soil"
+ },
+ {
+  "question": "Compared with grazing cattle on open pasture, which set of effects is typical of a concentrated animal feeding operation (CAFO)?",
+  "options": [
+   "Less land per animal, but more manure and antibiotic use in one place",
+   "Less land per animal, and less grain needed for each kilogram of beef",
+   "More land per animal, but less runoff because the manure is spread out",
+   "More land per animal, and more soil compaction from constant grazing"
+  ],
+  "correctAnswer": 0,
+  "explanation": "CAFOs crowd animals together and bring feed to them, so each one takes little space, but waste piles up and crowding leads to heavy antibiotic use. These cattle are fattened on grain, so they need more of it than pasture-fed cattle. Spread-out manure and compaction from grazing describe pasture.",
+  "domain": "land-water",
+  "topicSlug": "apes-agriculture-land"
+ },
+ {
+  "question": "Suppose it takes 7 kg of grain to produce 1 kg of beef and 2 kg of grain to produce 1 kg of chicken. A family replaces the 30 kg of beef it eats each year with 30 kg of chicken. How much grain does the switch save each year?",
+  "options": [
+   "60 kg",
+   "150 kg",
+   "210 kg",
+   "270 kg"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The beef needed $30 \\times 7 = 210$ kg of grain and the chicken needs $30 \\times 2 = 60$ kg, so the switch saves 150 kg. The 210 kg answer forgets that chickens eat grain too.",
+  "domain": "land-water",
+  "topicSlug": "apes-agriculture-land"
+ },
+ {
+  "question": "After a forest is clear-cut down to the edge of a trout stream, the water warms by 5 °C in summer and turns cloudy after storms. Which single measure would have done the most to prevent BOTH changes?",
+  "options": [
+   "Cutting the same area in two stages five years apart",
+   "Leaving a wide strip of uncut trees along each bank",
+   "Building settling ponds between the slope and the stream",
+   "Planting grass on the slope as soon as cutting ended"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Streamside trees shade the water, and their roots and litter trap soil coming downhill, so one measure handles heat and sediment. Settling ponds and grass can catch or hold soil, but neither shades the stream. Cutting in stages still leaves the banks bare in the end.",
+  "domain": "land-water",
+  "topicSlug": "apes-agriculture-land"
+ },
+ {
+  "question": "A coastal town doubled its groundwater pumping. Wells near the beach then turned salty, followed by wells farther inland. Which action would best deal with the cause?",
+  "options": [
+   "Drilling the same wells deeper to reach older groundwater",
+   "Returning treated fresh water to the aquifer near the coast",
+   "Over-irrigating nearby fields to flush salt below the roots",
+   "Adding a chlorination step at the town's water treatment plant"
+  ],
+  "correctAnswer": 1,
+  "explanation": "This is saltwater intrusion: pumping lowered the fresh groundwater that had been holding seawater back. Returning fresh water near the coast rebuilds that pressure. Deeper wells usually make it worse, because the salt water lies beneath the fresh water. Flushing fields treats salinized soil, and chlorine kills pathogens but does not remove salt.",
+  "domain": "land-water",
+  "topicSlug": "apes-water-resources"
+ },
+ {
+  "question": "A crop must receive 5,700 m³ of water at its roots. Furrow irrigation loses one third of the water withdrawn, and drip irrigation loses 5% of the water withdrawn. How much less water must be withdrawn if the farm switches from furrow to drip?",
+  "options": [
+   "1,615 m³",
+   "2,850 m³",
+   "1,900 m³",
+   "2,550 m³"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Work backward from what reaches the roots. Furrow delivers two thirds, so it needs $5{,}700 / (2/3) = 8{,}550$ m³. Drip delivers 95%, so it needs $5{,}700 / 0.95 = 6{,}000$ m³. The difference is 2,550 m³. Taking the loss percentages of 5,700 gives 1,615, but the losses apply to the water withdrawn.",
+  "domain": "land-water",
+  "topicSlug": "apes-water-resources"
+ },
+ {
+  "question": "A lake with no outlet holds 1,000 km³ of water with a salinity of 10 g/L. After its rivers are diverted for irrigation, the lake shrinks to 200 km³. If no salt leaves, what is its new salinity, and how does that compare with ocean water?",
+  "options": [
+   "2 g/L, less salty than the ocean",
+   "50 g/L, less salty than the ocean",
+   "50 g/L, saltier than the ocean",
+   "18 g/L, less salty than the ocean"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Evaporation removes water and leaves salt behind. The same salt in one-fifth of the water is five times as concentrated: $10 \\times 5 = 50$ g/L. Ocean water is about 35 g/L, so most of the lake's fish could not survive. This is what happened to much of the Aral Sea. The 2 g/L answer shrinks the salt along with the water.",
+  "domain": "land-water",
+  "topicSlug": "apes-water-resources"
+ },
+ {
+  "question": "Dozens of boats race to fish the same bay, and the catch per boat keeps falling. Which policy would do the most to end the race itself?",
+  "options": [
+   "Cutting the season to two weeks with no catch limit",
+   "Giving each boat a tradable share of a fixed total catch",
+   "Requiring wider net mesh so that young fish can escape",
+   "Limiting the number of boats but not their size or gear"
+  ],
+  "correctAnswer": 1,
+  "explanation": "When each crew owns a set share of a capped catch, waiting costs nothing, so there is no reason to rush. A short season makes the race fiercer. Wider mesh protects young fish but leaves crews competing for the rest, and if boats are limited, owners just build bigger ones.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A company owns 1,200 hectares of mature trees. New stands take 40 years to mature, and the company cuts and replants 48 hectares a year. When will the last mature stand be cut, and will the oldest replanted stand be ready by then?",
+  "options": [
+   "In 25 years; it will need about 15 more years",
+   "In 30 years; it will need about 10 more years",
+   "In 40 years; it will be ready to cut right away",
+   "In 25 years; it will be ready to cut right away"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At 48 hectares a year, $1{,}200 / 48 = 25$ years until the last original stand is cut. The earliest replanted trees will be about 25 years old then, 15 short of maturity. The sustainable rate is $1{,}200 / 40 = 30$ hectares a year, which gives every stand its full 40 years.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A shrimp fleet lands 200 tonnes of shrimp a year and throws away 4 kg of unwanted sea life for every 1 kg of shrimp. New nets with escape hatches cut this bycatch by 35%. How much bycatch remains each year if the shrimp catch does not change?",
+  "options": [
+   "130 tonnes",
+   "730 tonnes",
+   "520 tonnes",
+   "280 tonnes"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Bycatch starts at $200 \\times 4 = 800$ tonnes. Cutting it by 35% leaves 65%, and $0.65 \\times 800 = 520$ tonnes. The 280-tonne figure is the amount saved, and 130 applies the 65% to the shrimp instead of the bycatch.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "For a century, every fire in a dry pine forest was put out quickly. Managers now set low-intensity fires on cool, damp days. What is the main purpose?",
+  "options": [
+   "To remove old pines and return the forest to primary succession",
+   "To raise soil nitrogen by burning litter that bacteria cannot break down",
+   "To remove brush and litter that could carry a fire into the treetops",
+   "To lower soil pH so that conifers can outcompete invasive grasses"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Without fire, litter, brush, and small trees pile up and act as a ladder to the crowns, turning a mild ground fire into one that kills the whole stand. Low-intensity burns clear that fuel and spare thick-barked mature pines. Burning sends much of the litter's nitrogen into the air, and primary succession needs a site with no soil.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A 10,000 m² asphalt parking lot sheds 90% of the rain that falls on it. Repaved with a permeable surface, it would shed only 20%. How much less runoff would the new lot produce in a 3 cm rainstorm?",
+  "options": [
+   "210 m³",
+   "60 m³",
+   "270 m³",
+   "2,100 m³"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The storm delivers $10{,}000 \\times 0.03 = 300$ m³ of water. Runoff falls from 270 m³ to 60 m³, a drop of 210 m³. Choosing 270 or 60 reports the runoff before or after instead of the change, and 2,100 comes from treating 3 cm as 0.3 m.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "It takes about 4.5 kg of wild fish to make 1 kg of fish meal.\n\n| Farmed fish | Feed per kg of fish grown | Fish meal in feed |\n|---|---|---|\n| Salmon | 1.2 kg | 30% |\n| Tilapia | 1.7 kg | 3% |\n\nPer kilogram of fish grown, which farm uses less wild fish, and by about how much?",
+  "options": [
+   "Salmon, by about 2.3 kg",
+   "Tilapia, by about 0.3 kg",
+   "Salmon, by about 0.5 kg",
+   "Tilapia, by about 1.4 kg"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Salmon use $1.2 \\times 0.30 \\times 4.5 = 1.62$ kg of wild fish, and tilapia use $1.7 \\times 0.03 \\times 4.5 = 0.23$ kg, a difference of about 1.4 kg. Tilapia eat more feed, but little of it is fish because they feed low on the food chain. Getting 0.3 compares the fish meal and forgets the 4.5 kg of wild fish behind each kilogram of it.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Which situation is the clearest example of a tragedy of the commons?",
+  "options": [
+   "A logging company clear-cuts a forest that it bought last year",
+   "Farms over one aquifer each pump more as its water level drops",
+   "A factory saves money by piping untreated waste into a river",
+   "A state builds a dam that floods farmland to supply a city"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Each farm gets all the benefit of the water it pumps, while the falling level is shared by everyone, so each has a reason to pump first. The logging company bears the loss of its own forest. The factory does push costs onto others, but that is one polluter's externality and not many users draining a shared resource.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Soil in a farming district forms at about 0.6 tonnes per hectare per year. Farm A harvests 10 tonnes of corn per hectare and loses 12 tonnes of soil. Farm B harvests 8.5 tonnes of corn and loses 0.5 tonnes of soil. Which farm uses its soil sustainably, and why?",
+  "options": [
+   "Farm A, because fertilizer can replace the nutrients it loses",
+   "Farm B, because it loses soil no faster than new soil forms",
+   "Farm A, because higher yields mean less land must be plowed",
+   "Farm B, because lower yields take fewer nutrients from soil"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A resource is used sustainably when it is not lost faster than it is replaced, and 0.5 is below 0.6. Farm A loses soil 20 times as fast as it forms. Fertilizer replaces nutrients but not the soil's depth or structure. Higher yields can spare other land, which is a real benefit, but it does not save this farm's soil.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A copper mine's ore used to contain 2% copper, but the ore it digs today contains only 0.5%. If all the copper is recovered, how much ore must it now process to make one tonne of copper, and what follows?",
+  "options": [
+   "100 tonnes instead of 25, so waste and energy use rise",
+   "12.5 tonnes instead of 50, so less land is disturbed",
+   "200 tonnes instead of 50, so waste and energy use rise",
+   "200 tonnes instead of 50, so less land is disturbed"
+  ],
+  "correctAnswer": 2,
+  "explanation": "At 2%, one tonne of copper takes $1 / 0.02 = 50$ tonnes of ore. At 0.5% it takes $1 / 0.005 = 200$ tonnes. Four times the rock has to be dug, crushed, and dumped for the same metal, which is why mining does more damage as rich ores run out.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A cod fishery's catch was 20, 35, 60, 48, 15, and 4 thousand tonnes over six decades, while the number of boats rose in every decade. Which explanation best fits the whole record?",
+  "options": [
+   "The stock reached its carrying capacity, and its growth rate slowed to zero",
+   "The catch passed the maximum sustainable yield, and the breeding stock shrank",
+   "The fleet passed its most efficient size, and boats began to get in each other's way",
+   "The cod shifted from density-dependent to density-independent population growth"
+  ],
+  "correctAnswer": 1,
+  "explanation": "More boats brought in more fish until the catch was larger than the yearly regrowth. After that, the breeding stock shrank, so even more boats caught fewer and fewer cod. A stock at carrying capacity would be at its largest, not nearly gone. Crowded boats might lower the catch per boat, but they would not drive the total down to 4.",
+  "domain": "land-water",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Refrigerator X costs \\$700 and uses 600 kWh a year. Refrigerator Y costs \\$900 and uses 350 kWh a year. If electricity costs \\$0.16 per kWh, which one costs less over 10 years, and by how much?",
+  "options": [
+   "Y, by \\$200",
+   "Y, by \\$400",
+   "X, by \\$160",
+   "X, by \\$200"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Add the price and 10 years of electricity. X costs $700 + 10 \\times 600 \\times 0.16 = 1{,}660$ dollars, and Y costs $900 + 10 \\times 350 \\times 0.16 = 1{,}460$ dollars, so Y wins by 200. The 400-dollar figure counts only the electricity saved and forgets that Y costs more to buy.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Some energy sources are called potentially renewable because overuse can outpace renewal. In which pair could BOTH sources be depleted at a site by overuse?",
+  "options": [
+   "Wind turbines and hydroelectric dams",
+   "Forest biomass and geothermal wells",
+   "Forest biomass and solar panels",
+   "Geothermal wells and tidal turbines"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Trees can be cut faster than they regrow, and a geothermal field can be cooled or drained faster than heat and water return to it. Sunlight, wind, and tides keep arriving no matter how much was collected yesterday. Each of the pairs with solar or tidal power has only one source that overuse can deplete.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A utility charges more for electricity between 4 p.m. and 8 p.m. and less overnight. Which effect makes the grid more sustainable?",
+  "options": [
+   "The total electricity used in the region falls by the amount that was shifted",
+   "More solar power is produced because panels earn a higher price",
+   "Less baseload power is needed because total use falls overnight",
+   "Fewer backup gas plants must be started to meet the evening peak"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Demand peaks in the early evening as solar output fades, so utilities start extra plants, often gas-fired ones, for those few hours. Higher prices move laundry and car charging to other times and trim that peak. Overnight use goes up under this plan, not down, and a higher price does not give panels more sunlight.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Two households each drive 12,000 miles a year. One could trade a car that gets 20 miles per gallon for one that gets 30. The other could trade a car that gets 40 for one that gets 50. Which trade saves more gasoline?",
+  "options": [
+   "From 40 to 50, which saves 240 gallons a year",
+   "Neither, since both cars gain 10 miles per gallon",
+   "From 20 to 30, which saves 400 gallons a year",
+   "From 20 to 30, which saves 200 gallons a year"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Divide miles by miles per gallon. Going from 20 to 30 cuts fuel from 600 to 400 gallons, saving 200. Going from 40 to 50 cuts it from 300 to 240, saving only 60. Equal gains in miles per gallon do not save equal fuel, so replacing the worst cars helps most.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A warehouse installs LED lights that draw 60% less power than its old lights. Because the new lights seem so cheap to run, the staff leave them on 24 hours a day instead of 10. How does electricity use for lighting change?",
+  "options": [
+   "It rises by about 140%",
+   "It falls by about 60%",
+   "It falls by about 4%",
+   "It rises by about 44%"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Say the old lights drew 1 unit for 10 hours, or 10 units a day. The LEDs draw 0.4 units for 24 hours, or 9.6 units a day, a drop of only 4%. The extra hours wiped out nearly all of the efficiency gain. This is called the rebound effect, and it is why conservation matters along with efficiency.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "In one country, 2 million households each burn 3 tonnes of firewood a year, and the forests that supply it regrow 4 million tonnes a year. New stoves do the same cooking with 40% less wood. If every household switches, will the wood supply be sustainable?",
+  "options": [
+   "Yes; use falls to 2.4 million tonnes, which is below regrowth",
+   "Yes; use falls to 3.6 million tonnes, which is below regrowth",
+   "No; use falls to 4.8 million tonnes, which is above regrowth",
+   "No; use falls to 5.6 million tonnes, which is above regrowth"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The households burn $2 \\times 3 = 6$ million tonnes now, more than the 4 million that regrow. Cutting use by 40% leaves 60%, or 3.6 million tonnes, which the forests can replace. The 2.4 million figure is the wood saved, not the wood still burned.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A nation has oil reserves of 1,600 million barrels and uses 32 million barrels a year. Its use is growing 3.5% a year. If no new oil is found or imported, about how long will the reserves last?",
+  "options": [
+   "About 30 years",
+   "About 20 years",
+   "About 70 years",
+   "About 50 years"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At a constant 32 million barrels a year the oil would last 50 years, so growing use must shorten that. By the rule of 70, use doubles in 20 years, to 64 million a year. The first 20 years take roughly 900 million barrels, and the remaining 700 million go in about 10 more years at 64 million and rising. That is about 30 years in all.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A school wants to run on solar power but has drafty windows and old lighting. Why do energy planners recommend fixing the building before buying solar panels?",
+  "options": [
+   "Panels lose efficiency when the building they power is poorly insulated",
+   "Cutting demand first lets a smaller, cheaper array cover what is left",
+   "Efficient buildings can store surplus solar power without any batteries",
+   "Solar panels produce more power when the indoor temperature is steady"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Every kilowatt-hour the school no longer needs is one the panels do not have to make, so cutting demand shrinks the array and its cost. A panel's efficiency depends on sunlight and the panel's own temperature, not on drafts or insulation inside the building, and an efficient building still needs storage to use solar power at night.",
+  "domain": "energy",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Every car in a city is fitted with a working catalytic converter, but people drive as much as before. Which tailpipe emission will NOT go down?",
+  "options": [
+   "Carbon dioxide",
+   "Nitrogen oxides",
+   "Unburned hydrocarbons",
+   "Carbon monoxide"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A catalytic converter turns carbon monoxide and unburned hydrocarbons into carbon dioxide and water, and turns nitrogen oxides into nitrogen gas. Carbon dioxide is one of its products, so only burning less fuel brings it down.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-atmospheric-pollution"
+ },
+ {
+  "question": "On hot summer afternoons, a farm town 60 km downwind of a large city often records more ground-level ozone than the city center does. Which explanation is best?",
+  "options": [
+   "Ozone from the stratosphere sinks more easily over open farmland",
+   "Ozone forms from crop dust and NOx once the air is free of VOCs",
+   "Ozone from tailpipes is heavy and settles out far from the city",
+   "Ozone keeps forming from NOx and VOCs as the city's air travels"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ozone is a secondary pollutant. It builds up over hours as nitrogen oxides and VOCs react in sunlight, and by then the wind has moved the mixture out of town. Cars do not emit ozone directly. Fresh nitric oxide downtown also destroys some ozone, which lowers the city's own reading.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-atmospheric-pollution"
+ },
+ {
+  "question": "Two towns have the same mass of particulate matter in each cubic meter of air. Town A's is mostly coarse road dust (PM10), and Town B's is mostly fine diesel soot (PM2.5). Which town faces the greater health risk, and why?",
+  "options": [
+   "Neither, because equal mass means equal harm to the lungs",
+   "Town B, because fine particles travel deep into the lungs",
+   "Town A, because coarse particles travel deep into the lungs",
+   "Town B, because fine particles settle out of the air faster"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The nose and throat catch much of the coarse dust, but particles smaller than 2.5 micrometers reach the deepest parts of the lungs, and some pass into the blood. Fine particles also stay in the air longer, not for a shorter time. Equal mass does not mean equal harm.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-atmospheric-pollution"
+ },
+ {
+  "question": "An older school's classroom was renovated over the summer. Since then, students get headaches and burning eyes that fade over each weekend, though the carbon monoxide reading is zero. Which cause is most likely?",
+  "options": [
+   "Radon from cracks opened in the concrete floor slab",
+   "Asbestos from ceiling tiles disturbed by the workers",
+   "Lead from old window paint sanded during the work",
+   "Formaldehyde from pressed-wood cabinets and shelves"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Formaldehyde and other VOCs irritate the eyes and cause headaches that ease when people leave the building, and new pressed wood gives off plenty. A renovation really can disturb asbestos or lead, but asbestos disease takes decades, and lead builds up quietly without burning eyes. Radon has no symptoms you would notice.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Snow blocks the vent pipe of a gas furnace. By morning everyone in the house has a headache and feels dizzy. What is happening?",
+  "options": [
+   "Incomplete combustion makes a gas that takes oxygen's place on hemoglobin",
+   "Complete combustion makes a gas that takes oxygen's place on hemoglobin",
+   "Complete combustion makes ozone that irritates the eyes and the airways",
+   "Incomplete combustion makes soot that scars the lungs within a few hours"
+  ],
+  "correctAnswer": 0,
+  "explanation": "With the vent blocked, the furnace burns gas without enough oxygen and gives off carbon monoxide, which binds to hemoglobin far more strongly than oxygen does. Complete combustion makes mostly carbon dioxide and water. Soot harms the lungs over years and would not make a whole family dizzy overnight.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Radon is a chemically unreactive gas, yet it is a leading cause of lung cancer. How does it do its damage?",
+  "options": [
+   "Its sharp fibers cut the lungs and leave behind scar tissue",
+   "Its decay products lodge in the lungs and give off radiation",
+   "It binds to hemoglobin and slowly starves the lungs of oxygen",
+   "It reacts with moisture in the lungs and forms a strong acid"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Breathed-in radon decays into solid radioactive particles that stick inside the lungs and keep damaging DNA. Binding to hemoglobin describes carbon monoxide, and sharp fibers describe asbestos. Because the harm is radiation, the risk adds up over years of exposure.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Parents of a one-year-old plan to dry-sand the old painted window frames of a house built in 1940. What is the most serious hazard in the paint dust?",
+  "options": [
+   "Radon, which can cause lung cancer after many years of exposure",
+   "Lead, which can harm brain development when the dust is swallowed",
+   "Formaldehyde, which can irritate the eyes and throat as a vapor",
+   "Mold, which can trigger asthma when its spores are breathed in"
+  ],
+  "correctAnswer": 1,
+  "explanation": "House paint from 1940 often contains lead, which the United States banned in house paint in 1978. Toddlers swallow dust from their hands and toys, and lead harms a developing brain at low doses. The other effects are real ones, but radon comes from soil, formaldehyde mainly from newer products, and mold from damp.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "New furniture gives off a VOC at a constant rate. To save energy, the owners seal the house so that indoor air is replaced 0.25 times per hour instead of once per hour. Once the level is steady, how does the VOC concentration compare with before?",
+  "options": [
+   "It is about the same",
+   "It is about one-fourth as high",
+   "It is about 75% higher",
+   "It is about four times as high"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At a steady level, the VOC leaves as fast as it enters. With one-fourth the air exchange, each liter of outgoing air must carry four times as much of it, so the concentration is four times higher. The source has not changed, but the way out has. This is why tight houses need planned ventilation.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "A family heats its living room with an unvented kerosene heater. Which set of pollutants should they expect the heater itself to add to the air?",
+  "options": [
+   "Carbon monoxide, nitrogen dioxide, and particulates",
+   "Formaldehyde, radon, and nitrogen dioxide",
+   "Carbon monoxide, radon, and particulates",
+   "Nitrogen dioxide, asbestos, and sulfur dioxide"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Burning fuel gives off carbon monoxide, nitrogen dioxide, and fine particles, and with no vent they stay in the room. Each of the other sets includes something that does not come from a flame: radon seeps in from soil and rock, and asbestos comes from old building materials.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Inspectors find crumbling asbestos insulation on the pipes above a classroom that is used every day. Which response is best?",
+  "options": [
+   "Keep using the room and inspect the insulation for changes each year",
+   "Keep using the room and run a HEPA air purifier beneath the pipes",
+   "Close the room and have trained workers wet and remove the insulation",
+   "Close the room and have the custodians sweep up any loose material"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Crumbling asbestos is already releasing fibers, so people must be kept out while trained workers remove it, and wetting keeps fibers out of the air. Leaving it in place and checking it is the right plan only when it is intact. Dry sweeping throws fibers into the air, and a purifier does not stop the source.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "A three-level house has average radon readings of 9.2 pCi/L in the basement, 4.6 on the main floor, and 2.3 upstairs. The recommended action level is 4 pCi/L. Which statement about the house is correct?",
+  "options": [
+   "Two levels are over the limit, and venting soil gas from under the slab would fix both",
+   "Two levels are over the limit, and venting the furnace outdoors would fix them both",
+   "Two levels are over the limit, and each one needs its own separate radon source removed",
+   "Only the basement is over the limit, and keeping people out of it would be enough"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Both 9.2 and 4.6 are above 4. Radon enters from the soil and is diluted as it mixes upward, so there is a single source, and a fan that pulls gas from under the slab lowers every level. Radon does not come from burning fuel, so the furnace vent would not help.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "A company sells a home air purifier that gives off ozone. Its ad says, \"Ozone protects life on Earth.\" What is the best response to this claim?",
+  "options": [
+   "Ozone made indoors breaks CFCs apart and releases chlorine into the room",
+   "Ozone absorbs UV in the stratosphere but irritates lungs when inhaled",
+   "Ozone absorbs UV only after it has reacted with NOx and VOCs in sunlight",
+   "Ozone made indoors rises and repairs the thinning stratospheric layer"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The same molecule helps or harms depending on where it is. In the stratosphere it screens out ultraviolet light, but in a room it inflames airways and can trigger asthma. NOx and VOCs help form ground-level ozone; they have nothing to do with its ability to absorb UV. Ozone made at ground level breaks down long before it could reach the stratosphere.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Kitchens in one village were measured with three ways of cooking. Fine particulates averaged 800 µg/m³ with open fires, 320 with chimney stoves, and 40 with bottled gas. Which conclusion do the data support?",
+  "options": [
+   "Chimney stoves cut particulates by 48%, and gas cut them by 76%",
+   "Chimney stoves cut particulates by 60%, and gas cut them by 95%",
+   "Chimney stoves cut particulates by 40%, and gas cut them by 5%",
+   "Chimney stoves cut particulates by 60%, and gas cut them by 88%"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Compare each with the open fire. Chimney stoves removed $480 / 800 = 60\\%$, and gas removed $760 / 800 = 95\\%$. The 40% and 5% figures are what was left, not what was removed, and 88% compares gas with the chimney stove instead of the open fire.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "After a basement floods, its walls grow dark patches, it smells musty, and a child's asthma gets worse. Which action would best keep the problem from coming back?",
+  "options": [
+   "Repairing the leak and lowering the humidity in the basement",
+   "Running a HEPA purifier in the child's bedroom every night",
+   "Sealing floor cracks and venting gas from under the slab",
+   "Scrubbing the walls with bleach and then repainting them"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The signs point to mold, which needs moisture to grow, so removing the moisture is the lasting fix. Bleach and paint clean up what is there, and a purifier catches spores, but mold returns as long as the wall stays damp. Venting gas from under the slab is the fix for radon.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "Students want to know whether HEPA purifiers lower fine particulates in their school's 20 similar classrooms. Which plan gives the most convincing answer?",
+  "options": [
+   "Put purifiers in 10 rooms chosen at random and measure all 20",
+   "Put purifiers in one room and measure it hourly for a month",
+   "Put purifiers in the 10 dustiest rooms and measure all 20",
+   "Put purifiers in all 20 and compare with last winter's readings"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Random choice makes the two groups alike on average, so a difference can be credited to the purifiers. Treating the dustiest rooms starts the groups off unequal. Comparing with last winter mixes in changes in weather and outdoor pollution, and one room has no control to compare with.",
+  "domain": "atmospheric-pollution",
+  "topicSlug": "apes-ozone-indoor-air"
+ },
+ {
+  "question": "A fat-soluble pesticide that thinned falcon eggshells was banned, but shells took about 20 years to return to normal thickness. Why was recovery so slow?",
+  "options": [
+   "It dissolved in the rivers and kept washing down from other watersheds",
+   "It made falcons resistant, and they passed thin shells on to their young",
+   "It wiped out the alleles for thick shells, and new ones had to evolve",
+   "It stayed in sediment and fat and kept biomagnifying up the food chain"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Fat-soluble chemicals that resist breakdown stay in sediment and body fat, so prey kept passing them up to falcons long after spraying stopped. A fat-soluble chemical does not dissolve well in river water. Thin shells were caused by poisoning and not by inheritance, so they improved once exposure fell.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "A town sends treated wastewater through a wetland of cattails and shallow mud, where nitrate falls from 20 to 12 mg/L. Which change would most likely remove more of the nitrate?",
+  "options": [
+   "Planting legumes whose root bacteria will take in extra nitrogen",
+   "Adding phosphate so that decomposers release nitrogen more quickly",
+   "Slowing the flow so water spends longer over the oxygen-poor mud",
+   "Bubbling air through the mud so that bacteria get more oxygen"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Denitrifying bacteria turn nitrate into nitrogen gas, and they do it where oxygen is scarce, so more time over airless mud means more removal. Adding air favors nitrification, which makes nitrate. Bacteria in legume roots fix nitrogen from the air, which would add nitrogen to the wetland.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "Lost crab traps can sit on the seafloor for years, catching animals that no one will ever collect. Which rule would most directly reduce this harm to wildlife?",
+  "options": [
+   "Requiring each trap to carry a tag with the name of its owner",
+   "Requiring larger openings so that small crabs can swim out",
+   "Requiring an escape panel that breaks down after weeks in seawater",
+   "Requiring fishers to check and empty their own traps every day"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The harm comes from a trap that keeps catching after it is lost. A panel that breaks down in seawater turns a lost trap into an open box, whatever became of its owner. Larger openings spare only small animals, and tags or daily checks do nothing for a trap that nobody can find.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "Bottom water in a shallow gulf falls below 2 mg/L of dissolved oxygen one July. Within a week, boats just outside the zone catch twice as many fish as usual, while most clams and worms in the zone are dead. Which explanation is best?",
+  "options": [
+   "Fish swam out of the zone, while buried animals could not leave",
+   "Fish outside the zone grew faster on the nutrients flowing past",
+   "Fish need less oxygen than clams and worms, so more survived",
+   "Fish fed on the dying clams and worms, so their birth rate rose"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Mobile animals leave low-oxygen water and crowd together at its edge, so catches there jump. Animals living in the mud are trapped. One week is far too short for growth or births to double the number of fish, and active fish generally need more oxygen than buried clams do, not less.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "An agency can afford to test just one species to track a fat-soluble, long-lasting pollutant that is too dilute to detect in a lake's water. Which species would reveal it best?",
+  "options": [
+   "Otters that live for years on a diet of large fish",
+   "Algae that float in the lake's sunlit top layer",
+   "Minnows that feed on zooplankton in open water",
+   "Snails that graze on algae along the rocky shore"
+  ],
+  "correctAnswer": 0,
+  "explanation": "This kind of pollutant builds up in body fat over an animal's life and becomes more concentrated at each step of the food chain. A long-lived top predator therefore carries the highest level. Algae and grazers are near the bottom, where levels may still be too low to measure.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "An oil slick is drifting toward a mangrove coast with a coral reef just offshore. Crews could spray a chemical dispersant on the slick. What trade-off do they face?",
+  "options": [
+   "Less oil on the mangrove roots, but more oil droplets around the reef",
+   "Less oil in both habitats, but a drop in pH that weakens coral skeletons",
+   "Less oil on the reef, but more oil washing up on the mangrove roots",
+   "Less oil in both habitats, but more nutrients that feed algal blooms"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Dispersant does not remove oil. It breaks a floating slick into droplets that mix down into the water. That keeps oil off mangrove roots and birds but exposes corals, larvae, and fish to it. Algal blooms come from nitrogen and phosphorus, and lower ocean pH comes from carbon dioxide.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "A stream had 14 species of aquatic insects before acid drainage from a mine cut the number to 5. After the drainage was treated, 11 species were found. What percent of the lost species came back?",
+  "options": [
+   "About 43%",
+   "About 55%",
+   "About 67%",
+   "About 79%"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The stream lost $14 - 5 = 9$ species and regained $11 - 5 = 6$, so $6 / 9 \\approx 67\\%$ of the lost species returned. The 79% figure is 11 out of the original 14, which counts the 5 species that never left.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "An invasive floating plant forms thick mats on a lake that receives sewage with only primary treatment. Crews haul away tonnes of it, but it always grows back. Which step would best deal with the underlying cause?",
+  "options": [
+   "Adding tertiary treatment before the sewage enters the lake",
+   "Adding finer screens to the plant's primary treatment stage",
+   "Adding an imported beetle that feeds on the plant's leaves",
+   "Adding a chlorination step before the sewage enters the lake"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The mats are fed by nitrogen and phosphorus in the sewage, and tertiary treatment is the stage designed to remove them. Chlorine kills pathogens, and screens catch solids, so dissolved nutrients pass right through both. A beetle might thin the mats, but the nutrients would still be there, and it could become invasive itself.",
+  "domain": "pollution",
+  "topicSlug": "apes-biodiversity-conservation"
+ },
+ {
+  "question": "A city makes 80,000 tonnes of trash a year and recycles 25% of it. It can either raise its recycling rate to 35% or cut the trash it makes by 15% while still recycling 25%. Which plan sends less to the landfill?",
+  "options": [
+   "Cutting trash, which leaves 51,000 tonnes to bury",
+   "Raising recycling, which leaves 52,000 tonnes to bury",
+   "Cutting trash, which leaves 68,000 tonnes to bury",
+   "Raising recycling, which leaves 28,000 tonnes to bury"
+  ],
+  "correctAnswer": 0,
+  "explanation": "More recycling leaves $0.65 \\times 80{,}000 = 52{,}000$ tonnes. Cutting trash by 15% leaves 68,000 tonnes, and burying 75% of that is 51,000 tonnes. Source reduction wins slightly here, and it also avoids the energy and materials used to make the trash in the first place.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Making a steel travel cup takes as much energy as making 24 paper cups. Washing the steel cup after each use takes 0.2 of the energy of one paper cup. After how many uses does the steel cup break even with paper cups?",
+  "options": [
+   "24 uses",
+   "20 uses",
+   "120 uses",
+   "30 uses"
+  ],
+  "correctAnswer": 3,
+  "explanation": "After $n$ uses, the paper cups have cost $n$ units of energy and the steel cup has cost $24 + 0.2n$. Setting them equal gives $0.8n = 24$, so $n = 30$. Stopping at 24 leaves out the energy used for washing.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "One state adds a 10-cent refundable deposit to every beverage can. About 88% of its cans are returned, compared with 35% in a neighboring state without a deposit. Which policy relies on the same kind of approach?",
+  "options": [
+   "A rule that new cars have catalytic converters",
+   "A campaign that teaches people to sort their trash",
+   "A fee for each bag of trash a household puts out",
+   "A ban on foam cups and plates in restaurants"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The deposit works as a financial incentive: people stay free to choose, but throwing a can away costs them money. A per-bag trash fee does the same for waste. Bans and equipment rules are direct regulation (command and control), and a campaign relies on education with no change in cost.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A new law makes television manufacturers pay to collect and recycle their own products once customers discard them. Which design would most reduce what a company pays under this law?",
+  "options": [
+   "Screens that use less electricity but contain a little more mercury",
+   "Cases made of several plastics layered together for added strength",
+   "Thinner cases sealed with strong glue to reduce shipping weight",
+   "Cases made of one kind of plastic and held together with screws"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The company now pays for recycling, so it gains from a set that comes apart quickly into clean, single materials. Mixed plastics and glued cases are slow or impossible to separate, and mercury has to be handled as hazardous waste. Lighter or more efficient sets have benefits, but not the one this law rewards.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Making a tonne of aluminum from ore takes 200 GJ of energy, and making it from scrap takes 5% as much. A plant makes 500 tonnes a year, 60% of it from scrap. How much energy does it use each year?",
+  "options": [
+   "43,000 GJ",
+   "40,000 GJ",
+   "62,000 GJ",
+   "100,000 GJ"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Scrap supplies 300 tonnes at 10 GJ each, or 3,000 GJ. Ore supplies 200 tonnes at 200 GJ each, or 40,000 GJ. The total is 43,000 GJ. Swapping the two shares gives 62,000, and stopping at 40,000 leaves out the scrap. All from ore, the plant would use 100,000.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A city collected 6,000 tonnes a year in recycling bins, and 5% of it was trash. After residents were told to recycle anything that might be recyclable, the bins took in 8,000 tonnes, 25% of it trash, and 20% of the good material was too dirty to sell. If all the clean material was recycled, how did the amount actually recycled change?",
+  "options": [
+   "It rose by 300 tonnes",
+   "It rose by 2,000 tonnes",
+   "It fell by 1,300 tonnes",
+   "It fell by 900 tonnes"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Before, $0.95 \\times 6{,}000 = 5{,}700$ tonnes were recycled. After, the good material was $0.75 \\times 8{,}000 = 6{,}000$ tonnes, and only 80% of it, 4,800 tonnes, could be sold. That is a drop of 900 tonnes. Getting a rise of 300 leaves out the material ruined by contamination, which is why fuller bins do not always mean more recycling.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A café switches to compostable cups and tells customers that the cups \"return to the soil.\" The used cups go out with the regular trash to a landfill. What most likely happens to them there?",
+  "options": [
+   "They get too little oxygen for any microbe, so they never break down",
+   "They get little oxygen, so they break down slowly and give off methane",
+   "They get little oxygen, so nitrifying bacteria turn them into nitrate",
+   "They get enough oxygen, so they turn to humus within a few months"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Trash in a landfill is packed tightly and covered, so air cannot reach it. Some microbes still work without oxygen, but slowly, and they give off methane, a strong greenhouse gas. Nitrifying bacteria need oxygen and work on ammonia, not cups. Turning into humus in months takes the air, moisture, and mixing of a composting facility.",
+  "domain": "pollution",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "As the Arctic warms, dark shrubs are growing up through snow that used to lie smooth and white for most of the year. Which chain correctly describes the effect of the shrubs on local climate?",
+  "options": [
+   "Lower albedo, more warming: a negative feedback",
+   "Higher albedo, less warming: a negative feedback",
+   "Lower albedo, more warming: a positive feedback",
+   "Higher albedo, more warming: a positive feedback"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Albedo is the share of sunlight a surface reflects. Dark branches reflect less than snow, so albedo falls and the area absorbs more heat. That warming helps more shrubs grow, and a change that strengthens itself is a positive feedback. Positive here does not mean good, and negative would mean the change works against itself.",
+  "domain": "global-change",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "The climate that suits one oak species is moving north at 4 km per year. The oaks spread into new land at only 0.5 km per year. How far behind the northern edge of their suitable climate will the oaks be after 50 years, if they start out even with it?",
+  "options": [
+   "25 km",
+   "200 km",
+   "225 km",
+   "175 km"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The climate zone moves $4 \\times 50 = 200$ km and the oaks move $0.5 \\times 50 = 25$ km, so they trail by 175 km. Answering 200 forgets that the oaks moved too. Trees spread slowly because each generation takes years to make seeds, which is why fast warming can outrun them.",
+  "domain": "global-change",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Bark beetles have always lived in a mountain pine forest, but in the past 20 years they have killed most of the mature pines. Winters there are now milder and summers are drier. Which explanation best links climate to the die-off?",
+  "options": [
+   "Fewer pines go dormant, and their extra growth feeds more larvae",
+   "Fewer larvae freeze, and drought-stressed pines make more resin",
+   "Fewer predators survive, and dry air lets adult beetles fly farther",
+   "Fewer larvae freeze, and drought-stressed pines make less resin"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Deep winter cold used to kill most larvae, and healthy pines push beetles out with sticky resin. Mild winters remove the first defense. Making resin takes water, so drought weakens the second. More resin would help the trees, so it would not explain why they are dying.",
+  "domain": "global-change",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "Mangroves are spreading into salt marsh on one subtropical coast. Researchers compared four sites that have the same tides.\n\n| Site | Hard freezes per decade | Salinity (ppt) | Mangrove cover |\n|---|---|---|---|\n| 1 | 6 | 30 | 0% |\n| 2 | 1 | 30 | 55% |\n| 3 | 1 | 18 | 52% |\n| 4 | 6 | 18 | 1% |\n\nWhich conclusion do the data best support?",
+  "options": [
+   "Salinity limits mangroves, and freezes at this rate matter little",
+   "Freezes limit mangroves, and salinity in this range matters little",
+   "Freezes and salinity limit mangroves to about the same degree",
+   "Freezes limit mangroves, but only at sites where salinity is high"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Compare sites that differ in one factor. With salinity the same, cover is 0% or 1% with six freezes and over 50% with one. With freezes the same, changing salinity moves cover by only a few points. Freezes hold mangroves back at both salinities, so fewer freezes let this tropical ecosystem move toward the poles.",
+  "domain": "global-change",
+  "topicSlug": "apes-biomes-succession"
+ },
+ {
+  "question": "How does the 2015 Paris Agreement differ from the 1997 Kyoto Protocol?",
+  "options": [
+   "It covers only developing nations, which the earlier treaty left out",
+   "It requires every nation to make the same percentage cut in emissions",
+   "It limits CFCs and other ozone-depleting gases, not carbon dioxide",
+   "It asks nearly all nations, not only developed ones, to set targets"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Kyoto set binding targets for developed nations only. Under Paris, nearly every nation submits its own climate plan and updates it over time. The plans differ from country to country, so no equal cut is required. CFCs are covered by the Montreal Protocol.",
+  "domain": "global-change",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "Two power plants must each cut 1,000 tonnes of carbon dioxide. Cuts cost \\$20 per tonne at Plant A and \\$70 per tonne at Plant B. If trading is allowed and Plant A makes all 2,000 tonnes of cuts, how much less do the cuts cost in total than if each plant made its own?",
+  "options": [
+   "\\$90,000",
+   "\\$30,000",
+   "\\$50,000",
+   "\\$40,000"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Without trading, the cost is $1{,}000 \\times 20 + 1{,}000 \\times 70 = 90{,}000$ dollars. With all the cuts at Plant A, it is $2{,}000 \\times 20 = 40{,}000$ dollars, so 50,000 dollars is saved. The air gets the same 2,000-tonne cut either way. Plant B pays Plant A for the extra cuts, which is the point of cap and trade.",
+  "domain": "global-change",
+  "topicSlug": "apes-sustainability"
+ },
+ {
+  "question": "A company plants a forest to offset its carbon dioxide emissions. Fifteen years later a wildfire burns most of the forest. What does this show about tree-planting offsets?",
+  "options": [
+   "Carbon stored in living trees can return to the air, so the offset may not be permanent",
+   "Most of the stored carbon stays in the soil as ash, so the offset is still nearly complete",
+   "The regrowing forest absorbs carbon faster than before, so the offset has actually grown",
+   "The fire released only carbon from recent years, so the fossil emissions are still canceled"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Trees hold carbon only while they stand. Fire or decay sends much of it back as carbon dioxide, while the company's fossil carbon is still in the air. Ash holds only a small part of what the trees had stored, and regrowth takes decades just to replace what burned.",
+  "domain": "global-change",
+  "topicSlug": "apes-sustainability"
+ }
+]

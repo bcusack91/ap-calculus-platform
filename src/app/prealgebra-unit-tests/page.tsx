@@ -6,11 +6,11 @@ import { PRE_ALGEBRA_UNIT_TESTS_CONFIG } from '@/data/unit-tests/pre-algebra'
 export const metadata: Metadata = {
   title: 'Pre-Algebra Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any Pre-Algebra unit. Each unit has 4 different test variations so you can retake until you master it.',
+    'Take a focused unit test on any Pre-Algebra unit. Each unit has 4 versions with different questions so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/prealgebra-unit-tests' },
   openGraph: {
     title: 'Pre-Algebra Unit Tests',
-    description: 'Focused unit-by-unit assessments for Pre-Algebra. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for Pre-Algebra. 4 versions per unit.',
     url: 'https://www.studymondo.com/prealgebra-unit-tests',
   },
 }

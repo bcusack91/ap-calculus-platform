@@ -5,11 +5,11 @@ import { AP_MICRO_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-microeconomics'
 
 export const metadata: Metadata = {
   title: 'AP Microeconomics Unit Tests | Study Mondo',
-  description: 'Take a focused unit test on any AP Microeconomics unit. 4 variations per unit so you can retake until you master it.',
+  description: 'Take a focused unit test on any AP Microeconomics unit. 4 versions per unit so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-micro-unit-tests' },
   openGraph: {
     title: 'AP Microeconomics Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP Microeconomics. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP Microeconomics. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-micro-unit-tests',
   },
 }

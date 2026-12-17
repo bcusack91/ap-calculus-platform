@@ -1,6 +1,8 @@
 import { enviroQuestionPool } from '@/data/exit-quizzes/ap-environmental-science'
 import { AP_ENVIRO_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-environmental-science-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-environmental-science.json'
 
 /**
  * The 9 units of the AP Environmental Science CED. The exit pool groups them
@@ -87,5 +89,5 @@ export const AP_ENVIRO_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Environmental Science',
   unitTestRoute: '/ap-enviro-unit-tests',
   units: AP_ENVIRO_UNITS,
-  pool: [...assignUnits(enviroQuestionPool, AP_ENVIRO_UNIT_ASSIGNMENT), ...AP_ENVIRO_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(enviroQuestionPool, AP_ENVIRO_UNIT_ASSIGNMENT), ...AP_ENVIRO_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

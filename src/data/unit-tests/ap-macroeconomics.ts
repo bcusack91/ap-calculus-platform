@@ -1,6 +1,8 @@
 import { macroQuestionPool } from '@/data/exit-quizzes/ap-macroeconomics'
 import { AP_MACRO_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-macroeconomics-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-macroeconomics.json'
 
 /**
  * The 6 units of the AP Macroeconomics CED. Fiscal policy, the multipliers and
@@ -52,5 +54,5 @@ export const AP_MACRO_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Macroeconomics',
   unitTestRoute: '/ap-macro-unit-tests',
   units: AP_MACRO_UNITS,
-  pool: [...assignUnits(macroQuestionPool, AP_MACRO_UNIT_ASSIGNMENT), ...AP_MACRO_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(macroQuestionPool, AP_MACRO_UNIT_ASSIGNMENT), ...AP_MACRO_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

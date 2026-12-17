@@ -1,5 +1,7 @@
 import { apBioQuestionPool } from '@/data/exit-quizzes/ap-biology'
 import type { CourseUnitTestConfig, UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-biology.json'
 
 // The 8 units of the AP Biology CED. Each unit id is the exit pool's domain id
 // for that unit, so every pool item lands in exactly one unit test.
@@ -20,5 +22,5 @@ export const AP_BIOLOGY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Biology',
   unitTestRoute: '/ap-bio-unit-tests',
   units: AP_BIOLOGY_UNITS,
-  pool: apBioQuestionPool,
+  pool: [...apBioQuestionPool, ...asAdded(added)],
 }

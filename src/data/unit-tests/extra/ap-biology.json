@@ -1,0 +1,41 @@
+[
+ {
+  "question": "Cells newly exposed to a retrovirus are treated with a drug that blocks reverse transcriptase. In a second dish, cells whose chromosomes already contain the viral genes get the same drug. What is the most likely result?",
+  "options": [
+   "Viral proteins are made in neither dish, since both need the enzyme.",
+   "Viral proteins are made in both dishes, since ribosomes still work.",
+   "Viral proteins are made only in the dish with newly exposed cells.",
+   "Viral proteins are made only in the dish with viral genes in the chromosomes."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Reverse transcriptase copies the viral RNA into DNA, so blocking it stops newly exposed cells from ever getting viral genes. In the second dish that step is already finished, and the host RNA polymerase and ribosomes express the viral genes like any others. Saying neither dish makes protein assumes the enzyme is needed for expression as well as for entry into the genome.",
+  "domain": "cell-structure",
+  "topicSlug": "transcription-rna-processing"
+ },
+ {
+  "question": "A potted plant is sprayed with a hormone that makes its guard cells lose water. The soil stays moist. What should happen to water movement in the xylem over the next hour, and why?",
+  "options": [
+   "It speeds up, because water lost by guard cells is pulled into the xylem.",
+   "It slows down, because less water evaporates to pull the column upward.",
+   "It does not change, because the roots push water up at a steady rate.",
+   "It stops, because water molecules no longer form hydrogen bonds."
+  ],
+  "correctAnswer": 1,
+  "explanation": "When guard cells lose water they go limp and the stomata close. Less water vapor leaves the leaf, so there is less pull on the water column in the xylem. Water in the xylem is pulled from above by transpiration, not mainly pushed by the roots, so moist soil does not keep the flow the same.",
+  "domain": "cell-structure",
+  "topicSlug": "water-properties"
+ },
+ {
+  "question": "A ground squirrel gives an alarm call when a hawk appears. Calling lowers the caller's own expected offspring by 0.4, and each full sibling nearby (relatedness 0.5) gains 0.3 expected offspring. According to kin selection, what is the smallest number of full siblings nearby for which calling is favored?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Calling is favored when relatedness × total benefit is greater than the cost. With $n$ siblings that is $0.5 \\times 0.3n > 0.4$, so $n > 2.67$ and the smallest whole number is 3. Getting 2 comes from leaving out relatedness and using $0.3n > 0.4$, but siblings share only about half of the caller's alleles.",
+  "domain": "ecology",
+  "topicSlug": "natural-selection"
+ }
+]

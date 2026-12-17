@@ -1,4 +1,7 @@
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { asAdded, withExplanations } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/organic-chemistry-2.json'
+import explanations from '@/data/unit-tests/explanations/organic-chemistry-2.json'
 
 /**
  * Organic Chemistry 2 unit tests.
@@ -102,7 +105,7 @@ const pool: UnitPoolQuestion[] = [
   cb('acetals-protection', 'Protecting an alcohol during a Grignard reaction is necessary because:', ['The alcohol would destroy the Grignard', 'It would oxidize', 'It would polymerize', 'It is unreactive'], 'Grignards are quenched by acidic protons.'),
   cb('imines-enamines', 'Imine formation loses which small molecule?', ['Water', 'Ammonia', 'HCl', 'CO$_2$'], 'Dehydration of the carbinolamine.'),
   cb('carbonyl-oxidation', 'Which reagent distinguishes an aldehyde from a ketone?', ['Tollens\' reagent', 'NaBH$_4$', 'Grignard reagent', 'HCl'], 'Only aldehydes give the silver mirror.'),
-  cb('carbonyl-addition', 'Hydride reduction of an alpha,beta-unsaturated ketone with NaBH$_4$ often gives:', ['A mixture of 1,2- and 1,4-products', 'Only 1,2', 'Only the alkane', 'No reaction'], 'Both pathways compete.'),
+  cb('carbonyl-addition', 'Hydride reduction of an alpha,beta-unsaturated ketone with NaBH$_4$ (no added CeCl$_3$) often gives:', ['A mixture of 1,2- and 1,4-products', 'Only 1,2', 'Only the alkane', 'No reaction'], 'Both pathways compete.'),
   cb('acetals-protection', 'Thioacetals can be desulfurized with Raney nickel to give:', ['A methylene group (CH$_2$)', 'An alcohol', 'A ketone', 'An acid'], 'Another carbonyl-to-alkane strategy.'),
   cb('imines-enamines', 'Sodium cyanoborohydride is preferred in reductive amination because it:', ['Reduces the imine but not the ketone at mild pH', 'Is stronger than LiAlH$_4$', 'Reduces esters', 'Is an oxidant'], 'Selectivity avoids reducing the starting carbonyl.'),
   cb('carbonyl-oxidation', 'Benzaldehyde slowly oxidizes in air to:', ['Benzoic acid', 'Benzyl alcohol', 'Toluene', 'Phenol'], 'Aldehydes are air-sensitive.'),
@@ -113,7 +116,7 @@ const pool: UnitPoolQuestion[] = [
   cb('carbonyl-addition', 'The Wittig reagent is prepared from:', ['A phosphonium salt and a strong base', 'An alcohol and acid', 'A ketone and amine', 'An ester and water'], 'Deprotonation forms the ylide.'),
   cb('acetals-protection', 'Silyl ethers (TBS, TMS) protect:', ['Alcohols', 'Ketones', 'Amines', 'Alkenes'], 'Removed with fluoride.'),
   cb('imines-enamines', 'Enamines are hydrolyzed back to carbonyls with:', ['Aqueous acid', 'Base', 'A reducing agent', 'Heat only'], 'The reverse of formation.'),
-  cb('carbonyl-oxidation', 'Which cannot be oxidized further?', ['A ketone', 'A primary alcohol', 'An aldehyde', 'A secondary alcohol'], 'It lacks a hydrogen on the carbonyl carbon.'),
+  cb('carbonyl-oxidation', 'Which is NOT oxidized by Jones reagent (chromic acid)?', ['A ketone', 'A primary alcohol', 'An aldehyde', 'A secondary alcohol'], 'It lacks a hydrogen on the carbonyl carbon.'),
   cb('carbonyl-addition', 'Steric bulk near a carbonyl:', ['Slows nucleophilic addition', 'Speeds addition', 'Has no effect', 'Causes aromaticity'], 'The nucleophile has less access.'),
   cb('acetals-protection', 'Acetal carbons appear in $^{13}$C NMR around:', ['$100$ ppm', '$200$ ppm', '$20$ ppm', '$60$ ppm'], 'Two oxygens deshield it substantially but less than a carbonyl.'),
 
@@ -233,7 +236,7 @@ const pool: UnitPoolQuestion[] = [
   am('amine-synthesis', 'Nitrile reduction produces an amine with:', ['One more carbon than the starting halide', 'The same carbons', 'One fewer carbon', 'Two more carbons'], 'The nitrile carbon is incorporated.'),
   am('biomolecules', 'Amino acids exist at physiological pH as:', ['Zwitterions', 'Neutral molecules', 'Fully protonated cations', 'Fully deprotonated anions'], 'The acid is deprotonated and the amine protonated.'),
   am('biomolecules', 'The isoelectric point (pI) is the pH at which an amino acid:', ['Has no net charge', 'Is fully positive', 'Is fully negative', 'Precipitates always'], 'The zwitterion dominates.'),
-  am('biomolecules', 'All naturally occurring amino acids except glycine are:', ['Chiral', 'Achiral', 'Aromatic', 'Charged'], 'Glycine\'s side chain is a hydrogen.'),
+  am('biomolecules', 'All of the 20 standard amino acids except glycine are:', ['Chiral', 'Achiral', 'Aromatic', 'Charged'], 'Glycine\'s side chain is a hydrogen.'),
   am('biomolecules', 'The peptide bond is planar because of:', ['Amide resonance', 'Steric bulk', 'Hydrogen bonding', 'Ionic attraction'], 'Partial C–N double bond character.'),
   am('biomolecules', 'The alpha helix is an example of:', ['Secondary structure', 'Primary structure', 'Tertiary structure', 'Quaternary structure'], 'Local hydrogen-bonded folding.'),
   am('biomolecules', 'Glucose in solution exists mainly as:', ['A cyclic hemiacetal', 'An open-chain aldehyde', 'A ketone', 'An acid'], 'The pyranose ring dominates.'),
@@ -282,6 +285,5 @@ export const OCHEM_2_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Organic Chemistry 2',
   unitTestRoute: '/ochem2-unit-tests',
   units: OCHEM_2_UNITS,
-  pool,
-  reviewHrefBase: '/courses/organic-chemistry-2',
+  pool: withExplanations([...pool, ...asAdded(added)], explanations),
 }

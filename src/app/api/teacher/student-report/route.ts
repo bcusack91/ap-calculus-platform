@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
+import { unitTestVersion } from '@/lib/unit-tests/repeats'
 import { isPsatAttemptFormat } from '@/lib/sat-attempt-format'
 import { requireTeacher } from '@/lib/auth-guard'
 import { courseForCategory, scoreLabelFromResults } from '@/lib/class-plan-config'
@@ -49,6 +50,7 @@ export async function GET(req: NextRequest) {
     flashcardStats,
     streakData,
     unitTests,
+    unitTestHistory,
     frqs,
     satTests,
     mcatTests,
@@ -90,9 +92,16 @@ export async function GET(req: NextRequest) {
     // would show nothing. Capped because these are read for a single screen.
     prisma.unitTestAttempt.findMany({
       where: { userId: studentId },
-      select: { courseSlug: true, unitTitle: true, correct: true, total: true, percentage: true, completedAt: true },
+      select: { id: true, courseSlug: true, unitId: true, variant: true, unitTitle: true, correct: true, total: true, percentage: true, completedAt: true },
       orderBy: { completedAt: 'desc' },
       take: 30,
+    }),
+    // Every unit test so far, to say how much of each one was a repeat.
+    prisma.unitTestAttempt.findMany({
+      where: { userId: studentId },
+      select: { id: true, courseSlug: true, unitId: true, variant: true, layout: true, stems: true, completedAt: true },
+      orderBy: { completedAt: 'asc' },
+      take: 500,
     }),
     prisma.frqAttempt.findMany({
       where: { userId: studentId },
@@ -225,6 +234,7 @@ export async function GET(req: NextRequest) {
         correct: u.correct,
         total: u.total,
         percentage: u.percentage,
+        ...unitTestVersion(u, unitTestHistory),
         completedAt: u.completedAt.toISOString(),
       })),
       frqs: frqs.map((f) => ({

@@ -108,7 +108,7 @@ export const PCMECH_ITEM_TOPIC_EXCEPTIONS: Record<string, string | null> = {
   '75cb894c': 'physics-c-circular-motion', // A particle moves in a circle of radius 2 m. Its angular position is θ(
   'fa9ecd6a': 'physics-c-circular-motion', // A particle has position r(t) = (R cos ωt)î + (R sin ωt)ĵ. What is the
   '150d4f20': null, // The thrust of a rocket is given by: [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
-  'c2c10da1': null, // A chain of linear density λ hangs vertically. If it falls under gravit [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
+  'fc6254b5': null, // A chain of linear density λ hangs vertically. If it falls under gravit [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
   'a51824ea': null, // A rocket has initial mass 1000 kg and burns fuel at 10 kg/s with exhau [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
   '6f6c1663': null, // A 400 kg rocket hovers motionless just above the ground (g = 10 $\text [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
 }

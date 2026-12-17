@@ -1,0 +1,821 @@
+[
+ {
+  "question": "The system $kx + 6y = 9$ and $2x + 3y = 5$ has no solution. What is the value of $k$?",
+  "options": [
+   "$-4$",
+   "$-9$",
+   "$4$",
+   "$2$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "No solution means parallel lines: the same slope but different intercepts. Doubling the second equation gives $4x + 6y = 10$, so $k = 4$ matches the left sides while $9 \\neq 10$. The value $-9$ makes the lines perpendicular, which gives one solution.",
+  "domain": "equations-inequalities",
+  "topicSlug": "linear-systems-alg2"
+ },
+ {
+  "question": "At a food truck, 2 tacos, 1 burrito and 1 drink cost \\$17. One taco, 2 burritos and 1 drink cost \\$21. One taco, 1 burrito and 2 drinks cost \\$16. What is the price of one burrito?",
+  "options": [
+   "\\$7.50",
+   "\\$3.50",
+   "\\$2.50",
+   "\\$13.50"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Adding all three equations gives $4t + 4b + 4d = 54$, so $t + b + d = 13.5$. Subtract that from $t + 2b + d = 21$ to get $b = 7.5$. The amount \\$13.50 is the cost of one of each item, and \\$3.50 is the price of a taco.",
+  "domain": "equations-inequalities",
+  "topicSlug": "linear-systems-alg2"
+ },
+ {
+  "question": "What are all solutions of $|3x + 2| = 4x + 5$?",
+  "options": [
+   "$x = -1$ only",
+   "$x = -1$ and $x = -3$",
+   "$x = -3$ only",
+   "There is no solution"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The case $3x + 2 = 4x + 5$ gives $x = -3$, and $3x + 2 = -(4x + 5)$ gives $x = -1$. Check both: at $x = -3$ the right side is $-7$, which an absolute value can never equal, so $-3$ is extraneous. At $x = -1$ both sides are 1.",
+  "domain": "equations-inequalities",
+  "topicSlug": "absolute-value-alg2"
+ },
+ {
+  "question": "A machine fills bags that should weigh 16 ounces. A bag passes inspection if its weight $w$ is within 0.4 ounce of 16. Which inequality describes the bags that pass?",
+  "options": [
+   "$|w + 16| \\leq 0.4$",
+   "$|w - 0.4| \\leq 16$",
+   "$|w - 16| \\geq 0.4$",
+   "$|w - 16| \\leq 0.4$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The distance between $w$ and 16 is $|w - 16|$, and it can be at most 0.4, so $15.6 \\leq w \\leq 16.4$. Using $\\geq$ describes the bags that fail or sit right on the limit. The expression $|w + 16|$ measures the distance from $-16$.",
+  "domain": "equations-inequalities",
+  "topicSlug": "absolute-value-alg2"
+ },
+ {
+  "question": "Solve $10 - 2|x - 3| > 4$.",
+  "options": [
+   "$-3 < x < 9$",
+   "$0 < x < 6$",
+   "$x < 0$ or $x > 6$",
+   "$x < -3$ or $x > 9$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Subtract 10 to get $-2|x - 3| > -6$, then divide by $-2$ and reverse the sign: $|x - 3| < 3$. So $x$ is less than 3 units from 3, which gives $0 < x < 6$. Forgetting to reverse the sign leads to $x < 0$ or $x > 6$.",
+  "domain": "equations-inequalities",
+  "topicSlug": "absolute-value-alg2"
+ },
+ {
+  "question": "The graph of $y = a|x - h| + k$ has its vertex at $(2, -6)$ and passes through $(5, 0)$. What is the $y$-intercept of the graph?",
+  "options": [
+   "$-2$",
+   "$-6$",
+   "$-10$",
+   "$-4$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Put $(5, 0)$ into $y = a|x - 2| - 6$: $0 = 3a - 6$, so $a = 2$. Then at $x = 0$, $y = 2(2) - 6 = -2$. Assuming $a = 1$ gives $-4$, and $-6$ is the height of the vertex, not the $y$-intercept.",
+  "domain": "equations-inequalities",
+  "topicSlug": "absolute-value-alg2"
+ },
+ {
+  "question": "Gym A charges \\$60 to join and \\$22 per month. Gym B charges \\$15 to join and \\$31 per month. For which numbers of months $m$ is the total cost at Gym A less than at Gym B?",
+  "options": [
+   "$m > 9$",
+   "$m > 5$",
+   "$m \\geq 5$",
+   "$m < 5$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Solve $60 + 22m < 15 + 31m$. Subtracting $22m$ and 15 gives $45 < 9m$, so $m > 5$. At exactly 5 months both gyms cost \\$170, so $m = 5$ is not included.",
+  "domain": "equations-inequalities",
+  "topicSlug": "inequalities-alg2"
+ },
+ {
+  "question": "Solve $\\frac{4 - 3x}{2} \\geq 11$.",
+  "options": [
+   "$x \\geq 6$",
+   "$x \\leq 6$",
+   "$x \\geq -6$",
+   "$x \\leq -6$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Multiply by 2 to get $4 - 3x \\geq 22$, then subtract 4: $-3x \\geq 18$. Dividing by $-3$ reverses the sign, so $x \\leq -6$. Test $x = 0$: $\\frac{4}{2} = 2$ is not at least 11, so $x \\geq -6$ cannot be right.",
+  "domain": "equations-inequalities",
+  "topicSlug": "inequalities-alg2"
+ },
+ {
+  "question": "Which point is in the solution set of the system $y < -2x + 6$ and $y \\geq x - 3$?",
+  "options": [
+   "$(0, -4)$",
+   "$(4, -2)$",
+   "$(3, 0)$",
+   "$(2, -1)$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At $(2, -1)$: $-1 < 2$ is true, and $-1 \\geq -1$ is true because the boundary counts. At $(3, 0)$ the first inequality says $0 < 0$, which is false, since a strict inequality leaves out its boundary line.",
+  "domain": "equations-inequalities",
+  "topicSlug": "inequalities-alg2"
+ },
+ {
+  "question": "What are the solutions of $2x^2 - 6x + 1 = 0$?",
+  "options": [
+   "$x = \\frac{3 \\pm \\sqrt{7}}{2}$",
+   "$x = 3 \\pm \\sqrt{7}$",
+   "$x = \\frac{3 \\pm \\sqrt{11}}{2}$",
+   "$x = \\frac{-3 \\pm \\sqrt{7}}{2}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The quadratic formula gives $x = \\frac{6 \\pm \\sqrt{36 - 8}}{4} = \\frac{6 \\pm 2\\sqrt{7}}{4} = \\frac{3 \\pm \\sqrt{7}}{2}$. Adding 8 under the root instead of subtracting leads to $\\sqrt{11}$, and $-3$ on top means $-b$ was taken as $-6$ when $b$ is already negative.",
+  "domain": "quadratics",
+  "topicSlug": "solving-quadratics-alg2"
+ },
+ {
+  "question": "What are all real solutions of $x^4 - 5x^2 - 36 = 0$?",
+  "options": [
+   "$x = 9$ and $x = -4$",
+   "$x = \\pm 2$",
+   "$x = \\pm 3$",
+   "$x = \\pm 2$ and $x = \\pm 3$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Treat it as a quadratic in $x^2$: $(x^2 - 9)(x^2 + 4) = 0$. Then $x^2 = 9$ gives $x = \\pm 3$, while $x^2 = -4$ has no real solution. The numbers 9 and $-4$ are values of $x^2$, not of $x$.",
+  "domain": "quadratics",
+  "topicSlug": "solving-quadratics-alg2"
+ },
+ {
+  "question": "Which describes the solutions of $4x^2 = 12x - 9$?",
+  "options": [
+   "Two different irrational solutions",
+   "Two different rational solutions",
+   "Two complex solutions that are not real",
+   "One repeated rational solution"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Move everything to one side first: $4x^2 - 12x + 9 = 0$. The discriminant is $144 - 144 = 0$, so there is one repeated solution, $x = \\frac{3}{2}$. Reading $c$ as $-9$ without rearranging gives 288 and wrongly suggests two irrational solutions.",
+  "domain": "quadratics",
+  "topicSlug": "discriminant-alg2"
+ },
+ {
+  "question": "For which values of $k$ does $kx^2 + 6x + 3 = 0$ have two different real solutions?",
+  "options": [
+   "$k > 3$ only",
+   "$k \\leq 3$, except $k = 0$",
+   "$k < 3$, except $k = 0$",
+   "$k < 3$, including $k = 0$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Two different real solutions need $36 - 12k > 0$, so $k < 3$. But if $k = 0$, the equation is $6x + 3 = 0$, which is linear and has just one solution, so 0 must be left out. At $k = 3$ there is one repeated solution.",
+  "domain": "quadratics",
+  "topicSlug": "discriminant-alg2"
+ },
+ {
+  "question": "For what value of $c$ is the line $y = 2x + c$ tangent to the parabola $y = x^2 - 4x + 7$?",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$6$",
+   "$3$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Set them equal: $x^2 - 6x + (7 - c) = 0$. Tangent means the discriminant is 0, so $36 - 4(7 - c) = 8 + 4c = 0$ and $c = -2$. Using $-4x$ without moving the $2x$ over gives 3.",
+  "domain": "quadratics",
+  "topicSlug": "discriminant-alg2"
+ },
+ {
+  "question": "A ball's height in feet after $t$ seconds is $h = -16t^2 + 48t + 5$. Does the ball ever reach a height of 45 feet?",
+  "options": [
+   "Yes, twice, because the discriminant of $-16t^2 + 48t + 5 = 0$ is positive",
+   "Yes, once, because the discriminant of $-16t^2 + 48t - 40 = 0$ is zero",
+   "No, because the discriminant of $-16t^2 + 48t - 40 = 0$ is negative",
+   "No, because the leading coefficient of $-16t^2 + 48t + 5$ is negative"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Set $h = 45$ to get $-16t^2 + 48t - 40 = 0$. Its discriminant is $2304 - 2560 = -256$, so no real time works. The discriminant of $-16t^2 + 48t + 5 = 0$ is positive, but that only tells you when the ball is at height 0.",
+  "domain": "quadratics",
+  "topicSlug": "discriminant-alg2"
+ },
+ {
+  "question": "The equation $x^2 + bx + 16 = 0$ has no real solutions. How many integer values of $b$ are possible?",
+  "options": [
+   "$17$",
+   "$7$",
+   "$8$",
+   "$15$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "No real solutions means $b^2 - 64 < 0$, so $-8 < b < 8$. The integers from $-7$ to $7$ make 15 values. Including $-8$ and $8$ gives 17, but those make the discriminant 0, and counting only positive values gives 7.",
+  "domain": "quadratics",
+  "topicSlug": "discriminant-alg2"
+ },
+ {
+  "question": "A parabola has vertex $(-2, 5)$ and passes through $(1, -13)$. Which equation describes it?",
+  "options": [
+   "$y = -2(x - 2)^2 + 5$",
+   "$y = -2(x + 2)^2 + 5$",
+   "$y = 2(x + 2)^2 + 5$",
+   "$y = -6(x + 2)^2 + 5$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The vertex gives $y = a(x + 2)^2 + 5$. Using $(1, -13)$: $-13 = 9a + 5$, so $a = -2$. The value $-6$ comes from forgetting to square the 3, and $(x - 2)$ would put the vertex at $x = 2$.",
+  "domain": "quadratics",
+  "topicSlug": "parabolas-alg2"
+ },
+ {
+  "question": "A theater sells 240 tickets a night at \\$8 each. For every \\$1 increase in price, it sells 12 fewer tickets. Which ticket price gives the most revenue?",
+  "options": [
+   "\\$6",
+   "\\$28",
+   "\\$14",
+   "\\$20"
+  ],
+  "correctAnswer": 2,
+  "explanation": "With $x$ increases of \\$1, revenue is $(8 + x)(240 - 12x)$, which is zero at $x = -8$ and $x = 20$. The maximum is halfway between, at $x = 6$, so the price is $8 + 6 = 14$ dollars. The 6 is the size of the increase, not the price.",
+  "domain": "quadratics",
+  "topicSlug": "parabolas-alg2"
+ },
+ {
+  "question": "Write $\\frac{3 - 2i}{1 + i}$ in the form $a + bi$.",
+  "options": [
+   "$\\frac{1}{2} + \\frac{5}{2}i$",
+   "$\\frac{5}{2} - \\frac{5}{2}i$",
+   "$\\frac{1}{2} - \\frac{5}{2}i$",
+   "$3 - 2i$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Multiply top and bottom by the conjugate $1 - i$. The top is $3 - 3i - 2i + 2i^2 = 1 - 5i$ and the bottom is $1 - i^2 = 2$, so the result is $\\frac{1}{2} - \\frac{5}{2}i$. Treating $2i^2$ as $+2$ gives $\\frac{5}{2}$ for the real part.",
+  "domain": "quadratics",
+  "topicSlug": "complex-numbers-alg2"
+ },
+ {
+  "question": "Simplify $i^{27} + i^{50}$.",
+  "options": [
+   "$1 + i$",
+   "$1 - i$",
+   "$-1 + i$",
+   "$-1 - i$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Powers of $i$ repeat every 4. Since $27$ has remainder 3 when divided by 4, $i^{27} = i^3 = -i$. Since $50$ has remainder 2, $i^{50} = i^2 = -1$. Mixing up $i^3$ with $i$ gives $-1 + i$.",
+  "domain": "quadratics",
+  "topicSlug": "complex-numbers-alg2"
+ },
+ {
+  "question": "A quadratic equation with real coefficients has $3 - 4i$ as a solution. Which could be the equation?",
+  "options": [
+   "$x^2 - 6x + 25 = 0$",
+   "$x^2 + 6x + 25 = 0$",
+   "$x^2 - 6x - 7 = 0$",
+   "$x^2 - 8x + 25 = 0$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The other solution must be the conjugate, $3 + 4i$. The sum is 6 and the product is $9 + 16 = 25$, so the equation is $x^2 - 6x + 25 = 0$. Computing the product as $9 - 16 = -7$ treats $i^2$ as $+1$.",
+  "domain": "quadratics",
+  "topicSlug": "complex-numbers-alg2"
+ },
+ {
+  "question": "Factor $2x^3 + 5x^2 - 18x - 45$ completely.",
+  "options": [
+   "$(2x - 5)(x - 3)(x + 3)$",
+   "$(2x + 5)(x^2 + 9)$",
+   "$(2x + 5)(x - 3)(x + 3)$",
+   "$(2x + 5)(x - 3)^2$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Group the terms: $x^2(2x + 5) - 9(2x + 5) = (2x + 5)(x^2 - 9)$, and $x^2 - 9 = (x - 3)(x + 3)$. Factoring out $+9$ instead of $-9$ leads to $x^2 + 9$, but then the last two terms would come out positive.",
+  "domain": "polynomials-rational",
+  "topicSlug": "polynomial-operations-alg2"
+ },
+ {
+  "question": "When $P(x) = 2x^3 + kx^2 - 5x + 6$ is divided by $x - 2$, the remainder is 8. What is $k$?",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$2$",
+   "$-3$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The remainder is $P(2) = 16 + 4k - 10 + 6 = 12 + 4k$. Setting this equal to 8 gives $k = -1$. Using $P(-2)$ instead leads to $k = 2$, and setting the remainder to 0 gives $-3$.",
+  "domain": "polynomials-rational",
+  "topicSlug": "polynomial-theorems"
+ },
+ {
+  "question": "Given that $P(2) = 0$ for $P(x) = x^3 - 4x^2 + x + 6$, what are the other two zeros of $P$?",
+  "options": [
+   "$-6$ and $1$",
+   "$3$ and $-1$",
+   "$3$ and $1$",
+   "$-3$ and $1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Since $P(2) = 0$, divide by $x - 2$ to get $x^2 - 2x - 3 = (x - 3)(x + 1)$. So the other zeros are 3 and $-1$. The pair $-3$ and $1$ comes from reading the numbers in the factors without changing their signs.",
+  "domain": "polynomials-rational",
+  "topicSlug": "polynomial-theorems"
+ },
+ {
+  "question": "A polynomial $P$ of degree 4 has real coefficients and leading coefficient 1. Its zeros include $2i$, and $3$ is a zero of multiplicity 2. What is $P(1)$?",
+  "options": [
+   "$20$",
+   "$5$",
+   "$-12$",
+   "$-10$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Real coefficients force $-2i$ to be a zero too, so $P(x) = (x^2 + 4)(x - 3)^2$ and $P(1) = 5 \\cdot 4 = 20$. Using $x^2 - 4$ for the pair $\\pm 2i$ gives $-12$, and forgetting the multiplicity of 3 gives $-10$.",
+  "domain": "polynomials-rational",
+  "topicSlug": "polynomial-theorems"
+ },
+ {
+  "question": "According to the Rational Root Theorem, which number is NOT a possible rational zero of $4x^3 - 7x^2 + 2x - 6$?",
+  "options": [
+   "$\\frac{2}{3}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{3}{4}$",
+   "$\\frac{1}{2}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A possible zero is a factor of the constant, 6, over a factor of the leading coefficient, 4. So the denominator in lowest terms can only be 1, 2 or 4, which rules out $\\frac{2}{3}$. That fraction would come from putting the factors upside down.",
+  "domain": "polynomials-rational",
+  "topicSlug": "polynomial-theorems"
+ },
+ {
+  "question": "Which describes the end behavior of $f(x) = 4x^2 - 7x^5 + 9x$?",
+  "options": [
+   "Falls on both the left and the right",
+   "Rises on the left, falls on the right",
+   "Falls on the left, rises on the right",
+   "Rises on both the left and the right"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The leading term is the one with the highest power, $-7x^5$, even though it is not written at the front. Odd degree with a negative coefficient rises on the left and falls on the right. Using $4x^2$ as the leading term wrongly suggests that both ends rise.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "Which describes the graph of $f(x) = -2(x + 1)^2(x - 3)(x - 5)$?",
+  "options": [
+   "Both ends fall; it touches at $x = 1$ and crosses at $x = -3$ and $x = -5$",
+   "Both ends fall; it crosses at $x = -1$ and touches at $x = 3$ and $x = 5$",
+   "Both ends rise; it touches at $x = -1$ and crosses at $x = 3$ and $x = 5$",
+   "Both ends fall; it touches at $x = -1$ and crosses at $x = 3$ and $x = 5$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The factors multiply to a leading term of $-2x^4$, so both ends fall. The squared factor $(x + 1)^2$ makes the graph touch at $x = -1$, and the single factors make it cross at 3 and 5. The $-2$ in front is easy to overlook, but it flips both ends.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "The graph of a polynomial has exactly 4 turning points. It rises on the left and falls on the right. Which could be its degree and leading coefficient?",
+  "options": [
+   "Degree 5, positive leading coefficient",
+   "Degree 6, negative leading coefficient",
+   "Degree 4, negative leading coefficient",
+   "Degree 5, negative leading coefficient"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Ends that go in opposite directions mean an odd degree, and rising left then falling right means a negative leading coefficient. With 4 turning points the degree is at least 5. Degree 4 allows only 3 turning points, and any even degree has matching ends.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "A cubic graph touches the $x$-axis at $x = -2$, crosses it at $x = 1$, and passes through $(0, -8)$. Which is its equation?",
+  "options": [
+   "$y = -2(x + 2)^2(x - 1)$",
+   "$y = 2(x + 2)^2(x - 1)$",
+   "$y = -4(x + 2)(x - 1)^2$",
+   "$y = -2(x - 2)^2(x + 1)$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Touching at $-2$ needs $(x + 2)^2$, and crossing at 1 needs $(x - 1)$. At $x = 0$: $a(4)(-1) = -8$, so $a = 2$. The equation $y = -4(x + 2)(x - 1)^2$ also passes through $(0, -8)$, but it touches at 1 and crosses at $-2$.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "At how many points does the graph of $f(x) = x^3(x - 4)^2(x + 1)(x^2 + 9)$ cross the $x$-axis, not just touch it?",
+  "options": [
+   "$5$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A graph crosses at real zeros of odd multiplicity: $x = 0$ (multiplicity 3) and $x = -1$ (multiplicity 1). It only touches at $x = 4$, and $x^2 + 9$ has no real zeros. Counting every $x$-intercept gives 3.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "For $f(x) = (x - 1)(x + 2)^2(x - 4)$, which describes all $x$ with $f(x) < 0$?",
+  "options": [
+   "$1 < x < 4$",
+   "$x < -2$ or $1 < x < 4$",
+   "$x < 1$ or $x > 4$",
+   "$-2 < x < 1$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The degree is 4 with a positive leading coefficient, so $f$ is positive at both ends. The sign changes only at the zeros of odd multiplicity, 1 and 4, so $f$ is negative just between them. At $x = -2$ the graph touches the axis and stays positive on both sides.",
+  "domain": "polynomials-rational",
+  "topicSlug": "end-behavior-alg2"
+ },
+ {
+  "question": "Which describes the graph of $f(x) = \\frac{2x^2 - 2x - 12}{x^2 - 9}$?",
+  "options": [
+   "Hole at $x = -3$, vertical asymptote $x = 3$, horizontal asymptote $y = 2$",
+   "No holes, vertical asymptotes $x = 3$ and $x = -3$, horizontal asymptote $y = 2$",
+   "Hole at $x = 3$, vertical asymptote $x = -3$, horizontal asymptote $y = 2$",
+   "Hole at $x = 3$, vertical asymptote $x = -3$, horizontal asymptote $y = 0$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Factor: $\\frac{2(x - 3)(x + 2)}{(x - 3)(x + 3)}$. The factor $(x - 3)$ cancels, so there is a hole at 3, while $(x + 3)$ stays and gives the asymptote $x = -3$. Equal degrees give $y = \\frac{2}{1} = 2$. Skipping the factoring makes it look like there are two vertical asymptotes.",
+  "domain": "polynomials-rational",
+  "topicSlug": "rational-functions-alg2"
+ },
+ {
+  "question": "A town's population is modeled by $P = 8000(1.21)^{t/2}$, where $t$ is in years. By what percent does the population grow each year?",
+  "options": [
+   "$42\\%$",
+   "$10.5\\%$",
+   "$21\\%$",
+   "$10\\%$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The factor 1.21 applies once every 2 years. The yearly factor is $1.21^{1/2} = 1.1$, which is 10% growth. Splitting 21% in half gives 10.5%, but growth factors multiply, so you need a square root and not a division by 2.",
+  "domain": "exponential-log",
+  "topicSlug": "exponential-functions-alg2"
+ },
+ {
+  "question": "An exponential function $f(x) = a \\cdot b^x$ has $f(1) = 12$ and $f(4) = 40.5$. What is $f(0)$?",
+  "options": [
+   "$2.5$",
+   "$18$",
+   "$8$",
+   "$6$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Going from $x = 1$ to $x = 4$ multiplies by $b$ three times, so $b^3 = \\frac{40.5}{12} = 3.375$ and $b = 1.5$. Then $f(0) = \\frac{12}{1.5} = 8$. Treating the function as a line with slope 9.5 gives 2.5, and 18 is $f(2)$.",
+  "domain": "exponential-log",
+  "topicSlug": "exponential-functions-alg2"
+ },
+ {
+  "question": "If $\\log_b 3 = m$ and $\\log_b 5 = n$, which expression equals $\\log_b (45b)$?",
+  "options": [
+   "$2m + n + b$",
+   "$m^2 + n + 1$",
+   "$2m + n + 1$",
+   "$2mn + 1$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Since $45b = 3^2 \\cdot 5 \\cdot b$, the log is $2\\log_b 3 + \\log_b 5 + \\log_b b = 2m + n + 1$. The exponent 2 becomes a multiplier, so $m^2$ is wrong, and $\\log_b b$ is 1, not $b$.",
+  "domain": "exponential-log",
+  "topicSlug": "logarithms-alg2"
+ },
+ {
+  "question": "What is the value of $\\log_8 32$?",
+  "options": [
+   "$\\frac{3}{5}$",
+   "$\\frac{8}{5}$",
+   "$4$",
+   "$\\frac{5}{3}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Let $8^x = 32$ and write both sides with base 2: $2^{3x} = 2^5$, so $x = \\frac{5}{3}$. Dividing 32 by 8 gives 4, but a log asks for an exponent, and $8^4$ is 4096.",
+  "domain": "exponential-log",
+  "topicSlug": "logarithms-alg2"
+ },
+ {
+  "question": "The magnitude of an earthquake is $M = \\log\\left(\\frac{I}{I_0}\\right)$, a base-10 logarithm, where $I$ is its intensity. One earthquake is 500 times as intense as another. Using $\\log 5 \\approx 0.7$, by about how much do their magnitudes differ?",
+  "options": [
+   "$2.7$",
+   "$3.5$",
+   "$70$",
+   "$1.4$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The difference of the magnitudes is the log of the ratio: $\\log 500 = \\log 5 + \\log 100 \\approx 0.7 + 2 = 2.7$. Multiplying $0.7$ by 2 or by 100 treats the log of a product as a product instead of a sum.",
+  "domain": "exponential-log",
+  "topicSlug": "logarithms-alg2"
+ },
+ {
+  "question": "What are all solutions of $\\log_2 x + \\log_2 (x - 6) = 4$?",
+  "options": [
+   "$x = 5$ only",
+   "$x = 8$ and $x = -2$",
+   "$x = 8$ only",
+   "$x = 11$ only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Combine the logs: $\\log_2 [x(x - 6)] = 4$, so $x^2 - 6x = 16$ and $(x - 8)(x + 2) = 0$. Only 8 works, because $x = -2$ would need the log of a negative number. Adding the insides instead of multiplying them leads to 11.",
+  "domain": "exponential-log",
+  "topicSlug": "log-equations-alg2"
+ },
+ {
+  "question": "Solve $9^{x + 1} = 27^{x - 1}$.",
+  "options": [
+   "$x = -1$",
+   "$x = 5$",
+   "No solution",
+   "$x = 2$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Write both sides with base 3: $3^{2(x + 1)} = 3^{3(x - 1)}$. Then $2x + 2 = 3x - 3$, so $x = 5$. Forgetting to distribute the 2 and 3 to the constants gives $2x + 1 = 3x - 1$ and $x = 2$.",
+  "domain": "exponential-log",
+  "topicSlug": "log-equations-alg2"
+ },
+ {
+  "question": "What is the exact solution of $5 \\cdot 3^x = 40$?",
+  "options": [
+   "$x = \\frac{\\ln 40}{\\ln 15}$",
+   "$x = \\ln \\frac{8}{3}$",
+   "$x = \\frac{\\ln 3}{\\ln 8}$",
+   "$x = \\frac{\\ln 8}{\\ln 3}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Divide by 5 first: $3^x = 8$. Taking logs gives $x \\ln 3 = \\ln 8$, so $x = \\frac{\\ln 8}{\\ln 3}$, about 1.89. Multiplying 5 and 3 to get $15^x$ is not allowed, because the exponent belongs only to the 3.",
+  "domain": "exponential-log",
+  "topicSlug": "log-equations-alg2"
+ },
+ {
+  "question": "What are all real solutions of $e^{2x} - e^x - 6 = 0$?",
+  "options": [
+   "$x = \\ln 3$ and $x = -\\ln 2$",
+   "$x = 3$ and $x = -2$",
+   "$x = \\ln 3$ only",
+   "$x = 3$ only"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Let $u = e^x$: $u^2 - u - 6 = (u - 3)(u + 2) = 0$, so $e^x = 3$ or $e^x = -2$. A power of $e$ is never negative, so only $x = \\ln 3$ works. The numbers 3 and $-2$ are values of $u$, not of $x$.",
+  "domain": "exponential-log",
+  "topicSlug": "log-equations-alg2"
+ },
+ {
+  "question": "What is the exact value of $\\sin \\frac{7\\pi}{6} + \\cos \\frac{5\\pi}{3}$?",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$\\frac{1 - \\sqrt{3}}{2}$",
+   "$0$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The angle $\\frac{7\\pi}{6}$ is in Quadrant III with reference angle $\\frac{\\pi}{6}$, so its sine is $-\\frac{1}{2}$. The angle $\\frac{5\\pi}{3}$ is in Quadrant IV with reference angle $\\frac{\\pi}{3}$, so its cosine is $+\\frac{1}{2}$. They add to 0. Ignoring the negative sign in Quadrant III gives 1.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "unit-circle-alg2"
+ },
+ {
+  "question": "What is the period of $y = 5\\sin\\left(\\frac{\\pi}{6}x\\right) - 1$?",
+  "options": [
+   "$12$",
+   "$6$",
+   "$12\\pi$",
+   "$\\frac{\\pi}{3}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The period is $2\\pi \\div \\frac{\\pi}{6} = 2\\pi \\cdot \\frac{6}{\\pi} = 12$. The $\\pi$ cancels, so $12\\pi$ is wrong. Dividing $\\pi$ by $\\frac{\\pi}{6}$ gives 6, which is only half of a full wave.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-graphs-alg2"
+ },
+ {
+  "question": "What is the range of $y = -4\\cos(2x) + 3$?",
+  "options": [
+   "$[-7, 1]$",
+   "$[-1, 3]$",
+   "$[-1, 7]$",
+   "$[-4, 4]$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The amplitude is 4 and the midline is $y = 3$, so the graph goes from $3 - 4 = -1$ up to $3 + 4 = 7$. The negative sign flips the wave but does not change its range. Leaving out the midline shift gives $[-4, 4]$.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-graphs-alg2"
+ },
+ {
+  "question": "A buoy is at its lowest height, 2 feet, at $t = 0$ seconds. It next reaches its highest point, 10 feet, at $t = 4$ seconds. Which function models its height?",
+  "options": [
+   "$h = 4\\cos\\left(\\frac{\\pi}{4}t\\right) + 6$",
+   "$h = -8\\cos\\left(\\frac{\\pi}{4}t\\right) + 6$",
+   "$h = -4\\cos\\left(\\frac{\\pi}{2}t\\right) + 6$",
+   "$h = -4\\cos\\left(\\frac{\\pi}{4}t\\right) + 6$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The midline is 6 and the amplitude is 4. Going from lowest to highest takes half a period, so the period is 8 and $b = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. Starting at the minimum calls for a negative cosine. Using $\\frac{\\pi}{2}$ treats 4 seconds as a full period.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-graphs-alg2"
+ },
+ {
+  "question": "Compared with $y = 2\\sin(2x)$, how is the graph of $y = 2\\sin\\left(2x - \\frac{\\pi}{3}\\right)$ shifted?",
+  "options": [
+   "Right by $\\frac{\\pi}{3}$",
+   "Right by $\\frac{\\pi}{6}$",
+   "Left by $\\frac{\\pi}{6}$",
+   "Right by $\\frac{2\\pi}{3}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Factor out the 2: $2x - \\frac{\\pi}{3} = 2\\left(x - \\frac{\\pi}{6}\\right)$, so the shift is right by $\\frac{\\pi}{6}$. Reading $\\frac{\\pi}{3}$ straight from the equation skips the factoring, which is the usual mistake.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-graphs-alg2"
+ },
+ {
+  "question": "If $\\sin\\theta = -\\frac{7}{25}$ and $\\cos\\theta > 0$, what is $\\tan\\theta$?",
+  "options": [
+   "$-\\frac{24}{7}$",
+   "$-\\frac{7}{18}$",
+   "$-\\frac{7}{24}$",
+   "$\\frac{7}{24}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Since $\\cos^2\\theta = 1 - \\frac{49}{625} = \\frac{576}{625}$ and cosine is positive, $\\cos\\theta = \\frac{24}{25}$. Then $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = -\\frac{7}{24}$. Sine is negative and cosine is positive, so tangent cannot be positive.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-identities-alg2"
+ },
+ {
+  "question": "Simplify $\\sec\\theta - \\sin\\theta\\tan\\theta$.",
+  "options": [
+   "$\\sin\\theta$",
+   "$\\cos\\theta$",
+   "$1 - \\sin^2\\theta$",
+   "$\\cot\\theta$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Write everything with sine and cosine: $\\frac{1}{\\cos\\theta} - \\frac{\\sin^2\\theta}{\\cos\\theta} = \\frac{1 - \\sin^2\\theta}{\\cos\\theta} = \\frac{\\cos^2\\theta}{\\cos\\theta} = \\cos\\theta$. Stopping at $1 - \\sin^2\\theta$ forgets the denominator $\\cos\\theta$.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-identities-alg2"
+ },
+ {
+  "question": "If $\\sin\\theta + \\cos\\theta = 1.2$, what is $\\sin\\theta\\cos\\theta$?",
+  "options": [
+   "$0.22$",
+   "$0.44$",
+   "$0.36$",
+   "$0.72$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Square both sides: $\\sin^2\\theta + 2\\sin\\theta\\cos\\theta + \\cos^2\\theta = 1.44$. The squares add to 1, so $2\\sin\\theta\\cos\\theta = 0.44$ and the product is $0.22$. Stopping at $0.44$ forgets the factor of 2, and $0.72$ comes from never subtracting the 1.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-identities-alg2"
+ },
+ {
+  "question": "What are all solutions of $2\\sin^2 x + 3\\cos x - 3 = 0$ on $[0, 2\\pi)$?",
+  "options": [
+   "$\\frac{\\pi}{3}, \\frac{5\\pi}{3}$",
+   "$0, \\frac{\\pi}{3}, \\frac{5\\pi}{3}$",
+   "$\\frac{\\pi}{3}, \\pi, \\frac{5\\pi}{3}$",
+   "$0, \\frac{\\pi}{6}, \\frac{11\\pi}{6}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Replace $\\sin^2 x$ with $1 - \\cos^2 x$ to get $2\\cos^2 x - 3\\cos x + 1 = 0$, which factors as $(2\\cos x - 1)(\\cos x - 1) = 0$. So $\\cos x = \\frac{1}{2}$ or $\\cos x = 1$, which gives $\\frac{\\pi}{3}$, $\\frac{5\\pi}{3}$ and $0$. Dropping the case $\\cos x = 1$ loses $x = 0$.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "trig-identities-alg2"
+ },
+ {
+  "question": "From a point 80 meters from the base of a tower on level ground, the angle of elevation to the top is $25^\\circ$. Given $\\sin 25^\\circ \\approx 0.423$, $\\cos 25^\\circ \\approx 0.906$ and $\\tan 25^\\circ \\approx 0.466$, about how tall is the tower?",
+  "options": [
+   "$33.8$ m",
+   "$37.3$ m",
+   "$171.7$ m",
+   "$72.5$ m"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The height is opposite the angle and the 80 m is adjacent, so use tangent: $80 \\cdot 0.466 \\approx 37.3$ m. Using sine gives 33.8 m, but that would treat the 80 m as the slanted distance to the top.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "right-triangle-trig-alg2"
+ },
+ {
+  "question": "Two sides of a triangle are 7 and 15, and the angle between them is $60^\\circ$. How long is the third side?",
+  "options": [
+   "$\\sqrt{379}$",
+   "$8$",
+   "$\\sqrt{274}$",
+   "$13$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Use the Law of Cosines: $c^2 = 49 + 225 - 2(7)(15)\\cos 60^\\circ = 274 - 105 = 169$, so $c = 13$. Leaving out the last term gives $\\sqrt{274}$, which is true only for a right angle, and adding it gives $\\sqrt{379}$.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "right-triangle-trig-alg2"
+ },
+ {
+  "question": "In triangle $ABC$, $A = 30^\\circ$, $B = 45^\\circ$ and $a = 10$. What is the length of $b$?",
+  "options": [
+   "$15$",
+   "$10\\sqrt{3}$",
+   "$10\\sqrt{2}$",
+   "$5\\sqrt{2}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The Law of Sines gives $b = \\frac{10\\sin 45^\\circ}{\\sin 30^\\circ} = 10 \\cdot \\frac{\\sqrt{2}/2}{1/2} = 10\\sqrt{2}$. Scaling the side by the ratio of the angles, $\\frac{45}{30}$, gives 15, but sides are proportional to the sines, not to the angles.",
+  "domain": "trigonometry-alg2",
+  "topicSlug": "right-triangle-trig-alg2"
+ },
+ {
+  "question": "An arithmetic sequence has $a_4 = 19$ and $a_{10} = 1$. What is $a_{20}$?",
+  "options": [
+   "$31$",
+   "$-32$",
+   "$-29$",
+   "$-26$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Six steps take the sequence from 19 to 1, so $d = \\frac{1 - 19}{6} = -3$. From $a_{10}$ to $a_{20}$ is 10 more steps: $1 + 10(-3) = -29$. Taking 11 steps gives $-32$, and using $d = 3$ gives 31.",
+  "domain": "sequences-probability",
+  "topicSlug": "sequences-alg2"
+ },
+ {
+  "question": "A sequence is defined by $a_1 = 3$ and $a_n = 2a_{n-1} - 1$. What is $a_5$?",
+  "options": [
+   "$33$",
+   "$48$",
+   "$47$",
+   "$17$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Build the terms one at a time: $3, 5, 9, 17, 33$. The value 17 is $a_4$. Treating the sequence as geometric with ratio 2 gives $3 \\cdot 2^4 = 48$, but the 1 must be subtracted at every step.",
+  "domain": "sequences-probability",
+  "topicSlug": "sequences-alg2"
+ },
+ {
+  "question": "What is the sum $5 + 8 + 11 + \\dots + 62$?",
+  "options": [
+   "$670$",
+   "$703.5$",
+   "$636.5$",
+   "$1340$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Count the terms first: $\\frac{62 - 5}{3} = 19$ steps, so there are 20 terms. The sum is $\\frac{20}{2}(5 + 62) = 670$. Using 19 terms gives 636.5, the usual off-by-one mistake, and 1340 forgets to divide by 2.",
+  "domain": "sequences-probability",
+  "topicSlug": "series-alg2"
+ },
+ {
+  "question": "What is the sum of the first 6 terms of the geometric series $4 - 8 + 16 - \\dots$?",
+  "options": [
+   "$84$",
+   "$252$",
+   "$-128$",
+   "$-84$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Here $a_1 = 4$ and $r = -2$, so $S_6 = \\frac{4(1 - (-2)^6)}{1 - (-2)} = \\frac{4(-63)}{3} = -84$. Using $r = 2$ gives 252, and $-128$ is only the sixth term.",
+  "domain": "sequences-probability",
+  "topicSlug": "series-alg2"
+ },
+ {
+  "question": "A ball is dropped from 10 feet. Each bounce reaches $\\frac{3}{4}$ of the previous height. If it bounces forever, what is the total distance it travels?",
+  "options": [
+   "$60$ ft",
+   "$70$ ft",
+   "$40$ ft",
+   "$80$ ft"
+  ],
+  "correctAnswer": 1,
+  "explanation": "After the 10 ft drop, every bounce goes up and back down, so the total is $10 + 2(7.5 + 5.625 + \\dots) = 10 + 2 \\cdot \\frac{7.5}{1 - 0.75} = 10 + 60 = 70$ ft. Counting only the downward trips gives 40, and doubling that to 80 counts the first drop twice.",
+  "domain": "sequences-probability",
+  "topicSlug": "series-alg2"
+ },
+ {
+  "question": "What is the value of $\\sum_{k=3}^{7} (4k - 5)$?",
+  "options": [
+   "$77$",
+   "$75$",
+   "$60$",
+   "$23$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The terms for $k = 3, 4, 5, 6, 7$ are $7, 11, 15, 19, 23$, which add to 75. There are 5 terms, not $7 - 3 = 4$, and multiplying the average, 15, by 4 gives 60. Starting at $k = 1$ instead of 3 gives 77.",
+  "domain": "sequences-probability",
+  "topicSlug": "series-alg2"
+ },
+ {
+  "question": "An infinite geometric series has a first term of 18 and a sum of 24. What is its common ratio?",
+  "options": [
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{4}$",
+   "$\\frac{4}{3}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Solve $\\frac{18}{1 - r} = 24$: $1 - r = \\frac{18}{24} = \\frac{3}{4}$, so $r = \\frac{1}{4}$. The value $\\frac{3}{4}$ is $1 - r$, so one step is left. A ratio of $\\frac{4}{3}$ would make the series diverge.",
+  "domain": "sequences-probability",
+  "topicSlug": "series-alg2"
+ },
+ {
+  "question": "A committee of 3 is chosen at random from 5 juniors and 4 seniors. What is the probability that it has exactly 2 juniors?",
+  "options": [
+   "$\\frac{10}{21}$",
+   "$\\frac{5}{42}$",
+   "$\\frac{100}{243}$",
+   "$\\frac{10}{63}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "There are $\\binom{5}{2} \\cdot \\binom{4}{1} = 10 \\cdot 4 = 40$ good committees out of $\\binom{9}{3} = 84$, which gives $\\frac{40}{84} = \\frac{10}{21}$. Forgetting to choose the senior gives $\\frac{10}{84} = \\frac{5}{42}$, and $\\frac{10}{63}$ counts only one order of picking.",
+  "domain": "sequences-probability",
+  "topicSlug": "probability-alg2"
+ },
+ {
+  "question": "In a class of 40 students, 22 play a sport, 15 play an instrument and 8 do both. A student who plays an instrument is chosen at random. What is the probability that this student also plays a sport?",
+  "options": [
+   "$\\frac{8}{15}$",
+   "$\\frac{4}{11}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{11}{20}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The choice is only among the 15 students who play an instrument, and 8 of them also play a sport, so the probability is $\\frac{8}{15}$. Dividing by the whole class gives $\\frac{8}{40} = \\frac{1}{5}$, and dividing by 22 answers the reverse question, $P(\\text{instrument} \\mid \\text{sport})$.",
+  "domain": "sequences-probability",
+  "topicSlug": "probability-alg2"
+ }
+]

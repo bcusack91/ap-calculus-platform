@@ -1,0 +1,396 @@
+{
+ "linear-systems-alg2": {
+  "title": "Systems of linear equations",
+  "lessons": [
+   "solving-systems-algebra1",
+   "graphing-systems-algebra1"
+  ],
+  "points": [
+   "**Substitution:** when one equation already says $x = \\ldots$ or $y = \\ldots$, put that expression into the other equation.",
+   "**Elimination:** add or subtract the equations so one variable cancels. Multiply an equation first if the coefficients do not match yet.",
+   "The solution is the point where the lines cross. It must work in both equations.",
+   "If the variables vanish: a false statement ($0 = 7$) means no solution (parallel lines); a true one ($0 = 0$) means infinitely many (same line).",
+   "With three variables, eliminate one, solve the two-variable system that is left, then substitute back. Matrices do the same job with row reduction."
+  ],
+  "example": {
+   "problem": "Solve $3x + 2y = 16$ and $x - y = 2$.",
+   "solution": "Multiply the second equation by 2: $2x - 2y = 4$. Add it to $3x + 2y = 16$: $5x = 20$, so $x = 4$. Then $4 - y = 2$ gives $y = 2$. Check: $3(4) + 2(2) = 16$."
+  },
+  "watchOut": "Do not stop after one variable or after testing one equation. A pair can satisfy one line and miss the other, so check both."
+ },
+ "absolute-value-alg2": {
+  "title": "Absolute value equations and inequalities",
+  "lessons": [
+   "piecewise-functions-algebra2"
+  ],
+  "points": [
+   "$|x|$ is the distance from 0, and $|a - b|$ is the distance between $a$ and $b$. It is never negative, so $|x| = -5$ has no solution.",
+   "$|A| = c$ with $c > 0$ splits into $A = c$ or $A = -c$. If $c = 0$ there is only one case.",
+   "$|A| < c$ means $-c < A < c$ (one interval). $|A| > c$ means $A < -c$ or $A > c$ (two rays).",
+   "Isolate the absolute value before you split it.",
+   "$y = a|x - h| + k$ is a V with vertex $(h, k)$. It opens down when $a < 0$."
+  ],
+  "example": {
+   "problem": "Solve $2|x + 1| - 3 < 7$.",
+   "solution": "Add 3: $2|x + 1| < 10$. Divide by 2: $|x + 1| < 5$. Split: $-5 < x + 1 < 5$. Subtract 1: $-6 < x < 4$."
+  },
+  "watchOut": "Many students write only the positive case. $|x - 3| = 7$ has two solutions, 10 and $-4$, so always write the negative case too."
+ },
+ "inequalities-alg2": {
+  "title": "Linear inequalities and systems of inequalities",
+  "lessons": [
+   "linear-inequalities-algebra1",
+   "compound-absolute-value-inequalities-alg1"
+  ],
+  "points": [
+   "Solve an inequality like an equation, but reverse the sign whenever you multiply or divide by a negative number.",
+   "For a compound inequality such as $-3 \\leq 2x + 1 \\leq 7$, do the same step to all three parts.",
+   "\"At most\" means $\\leq$ and \"at least\" means $\\geq$.",
+   "On a graph, $<$ and $>$ use a dashed line (points on it do not count), while $\\leq$ and $\\geq$ use a solid line. With $y$ alone on the left, $y >$ shades above and $y <$ shades below.",
+   "A system's solution is the region where the shadings overlap. Test a point in every inequality."
+  ],
+  "example": {
+   "problem": "Solve $7 - 2x \\geq 15$.",
+   "solution": "Subtract 7: $-2x \\geq 8$. Divide by $-2$ and reverse the sign: $x \\leq -4$. Check $x = -5$: $7 + 10 = 17$, and $17 \\geq 15$ is true."
+  },
+  "watchOut": "The sign reverses only when you multiply or divide by a negative, not when you subtract. Test a number from your answer in the original inequality to be sure."
+ },
+ "solving-quadratics-alg2": {
+  "title": "Solving quadratic equations",
+  "lessons": [
+   "factoring-polynomials-algebra2",
+   "complex-number-system-alg2"
+  ],
+  "points": [
+   "Set the equation equal to 0 first. Then factor and set each factor equal to 0: $(x - 2)(x - 3) = 0$ gives 2 and 3.",
+   "If there is no $x$ term, isolate $x^2$ and take both square roots: $x^2 = 36$ gives $x = \\pm 6$.",
+   "The quadratic formula, $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, always works.",
+   "To complete the square on $x^2 + bx$, add $\\left(\\frac{b}{2}\\right)^2$ to both sides.",
+   "The roots of $ax^2 + bx + c = 0$ add to $-\\frac{b}{a}$ and multiply to $\\frac{c}{a}$."
+  ],
+  "example": {
+   "problem": "Solve $x^2 + 6x - 7 = 0$ by completing the square.",
+   "solution": "Move the constant: $x^2 + 6x = 7$. Half of 6 is 3, and $3^2 = 9$, so add 9 to both sides: $(x + 3)^2 = 16$. Take both roots: $x + 3 = \\pm 4$. So $x = 1$ or $x = -7$."
+  },
+  "watchOut": "Never divide both sides by $x$. In $3x^2 = 12x$ that throws away the solution $x = 0$. Move everything to one side and factor out $x$ instead."
+ },
+ "discriminant-alg2": {
+  "title": "The discriminant and types of roots",
+  "lessons": [
+   "complex-numbers-intro-algebra2",
+   "complex-number-system-alg2"
+  ],
+  "points": [
+   "For $ax^2 + bx + c = 0$, the discriminant is $D = b^2 - 4ac$, the number under the root in the quadratic formula.",
+   "$D > 0$: two different real roots (rational if $D$ is a perfect square, irrational if not). $D = 0$: one repeated real root. $D < 0$: two complex conjugate roots.",
+   "$D$ also counts $x$-intercepts: two, one or none.",
+   "To find a missing coefficient, set $D$ equal to 0, above 0 or below 0 and solve.",
+   "A line is tangent to a parabola when the combined equation has $D = 0$."
+  ],
+  "example": {
+   "problem": "For which values of $k$ does $x^2 - 8x + k = 0$ have two different real roots?",
+   "solution": "Here $a = 1$, $b = -8$, $c = k$. So $D = 64 - 4k$. Two different real roots need $64 - 4k > 0$. Then $64 > 4k$, so $k < 16$."
+  },
+  "watchOut": "Watch the sign of $c$. If $c$ is negative, $-4ac$ becomes positive when $a > 0$. Put parentheses around negatives: $9 - 4(2)(-2) = 25$, not $-7$."
+ },
+ "parabolas-alg2": {
+  "title": "Graphs of quadratic functions",
+  "lessons": [
+   "parabolas-conic-algebra2"
+  ],
+  "points": [
+   "Vertex form $y = a(x - h)^2 + k$ shows the vertex $(h, k)$. The sign inside flips: $(x - 3)^2$ means $h = 3$.",
+   "In standard form the axis of symmetry is $x = -\\frac{b}{2a}$. Plug that into the equation to get the maximum or minimum value.",
+   "Factored form shows the roots, and the axis is halfway between them. The $y$-intercept is $c$.",
+   "$a > 0$ opens up and $a < 0$ opens down. A larger $|a|$ makes the parabola narrower.",
+   "To convert to vertex form, complete the square."
+  ],
+  "example": {
+   "problem": "Find the vertex of $y = 2x^2 - 12x + 11$ and tell whether it is a maximum or a minimum.",
+   "solution": "The axis is $x = -\\frac{-12}{2(2)} = 3$. At $x = 3$: $y = 18 - 36 + 11 = -7$. The vertex is $(3, -7)$. Since $a = 2 > 0$, the parabola opens up, so it is a minimum."
+  },
+  "watchOut": "The $x$-value of the vertex tells where the maximum or minimum happens. The $y$-value is the maximum or minimum itself. Check which one the question asks for."
+ },
+ "complex-numbers-alg2": {
+  "title": "Complex numbers",
+  "lessons": [
+   "complex-numbers-intro-algebra2",
+   "complex-number-system-alg2"
+  ],
+  "points": [
+   "$i = \\sqrt{-1}$ and $i^2 = -1$. Powers repeat every four: $i, -1, -i, 1$. Use the remainder after dividing the exponent by 4.",
+   "Write $\\sqrt{-16}$ as $4i$ before you do anything else with it.",
+   "Add real parts with real parts and imaginary parts with imaginary parts. Multiply as you would binomials, then replace $i^2$ with $-1$.",
+   "The conjugate of $a + bi$ is $a - bi$, and their product is $a^2 + b^2$. Multiply top and bottom by a conjugate to divide.",
+   "Non-real roots of a polynomial with real coefficients come in conjugate pairs."
+  ],
+  "example": {
+   "problem": "Multiply $(4 - i)(2 + 3i)$.",
+   "solution": "Distribute: $8 + 12i - 2i - 3i^2$. Replace $i^2$ with $-1$: $-3i^2 = +3$. Combine: $8 + 3 = 11$ and $12i - 2i = 10i$. The result is $11 + 10i$."
+  },
+  "watchOut": "$\\sqrt{-9} \\cdot \\sqrt{-4}$ is not $\\sqrt{36}$. Change each root to $i$ form first: $3i \\cdot 2i = 6i^2 = -6$."
+ },
+ "polynomial-operations-alg2": {
+  "title": "Polynomial operations and factoring",
+  "lessons": [
+   "polynomial-operations-algebra2",
+   "factoring-polynomials-algebra2"
+  ],
+  "points": [
+   "The degree is the highest exponent. The leading coefficient is the number (with its sign) on that term.",
+   "When adding, combine like terms and leave the exponents alone. When multiplying, distribute every term.",
+   "$(a - b)^2 = a^2 - 2ab + b^2$, and $(2x^3)^2 = 4x^6$.",
+   "Factor out the greatest common factor first, then look for patterns: $a^2 - b^2 = (a - b)(a + b)$ and $a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)$.",
+   "For $ax^2 + bx + c$, find two numbers with product $ac$ and sum $b$. Keep going until nothing else factors."
+  ],
+  "example": {
+   "problem": "Factor $5x^3 + 40$ completely.",
+   "solution": "Take out the common factor 5: $5(x^3 + 8)$. Since $8 = 2^3$, use the sum of cubes with $a = x$ and $b = 2$: $5(x + 2)(x^2 - 2x + 4)$. The quadratic factor does not split over the real numbers."
+  },
+  "watchOut": "$(x - 4)^2$ is not $x^2 + 16$ or $x^2 - 16$. Write the product out twice, $(x - 4)(x - 4)$, so you do not lose the middle term $-8x$."
+ },
+ "polynomial-theorems": {
+  "title": "Remainder, factor and root theorems",
+  "lessons": [
+   "polynomial-theorems-algebra2",
+   "polynomial-operations-theorems-alg2",
+   "synthetic-division"
+  ],
+  "points": [
+   "**Remainder Theorem:** dividing $P(x)$ by $x - c$ leaves remainder $P(c)$.",
+   "**Factor Theorem:** $P(c) = 0$ exactly when $(x - c)$ is a factor. The sign flips: root $-1$ gives factor $(x + 1)$.",
+   "A degree-$n$ polynomial has $n$ complex roots counting multiplicity, so at most $n$ real ones.",
+   "At a root of even multiplicity the graph touches the axis. At odd multiplicity it crosses.",
+   "Possible rational roots are $\\pm\\frac{\\text{factor of the constant}}{\\text{factor of the leading coefficient}}$. Synthetic division works only for divisors $x - c$."
+  ],
+  "example": {
+   "problem": "Is $(x + 2)$ a factor of $P(x) = x^3 + 5x^2 + 2x - 8$? If so, factor $P$ completely.",
+   "solution": "Use $c = -2$: $P(-2) = -8 + 20 - 4 - 8 = 0$, so yes. Synthetic division leaves $x^2 + 3x - 4$. That factors as $(x + 4)(x - 1)$. So $P(x) = (x + 2)(x + 4)(x - 1)$."
+  },
+  "watchOut": "For the divisor $x + 2$, plug in $-2$, not $2$. Ask which number makes the divisor zero and use that one."
+ },
+ "end-behavior-alg2": {
+  "title": "End behavior and polynomial graphs",
+  "lessons": [
+   "polynomial-graphs-algebra2",
+   "polynomial-operations-theorems-alg2"
+  ],
+  "points": [
+   "Only the leading term (highest power) decides end behavior, wherever it is written.",
+   "Even degree: both ends match, up if the leading coefficient is positive and down if it is negative.",
+   "Odd degree: the ends are opposite. Positive falls left and rises right; negative rises left and falls right. So an odd-degree graph always has at least one real root.",
+   "Degree $n$ allows at most $n - 1$ turning points and $n$ real roots.",
+   "A factor with an odd power makes the graph cross. An even power makes it touch and turn back. The $y$-intercept is the constant term."
+  ],
+  "example": {
+   "problem": "Describe the ends and the $x$-intercepts of $f(x) = -x^3(x - 2)^2$.",
+   "solution": "The leading term is $-x^3 \\cdot x^2 = -x^5$: odd degree, negative coefficient. So the graph rises on the left and falls on the right. It crosses at $x = 0$ (power 3) and touches at $x = 2$ (power 2)."
+  },
+  "watchOut": "Do not use the term written at the front without checking. In $4x^2 - 7x^5$ the leading term is $-7x^5$, because it has the highest power."
+ },
+ "rational-functions-alg2": {
+  "title": "Rational functions and equations",
+  "lessons": [
+   "rational-functions-graphs-alg2",
+   "simplifying-rationals-algebra2",
+   "rational-equations-algebra2"
+  ],
+  "points": [
+   "Factor the top and bottom first. Zeros of the original denominator are not in the domain.",
+   "A factor that cancels completely gives a hole. A factor left in the denominator gives a vertical asymptote.",
+   "Horizontal asymptote: compare degrees. Bottom larger: $y = 0$. Equal: the ratio of leading coefficients. Top larger: none.",
+   "The function is 0 where the top is 0 and the bottom is not.",
+   "To add fractions, use a common denominator. To solve an equation, multiply through by the denominators and check for values that make one zero."
+  ],
+  "example": {
+   "problem": "Find the hole and asymptotes of $f(x) = \\frac{x^2 + x - 6}{x^2 - 4}$.",
+   "solution": "Factor: $\\frac{(x + 3)(x - 2)}{(x - 2)(x + 2)}$. The factor $(x - 2)$ cancels, so there is a hole at $x = 2$. The factor $(x + 2)$ stays: vertical asymptote $x = -2$. The degrees are equal: horizontal asymptote $y = \\frac{1}{1} = 1$."
+  },
+  "watchOut": "Not every zero of the denominator is a vertical asymptote. Factor and cancel before you decide, because a cancelled factor gives a hole."
+ },
+ "exponential-functions-alg2": {
+  "title": "Exponential functions, growth and decay",
+  "lessons": [
+   "exponential-functions-algebra2",
+   "exponential-equations-algebra2"
+  ],
+  "points": [
+   "In $y = ab^x$ with $a > 0$, $a$ is the starting value. $b > 1$ is growth and $0 < b < 1$ is decay.",
+   "A change of $r$ percent per period uses the factor $1 + r$ for growth or $1 - r$ for decay. So $0.85$ means losing 15%.",
+   "If a quantity doubles every $d$ years, use $a(2)^{t/d}$. For a half-life $h$, use $a\\left(\\frac{1}{2}\\right)^{t/h}$.",
+   "The graph of $y = b^x$ passes through $(0, 1)$, has domain all reals, range $y > 0$ and asymptote $y = 0$.",
+   "Linear functions add a constant amount. Exponential functions multiply by a constant factor."
+  ],
+  "example": {
+   "problem": "A \\$300 bike loses 20% of its value each year. What is it worth after 2 years?",
+   "solution": "Losing 20% keeps 80%, so the factor is $1 - 0.20 = 0.80$. The model is $V = 300(0.80)^t$. After 2 years: $300(0.80)^2 = 300(0.64) = 192$. It is worth \\$192."
+  },
+  "watchOut": "Do not use the percent itself as the base. Growth of 6% is $(1.06)^t$, not $(0.06)^t$ and not $(6)^t$."
+ },
+ "logarithms-alg2": {
+  "title": "Logarithms and their properties",
+  "lessons": [
+   "logarithmic-functions-algebra2",
+   "logarithms-properties-alg2"
+  ],
+  "points": [
+   "$\\log_b x = y$ means $b^y = x$. A logarithm is an exponent: ask what power of $b$ gives $x$.",
+   "With no base written, $\\log$ is base 10. $\\ln$ is base $e$.",
+   "In every base, $\\log_b 1 = 0$ and $\\log_b b = 1$.",
+   "Product: $\\log(xy) = \\log x + \\log y$. Quotient: $\\log\\frac{x}{y} = \\log x - \\log y$. Power: $\\log(x^n) = n\\log x$.",
+   "$y = \\log_b x$ and $y = b^x$ are inverses, so they undo each other."
+  ],
+  "example": {
+   "problem": "Evaluate $\\log_2 48 - \\log_2 3$.",
+   "solution": "A difference of logs is the log of a quotient: $\\log_2 \\frac{48}{3} = \\log_2 16$. Since $2^4 = 16$, the value is 4."
+  },
+  "watchOut": "$\\log 6 - \\log 2$ is $\\log 3$, not $\\log 4$. Subtracting logs divides the insides, and adding logs multiplies them."
+ },
+ "log-equations-alg2": {
+  "title": "Solving exponential and logarithmic equations",
+  "lessons": [
+   "logarithmic-equations-algebra2",
+   "exponential-equations-algebra2"
+  ],
+  "points": [
+   "Exponential equation with a common base: rewrite both sides with that base, then set the exponents equal. For example, $27 = 3^3$ and $\\frac{1}{16} = 4^{-2}$.",
+   "No common base: isolate the power, then take logs of both sides.",
+   "Log equation: combine into one log, then rewrite $\\log_b A = c$ as $A = b^c$.",
+   "You can only take the log of a positive number, so check every answer and drop any that fail.",
+   "Change of base: $\\log_b x = \\frac{\\log x}{\\log b}$."
+  ],
+  "example": {
+   "problem": "Solve $\\log_3 x + \\log_3 (x + 6) = 3$.",
+   "solution": "Combine: $\\log_3 [x(x + 6)] = 3$. Rewrite: $x^2 + 6x = 3^3 = 27$. Solve: $x^2 + 6x - 27 = (x + 9)(x - 3) = 0$. The value $x = -9$ makes the logs undefined, so $x = 3$."
+  },
+  "watchOut": "$\\log_2 x = 4$ gives $x = 2^4 = 16$, not $2 \\cdot 4 = 8$. The number on the other side becomes an exponent, not a factor."
+ },
+ "unit-circle-alg2": {
+  "title": "The unit circle and radians",
+  "lessons": [
+   "intro-trigonometry-alg2"
+  ],
+  "points": [
+   "A point on the unit circle is $(\\cos\\theta, \\sin\\theta)$. Cosine is $x$, sine is $y$, and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.",
+   "$\\pi$ radians is $180^\\circ$. Multiply degrees by $\\frac{\\pi}{180}$ for radians, and radians by $\\frac{180}{\\pi}$ for degrees.",
+   "Sines of $30^\\circ, 45^\\circ, 60^\\circ$ are $\\frac{1}{2}, \\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{3}}{2}$. The cosines are the same list reversed.",
+   "The points at $0^\\circ, 90^\\circ, 180^\\circ, 270^\\circ$ are $(1, 0), (0, 1), (-1, 0), (0, -1)$.",
+   "Positive functions by quadrant: I all, II sine, III tangent, IV cosine."
+  ],
+  "example": {
+   "problem": "Find the exact value of $\\cos \\frac{3\\pi}{4}$.",
+   "solution": "Convert: $\\frac{3 \\cdot 180^\\circ}{4} = 135^\\circ$, which is in Quadrant II. The reference angle is $180^\\circ - 135^\\circ = 45^\\circ$, and $\\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$. Cosine is negative in Quadrant II, so the value is $-\\frac{\\sqrt{2}}{2}$."
+  },
+  "watchOut": "Do not mix up the coordinates. At $90^\\circ$ the point is $(0, 1)$, so $\\cos 90^\\circ = 0$ and $\\sin 90^\\circ = 1$. Remember: $x$ is cosine, $y$ is sine."
+ },
+ "trig-graphs-alg2": {
+  "title": "Graphs of sine, cosine and tangent",
+  "lessons": [
+   "intro-trigonometry-alg2"
+  ],
+  "points": [
+   "For $y = a\\sin(bx) + d$ or $y = a\\cos(bx) + d$, the amplitude is $|a|$, the period is $\\frac{2\\pi}{|b|}$ and the midline is $y = d$.",
+   "The maximum is $d + |a|$ and the minimum is $d - |a|$. With no changes the range is $[-1, 1]$.",
+   "A negative $a$ flips the wave but keeps the amplitude positive.",
+   "Sine starts on its midline at $x = 0$. Cosine starts at its maximum.",
+   "Tangent has period $\\pi$, not $2\\pi$."
+  ],
+  "example": {
+   "problem": "Give the amplitude, period, maximum and minimum of $y = -3\\sin(4x) + 5$.",
+   "solution": "Amplitude: $|-3| = 3$. Period: $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$. The midline is $y = 5$. Maximum: $5 + 3 = 8$. Minimum: $5 - 3 = 2$."
+  },
+  "watchOut": "A bigger number in front of $x$ makes the period shorter. For $\\sin(2x)$ divide: $\\frac{2\\pi}{2} = \\pi$. Multiplying to get $4\\pi$ is the usual mistake."
+ },
+ "trig-identities-alg2": {
+  "title": "Trigonometric identities",
+  "lessons": [
+   "intro-trigonometry-alg2"
+  ],
+  "points": [
+   "Pythagorean identity: $\\sin^2\\theta + \\cos^2\\theta = 1$. So $1 - \\cos^2\\theta = \\sin^2\\theta$ and $1 - \\sin^2\\theta = \\cos^2\\theta$.",
+   "Quotients: $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ and $\\cot\\theta = \\frac{\\cos\\theta}{\\sin\\theta}$.",
+   "Reciprocals: $\\sec\\theta = \\frac{1}{\\cos\\theta}$, $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\cot\\theta = \\frac{1}{\\tan\\theta}$.",
+   "Cofunctions: $\\sin(90^\\circ - \\theta) = \\cos\\theta$.",
+   "To find cosine from sine, use the Pythagorean identity, then choose the sign from the quadrant. To simplify, rewrite everything with sine and cosine."
+  ],
+  "example": {
+   "problem": "Simplify $\\frac{\\tan\\theta}{\\sin\\theta}$.",
+   "solution": "Write tangent as $\\frac{\\sin\\theta}{\\cos\\theta}$. Dividing by $\\sin\\theta$ gives $\\frac{\\sin\\theta}{\\cos\\theta} \\cdot \\frac{1}{\\sin\\theta}$. The sines cancel and leave $\\frac{1}{\\cos\\theta} = \\sec\\theta$."
+  },
+  "watchOut": "Secant goes with cosine and cosecant goes with sine, even though the first letters suggest the opposite. Each reciprocal pair has exactly one \"co\" in it."
+ },
+ "right-triangle-trig-alg2": {
+  "title": "Right triangle trigonometry",
+  "lessons": [
+   "intro-trigonometry-alg2"
+  ],
+  "points": [
+   "SOH-CAH-TOA: $\\sin = \\frac{\\text{opposite}}{\\text{hypotenuse}}$, $\\cos = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$, $\\tan = \\frac{\\text{opposite}}{\\text{adjacent}}$. The hypotenuse is the longest side, across from the right angle.",
+   "Find a missing side with $a^2 + b^2 = c^2$. Triples such as 3-4-5, 5-12-13 and 8-15-17 save time.",
+   "Special ratios: 45-45-90 is $1 : 1 : \\sqrt{2}$ and 30-60-90 is $1 : \\sqrt{3} : 2$.",
+   "For any triangle: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$ and $c^2 = a^2 + b^2 - 2ab\\cos C$."
+  ],
+  "example": {
+   "problem": "A kite string is 50 ft long and makes a $30^\\circ$ angle with the ground. How high is the kite?",
+   "solution": "The string is the hypotenuse, and the height is opposite the $30^\\circ$ angle. So $\\sin 30^\\circ = \\frac{h}{50}$. Multiply: $h = 50 \\cdot \\frac{1}{2} = 25$ ft."
+  },
+  "watchOut": "When the unknown is in the bottom of the ratio, divide. If $\\sin 60^\\circ = \\frac{12}{L}$, then $L = \\frac{12}{\\sin 60^\\circ}$. The hypotenuse must come out longer than 12."
+ },
+ "sequences-alg2": {
+  "title": "Arithmetic and geometric sequences",
+  "lessons": [
+   "geometric-sequences-algebra2",
+   "geometric-sequences-series",
+   "series-summation-algebra2"
+  ],
+  "points": [
+   "Arithmetic: add the same number $d$ each time. $a_n = a_1 + (n - 1)d$.",
+   "Geometric: multiply by the same number $r$ each time. $a_n = a_1 r^{n-1}$.",
+   "To tell which it is, check the differences, then the ratios. If neither is constant (like $1, 4, 9, 16$), it is neither type.",
+   "Find $d$ as a later term minus the one before it. It is negative when the terms go down.",
+   "An explicit formula uses the position $n$. A recursive formula uses the previous term, as in $a_n = a_{n-1} + 4$."
+  ],
+  "example": {
+   "problem": "Find the 12th term of the arithmetic sequence $9, 14, 19, \\ldots$",
+   "solution": "The common difference is $14 - 9 = 5$. Getting to term 12 takes $12 - 1 = 11$ steps. So $a_{12} = 9 + 11(5) = 64$."
+  },
+  "watchOut": "Use $n - 1$ steps, not $n$. The 10th term is 9 steps after the start, so using 10 steps gives you the 11th term."
+ },
+ "series-alg2": {
+  "title": "Arithmetic and geometric series",
+  "lessons": [
+   "series-summation-algebra2",
+   "infinite-series",
+   "geometric-sequences-series"
+  ],
+  "points": [
+   "Arithmetic series: $S_n = \\frac{n}{2}(a_1 + a_n)$. Count the terms first: $n = \\frac{a_n - a_1}{d} + 1$.",
+   "Finite geometric series: $S_n = \\frac{a_1(1 - r^n)}{1 - r}$.",
+   "An infinite geometric series converges only when $|r| < 1$, and then its sum is $\\frac{a_1}{1 - r}$. Otherwise it diverges.",
+   "Sigma notation means \"add.\" In $\\sum_{n=1}^{4} 2n$, plug in $n = 1, 2, 3, 4$ and add the results to get 20."
+  ],
+  "example": {
+   "problem": "Find the sum of the infinite series $12 + 4 + \\frac{4}{3} + \\ldots$",
+   "solution": "The ratio is $\\frac{4}{12} = \\frac{1}{3}$. Since $\\left|\\frac{1}{3}\\right| < 1$, it converges. Sum: $\\frac{12}{1 - \\frac{1}{3}} = 12 \\cdot \\frac{3}{2} = 18$."
+  },
+  "watchOut": "Check $|r| < 1$ before using $\\frac{a_1}{1 - r}$. For $1 + 2 + 4 + \\ldots$ the formula gives $-1$, which is nonsense because the series diverges."
+ },
+ "probability-alg2": {
+  "title": "Counting and probability",
+  "lessons": [
+   "series-probability-alg2"
+  ],
+  "points": [
+   "Order matters: permutation, as in $6 \\cdot 5 \\cdot 4$ for 1st, 2nd and 3rd place. Order does not matter: combination, $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$. Also, $0! = 1$.",
+   "Complement: $P(\\text{not } A) = 1 - P(A)$.",
+   "\"And\" with independent events: multiply. Without replacement, change the second fraction first.",
+   "\"Or\": add, and subtract the overlap if both can happen. Mutually exclusive events have no overlap.",
+   "$P(A \\mid B)$ is the chance of $A$ when you look only at cases where $B$ happened."
+  ],
+  "example": {
+   "problem": "A drawer has 5 black and 3 white socks. Two are taken at random without replacement. What is the probability that both are white?",
+   "solution": "The chance that one sock is white is $\\frac{3}{8}$. Then 2 white socks are left among 7: $\\frac{2}{7}$. Multiply: $\\frac{3}{8} \\cdot \\frac{2}{7} = \\frac{6}{56} = \\frac{3}{28}$."
+  },
+  "watchOut": "Ask whether swapping the order makes a new result. If not, divide out the repeats: choosing 2 from 5 is $\\frac{5 \\cdot 4}{2} = 10$, not 20."
+ }
+}

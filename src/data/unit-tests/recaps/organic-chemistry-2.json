@@ -1,0 +1,384 @@
+{
+ "aromaticity": {
+  "title": "Aromaticity and Hückel's rule",
+  "lessons": [
+   "aromatic-compounds-benzene",
+   "conjugated-systems-dienes"
+  ],
+  "points": [
+   "Aromatic means cyclic, planar, fully conjugated (a p orbital on every ring atom) and $4n+2$ pi electrons: 2, 6, 10.",
+   "Same conditions with $4n$ electrons (4, 8) is antiaromatic and destabilized. Miss any condition and the ring is nonaromatic. Cyclooctatetraene escapes by folding into a tub.",
+   "A lone pair counts only if it must be in a p orbital. Pyrrole's does. Pyridine's does not, because it lies in the ring plane.",
+   "Benzene's bonds are all equal, its heat of hydrogenation is low, and it substitutes instead of adding."
+  ],
+  "example": {
+   "problem": "Is the cyclopentadienyl cation, $C_5H_5^+$, aromatic? What about the anion?",
+   "solution": "Both are rings with five p orbitals. The cation has two C=C bonds and an empty p orbital: 4 pi electrons, which is $4n$, so a planar cation is antiaromatic. The anion has two C=C bonds plus a lone pair: $4 + 2 = 6$, which is $4n+2$, so it is aromatic."
+  },
+  "watchOut": "If an atom already has a double bond in the ring, its lone pair does not count. Counting both is how students get 8 for pyridine."
+ },
+ "eas-reactions": {
+  "title": "Electrophilic aromatic substitution reactions",
+  "lessons": [
+   "electrophilic-aromatic-substitution",
+   "aromatic-compounds-benzene"
+  ],
+  "points": [
+   "Every EAS has the same steps: make a strong electrophile, the ring attacks it (slow, forms the arenium ion), then loss of H$^+$ restores aromaticity.",
+   "Reagents: HNO$_3$/H$_2$SO$_4$ (makes NO$_2^+$), Br$_2$/FeBr$_3$, fuming H$_2$SO$_4$ (reversible), RCl/AlCl$_3$, RCOCl/AlCl$_3$.",
+   "Alkylation has two problems: the carbocation can rearrange, and the product reacts again. Acylation avoids both, because the acylium ion is resonance-stabilized and the ketone deactivates the ring.",
+   "Friedel-Crafts fails on strongly deactivated rings such as nitrobenzene."
+  ],
+  "example": {
+   "problem": "Show how to make 1-phenyl-1-propanone from benzene, and why only one group adds.",
+   "solution": "The target is a ring bonded to C(=O)CH$_2$CH$_3$, so use propanoyl chloride with AlCl$_3$, then water. The acylium ion attacks without rearranging. The product's C=O pulls electrons from the ring, so a second acylation is too slow to compete."
+  },
+  "watchOut": "Benzene doesn't react with Br$_2$ alone. Without FeBr$_3$ you are describing an alkene. With light or NBS, the side chain reacts and not the ring."
+ },
+ "substituent-effects": {
+  "title": "Directing and activating effects on the ring",
+  "lessons": [
+   "electrophilic-aromatic-substitution",
+   "nucleophilic-aromatic-substitution"
+  ],
+  "points": [
+   "Electron donors activate and direct ortho/para: NH$_2$, OH, OR (strong), alkyl (weak). Para often wins because ortho is crowded.",
+   "Electron withdrawers deactivate and direct meta: NO$_2$, CN, SO$_3$H, any C=O on the ring, NR$_3^+$.",
+   "Halogens are the exception: deactivating but ortho/para.",
+   "Order of steps matters. For a meta product, put the meta director on first. With two groups, the stronger activator decides.",
+   "Nucleophilic aromatic substitution is the opposite: it needs strong withdrawing groups ortho or para to the leaving group."
+  ],
+  "example": {
+   "problem": "Plan 1-bromo-3-nitrobenzene from benzene.",
+   "solution": "The groups are meta, so one of them must be a meta director and go on first. Br directs ortho/para and NO$_2$ directs meta. Step 1: HNO$_3$/H$_2$SO$_4$ gives nitrobenzene. Step 2: Br$_2$/FeBr$_3$ with heat adds Br meta. The reverse order would give ortho and para."
+  },
+  "watchOut": "\"Deactivating\" and \"meta directing\" are not the same thing. Chlorobenzene is slower than benzene but still gives ortho and para products."
+ },
+ "aromatic-transformations": {
+  "title": "Changing groups already on the ring",
+  "lessons": [
+   "aromatic-compounds-benzene",
+   "electrophilic-aromatic-substitution",
+   "phenols-quinones"
+  ],
+  "points": [
+   "NO$_2$ to NH$_2$: H$_2$/Pd or Fe/HCl. Aryl ketone to CH$_2$: Clemmensen (Zn(Hg)/HCl, acid) or Wolff-Kishner (hydrazine, KOH, heat).",
+   "Hot KMnO$_4$ turns any alkyl side chain with a benzylic H into COOH. Tert-butyl has none, so it survives. NBS with light puts Br on the benzylic carbon.",
+   "Aniline plus NaNO$_2$/HCl at 0 to 5 °C gives a diazonium salt. N$_2$ can then be replaced by Cl, Br, CN, OH, F, I or H.",
+   "Phenols are more acidic than alcohols because phenoxide is resonance-stabilized."
+  ],
+  "example": {
+   "problem": "Convert 4-nitrotoluene into 4-chlorotoluene.",
+   "solution": "Step 1: Fe and HCl reduce NO$_2$ to NH$_2$. Step 2: NaNO$_2$ and HCl at 0 to 5 °C make the diazonium salt. Step 3: CuCl replaces N$_2$ with Cl (Sandmeyer). The CH$_3$ is never touched, and the new group sits exactly where the nitro group was."
+  },
+  "watchOut": "Aniline can't be used in Friedel-Crafts reactions, because its nitrogen binds AlCl$_3$. Acylate the nitrogen first or bring in the nitrogen later."
+ },
+ "carbonyl-addition": {
+  "title": "Nucleophilic addition to aldehydes and ketones",
+  "lessons": [
+   "aldehydes-ketones-reactions",
+   "michael-robinson"
+  ],
+  "points": [
+   "The C=O carbon is $sp^2$, planar and electrophilic. A nucleophile adds and the carbon becomes $sp^3$. Aldehydes react faster than ketones because they are less crowded and get less electron donation.",
+   "Products: RMgX then acid gives an alcohol, NaBH$_4$ gives an alcohol, CN$^-$ gives a cyanohydrin, and a Wittig ylide gives an alkene.",
+   "Hydrates are usually minor, except for formaldehyde.",
+   "With enones, Grignards add mainly 1,2 (at C=O) and cuprates R$_2$CuLi add 1,4 (at the beta carbon)."
+  ],
+  "example": {
+   "problem": "Use a Wittig reaction to make methylenecyclopentane.",
+   "solution": "Split the target at the C=C. One half is cyclopentanone and the other is a CH$_2$ ylide. Make the ylide from CH$_3$PPh$_3^+$ Br$^-$ and BuLi, which removes a proton. Mix the ylide with cyclopentanone. The C=O becomes C=CH$_2$, with Ph$_3$P=O as the other product."
+  },
+  "watchOut": "Count the carbons on the OH carbon of a Grignard product. Formaldehyde gives primary, other aldehydes give secondary, ketones give tertiary alcohols."
+ },
+ "acetals-protection": {
+  "title": "Acetals and protecting groups",
+  "lessons": [
+   "aldehydes-ketones-reactions",
+   "multistep-synthesis-retrosynthesis"
+  ],
+  "points": [
+   "Aldehyde or ketone + ROH gives a hemiacetal (one OR, one OH on the same carbon). A second ROH with acid gives an acetal (two OR). Removing water pushes it forward.",
+   "Acetals survive base, Grignards and hydrides, but aqueous acid turns them back. Ethylene glycol makes a cyclic acetal.",
+   "Alcohols are protected as silyl ethers (TMS, TBS), since an O-H destroys a Grignard.",
+   "A protecting group must go on and come off without touching the rest.",
+   "A thioacetal plus Raney nickel turns C=O into CH$_2$."
+  ],
+  "example": {
+   "problem": "Convert 4-bromobutanal into a Grignard reagent that can be used. What must you do first?",
+   "solution": "The aldehyde would be attacked by any Grignard that forms. Treat it with ethylene glycol and an acid catalyst, removing water, to make the cyclic acetal. Then add Mg in ether. The C-Br becomes C-MgBr, and the acetal ignores it. After the reaction, aqueous acid brings back the aldehyde."
+  },
+  "watchOut": "Don't mix up hemiacetal and acetal. If the carbon still has an OH, it is a hemiacetal, and it falls apart easily. Two OR groups make the stable one."
+ },
+ "imines-enamines": {
+  "title": "Imines, enamines and reductive amination",
+  "lessons": [
+   "amines-nitrogen-compounds",
+   "aldehydes-ketones-reactions"
+  ],
+  "points": [
+   "Primary amine + aldehyde or ketone gives an imine (C=N, a Schiff base). Secondary amine gives an enamine (C=C-N), because N has no second H to lose. Both lose water.",
+   "Best pH is about 4 to 5. Too acidic and the amine is protonated. Too basic and water can't leave.",
+   "Hydroxylamine gives an oxime. Aqueous acid turns imines and enamines back into the C=O compound.",
+   "Enamines attack with their alpha carbon. NaBH$_3$CN reduces the imine (iminium) but not the ketone, giving an amine."
+  ],
+  "example": {
+   "problem": "Make N-isopropylaniline by reductive amination.",
+   "solution": "Find the C-N bond to make. The nitrogen is bonded to phenyl and isopropyl. The isopropyl carbon must come from a C=O, so use acetone. The amine is aniline. Mix them at about pH 5 to form the iminium, and NaBH$_3$CN reduces C=N to CH-NH."
+  },
+  "watchOut": "Look at the amine before the product. Two H on N means imine, one H means enamine, no H means neither forms."
+ },
+ "carbonyl-oxidation": {
+  "title": "Oxidizing carbonyls, and their IR clues",
+  "lessons": [
+   "aldehydes-ketones-reactions",
+   "infrared-mass-spectrometry"
+  ],
+  "points": [
+   "Aldehydes have an H on the C=O carbon, so they oxidize easily to carboxylic acids, even in air. Ketones don't have one and resist.",
+   "Tollens' reagent (silver ammonia) makes a silver mirror with aldehydes only.",
+   "Jones reagent (chromic acid) turns secondary alcohols into ketones.",
+   "Baeyer-Villiger: a ketone plus a peroxyacid gives an ester. O goes in next to the more substituted group (tertiary > secondary or phenyl > primary > methyl).",
+   "IR: ketone C=O near 1715, lower if conjugated. Aldehydes add C-H bands near 2720 and 2820."
+  ],
+  "example": {
+   "problem": "What forms when 3-methyl-2-butanone reacts with mCPBA?",
+   "solution": "The ketone is CH$_3$C(=O)CH(CH$_3$)$_2$. An oxygen goes in between the C=O and the group that migrates better. Isopropyl (secondary) beats methyl. The product is CH$_3$C(=O)OCH(CH$_3$)$_2$, isopropyl acetate."
+  },
+  "watchOut": "\"Ketones can't be oxidized\" is true only for mild oxidants. A peroxyacid does react with them and gives an ester, not an acid."
+ },
+ "acid-derivatives-reactivity": {
+  "title": "Reactivity of carboxylic acid derivatives",
+  "lessons": [
+   "carboxylic-acids-derivatives"
+  ],
+  "points": [
+   "Most to least reactive: acid chloride > anhydride > ester > amide. The more the attached atom donates its lone pair into the C=O, the less reactive it is. N donates best.",
+   "The mechanism is addition, a tetrahedral intermediate, then loss of the best leaving group (Cl$^-$ > RCO$_2^-$ > RO$^-$ > NH$_2^-$).",
+   "You can go down the list directly, not up. To go up, make the acid and use SOCl$_2$.",
+   "Esters take two equivalents of RMgX, giving a tertiary alcohol. Amide resonance stops rotation about C-N."
+  ],
+  "example": {
+   "problem": "Plan a route from propanoic acid to N-methylpropanamide.",
+   "solution": "An acid and an amine mixed together mostly just form a salt. So go up first: SOCl$_2$ turns the acid into propanoyl chloride. Then add two equivalents of CH$_3$NH$_2$. One attacks the C=O and pushes out Cl$^-$, and the other picks up the HCl."
+  },
+  "watchOut": "Judge reactivity by the leaving group and lone pair donation together. Nitrogen's electronegativity does not make amides reactive, because its resonance donation wins."
+ },
+ "esterification-hydrolysis": {
+  "title": "Making and breaking esters",
+  "lessons": [
+   "carboxylic-acids-derivatives"
+  ],
+  "points": [
+   "Fischer esterification: acid + alcohol with acid catalyst gives ester + water. It is reversible. Extra alcohol or removing water pushes it forward, and extra water pushes it back.",
+   "The alcohol supplies the ester's OR oxygen. The acid loses its OH.",
+   "Saponification: hydroxide attacks the ester and gives carboxylate + alcohol. It is irreversible, because the carboxylate doesn't react with the alcohol. Fats give soap this way.",
+   "Transesterification swaps one OR for another. Anhydride + water gives two acids. Amides need strong acid or base and heat."
+  ],
+  "example": {
+   "problem": "What forms when isopropyl benzoate is heated with NaOH, then acidified?",
+   "solution": "OH$^-$ adds to the C=O and makes a tetrahedral intermediate. It collapses and pushes out isopropoxide. That takes a proton from benzoic acid, leaving benzoate and 2-propanol. Adding HCl protonates benzoate, so the final products are benzoic acid and 2-propanol."
+  },
+  "watchOut": "Base is used up in saponification, so it is not a catalyst: you need at least one full equivalent. In acid hydrolysis, the acid really is a catalyst."
+ },
+ "acid-reactions": {
+  "title": "Carboxylic acid acidity and reactions",
+  "lessons": [
+   "carboxylic-acids-derivatives",
+   "acids-bases-organic"
+  ],
+  "points": [
+   "Carboxylic acids have $pK_a$ near 5 because the carboxylate shares its charge over two oxygens. Electron-withdrawing groups close by lower it more: CF$_3$CO$_2$H is very strong.",
+   "Acids dissolve in NaHCO$_3$ as carboxylates. Most phenols and alcohols don't.",
+   "LiAlH$_4$ reduces acids to primary alcohols. NaBH$_4$ doesn't.",
+   "Beta-keto acids lose CO$_2$ on heating. Br$_2$/PBr$_3$ (Hell-Volhard-Zelinsky) puts Br on the alpha carbon.",
+   "Acids pair up through hydrogen bonds, so the O-H band runs from 2500 to 3300 $\\text{cm}^{-1}$."
+  ],
+  "example": {
+   "problem": "Acetic acid has $pK_a = 4.8$. What fraction is ionized at pH 5.8?",
+   "solution": "$\\frac{[A^-]}{[HA]} = 10^{pH - pK_a} = 10^{5.8-4.8} = 10$. So there are 10 parts acetate for each 1 part acid. The ionized fraction is $\\frac{10}{11} = 0.91$, about 91%."
+  },
+  "watchOut": "Only carboxylic acids with a C=O at the beta position decarboxylate easily. An ordinary acid, or a ketone farther away, does not lose CO$_2$ on gentle heating."
+ },
+ "nitriles-amides": {
+  "title": "Nitriles, amides and their relatives",
+  "lessons": [
+   "carboxylic-acids-derivatives",
+   "amines-nitrogen-compounds"
+  ],
+  "points": [
+   "R-X + NaCN (SN2) gives a nitrile with one more carbon. From there: hydrolysis gives a carboxylic acid, LiAlH$_4$ gives R-CH$_2$NH$_2$, and a Grignard then acid gives a ketone.",
+   "Amides come from an acid chloride and two equivalents of amine. Peptide bonds are amides. A lactam is a cyclic amide, a lactone a cyclic ester.",
+   "Hofmann rearrangement (Br$_2$, NaOH) turns RCONH$_2$ into RNH$_2$, one carbon shorter.",
+   "DIBAL-H at $-78$ °C takes an ester to an aldehyde.",
+   "Nitrile IR: 2250 $\\text{cm}^{-1}$. Amide $^{13}$C: about 170 ppm."
+  ],
+  "example": {
+   "problem": "Convert benzyl bromide into 1-phenyl-2-propanone, C$_6$H$_5$CH$_2$C(=O)CH$_3$.",
+   "solution": "The target has one new carbon for the C=O plus a CH$_3$. Step 1: NaCN gives C$_6$H$_5$CH$_2$C≡N. Step 2: CH$_3$MgBr adds once to the C≡N and gives an imine salt. Step 3: H$_3$O$^+$ hydrolyzes the C=N to C=O, giving the ketone."
+  },
+  "watchOut": "Keep a carbon count. The nitrile route adds one carbon, the Hofmann rearrangement removes one, and LiAlH$_4$ on an amide changes none."
+ },
+ "enols-tautomers": {
+  "title": "Enols, enolates and alpha acidity",
+  "lessons": [
+   "enolate-chemistry"
+  ],
+  "points": [
+   "Keto and enol forms are tautomers: a proton and a double bond move. Simple ketones are almost all keto.",
+   "An alpha H has $pK_a \\approx 20$ because the enolate shares its charge with oxygen. Between two C=O groups it drops to about 9. Benzaldehyde has no alpha H.",
+   "LDA (strong, bulky) at $-78$ °C gives the kinetic, less substituted enolate. Weaker base with heat gives the thermodynamic, more substituted one.",
+   "Enols and enolates attack mainly through the alpha carbon, though enolate oxygen can react too. In acid, O is protonated first, then an alpha H is lost."
+  ],
+  "example": {
+   "problem": "Which H does LDA remove from 2-pentanone at $-78$ °C?",
+   "solution": "The alpha carbons are C1 (CH$_3$) and C3 (CH$_2$). LDA is bulky, and at low temperature the fastest deprotonation wins and can't reverse. The CH$_3$ is less crowded, so LDA takes an H from C1 and gives CH$_2$=C(O$^-$)CH$_2$CH$_2$CH$_3$."
+  },
+  "watchOut": "The H on the C=O carbon of an aldehyde is not an alpha H and isn't acidic. Alpha means on the carbon next to the C=O."
+ },
+ "aldol": {
+  "title": "Aldol reactions",
+  "lessons": [
+   "aldol-claisen-condensations",
+   "enolate-chemistry"
+  ],
+  "points": [
+   "An enolate attacks another aldehyde or ketone. The first product is a beta-hydroxy carbonyl. Heat removes water and gives an alpha,beta-unsaturated carbonyl, helped by conjugation.",
+   "Two different enolizable partners give four products. Fix that with a partner that has no alpha H (benzaldehyde, formaldehyde), or by making one enolate first with LDA.",
+   "Intramolecular aldols prefer five- and six-membered rings.",
+   "To work backwards, cut the bond between the alpha and beta carbons. The beta carbon was a C=O."
+  ],
+  "example": {
+   "problem": "What is the aldol condensation product of butanal with NaOH and heat?",
+   "solution": "The alpha carbon is C2. The enolate of one butanal attacks the C=O of another: CH$_3$CH$_2$CH$_2$CH(OH)-CH(CH$_2$CH$_3$)CHO. Heat removes water between the alpha and beta carbons: CH$_3$CH$_2$CH$_2$CH=C(CH$_2$CH$_3$)CHO, which is 2-ethyl-2-hexenal."
+  },
+  "watchOut": "Number the carbons. The new bond is from an alpha carbon to a C=O carbon, never from the end of the chain or from one C=O to another."
+ },
+ "claisen": {
+  "title": "Claisen and Dieckmann condensations",
+  "lessons": [
+   "aldol-claisen-condensations"
+  ],
+  "points": [
+   "An ester enolate attacks a second ester and alkoxide leaves. The product is a beta-keto ester.",
+   "Use a full equivalent of base: it removes the acidic H between the two C=O groups, and that step drives the reaction. Acid is added at the end.",
+   "Match the base to the ester: NaOEt for ethyl esters. NaOH would saponify it, and a different alkoxide would swap the OR.",
+   "Crossed Claisens need one ester with no alpha H. Dieckmann is the ring-forming version.",
+   "Hydrolyze the beta-keto ester, then heat: CO$_2$ leaves and a ketone remains."
+  ],
+  "example": {
+   "problem": "What is the Claisen product of ethyl butanoate with NaOEt, then acid?",
+   "solution": "The alpha carbon is the CH$_2$ next to the C=O. It attacks the C=O of a second ester, and ethoxide leaves: CH$_3$CH$_2$CH$_2$C(=O)CH(CH$_2$CH$_3$)CO$_2$CH$_2$CH$_3$. That is ethyl 2-ethyl-3-oxohexanoate."
+  },
+  "watchOut": "Aldol keeps an OH, Claisen doesn't. Esters have a leaving group, so the C=O re-forms and you get a ketone, not an alcohol."
+ },
+ "alpha-substitution": {
+  "title": "Reactions at the alpha carbon",
+  "lessons": [
+   "enolate-chemistry",
+   "aldol-claisen-condensations"
+  ],
+  "points": [
+   "Enolates attack alkyl halides by SN2, so use methyl, primary, allylic or benzylic halides.",
+   "Malonic ester synthesis: alkylate, hydrolyze, heat. R-X becomes R-CH$_2$COOH. Acetoacetic ester synthesis: R-X becomes R-CH$_2$C(=O)CH$_3$. The last step loses CO$_2$ through a six-membered ring.",
+   "Halogenation: in acid it stops at one. In base it keeps going, and a methyl ketone gives a carboxylate plus CHX$_3$. Yellow CHI$_3$ is the iodoform test.",
+   "Enamines alkylate once, without strong base."
+  ],
+  "example": {
+   "problem": "Make 4-phenylbutanoic acid by a malonic ester synthesis.",
+   "solution": "The acid is HOOC-CH$_2$-R. The COOH and the CH$_2$ next to it come from malonate, so R = CH$_2$CH$_2$C$_6$H$_5$. Treat diethyl malonate with NaOEt, then BrCH$_2$CH$_2$C$_6$H$_5$. Heat with H$_3$O$^+$ to hydrolyze both esters and lose one CO$_2$."
+  },
+  "watchOut": "The R group from the halide is not the whole chain. Malonate always adds two carbons to it and acetoacetate adds three, so subtract those when picking the halide."
+ },
+ "michael-addition": {
+  "title": "Michael addition and Robinson annulation",
+  "lessons": [
+   "michael-robinson",
+   "enolate-chemistry"
+  ],
+  "points": [
+   "A Michael acceptor has C=C conjugated to a C=O, CN or similar group. The beta carbon is electrophilic, so the nucleophile adds there (1,4) and keeps the strong C=O.",
+   "Good donors are stabilized enolates (beta-keto esters, malonates), enamines, cuprates, thiols and amines. Grignards usually add 1,2.",
+   "An enolate plus an enone gives a 1,5-dicarbonyl.",
+   "Robinson annulation = Michael addition, then intramolecular aldol condensation. It builds a cyclohexenone."
+  ],
+  "example": {
+   "problem": "What is the Michael product of 2,4-pentanedione and acrylonitrile, CH$_2$=CHCN, with a little base?",
+   "solution": "The most acidic H is on the CH$_2$ between the two C=O groups. That carbon attacks the beta carbon of acrylonitrile, the CH$_2$= end. The charge lands next to CN and picks up H$^+$. Product: (CH$_3$CO)$_2$CH-CH$_2$CH$_2$CN."
+  },
+  "watchOut": "Number from the electron-withdrawing group: the next carbon is alpha, the one after is beta. The nucleophile bonds to beta and the new H ends up on alpha."
+ },
+ "amines-basicity": {
+  "title": "Basicity of amines",
+  "lessons": [
+   "amines-nitrogen-compounds",
+   "acids-bases-organic"
+  ],
+  "points": [
+   "An amine is basic because of its lone pair. The more available the pair, the stronger the base, and the higher the $pK_a$ of its conjugate acid.",
+   "Order: alkylamines (about 10 to 11) > pyridine (5) > aniline (4.6) > amides (about 0). Aniline's pair spreads into the ring, an amide's into the C=O, and pyridine's is held in an $sp^2$ orbital.",
+   "Withdrawing groups lower basicity, donating groups raise it. Quaternary ammonium salts have no lone pair.",
+   "Dilute acid pulls amines into water as ionic salts. N-H hydrogen bonds are weaker than O-H ones, so amines boil lower than alcohols."
+  ],
+  "example": {
+   "problem": "Ether holds aniline and naphthalene. How do you separate them?",
+   "solution": "Shake with dilute HCl. Aniline becomes C$_6$H$_5$NH$_3^+$, an ion, and moves to the water layer. Naphthalene stays in the ether. Separate the layers, then add NaOH to the water. Aniline is neutral again and can be extracted with fresh ether."
+  },
+  "watchOut": "A higher $pK_a$ means a weaker acid, but the number listed for an amine belongs to its conjugate acid. So a higher value there means a stronger base."
+ },
+ "amine-synthesis": {
+  "title": "Making and using amines",
+  "lessons": [
+   "amines-nitrogen-compounds",
+   "multistep-synthesis-retrosynthesis"
+  ],
+  "points": [
+   "Alkylating NH$_3$ directly gives a mixture up to the quaternary salt. Cleaner routes to primary amines: Gabriel (methyl or primary halides), azide then reduction (same carbons), or cyanide then LiAlH$_4$ (one more carbon).",
+   "LiAlH$_4$ turns amides into amines. Reductive amination joins a C=O compound and an amine. Nitro reduction gives anilines.",
+   "Amine + acid chloride gives an amide. Diazonium salt + CuCl, CuBr or CuCN is the Sandmeyer reaction.",
+   "Hofmann elimination of R-N(CH$_3$)$_3^+$ with base and heat gives the less substituted alkene."
+  ],
+  "example": {
+   "problem": "Make 2-phenylethylamine from (a) benzyl bromide and (b) 2-phenylethyl bromide.",
+   "solution": "The target is C$_6$H$_5$CH$_2$CH$_2$NH$_2$. (a) Benzyl bromide is one carbon short, so use NaCN, then LiAlH$_4$ and water. (b) This halide has all the carbons, so use NaN$_3$, then LiAlH$_4$ and water, or the Gabriel synthesis."
+  },
+  "watchOut": "Count carbons before choosing between cyanide and azide. Cyanide adds one, azide and Gabriel add none, and mixing them up gives the wrong chain length."
+ },
+ "biomolecules": {
+  "title": "Carbohydrates, amino acids, proteins and lipids",
+  "lessons": [
+   "amino-acids-proteins",
+   "carbohydrates-biochemistry",
+   "lipids-nucleic-acids"
+  ],
+  "points": [
+   "Amino acids are zwitterions near neutral pH. At the pI the net charge is zero. Below the pI the charge is positive, above it negative. All the standard ones except glycine are chiral.",
+   "Peptide bonds are planar because of amide resonance. Helices and sheets are secondary structure. Two cysteines make a disulfide bridge.",
+   "Glucose is mostly a cyclic hemiacetal. The anomeric carbon was the C=O carbon. Glycosidic bonds join sugars.",
+   "Triglycerides are triesters of glycerol. Saturated fats have no C=C. A nucleotide is base + sugar + phosphate."
+  ],
+  "example": {
+   "problem": "Alanine has $pK_a$ values 2.3 and 9.7. Find its pI and its charge at pH 2.0.",
+   "solution": "With no ionizable side chain, average the two: $pI = \\frac{2.3 + 9.7}{2} = 6.0$. At pH 2.0 the solution is below both values, so the amine is NH$_3^+$ and the acid is mostly COOH. The net charge is positive."
+  },
+  "watchOut": "For an amino acid with an ionizable side chain, don't average all three values. Average the two on either side of the neutral form."
+ },
+ "nmr-advanced": {
+  "title": "Reading harder NMR spectra",
+  "lessons": [
+   "advanced-2d-nmr",
+   "nmr-spectroscopy"
+  ],
+  "points": [
+   "$^1$H shifts: next to oxygen 3.3 to 4.5, alkene 4.5 to 6.5, aromatic about 7, aldehyde 9.5, acid 11 or more. $^{13}$C: ketones 190 to 210, acids, esters and amides 160 to 185.",
+   "$J$ is in Hz. Trans alkene H (12 to 18) couple more than cis (6 to 12). Two different neighbors give a doublet of doublets.",
+   "D$_2$O makes OH and NH signals vanish. DEPT sorts CH, CH$_2$ and CH$_3$. COSY shows which H couple.",
+   "Find degrees of unsaturation first, then use integration and splitting."
+  ],
+  "example": {
+   "problem": "$C_8H_8O$: 2.6 ppm (singlet, 3H), 7.4 to 8.0 (multiplet, 5H), $^{13}$C peak at 198 ppm. Identify it.",
+   "solution": "Degrees of unsaturation: $\\frac{2(8)+2-8}{2} = 5$, so a benzene ring (4) plus one. Five aromatic H means one group on the ring. 198 ppm is a ketone. The 3H singlet at 2.6 is CH$_3$ on a C=O. It is acetophenone, C$_6$H$_5$C(=O)CH$_3$."
+  },
+  "watchOut": "Integration gives ratios. Scale them to match the number of H in the formula before you name any group."
+ }
+}

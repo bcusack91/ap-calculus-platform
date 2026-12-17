@@ -1,6 +1,8 @@
 import { usHistQuestionPool } from '@/data/exit-quizzes/ap-us-history'
 import { AP_US_HISTORY_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-us-history-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-us-history.json'
 
 /**
  * The 9 periods of the AP US History CED, one unit test each. The exit pool
@@ -38,5 +40,5 @@ export const AP_US_HISTORY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP US History',
   unitTestRoute: '/ap-us-history-unit-tests',
   units: AP_US_HISTORY_UNITS,
-  pool: [...assignUnits(usHistQuestionPool, AP_US_HISTORY_UNIT_ASSIGNMENT), ...AP_US_HISTORY_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(usHistQuestionPool, AP_US_HISTORY_UNIT_ASSIGNMENT), ...AP_US_HISTORY_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

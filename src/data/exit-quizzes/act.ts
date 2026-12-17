@@ -184,8 +184,8 @@ export const actQuestionPool: ActExitQuestion[] = [
   // ENGLISH — 16 questions
   // ═══════════════════════════════════════════════════════════════
   {
-    question: 'Choose the correct sentence: (A) "She don\'t like ice cream." (B) "She doesn\'t like ice cream." (C) "She not like ice cream." (D) "She does not likes ice cream."',
-    options: ['A', 'B', 'C', 'D'],
+    question: 'Which sentence uses the correct negative verb form?',
+    options: ['She don\'t like ice cream.', 'She doesn\'t like ice cream.', 'She not like ice cream.', 'She does not likes ice cream.'],
     correctAnswer: 1,
     explanation: '"She doesn\'t like ice cream" uses the correct third-person singular negative form.',
     difficulty: 'easy',

@@ -1,0 +1,275 @@
+[
+ {
+  "question": "A bicycle wheel has a diameter of 26 inches. About how many full turns does it make while the bicycle rolls 500 feet?",
+  "options": [
+   "$37$",
+   "$6$",
+   "$147$",
+   "$73$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "One turn covers the circumference, $26\\pi \\approx 81.7$ inches. Convert 500 feet to 6000 inches, then $6000 \\div 81.7 \\approx 73$. Skipping the feet-to-inches conversion gives about 6 turns, and using $\\pi r$ in place of $\\pi d$ gives about 147.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "The area of a circle (in square units) and its circumference (in units) are the same number. What is the radius of the circle?",
+  "options": [
+   "$4$",
+   "$2$",
+   "$\\pi$",
+   "$1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Set the formulas equal: $\\pi r^2 = 2\\pi r$. Dividing both sides by $\\pi r$ leaves $r = 2$. The value 4 is the diameter, and a radius of 1 gives area $\\pi$ but circumference $2\\pi$.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "Circle $P$ has an area of $18\\pi$ square centimeters. The radius of circle $Q$ is 3 times the radius of circle $P$. What is the area of circle $Q$, in square centimeters?",
+  "options": [
+   "$162\\pi$",
+   "$54\\pi$",
+   "$108\\pi$",
+   "$486\\pi$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Area depends on the radius squared, so tripling the radius multiplies the area by $3^2 = 9$: $9 \\cdot 18\\pi = 162\\pi$. Multiplying by only 3 gives $54\\pi$, which would be right for circumference but not for area.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "An arc on a circle of radius 9 has a length of $5\\pi$. What is the measure of the central angle that cuts off this arc?",
+  "options": [
+   "$80°$",
+   "$200°$",
+   "$100°$",
+   "$50°$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The circumference is $2\\pi(9) = 18\\pi$, so the arc is $\\frac{5\\pi}{18\\pi} = \\frac{5}{18}$ of the circle, and $\\frac{5}{18} \\cdot 360° = 100°$. Using $9\\pi$ for the circumference doubles the answer to $200°$.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A sector of a circle with radius 12 has an area of $24\\pi$. What is the length of the arc of this sector?",
+  "options": [
+   "$6\\pi$",
+   "$4\\pi$",
+   "$8\\pi$",
+   "$2\\pi$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The whole circle has area $144\\pi$, so the sector is $\\frac{24\\pi}{144\\pi} = \\frac{1}{6}$ of it. The arc is $\\frac{1}{6}$ of the circumference: $\\frac{1}{6} \\cdot 24\\pi = 4\\pi$. Dividing the sector area by the radius gives $2\\pi$, which is only half of the arc.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A circle has center $(-4, 5)$ and passes through the point $(2, -3)$. Which equation represents the circle?",
+  "options": [
+   "$(x-4)^2 + (y+5)^2 = 100$",
+   "$(x+4)^2 + (y-5)^2 = 196$",
+   "$(x+4)^2 + (y-5)^2 = 100$",
+   "$(x+4)^2 + (y-5)^2 = 10$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The radius squared is the squared distance from the center to the point: $6^2 + (-8)^2 = 100$. With center $(-4, 5)$, the left side is $(x+4)^2 + (y-5)^2$. A right side of 10 uses the radius instead of the radius squared.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "The endpoints of a diameter of a circle are $(-3, 1)$ and $(5, 7)$. What is the equation of the circle?",
+  "options": [
+   "$(x-4)^2 + (y-3)^2 = 25$",
+   "$(x+1)^2 + (y+4)^2 = 25$",
+   "$(x-1)^2 + (y-4)^2 = 100$",
+   "$(x-1)^2 + (y-4)^2 = 25$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The center is the midpoint, $\\left(\\frac{-3+5}{2}, \\frac{1+7}{2}\\right) = (1, 4)$. The diameter is $\\sqrt{8^2 + 6^2} = 10$, so $r = 5$ and $r^2 = 25$. Using 100 on the right side treats the whole diameter as the radius.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "What are the center and radius of the circle $x^2 + y^2 - 6x + 8y - 11 = 0$?",
+  "options": [
+   "Center $(3, -4)$, radius $6$",
+   "Center $(-3, 4)$, radius $6$",
+   "Center $(3, -4)$, radius $36$",
+   "Center $(3, -4)$, radius $\\sqrt{11}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Complete the square: $(x^2 - 6x + 9) + (y^2 + 8y + 16) = 11 + 9 + 16$, so $(x-3)^2 + (y+4)^2 = 36$. The center is $(3, -4)$ and $r = \\sqrt{36} = 6$. A radius of $\\sqrt{11}$ comes from forgetting to add 9 and 16 to the right side.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "Line $PA$ is tangent to a circle with center $O$ at point $A$. If $OA = 9$ and $PO = 41$, what is $PA$?",
+  "options": [
+   "$42$",
+   "$40$",
+   "$32$",
+   "$50$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A radius meets a tangent at a right angle, so triangle $OAP$ has its right angle at $A$ and $PO$ is the hypotenuse. Then $PA = \\sqrt{41^2 - 9^2} = \\sqrt{1600} = 40$. Subtracting the lengths without squaring gives $32$.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A chord of a circle is 24 units long, and its midpoint is 5 units from the center of the circle. What is the radius of the circle?",
+  "options": [
+   "$13$",
+   "$17$",
+   "$19$",
+   "$12$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The segment from the center to the midpoint is perpendicular to the chord, so half the chord (12), the distance (5) and a radius form a right triangle. The radius is $\\sqrt{12^2 + 5^2} = 13$. Adding $12 + 5 = 17$ skips the Pythagorean theorem.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "From point $P$ outside a circle with center $O$, two tangents touch the circle at $A$ and $B$. If $\\angle APB = 50°$, what is the measure of $\\angle AOB$?",
+  "options": [
+   "$140°$",
+   "$50°$",
+   "$100°$",
+   "$130°$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In quadrilateral $OAPB$, the angles at $A$ and $B$ are $90°$ because a radius is perpendicular to a tangent. The four angles total $360°$, so $\\angle AOB = 360° - 90° - 90° - 50° = 130°$. Doubling $50°$ is the rule for an inscribed angle, and $P$ is not on the circle.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A circular garden has a radius of 6 meters. A path 2 meters wide goes all the way around the outside of it. What is the area of the path, in square meters?",
+  "options": [
+   "$24\\pi$",
+   "$4\\pi$",
+   "$28\\pi$",
+   "$64\\pi$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The garden and path together make a circle of radius $6 + 2 = 8$, so the path is $\\pi(8)^2 - \\pi(6)^2 = 64\\pi - 36\\pi = 28\\pi$. Using $\\pi(2)^2 = 4\\pi$ treats the width of the path as the radius of its own circle.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "Which point lies on the circle $(x-2)^2 + (y+1)^2 = 25$?",
+  "options": [
+   "$(7, 4)$",
+   "$(1, 5)$",
+   "$(2, -1)$",
+   "$(5, 3)$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Substitute: $(5-2)^2 + (3+1)^2 = 9 + 16 = 25$, so $(5, 3)$ is on the circle. The point $(1, 5)$ would work only if you read the center as $(-2, 1)$, and $(2, -1)$ is the center itself.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A square with side length 8 is inscribed in a circle, so all four corners are on the circle. What is the area of the circle?",
+  "options": [
+   "$64\\pi$",
+   "$16\\pi$",
+   "$32\\pi$",
+   "$128\\pi$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The diagonal of the square is a diameter: $8\\sqrt{2}$, so $r = 4\\sqrt{2}$ and $A = \\pi \\cdot 16 \\cdot 2 = 32\\pi$. Using half the side, 4, as the radius gives $16\\pi$, the circle that fits inside the square instead.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "The minute hand of a clock is 10 centimeters long. How far does its tip travel in 24 minutes, in centimeters?",
+  "options": [
+   "$8\\pi$",
+   "$\\frac{4\\pi}{3}$",
+   "$40\\pi$",
+   "$4\\pi$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In 24 minutes the hand makes $\\frac{24}{60} = \\frac{2}{5}$ of a full turn. The full circumference is $20\\pi$, so the tip moves $\\frac{2}{5} \\cdot 20\\pi = 8\\pi$ cm. Getting $40\\pi$ means you found the area the hand sweeps, not the distance the tip moves.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "Two chords of the same circle have equal lengths, and neither one is a diameter. Which statement must be true?",
+  "options": [
+   "They are parallel to each other.",
+   "They are the same distance from the center.",
+   "They are each as long as the radius.",
+   "They cross each other at the center."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Half of each chord, a radius and the distance to the center form a right triangle. Equal half-chords and equal radii force equal distances. Equal chords can point in any direction, so they do not need to be parallel, and only diameters pass through the center.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "Circle 1 has radius 4 and circle 2 has radius 12. A $75°$ central angle is drawn in each circle. How do the two arcs compare?",
+  "options": [
+   "Their degree measures are equal, and their lengths are equal too.",
+   "Their degree measures are equal, but the arc in circle 2 is 9 times as long.",
+   "Their degree measures are equal, but the arc in circle 2 is 3 times as long.",
+   "The arc in circle 2 has 3 times the degree measure and is 3 times as long."
+  ],
+  "correctAnswer": 2,
+  "explanation": "An arc's degree measure matches its central angle, so both are $75°$. Arc length is a fraction of $2\\pi r$, so it grows with the radius: $12 \\div 4 = 3$ times as long. A factor of 9 would compare the sector areas.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A window has the shape of a half circle. Its straight bottom edge is 10 feet long. What is the perimeter of the window, in feet?",
+  "options": [
+   "$5\\pi + 10$",
+   "$5\\pi$",
+   "$10\\pi + 10$",
+   "$5\\pi + 5$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The curved edge is half of the circumference: $\\frac{1}{2} \\cdot 10\\pi = 5\\pi$. The perimeter also includes the straight edge, so add 10. Answering $5\\pi$ measures only the curve.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A pizza shop sells a 16-inch pizza and an 8-inch pizza (both sizes are diameters). How does the area of one 16-inch pizza compare with the total area of two 8-inch pizzas?",
+  "options": [
+   "It is 4 times as large.",
+   "It is 2 times as large.",
+   "It is 8 times as large.",
+   "It is exactly the same."
+  ],
+  "correctAnswer": 1,
+  "explanation": "One large pizza has area $\\pi(8)^2 = 64\\pi$. One small pizza has area $\\pi(4)^2 = 16\\pi$, so two of them make $32\\pi$, and $\\frac{64\\pi}{32\\pi} = 2$. It is 4 times as large as a single small pizza, but the question compares it with two.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "A circle is centered at the origin. What is the slope of the line tangent to the circle at the point $(3, 4)$?",
+  "options": [
+   "$\\frac{3}{4}$",
+   "$-\\frac{4}{3}$",
+   "$\\frac{4}{3}$",
+   "$-\\frac{3}{4}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The radius from $(0,0)$ to $(3,4)$ has slope $\\frac{4}{3}$. A tangent is perpendicular to the radius at that point, so its slope is the opposite reciprocal, $-\\frac{3}{4}$. Stopping at $\\frac{4}{3}$ gives the slope of the radius.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ },
+ {
+  "question": "What is the area of a sector with a central angle of $135°$ in a circle of radius 8?",
+  "options": [
+   "$48\\pi$",
+   "$40\\pi$",
+   "$24\\pi$",
+   "$6\\pi$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The sector is $\\frac{135}{360} = \\frac{3}{8}$ of the circle, and the whole area is $64\\pi$, so the sector is $\\frac{3}{8} \\cdot 64\\pi = 24\\pi$. The value $6\\pi$ is the arc length, which takes the same fraction of the circumference.",
+  "domain": "circles",
+  "topicSlug": "circle-basics-geometry"
+ }
+]

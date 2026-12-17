@@ -1,0 +1,772 @@
+{
+ "moles-molar-mass": {
+  "title": "Moles and molar mass",
+  "lessons": [
+   "moles-molar-mass",
+   "stoichiometry-limiting-reactants"
+  ],
+  "points": [
+   "Moles = grams ÷ molar mass. Particles = moles × $6.022 \\times 10^{23}$. Multiply by the subscript to count atoms.",
+   "Percent by mass = (mass of that element in one mole ÷ molar mass) × 100. It is the same for any sample of a pure compound.",
+   "Empirical formula: grams to moles, divide by the smallest, then multiply to get whole numbers.",
+   "Molecular formula = empirical formula × (molar mass ÷ empirical mass)."
+  ],
+  "example": {
+   "problem": "A compound is 40.0% C, 6.7% H and 53.3% O by mass, with a molar mass of 90 g/mol. Find its molecular formula.",
+   "solution": "In 100 g: C is $\\frac{40.0}{12.01} = 3.33$ mol, H is $\\frac{6.7}{1.008} = 6.6$ mol, O is $\\frac{53.3}{16.00} = 3.33$ mol. Divide by 3.33 to get CH₂O, with mass 30 g/mol. $\\frac{90}{30} = 3$, so the formula is C₃H₆O₃."
+  },
+  "watchOut": "Watch what is being counted. 1 mol of O₂ is 1 mol of molecules but 2 mol of O atoms."
+ },
+ "electron-configuration": {
+  "title": "Electron configuration",
+  "lessons": [
+   "electron-configuration",
+   "periodic-trends",
+   "photoelectron-spectroscopy"
+  ],
+  "points": [
+   "Filling order: 1s 2s 2p 3s 3p 4s 3d 4p 5s. Each s holds 2, p holds 6, d holds 10.",
+   "Hund: one electron in each orbital of a subshell before any pair. Pauli: two in one orbital have opposite spins.",
+   "Metal ions lose their outer s electrons first. Fe is [Ar] 4s² 3d⁶, and Fe²⁺ is [Ar] 3d⁶.",
+   "Isoelectronic means the same number of electrons. Charge = protons − electrons. Isotopes differ only in neutrons.",
+   "By Coulomb's law, more charge and less distance mean a stronger hold."
+  ],
+  "example": {
+   "problem": "How many unpaired electrons does Mn²⁺ have? (Mn: Z = 25)",
+   "solution": "Mn is [Ar] 4s² 3d⁵. Remove 2 electrons from 4s, not 3d, to get [Ar] 3d⁵. There are five d orbitals, and by Hund's rule each gets one electron. So Mn²⁺ has 5 unpaired electrons."
+  },
+  "watchOut": "4s fills before 3d but also empties first. Taking electrons from 3d first gives the wrong ion."
+ },
+ "periodic-trends": {
+  "title": "Periodic trends",
+  "lessons": [
+   "periodic-trends",
+   "electron-configuration"
+  ],
+  "points": [
+   "Across a period: more protons, same shell, so radius shrinks while ionization energy and electronegativity rise.",
+   "Down a group: more shells, so radius grows and ionization energy falls.",
+   "Isoelectronic ions: more protons means smaller. Anions are larger than their atoms, and cations are smaller.",
+   "Dips: B is below Be (a 2p electron is easier to remove than 2s). Group 16 is below 15 (paired electrons repel).",
+   "A big jump in successive ionization energies shows where the core electrons begin."
+  ],
+  "example": {
+   "problem": "An element has ionization energies of 578, 1817, 2745 and 11,577 kJ/mol. What ion does it form?",
+   "solution": "The first three increase steadily. The fourth is more than 4 times the third, so the fourth electron comes from the core. The atom has 3 valence electrons and forms a 3+ ion. In period 3, that is Al³⁺."
+  },
+  "watchOut": "Do not just say \"it wants a full octet.\" AP answers need the reason: nuclear charge, distance, shielding, or electron repulsion."
+ },
+ "photoelectron-spectroscopy": {
+  "title": "Photoelectron spectroscopy",
+  "lessons": [
+   "photoelectron-spectroscopy",
+   "electron-configuration"
+  ],
+  "points": [
+   "Each peak is one subshell. Peak height shows the number of electrons in it.",
+   "Higher binding energy means closer to the nucleus. 1s is always highest. The lowest-energy peak is the easiest electron to remove.",
+   "Read the heights in order as the electron configuration, then add them to get Z.",
+   "More protons pull every subshell harder, so the same peak sits at higher energy in the next element.",
+   "Binding energy = photon energy − kinetic energy of the ejected electron."
+  ],
+  "example": {
+   "problem": "A neutral atom has PES peaks with relative heights 2, 2, 6, 2, 4, from highest to lowest binding energy. What is the element?",
+   "solution": "Match the heights to subshells: 1s² 2s² 2p⁶ 3s² 3p⁴. Add them up: 2 + 2 + 6 + 2 + 4 = 16 electrons. A neutral atom with 16 electrons has 16 protons, so it is sulfur."
+  },
+  "watchOut": "Peaks come in order of binding energy, not filling order. For transition metals the 3d peak comes before 4s, because 4s electrons are easier to remove."
+ },
+ "mixtures-separations": {
+  "title": "Separating and analyzing mixtures",
+  "lessons": [
+   "mixtures-separations",
+   "solutions-solubility",
+   "types-intermolecular-forces"
+  ],
+  "points": [
+   "Filtration removes solids. Evaporation leaves the dissolved solute. Distillation uses boiling points: the weaker the attractions, the sooner it boils off.",
+   "Chromatography: $R_f$ = spot distance ÷ solvent distance. A high $R_f$ means it prefers the moving solvent, and a low one means it clings to the paper or plate.",
+   "Beer's law: $A = \\varepsilon bc$. Match the path length. If you diluted the sample, multiply back.",
+   "Pure substances have fixed composition and sharp boiling points. Mixtures do not."
+  ],
+  "example": {
+   "problem": "A dye with $\\varepsilon = 5.0 \\times 10^3$ L/(mol·cm) is read in a 1.00 cm cuvette. A sample diluted from 10.0 mL to 50.0 mL has $A = 0.300$. Find the original concentration.",
+   "solution": "Diluted: $c = \\frac{A}{\\varepsilon b} = \\frac{0.300}{5.0 \\times 10^3} = 6.0 \\times 10^{-5}$ M. The dilution was 5 times, so the original was $5 \\times 6.0 \\times 10^{-5} = 3.0 \\times 10^{-4}$ M."
+  },
+  "watchOut": "Check which phase is polar. On polar paper or silica, polar dyes stick and have low $R_f$ values."
+ },
+ "atomic-spectra": {
+  "title": "Light and atomic spectra",
+  "lessons": [
+   "atomic-spectra",
+   "electron-configuration",
+   "photoelectron-spectroscopy"
+  ],
+  "points": [
+   "$c = \\lambda\\nu$ and $E = h\\nu = \\frac{hc}{\\lambda}$. Shorter wavelength means higher energy per photon. Use meters.",
+   "Atoms absorb or emit only photons whose energy matches a gap: $|\\Delta E| = E_{\\text{photon}}$. A bigger gap gives a shorter wavelength.",
+   "An element absorbs the same wavelengths it emits.",
+   "For ejected electrons: photon energy = binding energy + kinetic energy. Multiply by $N_A$ for one mole.",
+   "Microwave: rotation. Infrared: vibration. UV and visible: electrons."
+  ],
+  "example": {
+   "problem": "An electron drops from $-2.4 \\times 10^{-19}$ J to $-5.4 \\times 10^{-19}$ J. What wavelength is emitted?",
+   "solution": "The gap is $5.4 \\times 10^{-19} - 2.4 \\times 10^{-19} = 3.0 \\times 10^{-19}$ J. Then $\\lambda = \\frac{hc}{E} = \\frac{(6.626 \\times 10^{-34})(3.00 \\times 10^8)}{3.0 \\times 10^{-19}} = 6.6 \\times 10^{-7}$ m, or about 660 nm."
+  },
+  "watchOut": "Brighter light means more photons, not photons with more energy. Only a shorter wavelength (higher frequency) raises the energy of each photon."
+ },
+ "types-of-chemical-bonds": {
+  "title": "Types of bonds and solids",
+  "lessons": [
+   "types-of-chemical-bonds",
+   "properties-states-matter"
+  ],
+  "points": [
+   "Ionic: metal and nonmetal, electrons transferred. Covalent: shared, and polar if the electronegativities differ ($\\delta^-$ on the more electronegative atom). Metallic: a sea of moving electrons.",
+   "Lattice energy rises with larger charges first, then smaller ions. It sets the melting point.",
+   "Higher bond order means a shorter, stronger bond.",
+   "Conducts as a solid: metal. Only when melted or dissolved: ionic. Very hard, very high melting point, no conduction: network covalent.",
+   "Alloys: substitutional if the atoms are similar in size, interstitial if small atoms fill gaps."
+  ],
+  "example": {
+   "problem": "Which has the higher melting point, MgO or NaF? Explain.",
+   "solution": "Use Coulomb's law. MgO has 2+ and 2− ions, and NaF has 1+ and 1−. The ions are similar in size, so charge decides it. The product of the charges is 4 in MgO and 1 in NaF, so MgO holds together much more strongly and melts higher."
+  },
+  "watchOut": "Melting a molecular solid breaks attractions between molecules, not covalent bonds. Melting an ionic or network solid means overcoming the bonding itself."
+ },
+ "lewis-structures-formal-charge": {
+  "title": "Lewis structures and formal charge",
+  "lessons": [
+   "lewis-structures-formal-charge",
+   "vsepr-molecular-geometry"
+  ],
+  "points": [
+   "Count valence electrons, add for negative charge, subtract for positive. Connect atoms, fill outer octets, then make multiple bonds if the center is short.",
+   "Formal charge = valence electrons − lone electrons − (bonding electrons ÷ 2). They add up to the overall charge.",
+   "Best structure: charges near 0, with any negative charge on the more electronegative atom.",
+   "Resonance: the real bonds are an average. Higher bond order means shorter bonds.",
+   "Period 3 and below can hold more than 8. An odd electron count means an unpaired electron."
+  ],
+  "example": {
+   "problem": "Find the bond order of each C–O bond in CO₃²⁻ and the formal charge on a singly bonded O.",
+   "solution": "Valence electrons: 4 + 18 + 2 = 24. The structure has one C=O and two C–O, with 3 equivalent resonance forms. The average bond order is $\\frac{4}{3} \\approx 1.33$. A singly bonded O has 6 lone electrons and 1 bond: 6 − 6 − 1 = −1."
+  },
+  "watchOut": "Resonance structures do not flip back and forth. There is one real structure, and its bonds are all the same length, in between single and double."
+ },
+ "vsepr-molecular-geometry": {
+  "title": "Molecular shape and polarity",
+  "lessons": [
+   "vsepr-molecular-geometry",
+   "lewis-structures-formal-charge",
+   "hybridization-sigma-pi-bonds"
+  ],
+  "points": [
+   "Count electron domains on the center. A double or triple bond counts as one domain.",
+   "2: linear, 180°. 3: trigonal planar, 120°. 4: tetrahedral, 109.5°. 5: trigonal bipyramidal. 6: octahedral.",
+   "Shape names only the atoms. 4 domains with 1 lone pair is trigonal pyramidal. With 2 it is bent. 5 domains with 1 lone pair is see-saw.",
+   "Lone pairs push harder, so they squeeze bond angles.",
+   "A molecule is nonpolar if its bond dipoles cancel by symmetry."
+  ],
+  "example": {
+   "problem": "Predict the shape and polarity of ClF₃.",
+   "solution": "Cl has 7 valence electrons and makes 3 bonds, leaving 4 electrons, or 2 lone pairs. That is 5 domains. The lone pairs take equatorial spots, so the shape is T-shaped, with angles a bit under 90°. The dipoles do not cancel, so ClF₃ is polar."
+  },
+  "watchOut": "Draw the Lewis structure before naming the shape. Skipping lone pairs makes SO₂ look linear and NF₃ look flat."
+ },
+ "hybridization-sigma-pi-bonds": {
+  "title": "Hybridization, sigma and pi bonds",
+  "lessons": [
+   "hybridization-sigma-pi-bonds",
+   "vsepr-molecular-geometry"
+  ],
+  "points": [
+   "Count domains (atoms attached + lone pairs): 4 is sp³, 3 is sp², 2 is sp.",
+   "Single bond: 1 σ. Double: 1 σ and 1 π. Triple: 1 σ and 2 π.",
+   "σ bonds form by end-to-end overlap, and π bonds by side-to-side overlap of p orbitals.",
+   "π bonds block rotation. Single bonds rotate freely.",
+   "A double bond is less than twice as strong as a single bond, because a π bond is weaker than a σ bond."
+  ],
+  "example": {
+   "problem": "Give the hybridization of each carbon and the number of σ and π bonds in CH₃–C≡CH.",
+   "solution": "CH₃ carbon has 4 domains: sp³. Each carbon in the triple bond has 2 domains: sp. σ bonds: 3 C–H on CH₃, 1 C–C, 1 from the triple bond, 1 C–H on the end, so 6. π bonds: 2."
+  },
+  "watchOut": "Count lone pairs too. The S in SCl₂ has 2 bonds and 2 lone pairs, so it is sp³, not sp."
+ },
+ "properties-states-matter": {
+  "title": "States of matter and phase changes",
+  "lessons": [
+   "properties-states-matter",
+   "enthalpy-calorimetry",
+   "types-intermolecular-forces"
+  ],
+  "points": [
+   "Temperature measures average kinetic energy. At the same temperature all gases have the same average KE, and lighter particles move faster.",
+   "Heating one phase: $q = mc\\Delta T$. During a phase change the temperature stays flat: $q = n\\Delta H$. Add every segment.",
+   "$\\Delta H_{vap}$ is much bigger than $\\Delta H_{fus}$. Freezing and condensing release the same amounts.",
+   "Boiling happens when vapor pressure equals outside pressure.",
+   "Crystalline solids melt at one temperature. Boiling order: ionic, then hydrogen bonding, then polar, then nonpolar of similar size."
+  ],
+  "example": {
+   "problem": "How much heat turns 18.0 g of ice at 0 °C into water at 50.0 °C? ($\\Delta H_{fus} = 6.01$ kJ/mol, $c = 4.18$ J/(g·°C))",
+   "solution": "Melt: 18.0 g is 1.00 mol, so $6.01$ kJ. Warm: $q = (18.0)(4.18)(50.0) = 3762$ J $= 3.76$ kJ. Total: $6.01 + 3.76 = 9.77$ kJ."
+  },
+  "watchOut": "Do not use $mc\\Delta T$ on a flat part of the curve, because $\\Delta T = 0$ there. And convert J to kJ before you add."
+ },
+ "types-intermolecular-forces": {
+  "title": "Intermolecular forces",
+  "lessons": [
+   "types-intermolecular-forces",
+   "properties-states-matter"
+  ],
+  "points": [
+   "All molecules have London dispersion forces, which grow with more electrons and more surface contact. Polar molecules add dipole-dipole.",
+   "Hydrogen bonding needs H bonded to N, O or F, and a lone pair on an N, O or F nearby.",
+   "Stronger forces: higher boiling point and viscosity, lower vapor pressure.",
+   "Ion-dipole: water's O end faces cations and its H end faces anions. It is stronger for small, highly charged ions.",
+   "A solute dissolves well when its attractions match those of the solvent."
+  ],
+  "example": {
+   "problem": "Rank butane (CH₃CH₂CH₂CH₃), acetone (CH₃COCH₃) and 1-propanol (CH₃CH₂CH₂OH) by boiling point. Their molar masses are nearly equal.",
+   "solution": "Dispersion is about the same in all three. Butane is nonpolar, so it has only dispersion. Acetone is polar but has no O–H, so it adds dipole-dipole. 1-Propanol has an O–H and can hydrogen-bond. Order: butane < acetone < 1-propanol."
+  },
+  "watchOut": "Having H and O in a molecule is not enough. The H must be bonded directly to the N, O or F."
+ },
+ "solutions-solubility": {
+  "title": "Solutions and molarity",
+  "lessons": [
+   "solutions-solubility",
+   "types-intermolecular-forces",
+   "solubility-ksp"
+  ],
+  "points": [
+   "$M = \\frac{\\text{mol}}{\\text{L of solution}}$. Dilution: $M_1V_1 = M_2V_2$. Water added = final volume − starting volume.",
+   "Ionic compounds split up. 0.10 M Na₂SO₄ is 0.20 M Na⁺ and 0.10 M SO₄²⁻.",
+   "When solutions mix, divide the moles by the total volume. If a solid forms, subtract what it used up first.",
+   "More ions means better conduction. Sugars and alcohols do not conduct.",
+   "Like dissolves like. Most solids dissolve better when hot, and gases dissolve better when cold."
+  ],
+  "example": {
+   "problem": "50.0 mL of 0.200 M CaCl₂ is mixed with 150.0 mL of 0.100 M NaCl. Find [Cl⁻].",
+   "solution": "CaCl₂: $0.0500 \\times 0.200 \\times 2 = 0.0200$ mol Cl⁻. NaCl: $0.1500 \\times 0.100 = 0.0150$ mol Cl⁻. The total is 0.0350 mol in 0.2000 L. So [Cl⁻] = 0.175 M."
+  },
+  "watchOut": "Use total volume after mixing. Using only one of the starting volumes makes every concentration too high."
+ },
+ "ideal-gas-law": {
+  "title": "Gas laws",
+  "lessons": [
+   "ideal-gas-law",
+   "properties-states-matter"
+  ],
+  "points": [
+   "$PV = nRT$, with T in kelvin (°C + 273). $R = 0.08206$ L·atm/(mol·K). For one sample that changes: $\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}$.",
+   "Partial pressure: $P_A = X_AP_{total}$. For gas collected over water, subtract the vapor pressure of water.",
+   "Molar mass: $M = \\frac{mRT}{PV}$. At the same T and P, density goes up with molar mass.",
+   "Real gases stray most at low T and high P. Attractions lower the pressure. Particle volume raises it."
+  ],
+  "example": {
+   "problem": "A 4.00 L tank at 300. K holds 0.100 mol of Ar and 0.300 mol of Ne. Find the total pressure and the partial pressure of Ar.",
+   "solution": "$P = \\frac{nRT}{V} = \\frac{(0.400)(0.08206)(300.)}{4.00} = 2.46$ atm. The mole fraction of Ar is $\\frac{0.100}{0.400} = 0.250$, so $P_{Ar} = 0.250 \\times 2.46 = 0.615$ atm."
+  },
+  "watchOut": "Always change °C to K first. Going from 20 °C to 40 °C does not double anything, because 293 K to 313 K is only about a 7% rise."
+ },
+ "reaction-types": {
+  "title": "Types of reactions",
+  "lessons": [
+   "reaction-types",
+   "oxidation-reduction-reactions",
+   "net-ionic-equations"
+  ],
+  "points": [
+   "Redox: oxidation numbers change. Any reaction with a free element on one side is redox, including combustion.",
+   "Acid-base: H⁺ moves from one species to another. Oxidation numbers stay the same.",
+   "Precipitation: two solutions form an insoluble solid.",
+   "Combustion of a hydrocarbon gives CO₂ and H₂O. Balance C, then H, then O last, and double everything if O₂ has a fraction.",
+   "Formulas: balance charges, as in Al³⁺ and S²⁻ giving Al₂S₃."
+  ],
+  "example": {
+   "problem": "Balance the combustion of pentane, C₅H₁₂, and classify it.",
+   "solution": "C: 5 CO₂. H: 6 H₂O. O on the right: 10 + 6 = 16, so 8 O₂. C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O. O goes from 0 to −2 and C goes up to +4, so it is redox."
+  },
+  "watchOut": "\"Double replacement\" is not a type on the AP exam. Decide if a solid forms (precipitation) or H⁺ moves (acid-base)."
+ },
+ "stoichiometry-limiting-reactants": {
+  "title": "Stoichiometry and limiting reactants",
+  "lessons": [
+   "stoichiometry-limiting-reactants",
+   "moles-molar-mass"
+  ],
+  "points": [
+   "Grams to moles, use the coefficient ratio, then moles to grams. For solutions, moles = $M \\times L$.",
+   "Limiting reactant: divide the moles of each reactant by its coefficient. The smallest result runs out first and sets the amount of product.",
+   "Percent yield = actual ÷ theoretical × 100. Over 100% usually means a wet or impure product.",
+   "At an equivalence point, the moles match the balanced ratio."
+  ],
+  "example": {
+   "problem": "10.0 g of N₂ (28.0 g/mol) and 3.00 g of H₂ (2.016 g/mol) react: N₂ + 3H₂ → 2NH₃. What mass of NH₃ (17.0 g/mol) can form?",
+   "solution": "N₂: 0.357 mol, and $0.357 \\div 1 = 0.357$. H₂: 1.49 mol, and $1.49 \\div 3 = 0.496$. N₂ is smaller, so it is limiting. NH₃: $2 \\times 0.357 = 0.714$ mol, or $0.714 \\times 17.0 = 12.1$ g."
+  },
+  "watchOut": "The limiting reactant is not always the one with less mass or fewer moles. Divide by the coefficients before you compare."
+ },
+ "net-ionic-equations": {
+  "title": "Net ionic equations",
+  "lessons": [
+   "net-ionic-equations",
+   "reaction-types",
+   "solutions-solubility"
+  ],
+  "points": [
+   "Split up strong acids, strong bases and soluble salts. Keep solids, gases, water and weak acids or bases whole.",
+   "Cancel ions that are the same on both sides. Those are spectators.",
+   "Na⁺, K⁺, NH₄⁺ and NO₃⁻ salts are always soluble.",
+   "Carbonate or hydrogen carbonate plus acid gives H₂O and CO₂.",
+   "Check that both atoms and charge balance. If everything cancels, there is no reaction."
+  ],
+  "example": {
+   "problem": "Write the net ionic equation for acetic acid, HC₂H₃O₂(aq), mixed with NaOH(aq).",
+   "solution": "Acetic acid is weak, so keep it whole. NaOH is strong, so write Na⁺ and OH⁻. Na⁺ is a spectator. What is left: HC₂H₃O₂ + OH⁻ → C₂H₃O₂⁻ + H₂O. The charge is −1 on both sides."
+  },
+  "watchOut": "H⁺ + OH⁻ → H₂O is right only for a strong acid with a strong base. Weak acids such as HF must stay together."
+ },
+ "oxidation-reduction-reactions": {
+  "title": "Oxidation and reduction",
+  "lessons": [
+   "oxidation-reduction-reactions",
+   "reaction-types",
+   "galvanic-cells-potentials"
+  ],
+  "points": [
+   "Oxidation loses electrons, and the number goes up. Reduction gains electrons, and the number goes down.",
+   "Free elements are 0, O is usually −2, H is usually +1, and the sum equals the charge.",
+   "Balance each half-reaction: main atom, O with H₂O, H with H⁺, charge with $e^-$. Multiply so the electrons cancel. For base, add OH⁻ to both sides.",
+   "Electrons lost = electrons gained. Use that for mole ratios in titrations.",
+   "$E^{\\circ}_{cell} = E^{\\circ}_{cathode} - E^{\\circ}_{anode}$, with oxidation at the anode."
+  ],
+  "example": {
+   "problem": "Balance SO₃²⁻ → SO₄²⁻ in acidic solution.",
+   "solution": "S is balanced. Add one H₂O on the left for the extra O, then 2H⁺ on the right. Charge: left −2, right $-2 + 2 = 0$. Add 2 electrons on the right. Result: SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2$e^-$. It is an oxidation."
+  },
+  "watchOut": "When you combine half-reactions, multiply coefficients, but never multiply $E^{\\circ}$."
+ },
+ "reaction-rates-and-rate-laws": {
+  "title": "Reaction rates and rate laws",
+  "lessons": [
+   "reaction-rates-and-rate-laws",
+   "integrated-rate-laws",
+   "reaction-mechanisms"
+  ],
+  "points": [
+   "Rates follow coefficients: in $4A \\to 5B$, B forms at $\\frac54$ the rate A is used.",
+   "Orders come from data. Compare two trials where only one reactant changes. Double it: rate ×1 is order 0, ×2 is first, ×4 is second.",
+   "Plug one trial into the rate law to get $k$. Units of $k$: s⁻¹ for overall first order, M⁻¹s⁻¹ for second, M⁻²s⁻¹ for third.",
+   "Temperature and catalysts change $k$. Concentration does not.",
+   "The slope of the tangent on a concentration graph is the instantaneous rate."
+  ],
+  "example": {
+   "problem": "Trial 1: [X] = 0.10, [Y] = 0.10, rate = $2.0 \\times 10^{-3}$. Trial 2: [X] = 0.30, [Y] = 0.10, rate = $1.8 \\times 10^{-2}$. Trial 3: [X] = 0.10, [Y] = 0.20, rate = $2.0 \\times 10^{-3}$. Find the rate law.",
+   "solution": "X triples and the rate goes up 9 times. $3^2 = 9$, so it is second order in X. Y doubles and the rate does not change, so it is zero order in Y. Rate = $k[X]^2$."
+  },
+  "watchOut": "Never read orders from the coefficients of the overall equation. That works only for a single elementary step."
+ },
+ "integrated-rate-laws": {
+  "title": "Integrated rate laws and half-life",
+  "lessons": [
+   "integrated-rate-laws",
+   "reaction-rates-and-rate-laws"
+  ],
+  "points": [
+   "Which plot is straight? [A] vs. $t$: zero order. $\\ln[A]$ vs. $t$: first. $\\frac{1}{[A]}$ vs. $t$: second.",
+   "Zero: $[A] = [A]_0 - kt$. First: $\\ln[A] = \\ln[A]_0 - kt$. Second: $\\frac{1}{[A]} = \\frac{1}{[A]_0} + kt$.",
+   "First order: $t_{1/2} = \\frac{0.693}{k}$, and it never changes. After $n$ half-lives, $\\left(\\frac12\\right)^n$ is left.",
+   "Equal drops in equal times: zero order. Equal fractions in equal times: first order."
+  ],
+  "example": {
+   "problem": "A first-order reaction goes from 0.480 M to 0.060 M in 45 minutes. Find its half-life and $k$.",
+   "solution": "$\\frac{0.060}{0.480} = \\frac18 = \\left(\\frac12\\right)^3$, so 3 half-lives passed. $t_{1/2} = \\frac{45}{3} = 15$ min. Then $k = \\frac{0.693}{15} = 0.046\\text{ min}^{-1}$."
+  },
+  "watchOut": "\"75% complete\" means 25% is left. Use the amount remaining in the equation, not the amount that reacted."
+ },
+ "activation-energy-arrhenius": {
+  "title": "Activation energy and temperature",
+  "lessons": [
+   "activation-energy-arrhenius",
+   "reaction-mechanisms"
+  ],
+  "points": [
+   "A collision works only if it has enough energy ($\\ge E_a$) and the right orientation.",
+   "Higher temperature raises the fraction of collisions above $E_a$ a lot. Higher concentration only makes collisions more frequent.",
+   "On a profile, $E_a$ is peak minus reactants. $\\Delta H$ is products minus reactants. Reverse $E_a$ is peak minus products.",
+   "A catalyst gives a new path with a lower peak. It lowers both $E_a$ values by the same amount and does not change $\\Delta H$ or $K$.",
+   "$k = Ae^{-E_a/RT}$."
+  ],
+  "example": {
+   "problem": "A reaction has $E_a = 85$ kJ and $\\Delta H = -30$ kJ. A catalyst lowers $E_a$ by 25 kJ. Find the reverse $E_a$ with the catalyst.",
+   "solution": "Put the reactants at 0. The peak is at 85 and the products are at −30. The catalyst lowers the peak to 60. The reverse $E_a$ is $60 - (-30) = 90$ kJ."
+  },
+  "watchOut": "Raising the temperature does not lower $E_a$. It gives more molecules the energy to get over the same barrier."
+ },
+ "reaction-mechanisms": {
+  "title": "Reaction mechanisms",
+  "lessons": [
+   "reaction-mechanisms",
+   "reaction-rates-and-rate-laws",
+   "activation-energy-arrhenius"
+  ],
+  "points": [
+   "The steps must add up to the overall equation, and the predicted rate law must match the data. Both are required.",
+   "The slow step sets the rate. For an elementary step, the coefficients are the orders.",
+   "If a fast equilibrium comes first, replace the intermediate using the reactants that make it.",
+   "Intermediate: made, then used. Catalyst: used, then made again.",
+   "On an energy profile, the slow step has the largest climb from its own starting level."
+  ],
+  "example": {
+   "problem": "Step 1 (fast, reversible): 2A ⇌ B. Step 2 (slow): B + C → D. Find the rate law.",
+   "solution": "Slow step: rate = $k_2[B][C]$. B is an intermediate, so replace it. From step 1, $[B] = K[A]^2$. Then rate = $k[A]^2[C]$. The overall reaction is 2A + C → D."
+  },
+  "watchOut": "Do not leave an intermediate in the final rate law. If it was made in an earlier step, swap it for reactants."
+ },
+ "enthalpy-calorimetry": {
+  "title": "Enthalpy and calorimetry",
+  "lessons": [
+   "enthalpy-calorimetry",
+   "properties-states-matter"
+  ],
+  "points": [
+   "$q = mc\\Delta T$. In a calorimeter, heat lost by one part is gained by the other. $\\Delta H = -\\frac{q_{solution}}{n}$.",
+   "Exothermic: $\\Delta H < 0$, surroundings warm up. Endothermic: $\\Delta H > 0$.",
+   "Hess's law: flip a reaction, flip the sign. Multiply it, multiply $\\Delta H$.",
+   "$\\Delta H^{\\circ} = \\sum n\\Delta H_f^{\\circ}(\\text{products}) - \\sum n\\Delta H_f^{\\circ}(\\text{reactants})$. Elements in standard form are 0.",
+   "Bond enthalpies: broken minus formed. Breaking takes energy, and forming releases it."
+  ],
+  "example": {
+   "problem": "0.0500 mol of a salt dissolves in 100.0 g of water and the temperature rises 4.00 °C. Find $\\Delta H$ per mole. ($c = 4.18$ J/(g·°C), ignore the mass of the salt)",
+   "solution": "$q_{water} = (100.0)(4.18)(4.00) = 1672$ J $= 1.67$ kJ. The water gained this, so the salt released it. $\\Delta H = -\\frac{1.67}{0.0500} = -33.4$ kJ/mol."
+  },
+  "watchOut": "Formation uses products minus reactants, but bond enthalpies use broken (reactants) minus formed (products). Mixing them up flips the sign."
+ },
+ "equilibrium-constants-expressions": {
+  "title": "Equilibrium constant expressions",
+  "lessons": [
+   "equilibrium-constants-expressions",
+   "intro-equilibrium",
+   "reaction-quotient-le-chatelier"
+  ],
+  "points": [
+   "$K$ = products over reactants, each raised to its coefficient. Leave out pure solids and liquids.",
+   "Large $K$: mostly products. Small $K$: mostly reactants.",
+   "Flip the reaction: $\\frac1K$. Multiply it by $n$: $K^n$. Add reactions: multiply the $K$ values.",
+   "Only temperature changes $K$. Heating raises $K$ for an endothermic reaction and lowers it for an exothermic one.",
+   "$Q$ uses the same form with current values. $Q < K$: goes forward. $Q > K$: goes backward."
+  ],
+  "example": {
+   "problem": "For X + Y ⇌ 2Z, $K = 25$. What is $K$ for Z ⇌ ½X + ½Y?",
+   "solution": "The new reaction is reversed and cut in half. Reversing gives $\\frac{1}{25}$. Halving means raising to the ½ power: $\\left(\\frac{1}{25}\\right)^{1/2} = \\frac15 = 0.20$."
+  },
+  "watchOut": "Coefficients become exponents, not multipliers. For 2Z write $[Z]^2$, never $2[Z]$."
+ },
+ "le-chatelier-equilibrium-shifts": {
+  "title": "Le Chatelier's principle",
+  "lessons": [
+   "le-chatelier-equilibrium-shifts",
+   "reaction-quotient-le-chatelier"
+  ],
+  "points": [
+   "Add something and the system uses some of it up. Remove something and the system makes more. It only partly undoes the change.",
+   "Smaller volume: shifts to the side with fewer moles of gas. Larger volume: the side with more.",
+   "Treat heat as a reactant (endothermic) or a product (exothermic). Temperature is the only change that alters $K$.",
+   "No shift: catalyst, inert gas at constant volume, more of a solid.",
+   "Justify with $Q$: compare $Q$ to $K$ right after the change."
+  ],
+  "example": {
+   "problem": "For A(g) ⇌ 2B(g), $K = 0.50$. At equilibrium the volume is suddenly halved. Which way does it shift, and why?",
+   "solution": "Halving the volume doubles both concentrations. $Q = \\frac{(2[B])^2}{2[A]} = 2\\frac{[B]^2}{[A]} = 2K$. Since $Q > K$, it shifts left, toward fewer moles of gas. $K$ stays 0.50."
+  },
+  "watchOut": "A shift to the right does not mean $K$ got bigger. If the temperature is constant, $K$ is constant."
+ },
+ "ice-tables-calculations": {
+  "title": "ICE tables",
+  "lessons": [
+   "ice-tables-calculations",
+   "equilibrium-constants-expressions"
+  ],
+  "points": [
+   "Set up Initial, Change, Equilibrium in molarity. The changes follow the coefficients: $-x$, $+2x$, and so on.",
+   "If one equilibrium value is given, use it to find $x$ and fill in the rest.",
+   "If not, put the bottom row into $K$ and solve. A perfect square lets you take a root of both sides.",
+   "Small $K$: ignore $x$ next to the starting value, then check that $x$ is under 5% of it.",
+   "If products are there at the start, find $Q$ first to see the direction."
+  ],
+  "example": {
+   "problem": "For 2A(g) ⇌ B(g) + C(g), $K_c = 0.25$. A flask starts with 0.60 M A only. Find [B] at equilibrium.",
+   "solution": "Changes: A is $0.60 - 2x$, and B and C are each $x$. $\\frac{x^2}{(0.60 - 2x)^2} = 0.25$. Take the root: $\\frac{x}{0.60 - 2x} = 0.50$. So $x = 0.30 - x$, which gives $x = 0.15$. [B] = 0.15 M."
+  },
+  "watchOut": "Change grams or moles to molarity first. And use $-2x$ when the coefficient is 2, both in the table and inside the power."
+ },
+ "solubility-ksp": {
+  "title": "Solubility product, Ksp",
+  "lessons": [
+   "solubility-ksp",
+   "solubility-equilibrium"
+  ],
+  "points": [
+   "$K_{sp}$ is the product of the ion concentrations, each to its coefficient. The solid is left out.",
+   "Molar solubility $s$: $K_{sp} = s^2$ for MX, $4s^3$ for MX₂ or M₂X.",
+   "Compare $K_{sp}$ values directly only when the formulas have the same ion ratio.",
+   "A common ion lowers solubility. An acid raises it if the anion is a base, such as CO₃²⁻ or OH⁻.",
+   "After mixing, dilute each ion, find $Q$, and compare. $Q > K_{sp}$: a solid forms."
+  ],
+  "example": {
+   "problem": "$K_{sp}$ of CaF₂ is $4.0 \\times 10^{-11}$. Find its molar solubility in 0.10 M NaF.",
+   "solution": "CaF₂ ⇌ Ca²⁺ + 2F⁻. The F⁻ is about 0.10 M from the NaF. $K_{sp} = (s)(0.10)^2$, so $s = \\frac{4.0 \\times 10^{-11}}{0.010} = 4.0 \\times 10^{-9}$ M. That is far less than in pure water."
+  },
+  "watchOut": "In pure water, F⁻ from CaF₂ is $2s$, and it is squared: $(2s)^2 = 4s^2$. Forgetting the 2 or the square is the usual miss."
+ },
+ "reaction-quotient-le-chatelier": {
+  "title": "Q, K and predicting shifts",
+  "lessons": [
+   "reaction-quotient-le-chatelier",
+   "le-chatelier-equilibrium-shifts"
+  ],
+  "points": [
+   "$Q$ has the same form as $K$ but uses concentrations or pressures right now. Skip solids and liquids.",
+   "$Q < K$: forms products. $Q > K$: forms reactants. $Q = K$: no net change.",
+   "Adding or removing something changes $Q$. Changing temperature changes $K$.",
+   "A shift replaces only part of what was removed, or uses only part of what was added.",
+   "A catalyst speeds both directions equally, so there is no shift."
+  ],
+  "example": {
+   "problem": "For H₂(g) + Br₂(g) ⇌ 2HBr(g), a flask has [H₂] = 0.10, [Br₂] = 0.20 and [HBr] = 0.40, and $K = 5.0$. Which way does it go?",
+   "solution": "$Q = \\frac{(0.40)^2}{(0.10)(0.20)} = \\frac{0.16}{0.020} = 8.0$. Since $8.0 > 5.0$, $Q > K$, so the reverse reaction wins. [HBr] falls while [H₂] and [Br₂] rise until $Q = 5.0$."
+  },
+  "watchOut": "After more N₂ is added, the new equilibrium still has more N₂ than before. The shift uses some of it, never all of it."
+ },
+ "intro-equilibrium": {
+  "title": "What equilibrium means",
+  "lessons": [
+   "intro-equilibrium",
+   "equilibrium-constants-expressions"
+  ],
+  "points": [
+   "At equilibrium the forward and reverse rates are equal and not zero. Both reactions keep going.",
+   "Concentrations stay constant, but they do not have to be equal. You can reach equilibrium starting from either side.",
+   "$K$ = products over reactants with coefficients as powers, without solids or pure liquids.",
+   "Reverse: $\\frac1K$. Halve: square root. Add: multiply.",
+   "If $K$ falls when heated, the reaction is exothermic. If it rises, endothermic."
+  ],
+  "example": {
+   "problem": "For A(g) ⇌ 2B(g), $K = 36$. At equilibrium [A] = 0.25 M. Find [B] and say which side is favored.",
+   "solution": "$36 = \\frac{[B]^2}{0.25}$, so $[B]^2 = 9.0$ and [B] = 3.0 M. $K$ is greater than 1 and there is much more B than A, so products are favored."
+  },
+  "watchOut": "\"Equilibrium\" describes equal rates, not equal amounts. Do not set reactant and product concentrations equal to each other."
+ },
+ "acid-base-theories-ph": {
+  "title": "Acids, bases and pH",
+  "lessons": [
+   "acid-base-theories-ph",
+   "weak-acids-bases-ka-kb"
+  ],
+  "points": [
+   "A Brønsted acid gives H⁺, and a base takes it. A conjugate pair differs by one H⁺.",
+   "$pH = -\\log[H_3O^+]$, $pOH = -\\log[OH^-]$. At 25 °C, $pH + pOH = 14$ and $[H_3O^+][OH^-] = 1.0 \\times 10^{-14}$.",
+   "Strong acids ionize fully: HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄. Ba(OH)₂ gives 2 OH⁻.",
+   "More O atoms or a more electronegative atom near O–H makes a stronger acid. A stronger acid has a weaker conjugate base.",
+   "Mixing: subtract moles of H⁺ and OH⁻, then divide by total volume."
+  ],
+  "example": {
+   "problem": "50.0 mL of 0.10 M HCl is mixed with 50.0 mL of 0.060 M NaOH. Find the pH.",
+   "solution": "H⁺: $0.0500 \\times 0.10 = 0.0050$ mol. OH⁻: $0.0500 \\times 0.060 = 0.0030$ mol. Left over: 0.0020 mol H⁺ in 0.1000 L, or 0.020 M. $pH = -\\log(0.020) = 1.70$."
+  },
+  "watchOut": "Neutral means $[H_3O^+] = [OH^-]$. That is pH 7 only at 25 °C. At other temperatures $K_w$ changes, and so does the neutral pH."
+ },
+ "weak-acids-bases-ka-kb": {
+  "title": "Weak acids and bases",
+  "lessons": [
+   "weak-acids-bases-ka-kb",
+   "acid-base-theories-ph"
+  ],
+  "points": [
+   "$K_a = \\frac{[H_3O^+][A^-]}{[HA]}$. For a weak acid, $[H_3O^+] \\approx \\sqrt{K_aC}$. For a weak base, $[OH^-] \\approx \\sqrt{K_bC}$.",
+   "Percent ionization = $\\frac{[H_3O^+]}{C} \\times 100$. It goes up when you dilute.",
+   "$K_a \\times K_b = K_w$ for a conjugate pair. Stronger acid, weaker conjugate base.",
+   "Salts: the conjugate base of a weak acid makes the solution basic. NH₄⁺ makes it acidic.",
+   "From pH, find $[H_3O^+]$, then $K_a$."
+  ],
+  "example": {
+   "problem": "Find the pH of 0.25 M NaF. ($K_a$ of HF is $6.8 \\times 10^{-4}$)",
+   "solution": "F⁻ is a weak base. $K_b = \\frac{1.0 \\times 10^{-14}}{6.8 \\times 10^{-4}} = 1.5 \\times 10^{-11}$. $[OH^-] = \\sqrt{(1.5 \\times 10^{-11})(0.25)} = 1.9 \\times 10^{-6}$ M. $pOH = 5.72$, so $pH = 8.28$."
+  },
+  "watchOut": "For a weak base, the square root gives $[OH^-]$, so you get pOH first. Subtract from 14 to get pH."
+ },
+ "buffer-solutions-henderson-hasselbalch": {
+  "title": "Buffers",
+  "lessons": [
+   "buffer-solutions-henderson-hasselbalch",
+   "acid-base-titrations"
+  ],
+  "points": [
+   "A buffer has a weak acid and its conjugate base. HA uses up added OH⁻, and A⁻ uses up added H⁺.",
+   "$pH = pK_a + \\log\\frac{[A^-]}{[HA]}$. Equal amounts: $pH = pK_a$.",
+   "Strong acid or base added: adjust the moles first (OH⁻ turns HA into A⁻), then use the equation.",
+   "Pick a pair with $pK_a$ near the pH you want. More moles means more capacity, at the same pH.",
+   "Half-neutralizing a weak acid with strong base also makes a buffer."
+  ],
+  "example": {
+   "problem": "A 1.0 L buffer has 0.30 mol HA and 0.30 mol A⁻, with $pK_a = 5.00$. Find the pH after 0.10 mol of HCl is added.",
+   "solution": "H⁺ turns A⁻ into HA. A⁻: $0.30 - 0.10 = 0.20$. HA: $0.30 + 0.10 = 0.40$. $pH = 5.00 + \\log\\frac{0.20}{0.40} = 5.00 - 0.30 = 4.70$."
+  },
+  "watchOut": "A strong acid with its salt, like HCl and NaCl, is not a buffer. Cl⁻ is too weak a base to take H⁺."
+ },
+ "acid-base-titrations": {
+  "title": "Titrations",
+  "lessons": [
+   "acid-base-titrations",
+   "buffer-solutions-henderson-hasselbalch"
+  ],
+  "points": [
+   "Equivalence point: moles of acid H⁺ = moles of OH⁻. Use it to find concentration or molar mass.",
+   "pH there: strong with strong is 7. Weak acid with strong base is above 7. Weak base with strong acid is below 7.",
+   "Halfway to equivalence, $pH = pK_a$. Before equivalence with a weak acid, treat it as a buffer.",
+   "At a weak acid's equivalence point only A⁻ is left. Find its new concentration, then use $K_b$.",
+   "Choose an indicator whose $pK_a$ is close to the equivalence pH."
+  ],
+  "example": {
+   "problem": "20.0 mL of 0.10 M HA ($pK_a = 4.80$) is titrated with 0.10 M NaOH. Find the pH after 5.0 mL.",
+   "solution": "HA: 0.0020 mol. OH⁻ added: 0.00050 mol. After reacting, A⁻ is 0.00050 mol and HA is 0.0015 mol. $pH = 4.80 + \\log\\frac{0.00050}{0.0015} = 4.80 - 0.48 = 4.32$."
+  },
+  "watchOut": "Equivalence does not mean pH 7. It means the moles match. The pH depends on what is left in solution."
+ },
+ "entropy-second-law": {
+  "title": "Entropy",
+  "lessons": [
+   "entropy-second-law",
+   "gibbs-free-energy"
+  ],
+  "points": [
+   "Entropy goes up when matter or energy spreads out: solid to liquid to gas, more moles of gas, mixing, larger volume, higher temperature.",
+   "For a reaction, count moles of gas first. More gas on the right: $\\Delta S > 0$.",
+   "$\\Delta S^{\\circ} = \\sum nS^{\\circ}(\\text{products}) - \\sum nS^{\\circ}(\\text{reactants})$. Elements are not zero.",
+   "Among gases, bigger molecules with more atoms have more entropy.",
+   "Combine with $\\Delta G = \\Delta H - T\\Delta S$. The switch temperature is $\\frac{\\Delta H}{\\Delta S}$."
+  ],
+  "example": {
+   "problem": "$\\Delta H^{\\circ} = +90.0$ kJ and $\\Delta S^{\\circ} = +225$ J/K for a reaction. Above what temperature is it favored?",
+   "solution": "Set $\\Delta G = 0$: $T = \\frac{\\Delta H}{\\Delta S}$. Match units: 225 J/K = 0.225 kJ/K. $T = \\frac{90.0}{0.225} = 400$ K. Both signs are positive, so it is favored above 400 K."
+  },
+  "watchOut": "$\\Delta H$ is in kJ and $\\Delta S$ is in J/K. Convert one of them first, or the answer is off by 1000."
+ },
+ "gibbs-free-energy": {
+  "title": "Gibbs free energy",
+  "lessons": [
+   "gibbs-free-energy",
+   "entropy-second-law",
+   "spontaneity-free-energy-applications"
+  ],
+  "points": [
+   "$\\Delta G = \\Delta H - T\\Delta S$. Negative means thermodynamically favored. At equilibrium $\\Delta G = 0$.",
+   "$\\Delta H < 0, \\Delta S > 0$: always favored. $\\Delta H > 0, \\Delta S < 0$: never. Both positive: high T. Both negative: low T.",
+   "$\\Delta G^{\\circ} = -RT\\ln K$, with $R = 8.314$ J/(mol·K). Negative $\\Delta G^{\\circ}$ means $K > 1$.",
+   "Add reactions, add their $\\Delta G^{\\circ}$ values.",
+   "Favored does not mean fast. A high $E_a$ can stop a favored reaction."
+  ],
+  "example": {
+   "problem": "Find $K$ at 298 K for a reaction with $\\Delta H^{\\circ} = -50.0$ kJ and $\\Delta S^{\\circ} = -100.$ J/K.",
+   "solution": "$\\Delta G^{\\circ} = -50.0 - 298(-0.100) = -50.0 + 29.8 = -20.2$ kJ. $\\ln K = \\frac{20{,}200}{(8.314)(298)} = 8.15$, so $K = e^{8.15} \\approx 3.5 \\times 10^3$."
+  },
+  "watchOut": "$\\Delta G^{\\circ}$ tells you about $K$. To see which way a mixture goes right now, compare $Q$ with $K$."
+ },
+ "galvanic-cells-potentials": {
+  "title": "Galvanic cells",
+  "lessons": [
+   "galvanic-cells-potentials",
+   "oxidation-reduction-reactions",
+   "galvanic-cells-thermo-applications"
+  ],
+  "points": [
+   "Anode: oxidation. Cathode: reduction. Electrons flow from anode to cathode in the wire.",
+   "The half-reaction with the higher $E^{\\circ}$ is the cathode. $E^{\\circ}_{cell} = E^{\\circ}_{cathode} - E^{\\circ}_{anode}$.",
+   "Salt bridge: anions go to the anode, cations to the cathode.",
+   "The anode loses mass and its ion concentration rises. The cathode gains mass. Platinum only carries electrons.",
+   "$\\Delta G^{\\circ} = -nFE^{\\circ}$, where $n$ is the electrons in the balanced equation."
+  ],
+  "example": {
+   "problem": "A cell uses Fe²⁺/Fe ($-0.44$ V) and Ag⁺/Ag ($+0.80$ V). Find $E^{\\circ}_{cell}$, $n$, and the metal that loses mass.",
+   "solution": "Ag⁺ has the higher $E^{\\circ}$, so it is reduced. $E^{\\circ}_{cell} = 0.80 - (-0.44) = 1.24$ V. Balanced: Fe + 2Ag⁺ → Fe²⁺ + 2Ag, so $n = 2$. Iron is oxidized, so the iron electrode loses mass."
+  },
+  "watchOut": "Do not multiply $E^{\\circ}$ by 2 when you double the Ag half-reaction. Voltage does not depend on how many moles react."
+ },
+ "nernst-equation-concentration": {
+  "title": "Cell potential and concentration",
+  "lessons": [
+   "nernst-equation-concentration",
+   "galvanic-cells-potentials"
+  ],
+  "points": [
+   "$E = E^{\\circ} - \\frac{RT}{nF}\\ln Q$. If $Q < 1$, $E > E^{\\circ}$. If $Q > 1$, $E < E^{\\circ}$.",
+   "More reactant ions raise $E$. More product ions lower it.",
+   "As a cell runs, $Q$ grows and $E$ falls. At $E = 0$, $Q = K$ and the battery is dead. $E^{\\circ}$ never changes.",
+   "Concentration cell: same metal, $E^{\\circ} = 0$. The dilute side is the anode, and electrons flow to the concentrated side.",
+   "$\\Delta G^{\\circ} = -nFE^{\\circ}$."
+  ],
+  "example": {
+   "problem": "For Zn + Cu²⁺ → Zn²⁺ + Cu, $E^{\\circ} = 1.10$ V. Water is added to the Zn²⁺ side only. What happens to $E$?",
+   "solution": "$Q = \\frac{[Zn^{2+}]}{[Cu^{2+}]}$. Adding water lowers [Zn²⁺], so $Q$ gets smaller. Then $\\ln Q$ drops, and $E$ goes up. If both started at 1 M, $E$ is now above 1.10 V."
+  },
+  "watchOut": "Write $Q$ before you decide. Only the dissolved ions count, and the product ion goes on top."
+ },
+ "electrolytic-cells-faraday": {
+  "title": "Electrolysis",
+  "lessons": [
+   "electrolytic-cells-faraday",
+   "galvanic-cells-potentials"
+  ],
+  "points": [
+   "Electrolysis uses an outside power source to force a reaction with $\\Delta G^{\\circ} > 0$ and $E^{\\circ} < 0$.",
+   "Reduction is still at the cathode. Metal plates there.",
+   "Charge: $q = It$, with $t$ in seconds. Moles of electrons = $\\frac{q}{F}$. Divide by the ion charge, then multiply by molar mass.",
+   "In water, compare possible reductions: the most positive (least negative) $E^{\\circ}$ happens first. Reactive metals like Na or K do not plate from water, so H₂ forms.",
+   "Cells in series pass the same number of electrons."
+  ],
+  "example": {
+   "problem": "A 3.00 A current runs for 1930 s through a cell that reduces Al³⁺ to aluminum metal. What mass of Al (26.98 g/mol) forms?",
+   "solution": "$q = 3.00 \\times 1930 = 5790$ C. Electrons: $\\frac{5790}{96{,}485} = 0.0600$ mol. Al³⁺ needs 3 electrons, so $\\frac{0.0600}{3} = 0.0200$ mol Al. Mass: $0.0200 \\times 26.98 = 0.540$ g."
+  },
+  "watchOut": "Divide by the number of electrons per ion. Cu²⁺ needs 2 and Al³⁺ needs 3. Skipping this makes the mass 2 or 3 times too big."
+ },
+ "spontaneity-free-energy-applications": {
+  "title": "Using free energy",
+  "lessons": [
+   "spontaneity-free-energy-applications",
+   "gibbs-free-energy"
+  ],
+  "points": [
+   "$\\Delta G^{\\circ} = -RT\\ln K$. Negative: $K > 1$. At 298 K, each factor of 10 in $K$ is worth about 5.7 kJ/mol.",
+   "Coupling: add an unfavored step to a very favored one that shares a species. If the total $\\Delta G^{\\circ}$ is negative, the pair is favored.",
+   "Predict the sign of $\\Delta S$ from moles of gas, then use $\\Delta G^{\\circ} = \\Delta H^{\\circ} - T\\Delta S^{\\circ}$.",
+   "The switch temperature is $\\frac{\\Delta H^{\\circ}}{\\Delta S^{\\circ}}$.",
+   "An outside energy source, such as electricity or light, can drive an unfavored reaction."
+  ],
+  "example": {
+   "problem": "A → B has $\\Delta G^{\\circ} = +18$ kJ. B → C has $\\Delta G^{\\circ} = -41$ kJ. Is A → C favored at 298 K, and is $K$ greater than 1?",
+   "solution": "Add the steps. B cancels. $\\Delta G^{\\circ} = 18 + (-41) = -23$ kJ. It is negative, so A → C is favored and $K > 1$. Since $\\frac{23}{5.7} \\approx 4$, $K$ is about $10^4$."
+  },
+  "watchOut": "In $\\Delta G^{\\circ} = -RT\\ln K$, R is in joules. Change $\\Delta G^{\\circ}$ from kJ to J before you solve for $K$."
+ },
+ "galvanic-cells-thermo-applications": {
+  "title": "Linking E, free energy and K",
+  "lessons": [
+   "galvanic-cells-thermo-applications",
+   "galvanic-cells-potentials",
+   "nernst-equation-concentration"
+  ],
+  "points": [
+   "$\\Delta G^{\\circ} = -nFE^{\\circ}$ and $\\ln K = \\frac{nFE^{\\circ}}{RT}$. Positive $E^{\\circ}$: negative $\\Delta G^{\\circ}$ and $K > 1$. $F = 96{,}485$ C/mol, and the answer comes out in joules.",
+   "A dead battery is at equilibrium: $E = 0$.",
+   "A metal reacts with an ion that has a higher $E^{\\circ}$ than its own ion.",
+   "Anode oxidizes, cathode reduces. The salt bridge keeps charge balanced: cations go to the cathode.",
+   "Platinum is inert, so its mass does not change."
+  ],
+  "example": {
+   "problem": "A cell with $n = 2$ has $E^{\\circ} = +0.59$ V. Find $\\Delta G^{\\circ}$ and describe $K$.",
+   "solution": "$\\Delta G^{\\circ} = -(2)(96{,}485)(0.59) = -113{,}852$ J, or about $-114$ kJ. It is negative, so the reaction is favored. $\\ln K = \\frac{113{,}852}{(8.314)(298)} \\approx 46$, so $K$ is huge, around $10^{20}$."
+  },
+  "watchOut": "Find $n$ from the balanced equation, not from one half-reaction. For Al and Ni²⁺, $n = 6$, not 3 or 2."
+ }
+}

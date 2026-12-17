@@ -6,11 +6,11 @@ import { PSAT_UNIT_TESTS_CONFIG } from '@/data/unit-tests/psat'
 export const metadata: Metadata = {
   title: 'PSAT/NMSQT Unit Tests | Study Mondo',
   description:
-    'Take a focused unit test on any of the eight PSAT domains — Information & Ideas, Craft & Structure, Expression of Ideas, Conventions, Algebra, Advanced Math, Problem-Solving & Data, and Geometry & Trig. 4 variations per unit.',
+    'Take a focused unit test on any of the eight PSAT domains — Information & Ideas, Craft & Structure, Expression of Ideas, Conventions, Algebra, Advanced Math, Problem-Solving & Data, and Geometry & Trig. 4 versions per unit.',
   alternates: { canonical: 'https://www.studymondo.com/psat-unit-tests' },
   openGraph: {
     title: 'PSAT/NMSQT Unit Tests',
-    description: 'Focused unit-by-unit assessments across all eight PSAT domains. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments across all eight PSAT domains. 4 versions per unit.',
     url: 'https://www.studymondo.com/psat-unit-tests',
   },
 }

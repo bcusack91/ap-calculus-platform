@@ -1,12 +1,28 @@
 /**
  * Generic AP unit-test engine.
  *
- * Drives the per-course unit-test pages by sampling questions from
- * a course's diagnostic question pool. Each AP unit gets `variantCount`
- * deterministic test variations so a student can retake the same unit
- * several times without the exact same set of questions.
+ * Drives the per-course unit-test pages from a course's question pool. Each
+ * unit gets `variantCount` fixed versions.
+ *
+ * How a unit's pool is split into versions is the LAYOUT, and it is stored on
+ * every attempt so old ones can still be rebuilt:
+ *   1 (until Dec 2026)  each version drew its own sample, so versions shared
+ *                       about 5 of 12 questions;
+ *   2                   no question is in two versions, and every topic keeps
+ *                       some questions out of all of them for the "Fix what you
+ *                       missed" review (reserveFor).
+ * Never change how layout 1 draws.
  */
 import { shuffleOptions } from '@/lib/shuffle-options'
+import { canonicalApTopicSlug } from '@/lib/ap-topic-canonical'
+
+export type UnitTestLayout = 1 | 2
+export const CURRENT_LAYOUT: UnitTestLayout = 2
+/** Questions each topic keeps out of the versions, for the review after a test. */
+export const RESERVE_PER_TOPIC = 3
+
+/** The layout stored on an attempt (or sent by a page): anything but 2 is the old one. */
+export const asLayout = (v: unknown): UnitTestLayout => (Number(v) === 2 ? 2 : 1)
 
 export interface UnitPoolQuestion {
   question: string
@@ -18,6 +34,8 @@ export interface UnitPoolQuestion {
   /** Optional picture above the question (one isSafeSvg inline SVG) and its text alternative. */
   figure?: string
   figureAlt?: string
+  /** Set on questions added with layout 2 (src/data/unit-tests/extra), which layout 1 must not draw. */
+  addedIn?: 2
 }
 
 export interface UnitDef {
@@ -49,16 +67,8 @@ export interface CourseUnitTestConfig {
   questionsPerVariantCap?: number  // default 12
   variantCount?: number            // default 4
   timeLimitMinutesPerQuestion?: number // default 1.5 (90 s)
-  /** Optional review path builder. Defaults to /courses/{courseSlug}/{topicSlug}. */
-  reviewHrefForTopic?: (topicSlug: string) => string
-  /**
-   * Serializable alternative to `reviewHrefForTopic`: send every review link to
-   * this one URL. Needed for configs consumed by a Client Component (a function
-   * can't cross the server/client boundary), and for courses whose pool is
-   * tagged with bank slugs rather than curriculum topic slugs — where a
-   * per-topic review URL would 404. Takes precedence over the default path.
-   */
-  reviewHrefBase?: string
+  /** Layout 1 drew from a pool reshuffled on every build, so those attempts can't say what was seen. */
+  layout1Varied?: boolean
 }
 
 export interface UnitTestQuestion {
@@ -90,13 +100,10 @@ export interface UnitTestResults {
   totalQuestions: number
   percentage: number
   level: 'strong' | 'moderate' | 'weak'
-  missedTopicSlugs: string[]
-  recommendedTopics: { slug: string; name: string }[]
 }
 
 const DEFAULT_VARIANT_COUNT = 4
 const DEFAULT_CAP = 12
-const DEFAULT_MIN_QUESTIONS = 5
 const DEFAULT_TIME_PER_Q = 1.5
 
 /* ------------------------------------------------------------------ */
@@ -138,10 +145,10 @@ export function getUnit(config: CourseUnitTestConfig, unitId: string): UnitDef |
  * The questions a unit draws: the pool items whose `domain` is the unit's id,
  * with repeated stems dropped (a pool can carry one stem under two topics).
  */
-export function unitPool(config: CourseUnitTestConfig, unitId: string): UnitPoolQuestion[] {
+export function unitPool(config: CourseUnitTestConfig, unitId: string, layout: UnitTestLayout = CURRENT_LAYOUT): UnitPoolQuestion[] {
   const seen = new Set<string>()
   return config.pool.filter(q => {
-    if (q.domain !== unitId || seen.has(q.question)) return false
+    if (q.domain !== unitId || seen.has(q.question) || (layout === 1 && q.addedIn)) return false
     seen.add(q.question)
     return true
   })
@@ -192,24 +199,90 @@ export function assignUnits<T extends Pick<UnitPoolQuestion, 'domain' | 'topicSl
   return out
 }
 
-export function getUnitPoolSize(config: CourseUnitTestConfig, unitId: string): number {
-  return unitPool(config, unitId).length
-}
+/** The topic a question is reviewed under: a pool can tag one topic with several older slugs. */
+export const reviewTopic = (config: { courseSlug: string }, topicSlug: string): string =>
+  canonicalApTopicSlug(config.courseSlug, topicSlug)
 
+/** Questions in each version: the cap, or fewer when that would leave topics nothing to review with. */
 export function getQuestionsPerVariant(config: CourseUnitTestConfig, unitId: string): number {
   const cap = config.questionsPerVariantCap ?? DEFAULT_CAP
-  const poolSize = getUnitPoolSize(config, unitId)
-  return Math.max(1, Math.min(cap, poolSize))
+  const pool = unitPool(config, unitId)
+  const variants = variantCountFor(config)
+  const perTopic = new Map<string, number>()
+  for (const q of pool) perTopic.set(reviewTopic(config, q.topicSlug), (perTopic.get(reviewTopic(config, q.topicSlug)) ?? 0) + 1)
+  const reserve = [...perTopic.values()].reduce((n, count) => n + Math.min(RESERVE_PER_TOPIC, count), 0)
+  const roomy = Math.floor((pool.length - reserve) / variants)
+  return Math.max(1, Math.min(cap, Math.max(roomy, Math.min(8, Math.floor(pool.length / variants)))))
 }
 
 export function variantCountFor(config: CourseUnitTestConfig): number {
   return config.variantCount ?? DEFAULT_VARIANT_COUNT
 }
 
+const hashOf = (text: string): number => {
+  let h = 2166136261
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619)
+  return h >>> 0
+}
+
+/**
+ * Layout 2: the unit's questions dealt into versions that share nothing, plus
+ * the ones held back. Topics are represented in proportion to their questions,
+ * but each keeps RESERVE_PER_TOPIC back when the pool allows it. Editing a pool can
+ * move questions between versions, so each attempt stores the questions it served.
+ */
+export function splitUnitPool(config: CourseUnitTestConfig, unitId: string): UnitSplit {
+  let ofConfig = splits.get(config)
+  if (!ofConfig) splits.set(config, (ofConfig = new Map()))
+  let split = ofConfig.get(unitId)
+  if (!split) ofConfig.set(unitId, (split = computeSplit(config, unitId)))
+  return split
+}
+
+export interface UnitSplit { versions: UnitPoolQuestion[][]; reserve: UnitPoolQuestion[] }
+/** The page asks for the same split on every render, and some pools hold thousands of questions. */
+const splits = new WeakMap<CourseUnitTestConfig, Map<string, UnitSplit>>()
+
+function computeSplit(config: CourseUnitTestConfig, unitId: string): UnitSplit {
+  const byTopic = new Map<string, UnitPoolQuestion[]>()
+  for (const q of unitPool(config, unitId)) {
+    const topic = reviewTopic(config, q.topicSlug)
+    const list = byTopic.get(topic)
+    if (list) list.push(q)
+    else byTopic.set(topic, [q])
+  }
+  const topics = [...byTopic.entries()]
+    .sort(([a], [b]) => (a < b ? -1 : 1))
+    .map(([, items]) => ({ items: items.map((q) => ({ q, h: hashOf(q.question) })).sort((a, b) => a.h - b.h).map((x) => x.q), take: 0 }))
+  const variants = variantCountFor(config)
+  const size = topics.length ? getQuestionsPerVariant(config, unitId) : 0
+  for (let left = size * variants; left > 0; left--) {
+    const share = (t: (typeof topics)[number]) => t.take / t.items.length
+    const free = topics.filter((t) => t.take < t.items.length - RESERVE_PER_TOPIC)
+    const from = free.length ? free : topics.filter((t) => t.take < t.items.length)
+    if (!from.length) break
+    from.reduce((best, t) => (share(t) < share(best) ? t : best)).take++
+  }
+  const versions: UnitPoolQuestion[][] = Array.from({ length: variants }, () => [])
+  topics.flatMap((t) => t.items.slice(0, t.take)).forEach((q, i) => versions[i % variants].push(q))
+  return { versions, reserve: topics.flatMap((t) => t.items.slice(t.take)) }
+}
+
+/** Layout 1: every version samples the whole pool on its own. */
+function drawLayout1(config: CourseUnitTestConfig, unitId: string, v: number, pool: UnitPoolQuestion[]): UnitPoolQuestion[] {
+  const variants = variantCountFor(config)
+  const target = Math.max(1, Math.min(config.questionsPerVariantCap ?? DEFAULT_CAP, pool.length))
+  const shuffled = seededShuffle(pool, unitSeed(unitId, v))
+  const offset = (v - 1) * Math.max(1, Math.floor(shuffled.length / variants))
+  // target <= pool size, so the window never wraps onto itself.
+  return Array.from({ length: target }, (_, i) => shuffled[(offset + i) % shuffled.length])
+}
+
 export function generateUnitTest(
   config: CourseUnitTestConfig,
   unitId: string,
   variant: number,
+  layout: UnitTestLayout = CURRENT_LAYOUT,
 ): UnitTestData {
   const unit = getUnit(config, unitId)
   if (!unit) throw new Error(`Unknown unit for ${config.courseSlug}: ${unitId}`)
@@ -217,34 +290,10 @@ export function generateUnitTest(
   const variants = variantCountFor(config)
   const v = Math.max(1, Math.min(variants, Math.floor(variant) || 1))
 
-  const pool = unitPool(config, unitId)
+  const pool = unitPool(config, unitId, layout)
   if (pool.length === 0) throw new Error(`No question pool for unit: ${unitId}`)
 
-  const target = getQuestionsPerVariant(config, unitId)
-
-  const shuffled = seededShuffle(pool, unitSeed(unitId, v))
-  // Offset window so different variants start at different points in the
-  // shuffled pool. When the pool is large enough, variants share fewer
-  // questions; when the pool is small, variants will inevitably overlap.
-  const offset = (v - 1) * Math.max(1, Math.floor(shuffled.length / variants))
-  const selected: UnitPoolQuestion[] = []
-  const seen = new Set<number>()
-  for (let i = 0; i < target; i++) {
-    let idx = (offset + i) % shuffled.length
-    // If pool < target, accept duplicates only after exhausting unique entries.
-    if (seen.size < shuffled.length && seen.has(idx)) {
-      // walk forward until we find an unseen index
-      for (let k = 1; k < shuffled.length; k++) {
-        const candidate = (idx + k) % shuffled.length
-        if (!seen.has(candidate)) {
-          idx = candidate
-          break
-        }
-      }
-    }
-    seen.add(idx)
-    selected.push(shuffled[idx])
-  }
+  const selected = layout === 1 ? drawLayout1(config, unitId, v, pool) : splitUnitPool(config, unitId).versions[v - 1]
 
   // Final order shuffle (deterministic per (unit, variant)).
   const ordered = seededShuffle(selected, unitSeed(unitId, v) ^ 0x9e3779b9)
@@ -293,8 +342,8 @@ export function shownUnitTestQuestion<T extends { question: string; options: str
 }
 
 /** generateUnitTest with every question's options in the shown (shuffled) order. */
-export function generateShownUnitTest(config: CourseUnitTestConfig, unitId: string, variant: number): UnitTestData {
-  const data = generateUnitTest(config, unitId, variant)
+export function generateShownUnitTest(config: CourseUnitTestConfig, unitId: string, variant: number, layout: UnitTestLayout = CURRENT_LAYOUT): UnitTestData {
+  const data = generateUnitTest(config, unitId, variant, layout)
   return {
     ...data,
     // Seeded with the variant as requested (what the page passes and the attempt stores).
@@ -308,24 +357,13 @@ export function scoreUnitTest(
   answers: Record<number, number>,
 ): UnitTestResults {
   let totalCorrect = 0
-  const missed = new Set<string>()
   test.questions.forEach((q, i) => {
     if (answers[i] !== undefined && answers[i] === q.correctAnswer) totalCorrect++
-    else missed.add(q.topicSlug)
   })
   const totalQuestions = test.questions.length
   const percentage = totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0
   const level: 'strong' | 'moderate' | 'weak' =
     percentage >= 75 ? 'strong' : percentage >= 50 ? 'moderate' : 'weak'
-
-  const missedTopicSlugs = [...missed]
-  const labels = config.slugLabels ?? {}
-  const recommendedTopics = missedTopicSlugs.slice(0, 3).map(slug => ({
-    slug,
-    name:
-      labels[slug] ??
-      slug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
-  }))
 
   return {
     unitId: test.unitId,
@@ -336,10 +374,5 @@ export function scoreUnitTest(
     totalQuestions,
     percentage,
     level,
-    missedTopicSlugs,
-    recommendedTopics,
   }
 }
-
-// silence unused warnings for shared default
-export { DEFAULT_MIN_QUESTIONS }

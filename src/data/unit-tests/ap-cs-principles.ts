@@ -1,6 +1,8 @@
 import { cspQuestionPool } from '@/data/exit-quizzes/ap-cs-principles'
 import { AP_CSP_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-cs-principles-supplement'
 import type { CourseUnitTestConfig, UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-computer-science-principles.json'
 
 // The 5 Big Ideas of the AP CSP CED; each id is the exit pool's domain id.
 // AP_CSP_UNIT_SUPPLEMENT fills Big Idea 1, where the pool is thin.
@@ -19,5 +21,5 @@ export const AP_CSP_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Computer Science Principles',
   unitTestRoute: '/ap-csp-unit-tests',
   units: AP_CSP_UNITS,
-  pool: [...cspQuestionPool, ...AP_CSP_UNIT_SUPPLEMENT],
+  pool: [...cspQuestionPool, ...AP_CSP_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

@@ -1,0 +1,574 @@
+[
+ {
+  "question": "A solid insulating sphere of radius $R$ has volume charge density $\\rho(r) = \\rho_0\\frac{r}{R}$. What is the magnitude of the electric field at a distance $r < R$ from its center?",
+  "options": [
+   "$\\frac{\\rho_0r^2}{4\\varepsilon_0R}$",
+   "$\\frac{\\rho_0R^3}{4\\varepsilon_0r^2}$",
+   "$\\frac{\\rho_0r}{3\\varepsilon_0}$",
+   "$\\frac{\\rho_0r^2}{3\\varepsilon_0R}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The charge enclosed is $\\int_0^r\\rho_0\\frac{r'}{R}\\,4\\pi r'^2\\,dr' = \\frac{\\pi\\rho_0r^4}{R}$. Gauss's law, $E(4\\pi r^2) = \\frac{\\pi\\rho_0r^4}{\\varepsilon_0R}$, gives $E = \\frac{\\rho_0r^2}{4\\varepsilon_0R}$. Multiplying the local density by $\\frac{4}{3}\\pi r^3$ instead of integrating gives a 3 in the denominator, which overcounts because the inner material is less dense.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A very long solid insulating cylinder of radius $R$ has uniform volume charge density. What is the ratio of the electric field magnitude at $r = \\frac{R}{2}$ from the axis to that at $r = 2R$?",
+  "options": [
+   "$\\frac{1}{2}$",
+   "$1$",
+   "$\\frac{1}{4}$",
+   "$2$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Inside, Gauss's law gives $E = \\frac{\\rho r}{2\\varepsilon_0}$, which is $\\frac{\\rho R}{4\\varepsilon_0}$ at $\\frac{R}{2}$. Outside, $E = \\frac{\\rho R^2}{2\\varepsilon_0r}$, which is also $\\frac{\\rho R}{4\\varepsilon_0}$ at $2R$. The field rises in proportion to $r$ up to the surface and then falls as $\\frac{1}{r}$. Using the $\\frac{1}{r^2}$ falloff of a sphere outside gives the wrong ratio of $2$.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "In a region of space the electric field is $\\vec{E} = bx^2\\hat{x}$, where $b$ is a positive constant. A cube with edges of length $L$ has its faces parallel to the coordinate planes and extends from $x = L$ to $x = 2L$. How much charge is inside the cube?",
+  "options": [
+   "$\\varepsilon_0bL^4$",
+   "$4\\varepsilon_0bL^4$",
+   "$5\\varepsilon_0bL^4$",
+   "$3\\varepsilon_0bL^4$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Only the two faces perpendicular to $x$ have flux. The far face gives $+b(2L)^2L^2 = 4bL^4$, and the near face gives $-b(L)^2L^2 = -bL^4$, because the field enters there. The net flux is $3bL^4$, and multiplying by $\\varepsilon_0$ gives the charge. Adding the two fluxes without the sign gives $5$, and ignoring the near face gives $4$.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A point charge $+Q$ sits exactly at one corner of an imaginary cube. What is the electric flux through one of the three faces of the cube that do not touch that corner?",
+  "options": [
+   "$\\frac{Q}{6\\varepsilon_0}$",
+   "$\\frac{Q}{3\\varepsilon_0}$",
+   "$\\frac{Q}{24\\varepsilon_0}$",
+   "$\\frac{Q}{8\\varepsilon_0}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Eight such cubes would surround the charge completely, so this cube gets $\\frac{Q}{8\\varepsilon_0}$. The three faces that touch the corner have no flux, because the field lines run along them. The other three share the flux equally by symmetry: $\\frac{1}{3}\\cdot\\frac{Q}{8\\varepsilon_0} = \\frac{Q}{24\\varepsilon_0}$. The value $\\frac{Q}{6\\varepsilon_0}$ is for a charge at the center of the cube.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "Three very large parallel sheets carry uniform surface charge densities: $+\\sigma$ at $x = 0$, $-2\\sigma$ at $x = d$, and $+\\sigma$ at $x = 2d$. What is the electric field in the region $0 < x < d$?",
+  "options": [
+   "$\\frac{\\sigma}{\\varepsilon_0}$, in the $+x$ direction",
+   "$\\frac{\\sigma}{\\varepsilon_0}$, in the $-x$ direction",
+   "$\\frac{3\\sigma}{2\\varepsilon_0}$, in the $+x$ direction",
+   "$\\frac{2\\sigma}{\\varepsilon_0}$, in the $+x$ direction"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each sheet gives $\\frac{|\\sigma_{sheet}|}{2\\varepsilon_0}$, away from positive and toward negative. In this region the sheet at $0$ gives $+\\frac{\\sigma}{2\\varepsilon_0}$, the middle sheet gives $+\\frac{\\sigma}{\\varepsilon_0}$, and the sheet at $2d$ gives $-\\frac{\\sigma}{2\\varepsilon_0}$. The sum is $+\\frac{\\sigma}{\\varepsilon_0}$. Leaving out the far sheet gives $\\frac{3\\sigma}{2\\varepsilon_0}$, and reversing its direction gives $\\frac{2\\sigma}{\\varepsilon_0}$.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "An insulating solid sphere of radius $R$ has charge $+Q$ spread uniformly through its volume. It is surrounded by a thin concentric shell of radius $2R$ that carries charge $-3Q$. What is the ratio of the electric field magnitude at $r = \\frac{R}{2}$ to that at $r = 3R$?",
+  "options": [
+   "$\\frac{9}{2}$",
+   "$\\frac{9}{4}$",
+   "$\\frac{9}{8}$",
+   "$18$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "At $\\frac{R}{2}$ the shell has no effect and the enclosed charge is $\\frac{Q}{8}$, so $E = \\frac{k(Q/8)}{(R/2)^2} = \\frac{kQ}{2R^2}$. At $3R$ the enclosed charge is $-2Q$, so the magnitude is $\\frac{2kQ}{9R^2}$. The ratio is $\\frac{9}{4}$. Using all of $Q$ at the inner point gives $18$, and ignoring the shell at the outer point gives $\\frac{9}{2}$.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "Measurements inside a spherically symmetric insulating ball show that the electric field magnitude is proportional to $r^3$, where $r$ is the distance from the center. How does the ball's charge density depend on $r$?",
+  "options": [
+   "It is proportional to $r^3$.",
+   "It is proportional to $r^4$.",
+   "It is proportional to $r^5$.",
+   "It is proportional to $r^2$."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Gauss's law gives $Q_{enc} \\propto Er^2 \\propto r^5$. Since $\\frac{dQ_{enc}}{dr} = 4\\pi r^2\\rho$, and the derivative goes as $r^4$, the density goes as $r^2$. Check with a familiar case: uniform density gives $E \\propto r$, so the density always has one power of $r$ less than the field. The power $r^5$ describes the enclosed charge, not the density.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A point charge $+Q$ is at the center of an imaginary sphere of radius $a$. The charge is then moved to a point a distance $\\frac{a}{2}$ from the center. How do the total electric flux through the sphere and the field on its surface change?",
+  "options": [
+   "The flux decreases, because the field is no longer perpendicular.",
+   "The flux stays the same, and the field stays uniform in size.",
+   "The flux stays the same, but the field is no longer uniform in size.",
+   "The flux increases, because the charge is now closer to the surface."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The total flux depends only on the enclosed charge, which is still $Q$, so it remains $\\frac{Q}{\\varepsilon_0}$. The field at a point depends on the distance from the charge, so it is now stronger on the near side and weaker on the far side. The nearer part of the sphere does get more flux per area, but the total through the closed surface is unchanged.",
+  "domain": "electrostatics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A particle of mass $m$ and charge $-q$ moves along the $x$-axis in a region where the electric potential is $V(x) = V_0\\left(1 - \\frac{x^2}{a^2}\\right)$, with $V_0$, $a$, and $q$ all positive. It is released from rest at a point near $x = 0$. Which describes its motion?",
+  "options": [
+   "It moves away from $x = 0$, gaining speed as it goes.",
+   "It stays at rest, since $V$ has its maximum at $x = 0$.",
+   "It oscillates about $x = 0$ with $\\omega = \\sqrt{\\frac{2qV_0}{ma^2}}$.",
+   "It oscillates about $x = 0$ with $\\omega = \\sqrt{\\frac{qV_0}{ma^2}}$."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The potential energy is $U = -qV = -qV_0 + \\frac{qV_0}{a^2}x^2$, which has a minimum at $x = 0$. Comparing with $\\frac{1}{2}kx^2$ gives $k = \\frac{2qV_0}{a^2}$, so $\\omega = \\sqrt{\\frac{2qV_0}{ma^2}}$. A positive charge would be pushed away from the potential maximum, but a negative charge is pulled toward higher potential. Missing the $\\frac{1}{2}$ in $\\frac{1}{2}kx^2$ loses the factor of 2.",
+  "domain": "electric-potential",
+  "topicSlug": "physics-c-electric-potential"
+ },
+ {
+  "question": "A thin rod lies along the $x$-axis from $x = 0$ to $x = L$ and has linear charge density $\\lambda(x) = cx$, where $c$ is a positive constant. What is the electric potential at the origin, taking $V = 0$ at infinity?",
+  "options": [
+   "$kcL$",
+   "$\\frac{1}{2}kcL^2$",
+   "$\\frac{3}{4}kcL$",
+   "$\\frac{1}{2}kcL$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each piece of charge $dq = cx\\,dx$ is a distance $x$ from the origin, so $V = \\int_0^L\\frac{k(cx\\,dx)}{x} = kc\\int_0^Ldx = kcL$. Placing the whole charge $\\frac{1}{2}cL^2$ at the rod's center of charge, $\\frac{2}{3}L$, gives $\\frac{3}{4}kcL$. That shortcut fails because potential depends on $\\frac{1}{x}$, so the nearer charge counts for more.",
+  "domain": "electric-potential",
+  "topicSlug": "physics-c-electric-potential"
+ },
+ {
+  "question": "A graph of $E_x$ versus $x$ is a straight line from $0$ at $x = 0$ to $600\\text{ V/m}$ at $x = 0.20\\text{ m}$. It then stays at $600\\text{ V/m}$ out to $x = 0.50\\text{ m}$. What is $V(0.50\\text{ m}) - V(0)$?",
+  "options": [
+   "$-300\\text{ V}$",
+   "$-240\\text{ V}$",
+   "$-180\\text{ V}$",
+   "$+240\\text{ V}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The potential difference is the negative of the area under the $E_x$ graph. The triangle gives $\\frac{1}{2}(0.20)(600) = 60\\text{ V}$ and the rectangle gives $(0.30)(600) = 180\\text{ V}$, so the change is $-240\\text{ V}$. It is negative because the field points toward lower potential. The value $-300\\text{ V}$ treats the field as $600\\text{ V/m}$ the whole way.",
+  "domain": "electric-potential",
+  "topicSlug": "physics-c-electric-potential"
+ },
+ {
+  "question": "Two isolated conducting spheres of radii $R$ and $3R$ are far apart and joined by a long thin wire. Charge is placed on the system and settles. What is the ratio of the electric field just outside the smaller sphere to that just outside the larger one?",
+  "options": [
+   "$1$",
+   "$\\frac{1}{3}$",
+   "$9$",
+   "$3$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The wire makes the two potentials equal, so $\\frac{kQ_1}{R} = \\frac{kQ_2}{3R}$ and $Q_2 = 3Q_1$. At the surface of a sphere $E = \\frac{V}{\\text{radius}}$, so the sphere with one third of the radius has 3 times the field. Equal potentials do not mean equal fields. A ratio of $9$ would be correct if the charges, rather than the potentials, were equal.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A thick spherical conducting shell carries a net charge of $+2Q$. A point charge of $-3Q$ is held at the center of its hollow interior. At equilibrium, what charges are on the shell's inner and outer surfaces?",
+  "options": [
+   "$0$ on the inner surface and $+2Q$ on the outer surface",
+   "$+3Q$ on the inner surface and $-Q$ on the outer surface",
+   "$+3Q$ on the inner surface and $+2Q$ on the outer surface",
+   "$-3Q$ on the inner surface and $+5Q$ on the outer surface"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A Gaussian surface inside the metal has $E = 0$, so it encloses zero net charge. The inner surface must therefore hold $+3Q$. The shell's total is $+2Q$, which leaves $2Q - 3Q = -Q$ on the outer surface. Putting $+2Q$ on the outer surface along with $+3Q$ inside would give the shell a net charge of $+5Q$, which breaks charge conservation.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A conducting sphere of radius $a$ carries charge $+q$. It is surrounded by a concentric, neutral conducting shell with inner radius $b$ and outer radius $c$. Taking $V = 0$ at infinity, what is the potential of the inner sphere?",
+  "options": [
+   "$kq\\left(\\frac{1}{a} + \\frac{1}{b} - \\frac{1}{c}\\right)$",
+   "$kq\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$",
+   "$\\frac{kq}{a}$",
+   "$kq\\left(\\frac{1}{a} - \\frac{1}{b} + \\frac{1}{c}\\right)$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The shell has $-q$ on its inner surface and $+q$ on its outer surface. Integrating the field inward: from infinity to $c$ gives $\\frac{kq}{c}$, the metal from $c$ to $b$ adds nothing, and the gap from $b$ to $a$ adds $kq\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$. Leaving off the $\\frac{1}{c}$ term would be right only if the shell were grounded. The answer $\\frac{kq}{a}$ ignores the shell.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A conducting sphere with charge $+Q$ is inside, but not touching, a larger neutral hollow conducting shell. A wire is then connected between the sphere and the inside of the shell. After equilibrium is reached, which is true?",
+  "options": [
+   "The charge stays on the sphere, and the field between them points outward.",
+   "All of the charge is on the shell's inner surface, and the field between them is zero.",
+   "All of the charge is on the shell's outer surface, and the field between them is zero.",
+   "Each conductor holds $+\\frac{Q}{2}$, and the field between them points outward."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Once connected, the sphere and shell form a single conductor with one potential. The space between them is then a cavity with no isolated charge in it, so its field is zero and no charge can remain on the surfaces facing it. All of $+Q$ moves to the outermost surface. Splitting the charge evenly works only for identical conductors that are far apart.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A large, flat, isolated conducting slab carries total charge $Q$, spread evenly over its two faces, each of area $A$. What is the magnitude of the electric field just outside one face, far from the edges?",
+  "options": [
+   "$\\frac{Q}{2\\varepsilon_0A}$",
+   "$\\frac{2Q}{\\varepsilon_0A}$",
+   "$\\frac{Q}{\\varepsilon_0A}$",
+   "$\\frac{Q}{4\\varepsilon_0A}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each face holds $\\frac{Q}{2}$, so its surface density is $\\sigma = \\frac{Q}{2A}$. Just outside a conductor $E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{Q}{2\\varepsilon_0A}$. Using $\\sigma = \\frac{Q}{A}$ doubles the answer because it counts both faces' charge on one face. Using $\\frac{\\sigma}{2\\varepsilon_0}$ with the density of one face gives half of the correct value, because it leaves out the field from the other face.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "Two large, parallel conducting slabs of equal area face each other. Slab 1 has a net charge of $+4q$ and slab 2 has a net charge of $-2q$. Edge effects are negligible. How much charge is on the face of slab 1 that faces slab 2?",
+  "options": [
+   "$+3q$",
+   "$+4q$",
+   "$+q$",
+   "$+2q$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Let the facing surface of slab 1 hold $s$, so its outer face holds $4q - s$. Zero field inside the metal requires the facing surfaces to hold opposite charges, $s$ and $-s$, and requires the two outermost faces to hold equal charges: $4q - s = -2q + s$. Then $s = 3q$, and each outer face has $+q$. The answer $+4q$ would be right only if the net charges were equal and opposite.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A point charge $+q$ is inside a hollow cavity in a neutral, isolated conducting sphere. The charge is not at the center of the cavity, and the cavity is not at the center of the sphere. Which describes the electric field outside the sphere?",
+  "options": [
+   "It is zero, because the conductor shields the charge.",
+   "It is the same as for a charge $+q$ at the center of the sphere.",
+   "It is the same as for a charge $+q$ at its actual position.",
+   "It is strongest on the side of the sphere nearest the charge."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Charge $-q$ gathers on the cavity wall and exactly cancels the point charge's field in the metal and beyond. That leaves $+q$ on the outer surface with nothing to pull it to one side, so it spreads evenly over the sphere. The field outside is then $\\frac{kq}{r^2}$ measured from the sphere's center. The field is not zero: a conductor blocks outside fields from its cavity, but a neutral shell does not hide the charge within it.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A neutral, isolated conducting sphere of radius $R$ is placed with its center a distance $d$ from a point charge $+q$, where $d > R$. Taking $V = 0$ at infinity, what is the potential of the sphere?",
+  "options": [
+   "$\\frac{kq}{R}$",
+   "$0$",
+   "$\\frac{kq}{d - R}$",
+   "$\\frac{kq}{d}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The whole sphere is at one potential, so find it at the easiest point, the center. Every induced charge is a distance $R$ from the center, and the induced charges add up to zero, so they contribute $\\frac{k(0)}{R} = 0$. Only the point charge is left: $V = \\frac{kq}{d}$. A neutral conductor is not automatically at zero potential; that would require grounding it.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A conducting sphere of radius $R$ is connected to ground by a wire. A point charge $+q$ is held a distance $d$ from the sphere's center, where $d > R$. What is the net charge on the sphere at equilibrium?",
+  "options": [
+   "$-q$",
+   "$-\\frac{qd}{R}$",
+   "$-\\frac{qR}{d}$",
+   "$0$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Grounding makes the sphere's potential zero, including at its center. If the sphere's net charge is $Q'$, all of it is a distance $R$ from the center, so $\\frac{kq}{d} + \\frac{kQ'}{R} = 0$ and $Q' = -\\frac{qR}{d}$. The size is less than $q$ because the sphere catches only some of the point charge's field lines. A full $-q$ would appear only if the conductor completely surrounded the charge.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "An isolated, charged conductor is shaped like a pear. Point A is on its sharp end and point B is on its broad, rounded end. A small charge is moved slowly along the surface from A to B. Which statement is correct?",
+  "options": [
+   "No net work is done, because the field just outside is equal at A and B.",
+   "No net work is done, although the field just outside is stronger at A.",
+   "Net work is done, because the potential is higher at the sharp end.",
+   "Net work is done, because the field just outside is stronger at A."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The surface of a conductor at equilibrium is an equipotential, so moving a charge between any two points on it takes no net work. Charge is packed more densely where the surface curves sharply, so $E = \\frac{\\sigma}{\\varepsilon_0}$ is larger at A. Equal potential does not require equal field: the field is perpendicular to the surface at both points and does nothing along the path.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "Air breaks down when the electric field reaches about $3.0\\times10^6\\text{ N/C}$. What is the greatest charge that an isolated conducting sphere of radius $0.15\\text{ m}$ can hold in air? ($k = 9.0\\times10^9\\text{ N·m}^2\\text{/C}^2$)",
+  "options": [
+   "$7.5\\ \\mu\\text{C}$",
+   "$1.1\\ \\mu\\text{C}$",
+   "$15\\ \\mu\\text{C}$",
+   "$50\\ \\mu\\text{C}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The field is strongest at the surface, where $E = \\frac{kQ}{R^2}$. So $Q = \\frac{ER^2}{k} = \\frac{(3.0\\times10^6)(0.15)^2}{9.0\\times10^9} = 7.5\\times10^{-6}\\text{ C}$. Using $R$ instead of $R^2$, as in the formula for potential, gives $50\\ \\mu\\text{C}$.",
+  "domain": "capacitors-dielectrics",
+  "topicSlug": "physics-c-gauss-law"
+ },
+ {
+  "question": "A battery with internal resistance $r$ is connected to a single external resistor. The resistor dissipates the same power when its resistance is $1.0\\ \\Omega$ as when it is $9.0\\ \\Omega$. What is $r$?",
+  "options": [
+   "$5.0\\ \\Omega$",
+   "$4.0\\ \\Omega$",
+   "$8.0\\ \\Omega$",
+   "$3.0\\ \\Omega$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The external power is $P = \\frac{\\varepsilon^2R}{(R + r)^2}$. Setting the two cases equal gives $\\frac{1}{(1 + r)^2} = \\frac{9}{(9 + r)^2}$. Taking the square root, $9 + r = 3(1 + r)$, so $r = 3.0\\ \\Omega$. In general $r = \\sqrt{R_1R_2}$, the geometric mean. The ordinary average, $5.0\\ \\Omega$, does not make the two powers equal.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-dc-circuits"
+ },
+ {
+  "question": "A cylindrical rod of length $L$ and cross-sectional area $A$ has a resistivity that varies along its length as $\\rho(x) = \\rho_0\\left(1 + \\frac{x}{L}\\right)$. A steady current $I$ flows from $x = 0$ to $x = L$. What is the power dissipated in the rod?",
+  "options": [
+   "$\\frac{I^2\\rho_0L}{A}$",
+   "$\\frac{2I^2\\rho_0L}{3A}$",
+   "$\\frac{3I^2\\rho_0L}{2A}$",
+   "$\\frac{2I^2\\rho_0L}{A}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Thin slices of the rod are in series, so $R = \\int_0^L\\frac{\\rho(x)}{A}\\,dx = \\frac{\\rho_0}{A}\\left(L + \\frac{L}{2}\\right) = \\frac{3\\rho_0L}{2A}$. The same current passes through every slice, so $P = I^2R$. Using the resistivity at just one end gives a factor of $1$ or $2$ instead of $\\frac{3}{2}$. The factor $\\frac{2}{3}$ comes from adding slices as if they were in parallel.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-dc-circuits"
+ },
+ {
+  "question": "A charged capacitor discharges through a resistor with time constant $\\tau$. How long does it take for the **energy** stored in the capacitor to fall to half of its initial value?",
+  "options": [
+   "$\\frac{1}{2}\\tau$",
+   "$\\tau\\ln 2$",
+   "$2\\tau\\ln 2$",
+   "$\\frac{1}{2}\\tau\\ln 2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The charge decays as $e^{-t/\\tau}$, and $U = \\frac{q^2}{2C}$, so the energy decays as $e^{-2t/\\tau}$. Setting this equal to $\\frac{1}{2}$ gives $t = \\frac{1}{2}\\tau\\ln 2 \\approx 0.35\\tau$. The value $\\tau\\ln 2$ is the time for the **charge** to halve, and by then only one fourth of the energy is left.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "An uncharged capacitor $C$ is connected in series with a resistor $R$ and an ideal battery at $t = 0$. At what time is energy being stored in the capacitor at the greatest rate?",
+  "options": [
+   "$t = 0$",
+   "$t = \\frac{1}{2}RC\\ln 2$",
+   "$t = RC\\ln 2$",
+   "$t = RC$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The rate is $P = IV_C = \\frac{\\varepsilon - V_C}{R}V_C$, a downward parabola in $V_C$ that peaks at $V_C = \\frac{\\varepsilon}{2}$. The capacitor reaches half of the battery voltage when $e^{-t/RC} = \\frac{1}{2}$, so $t = RC\\ln 2$. The current is greatest at $t = 0$, but the capacitor's voltage is zero then, so no energy is being stored at that instant.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "An uncharged capacitor is charged fully by an ideal battery through a resistor $R$. The experiment is repeated with the same battery and capacitor but a resistor of $2R$. How does the total energy dissipated in the resistor compare, and how does the charging time compare?",
+  "options": [
+   "The energy is the same, and charging takes twice as long.",
+   "The energy is halved, and charging takes twice as long.",
+   "The energy is the same, and charging takes the same time.",
+   "The energy doubles, and charging takes twice as long."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The battery moves charge $C\\varepsilon$ and supplies $C\\varepsilon^2$. The capacitor keeps $\\frac{1}{2}C\\varepsilon^2$, so the resistor always turns the other $\\frac{1}{2}C\\varepsilon^2$ into heat, whatever $R$ is. With $2R$ the current starts half as large but lasts twice as long, since $\\tau = RC$ doubles. Expecting more heat from more resistance ignores the smaller current.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "A battery is in series with a switch, a resistor $R$, and a parallel combination of a resistor $2R$ and a capacitor $C$. The switch has been closed for a long time. It is then opened. With what time constant does the capacitor discharge?",
+  "options": [
+   "$3RC$",
+   "$2RC$",
+   "$\\frac{2}{3}RC$",
+   "$RC$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "With the switch open, no current can pass through the battery or the resistor $R$. The only loop left is the capacitor with the resistor $2R$, so $\\tau = 2RC$. The value $\\frac{2}{3}RC$ is the time constant for **charging** with the switch closed, when the capacitor sees both resistors in parallel. The value $3RC$ wrongly includes the disconnected resistor.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "A capacitor discharges through a $0.80\\text{ M}\\Omega$ resistor. A graph of the natural log of the current versus time is a straight line with slope $-0.25\\text{ s}^{-1}$. What is the capacitance?",
+  "options": [
+   "$3.5\\ \\mu\\text{F}$",
+   "$5.0\\ \\mu\\text{F}$",
+   "$0.31\\ \\mu\\text{F}$",
+   "$3.2\\ \\mu\\text{F}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Since $I = I_0e^{-t/RC}$, $\\ln I = \\ln I_0 - \\frac{t}{RC}$, so the slope is $-\\frac{1}{RC}$. Then $RC = 4.0\\text{ s}$ and $C = \\frac{4.0}{8.0\\times10^5} = 5.0\\times10^{-6}\\text{ F}$. Treating the slope itself as the time constant gives $0.31\\ \\mu\\text{F}$, and bringing in an extra $\\ln 2$ gives $3.5\\ \\mu\\text{F}$.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "The material between the plates of a capacitor (plate area $A$, separation $d$) has dielectric constant $\\kappa$ and a large but finite resistivity $\\rho$, so charge slowly leaks through it. The charged capacitor is disconnected from its battery. What is the time constant for the charge to leak away?",
+  "options": [
+   "$\\rho\\kappa\\varepsilon_0$",
+   "$\\frac{\\rho\\kappa\\varepsilon_0A}{d}$",
+   "$\\frac{\\rho}{\\kappa\\varepsilon_0}$",
+   "$\\frac{\\rho\\kappa\\varepsilon_0d^2}{A^2}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The material is both the dielectric, with $C = \\frac{\\kappa\\varepsilon_0A}{d}$, and a resistor, with $R = \\frac{\\rho d}{A}$. Their product is $RC = \\rho\\kappa\\varepsilon_0$, and the geometry cancels. A capacitor with larger plates holds more charge but leaks in proportion, so $A$ and $d$ do not belong in the answer.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "A capacitor of capacitance $C$ holds charge $Q_0$. At $t = 0$ it is connected through a resistor $R$ to an uncharged capacitor of capacitance $2C$, forming a single loop. What is the time constant for the current in the loop?",
+  "options": [
+   "$2RC$",
+   "$\\frac{3}{2}RC$",
+   "$3RC$",
+   "$\\frac{2}{3}RC$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "If $q$ is the charge moved, the loop rule gives $\\frac{Q_0 - q}{C} - \\frac{q}{2C} = R\\frac{dq}{dt}$. The coefficient of $q$ is $\\frac{1}{C} + \\frac{1}{2C} = \\frac{3}{2C}$, so $\\tau = \\frac{2}{3}RC$. Around the single loop the capacitors act as if they were in series, with equivalent capacitance $\\frac{2}{3}C$. Adding them as parallel capacitors gives $3RC$.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "The current charging a capacitor is $I(t) = (6.0\\text{ mA})e^{-t/\\tau}$, with $\\tau = 2.0\\text{ s}$. How much charge reaches the capacitor during the first $2.0\\text{ s}$?",
+  "options": [
+   "$3.8\\text{ mC}$",
+   "$12\\text{ mC}$",
+   "$7.6\\text{ mC}$",
+   "$4.4\\text{ mC}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Charge is the integral of current: $\\int_0^\\tau I_0e^{-t/\\tau}\\,dt = I_0\\tau(1 - e^{-1}) = (12\\text{ mC})(0.632) = 7.6\\text{ mC}$. The value $12\\text{ mC}$ treats the current as constant at its starting value, and it is also the total charge after a very long time. The value $4.4\\text{ mC}$ is the charge that is still to come.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "Two RC circuits are charged by identical batteries. On a graph of capacitor charge versus time, the curve for circuit 2 has the same initial slope as the curve for circuit 1, but it levels off at twice the charge. How do the resistances and capacitances compare?",
+  "options": [
+   "$R_2 = R_1$ and $C_2 = 2C_1$",
+   "$R_2 = 2R_1$ and $C_2 = 2C_1$",
+   "$R_2 = \\frac{1}{2}R_1$ and $C_2 = 2C_1$",
+   "$R_2 = 2R_1$ and $C_2 = C_1$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The initial slope of the charge graph is the starting current, $\\frac{\\varepsilon}{R}$, so equal slopes mean equal resistances. The final charge is $C\\varepsilon$, so twice the charge means twice the capacitance. Circuit 2 also has twice the time constant. That tempts some students to change $R$, but a larger $R$ would have made the initial slope smaller.",
+  "domain": "circuits",
+  "topicSlug": "physics-c-rc-circuits"
+ },
+ {
+  "question": "A wire is bent into a semicircle of radius $R$ and carries current $I$. It lies in a plane perpendicular to a uniform magnetic field $B$. What is the magnitude of the net magnetic force on the curved wire?",
+  "options": [
+   "$\\pi IRB$",
+   "$2IRB$",
+   "$IRB$",
+   "$0$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In a uniform field, $\\vec{F} = I\\left(\\int d\\vec{l}\\right)\\times\\vec{B}$, so only the straight-line displacement from one end to the other matters. For a semicircle that is the diameter, $2R$, which gives $2IRB$. Using the arc length $\\pi R$ ignores that the forces on different pieces point in different directions and partly cancel. The net force would be zero only for a closed loop.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "A straight wire lies along the $x$-axis from $x = 0$ to $x = L$ and carries current $I$ in the $+x$ direction. The magnetic field is $\\vec{B} = B_0\\frac{x^2}{L^2}\\hat{z}$. What is the magnetic force on the wire?",
+  "options": [
+   "$\\frac{1}{2}IB_0L$, in the $-y$ direction",
+   "$IB_0L$, in the $-y$ direction",
+   "$\\frac{1}{3}IB_0L$, in the $-y$ direction",
+   "$\\frac{1}{3}IB_0L$, in the $+y$ direction"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Integrate $dF = IB\\,dx$: $F = \\frac{IB_0}{L^2}\\int_0^Lx^2\\,dx = \\frac{1}{3}IB_0L$. The direction is $\\hat{x}\\times\\hat{z} = -\\hat{y}$. Using the average of the two end values of the field gives $\\frac{1}{2}$, which would be right only if $B$ rose linearly. Reversing the order of the cross product gives the wrong sign.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "A flat 50-turn coil of area $0.020\\text{ m}^2$ carries $0.40\\text{ A}$ in a uniform $0.50\\text{ T}$ magnetic field. The coil's magnetic moment starts out aligned with the field. How much work must an external agent do to turn it slowly until its moment points opposite to the field?",
+  "options": [
+   "$0\\text{ J}$",
+   "$0.63\\text{ J}$",
+   "$0.20\\text{ J}$",
+   "$0.40\\text{ J}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The magnetic moment is $\\mu = NIA = 50(0.40)(0.020) = 0.40\\text{ A·m}^2$. The torque $\\mu B\\sin\\theta$ changes with angle, so $W = \\int_0^\\pi\\mu B\\sin\\theta\\,d\\theta = 2\\mu B = 0.40\\text{ J}$. Multiplying the maximum torque $0.20\\text{ N·m}$ by $\\pi$ gives $0.63\\text{ J}$, which is too large because the torque is smaller at most angles. The value $0.20\\text{ J}$ covers only a quarter turn.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "A particle of mass $m$ and charge $q$ enters a uniform magnetic field $B$ with speed $v$, at an angle $\\theta$ to the field. How far does it travel along the field direction during one full turn of its helical path?",
+  "options": [
+   "$\\frac{mv\\cos\\theta}{qB}$",
+   "$\\frac{2\\pi mv\\sin\\theta}{qB}$",
+   "$\\frac{2\\pi mv\\cos\\theta}{qB}$",
+   "$\\frac{2\\pi mv}{qB}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The velocity component along the field, $v\\cos\\theta$, is not affected by the magnetic force. One turn takes $T = \\frac{2\\pi m}{qB}$, which does not depend on speed or angle. The distance is $v\\cos\\theta\\cdot T$. The expression with $\\sin\\theta$ is the circumference of the circular part of the motion, not the advance along the field.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "A conducting rod of mass $m$ rests on two parallel, frictionless rails a distance $L$ apart. The rails are tilted at angle $\\theta$ to the horizontal, and the rod is level and perpendicular to them. A uniform magnetic field $B$ points vertically. What current in the rod keeps it at rest?",
+  "options": [
+   "$\\frac{mg\\tan\\theta}{BL}$",
+   "$\\frac{mg}{BL\\tan\\theta}$",
+   "$\\frac{mg\\cos\\theta}{BL}$",
+   "$\\frac{mg\\sin\\theta}{BL}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The field is vertical and the rod is horizontal, so the magnetic force $BIL$ is horizontal. Its component along the rails is $BIL\\cos\\theta$, which must balance $mg\\sin\\theta$. So $I = \\frac{mg\\tan\\theta}{BL}$. The answer with $\\sin\\theta$ assumes the magnetic force points along the rails, which would happen only if the field were perpendicular to the plane of the rails.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "Ions of mass $m$ and charge $q$ are accelerated from rest through a potential difference $V$. They then move in a circle of radius $r$ in a uniform field $B$, perpendicular to their velocity. Students vary $V$ and plot $r^2$ against $V$. The slope of the line is $s$. What is $\\frac{q}{m}$?",
+  "options": [
+   "$\\frac{2}{sB}$",
+   "$\\frac{2}{sB^2}$",
+   "$\\frac{sB^2}{2}$",
+   "$\\frac{1}{2sB^2}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Energy gives $v^2 = \\frac{2qV}{m}$, and $r = \\frac{mv}{qB}$ gives $r^2 = \\frac{m^2v^2}{q^2B^2} = \\frac{2m}{qB^2}V$. So $s = \\frac{2m}{qB^2}$, which rearranges to $\\frac{q}{m} = \\frac{2}{sB^2}$. The expression $\\frac{sB^2}{2}$ is the mass-to-charge ratio, the reciprocal of what is asked.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-forces"
+ },
+ {
+  "question": "A long straight wire of radius $R$ carries current with density $J(r) = cr$, where $c$ is a positive constant and $r$ is the distance from the axis. What is the magnetic field magnitude at a point inside the wire?",
+  "options": [
+   "$\\frac{1}{2}\\mu_0cr^2$",
+   "$\\frac{\\mu_0cR^3}{3r}$",
+   "$\\frac{1}{2}\\mu_0cr$",
+   "$\\frac{1}{3}\\mu_0cr^2$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The enclosed current is $\\int_0^rcr'(2\\pi r')\\,dr' = \\frac{2}{3}\\pi cr^3$. Ampere's law, $B(2\\pi r) = \\mu_0\\left(\\frac{2}{3}\\pi cr^3\\right)$, gives $B = \\frac{1}{3}\\mu_0cr^2$. Multiplying the local density $cr$ by the area $\\pi r^2$ instead of integrating gives $\\frac{1}{2}\\mu_0cr^2$. The form $\\frac{\\mu_0cR^3}{3r}$ is the field outside the wire.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-field-sources"
+ },
+ {
+  "question": "A closed loop carries current $I$. It consists of two quarter-circle arcs with the same center, of radii $a$ and $b$ ($a < b$), joined by two straight segments that lie along radii. What is the magnitude of the magnetic field at the common center?",
+  "options": [
+   "$\\frac{\\mu_0I}{2}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$",
+   "$\\frac{\\mu_0I}{4}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$",
+   "$\\frac{\\mu_0I}{8}\\left(\\frac{1}{a} + \\frac{1}{b}\\right)$",
+   "$\\frac{\\mu_0I}{8}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A full circle gives $\\frac{\\mu_0I}{2R}$ at its center, so a quarter arc gives $\\frac{\\mu_0I}{8R}$. The radial segments point straight at the center, so $d\\vec{l}\\times\\hat{r} = 0$ and they add nothing. Around the closed loop, the current in the outer arc circulates opposite to that in the inner arc, so the two fields subtract. Adding them would require both arcs to circulate the same way.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-field-sources"
+ },
+ {
+  "question": "Three long parallel wires pass through three corners of a square with sides of length $a$, perpendicular to the plane of the square. Each carries current $I$ into the page. What is the magnitude of the magnetic field at the empty corner?",
+  "options": [
+   "$\\frac{\\mu_0I}{\\sqrt{2}\\,\\pi a}$",
+   "$\\frac{3\\mu_0I}{2\\sqrt{2}\\,\\pi a}$",
+   "$\\frac{3\\mu_0I}{2\\pi a}$",
+   "$\\frac{\\mu_0I}{2\\sqrt{2}\\,\\pi a}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Let $B_1 = \\frac{\\mu_0I}{2\\pi a}$ be the field from each adjacent wire. Those two fields are perpendicular, so they combine to $\\sqrt{2}B_1$. The diagonal wire is $\\sqrt{2}a$ away and gives $\\frac{B_1}{\\sqrt{2}}$ in the same direction as that combination. The total is $\\left(\\sqrt{2} + \\frac{1}{\\sqrt{2}}\\right)B_1 = \\frac{3}{\\sqrt{2}}B_1$. Adding three equal fields as plain numbers gives $\\frac{3\\mu_0I}{2\\pi a}$.",
+  "domain": "magnetism-em-induction",
+  "topicSlug": "physics-c-magnetic-field-sources"
+ },
+ {
+  "question": "A parallel-plate capacitor with circular plates of radius $R$ is being charged by a steady current $I$. Edge effects are negligible. What is the magnetic field magnitude between the plates, at a distance $\\frac{R}{2}$ from the central axis?",
+  "options": [
+   "$\\frac{\\mu_0I}{\\pi R}$",
+   "$0$",
+   "$\\frac{\\mu_0I}{4\\pi R}$",
+   "$\\frac{\\mu_0I}{2\\pi R}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The changing electric flux between the plates acts like a displacement current that totals $I$ spread evenly over the plate area. A circle of radius $\\frac{R}{2}$ encloses $\\frac{1}{4}$ of it. Then $B\\cdot2\\pi\\frac{R}{2} = \\mu_0\\frac{I}{4}$ gives $B = \\frac{\\mu_0I}{4\\pi R}$. Using all of $I$ inside the small circle gives $\\frac{\\mu_0I}{\\pi R}$. The field is not zero, even though no charge crosses the gap.",
+  "domain": "em-induction",
+  "topicSlug": "physics-c-maxwell-equations"
+ },
+ {
+  "question": "The plates of an air-filled parallel-plate capacitor have area $0.020\\text{ m}^2$ and are $1.0\\text{ mm}$ apart. The potential difference between them increases at $5.0\\times10^4\\text{ V/s}$. What is the displacement current between the plates? ($\\varepsilon_0 = 8.85\\times10^{-12}\\text{ C}^2\\text{/(N·m}^2\\text{)}$)",
+  "options": [
+   "$8.9\\times10^{-6}\\text{ A}$",
+   "$1.8\\times10^{-10}\\text{ A}$",
+   "$8.9\\times10^{-9}\\text{ A}$",
+   "$0\\text{ A}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The displacement current is $\\varepsilon_0\\frac{d\\Phi_E}{dt}$. With $E = \\frac{V}{d}$, this is $\\frac{\\varepsilon_0A}{d}\\frac{dV}{dt} = (1.77\\times10^{-10})(5.0\\times10^4) = 8.9\\times10^{-6}\\text{ A}$, equal to the current in the wires. Leaving out the plate separation gives $8.9\\times10^{-9}\\text{ A}$. It is not zero: no charge crosses the gap, but the electric flux there is changing.",
+  "domain": "em-induction",
+  "topicSlug": "physics-c-maxwell-equations"
+ }
+]

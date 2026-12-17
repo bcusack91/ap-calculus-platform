@@ -1,6 +1,8 @@
 import { microQuestionPool } from '@/data/exit-quizzes/ap-microeconomics'
 import { AP_MICRO_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-microeconomics-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-microeconomics.json'
 
 /**
  * The 6 units of the AP Microeconomics CED. Demand, supply and market
@@ -27,5 +29,5 @@ export const AP_MICRO_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Microeconomics',
   unitTestRoute: '/ap-micro-unit-tests',
   units: AP_MICRO_UNITS,
-  pool: [...assignUnits(microQuestionPool, AP_MICRO_UNIT_ASSIGNMENT), ...AP_MICRO_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(microQuestionPool, AP_MICRO_UNIT_ASSIGNMENT), ...AP_MICRO_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

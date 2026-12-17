@@ -1,0 +1,386 @@
+{
+ "integration-by-parts-calcbc": {
+  "title": "Integration by parts",
+  "lessons": [
+   "integration-by-parts-calcbc",
+   "advanced-integration-calcbc"
+  ],
+  "points": [
+   "$\\int u\\,dv = uv - \\int v\\,du$. Pick $u$ in this order: logs, inverse trig, powers of $x$, trig, exponentials. Everything else is $dv$.",
+   "For $\\ln x$ or $\\arctan x$ alone, use $dv = dx$.",
+   "$x^n$ times $e^{kx}$, sine or cosine: repeat $n$ times. A table of derivatives and integrals with signs $+, -, +$ is fastest.",
+   "$e^x$ times sine or cosine: do it twice, then solve for the integral that comes back.",
+   "Definite: put limits on the $uv$ part too."
+  ],
+  "example": {
+   "problem": "Evaluate $\\int_0^{\\pi} x\\cos\\left(\\frac{x}{2}\\right)dx$.",
+   "solution": "Let $u = x$ and $dv = \\cos\\frac{x}{2}\\,dx$, so $du = dx$ and $v = 2\\sin\\frac{x}{2}$. Then $\\left[2x\\sin\\frac{x}{2}\\right]_0^{\\pi} - \\int_0^{\\pi} 2\\sin\\frac{x}{2}\\,dx = 2\\pi + \\left[4\\cos\\frac{x}{2}\\right]_0^{\\pi}$. That is $2\\pi + 0 - 4 = 2\\pi - 4$."
+  },
+  "watchOut": "Watch the constant and the sign when you integrate $dv$. For $\\sin(3x)$, $v = -\\frac13\\cos(3x)$. Take the derivative of your answer to check it."
+ },
+ "partial-fractions-calcbc": {
+  "title": "Partial fractions",
+  "lessons": [
+   "partial-fractions-calcbc",
+   "advanced-integration-calcbc"
+  ],
+  "points": [
+   "Use this when the bottom factors into different linear factors: $\\frac{N(x)}{(x-a)(x-b)} = \\frac{A}{x-a} + \\frac{B}{x-b}$.",
+   "To find $A$, cover $(x-a)$ in the original fraction and plug $a$ into the rest. Do the same for $B$.",
+   "Each piece integrates to a log: $A\\ln|x-a| + B\\ln|x-b| + C$.",
+   "If the top has degree at least as big as the bottom, do long division first.",
+   "First check whether the top is the derivative of the bottom. If so, it is just $\\ln|\\text{bottom}|$."
+  ],
+  "example": {
+   "problem": "Evaluate $\\int \\frac{x + 13}{(x - 2)(x + 3)}\\,dx$.",
+   "solution": "Cover-up: at $x = 2$, $A = \\frac{15}{5} = 3$. At $x = -3$, $B = \\frac{10}{-5} = -2$. So the integral is $\\int \\left(\\frac{3}{x-2} - \\frac{2}{x+3}\\right)dx = 3\\ln|x - 2| - 2\\ln|x + 3| + C$."
+  },
+  "watchOut": "Match each constant to its own factor. The number you plug in is the zero of the factor, so $(x + 3)$ uses $x = -3$, not $3$."
+ },
+ "improper-integrals-calcbc": {
+  "title": "Improper integrals",
+  "lessons": [
+   "improper-integrals-calcbc",
+   "integration-by-parts-calcbc"
+  ],
+  "points": [
+   "An integral is improper if a limit is infinite or the function blows up somewhere on the interval.",
+   "Replace the bad endpoint with a letter, integrate, then take the limit. Finite means it converges.",
+   "$\\int_1^{\\infty}\\frac{1}{x^p}\\,dx$ converges only for $p > 1$. $\\int_0^1\\frac{1}{x^p}\\,dx$ converges only for $p < 1$.",
+   "If the trouble is inside the interval, split there. Both parts must converge.",
+   "Useful limits: $e^{-x} \\to 0$, $\\frac{\\ln x}{x} \\to 0$, $\\arctan x \\to \\frac{\\pi}{2}$."
+  ],
+  "example": {
+   "problem": "Evaluate $\\int_3^{\\infty} \\frac{1}{x^2 + 9}\\,dx$ or show it diverges.",
+   "solution": "Write $\\lim_{b \\to \\infty}\\int_3^b \\frac{dx}{x^2+9} = \\lim_{b \\to \\infty}\\frac13\\left[\\arctan\\frac{x}{3}\\right]_3^b$. As $b \\to \\infty$, $\\arctan\\frac{b}{3} \\to \\frac{\\pi}{2}$. At $x = 3$, $\\arctan 1 = \\frac{\\pi}{4}$. The value is $\\frac13\\left(\\frac{\\pi}{2} - \\frac{\\pi}{4}\\right) = \\frac{\\pi}{12}$, so it converges."
+  },
+  "watchOut": "A function that goes to $0$ does not always have a finite integral. $\\frac{1}{x}$ and $\\frac{1}{\\sqrt{x}}$ both go to $0$, but their integrals to infinity diverge."
+ },
+ "advanced-integration-calcbc": {
+  "title": "Choosing an integration method",
+  "lessons": [
+   "advanced-integration-calcbc",
+   "integration-by-parts-calcbc",
+   "partial-fractions-calcbc"
+  ],
+  "points": [
+   "Look for $u$-substitution first: is the derivative of the inside also there? If the top is the derivative of the bottom, the answer is a log.",
+   "Bottom does not factor, like $x^2+6x+13$: complete the square and use $\\frac1a\\arctan\\frac{u}{a}$. With $\\sqrt{a^2-u^2}$, use $\\arcsin\\frac{u}{a}$.",
+   "Bottom factors: partial fractions. Top degree too big: divide first.",
+   "Unrelated product such as $x\\sin(3x)$: integration by parts.",
+   "$x^3e^{x^2}$ needs a substitution, then parts."
+  ],
+  "example": {
+   "problem": "Evaluate $\\int \\frac{x + 3}{x^2 + 4}\\,dx$.",
+   "solution": "Split it: $\\int \\frac{x}{x^2+4}\\,dx + \\int \\frac{3}{x^2+4}\\,dx$. The first uses $u = x^2 + 4$ and gives $\\frac12\\ln(x^2+4)$. The second is an arctangent with $a = 2$ and gives $\\frac32\\arctan\\frac{x}{2}$. Add $+C$."
+  },
+  "watchOut": "$\\int \\frac{1}{x^2+4}\\,dx$ is not $\\ln(x^2+4)$. You get a log only when the derivative of the bottom is on top. With just a constant on top, think arctangent."
+ },
+ "bc-exam-strategies-calcbc": {
+  "title": "BC exam formulas and strategy",
+  "lessons": [
+   "bc-exam-strategies-calcbc",
+   "review-connections-calcbc",
+   "convergence-tests-summary-calcbc"
+  ],
+  "points": [
+   "Parts: $\\int u\\,dv = uv - \\int v\\,du$. Euler: new $y$ = old $y$ + $h$(slope). Logistic $kP\\left(1 - \\frac{P}{M}\\right)$ has carrying capacity $M$.",
+   "Parametric: speed is $\\sqrt{(x')^2 + (y')^2}$, and $\\frac{d^2y}{dx^2}$ is the $t$-derivative of $\\frac{dy}{dx}$ divided by $\\frac{dx}{dt}$.",
+   "Polar area: $\\frac12\\int r^2\\,d\\theta$.",
+   "Series: name the test and show its conditions. Use the Ratio Test for the radius, then test both endpoints.",
+   "Alternating error is at most the first term left out."
+  ],
+  "example": {
+   "problem": "Find the interval of convergence of $\\sum_{n=1}^{\\infty} \\frac{(x-2)^n}{n \\cdot 5^n}$.",
+   "solution": "Ratio Test: $\\left|\\frac{x-2}{5}\\right| < 1$, so $-3 < x < 7$. At $x = 7$ the series is $\\sum \\frac1n$, which diverges. At $x = -3$ it is $\\sum \\frac{(-1)^n}{n}$, which converges by the Alternating Series Test. The interval is $[-3, 7)$."
+  },
+  "watchOut": "Never leave the endpoints untested. The Ratio Test gives $1$ there and tells you nothing, so plug in each endpoint and use another test."
+ },
+ "review-connections-calcbc": {
+  "title": "Connecting BC topics",
+  "lessons": [
+   "review-connections-calcbc",
+   "bc-exam-strategies-calcbc",
+   "taylor-maclaurin-series-calcbc"
+  ],
+  "points": [
+   "Arc length of $y = f(x)$ is $\\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$.",
+   "If $\\frac{dy}{dx} = g(x)$ has no simple antiderivative, write $y(b) = y(a) + \\int_a^b g(t)\\,dt$.",
+   "Parametric: $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt}$. To get the path, solve for $t$ and substitute.",
+   "Polar to rectangular: multiply by $r$ and use $r^2 = x^2 + y^2$, $x = r\\cos\\theta$, $y = r\\sin\\theta$.",
+   "Differentiate or integrate a known series term by term to get a new one, or match a sum to $e^x$, $\\sin x$ or $\\cos x$."
+  ],
+  "example": {
+   "problem": "Find the $x^6$ term of the Maclaurin series for $g(x) = \\int_0^x t e^{t^2}\\,dt$.",
+   "solution": "Start with $e^{u} = 1 + u + \\frac{u^2}{2} + \\cdots$ and $u = t^2$: $e^{t^2} = 1 + t^2 + \\frac{t^4}{2} + \\cdots$. Multiply by $t$: $t + t^3 + \\frac{t^5}{2} + \\cdots$. Integrate: the $\\frac{t^5}{2}$ term becomes $\\frac{x^6}{12}$."
+  },
+  "watchOut": "In parametric problems, $\\frac{dy}{dx}$ is $\\frac{dy}{dt}$ over $\\frac{dx}{dt}$, not just $\\frac{dy}{dt}$. Both derivatives are always needed."
+ },
+ "euler-method-advanced-calcbc": {
+  "title": "Euler's method",
+  "lessons": [
+   "euler-method-advanced-calcbc",
+   "differential-equations-calcab"
+  ],
+  "points": [
+   "Each step: $y_{\\text{new}} = y_{\\text{old}} + h \\cdot (\\text{slope at the old point})$, and $x$ goes up by $h$.",
+   "The number of steps is (end $x$ minus start $x$) divided by $h$. Keep a table with $x$, $y$, slope, and change in $y$.",
+   "Recompute the slope at every new point.",
+   "Every step follows a tangent line. Solution concave up: the estimate is too small. Concave down: too big.",
+   "A smaller $h$ is more accurate but takes more steps."
+  ],
+  "example": {
+   "problem": "Use Euler's method with $h = 0.5$ to estimate $y(1)$ if $\\frac{dy}{dx} = x + 2y$ and $y(0) = 1$.",
+   "solution": "Step 1: at $(0, 1)$ the slope is $0 + 2 = 2$. New $y = 1 + 0.5(2) = 2$. Step 2: at $(0.5, 2)$ the slope is $0.5 + 4 = 4.5$. New $y = 2 + 0.5(4.5) = 4.25$. So $y(1) \\approx 4.25$."
+  },
+  "watchOut": "Use the old point for the slope, not the new $x$ with the old $y$. And multiply the slope by $h$ before you add it."
+ },
+ "logistic-models-calcbc": {
+  "title": "Logistic growth",
+  "lessons": [
+   "logistic-models-calcbc",
+   "differential-equations-calcab"
+  ],
+  "points": [
+   "$\\frac{dP}{dt} = kP\\left(1 - \\frac{P}{L}\\right)$, with carrying capacity $L$. For any $P(0) > 0$, $P \\to L$.",
+   "If it is written $aP - bP^2$, set it to $0$: $L = \\frac{a}{b}$.",
+   "Growth is fastest at $P = \\frac{L}{2}$, which is the inflection point. Plug $\\frac{L}{2}$ in to get the maximum rate.",
+   "If $P > L$, the population falls toward $L$. If $P$ is tiny, growth is nearly exponential.",
+   "Solution: $P = \\frac{L}{1 + Ce^{-kt}}$ with $C = \\frac{L - P_0}{P_0}$."
+  ],
+  "example": {
+   "problem": "For $\\frac{dP}{dt} = 0.6P - 0.0015P^2$ with $P(0) = 100$, find the limit of $P$, the population when it grows fastest, and the maximum growth rate.",
+   "solution": "Factor: $P(0.6 - 0.0015P) = 0$ gives $L = \\frac{0.6}{0.0015} = 400$, so $P \\to 400$. Growth is fastest at $P = 200$. The rate there is $0.6(200) - 0.0015(200)^2 = 120 - 60 = 60$ per unit time."
+  },
+  "watchOut": "\"Fastest growth\" asks for $P = \\frac{L}{2}$, not $L$. At $P = L$ the growth rate is $0$."
+ },
+ "arc-length-surface-area-calcbc": {
+  "title": "Arc length",
+  "lessons": [
+   "arc-length-surface-area-calcbc",
+   "parametric-curves-calculus-calcbc"
+  ],
+  "points": [
+   "$y = f(x)$: $L = \\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$. For $x = g(y)$, use $\\int \\sqrt{1 + [g'(y)]^2}\\,dy$ with $y$ limits.",
+   "Parametric: $L = \\int \\sqrt{[x'(t)]^2 + [y'(t)]^2}\\,dt$. The same integral gives distance traveled.",
+   "By hand, look for a perfect square under the root, or factor out $t^2$ and substitute.",
+   "$\\sqrt{t^2} = |t|$, so split the integral if $t$ goes through $0$.",
+   "To recover a curve from its length integral, match what is under the root."
+  ],
+  "example": {
+   "problem": "Find the length of $x = 3t^2$, $y = 2t^3$ for $0 \\le t \\le \\sqrt{8}$.",
+   "solution": "$x' = 6t$ and $y' = 6t^2$, so $\\sqrt{36t^2 + 36t^4} = 6t\\sqrt{1 + t^2}$. Let $u = 1 + t^2$, $du = 2t\\,dt$, with $u$ from $1$ to $9$. $L = 3\\int_1^9 \\sqrt{u}\\,du = \\left[2u^{3/2}\\right]_1^9 = 54 - 2 = 52$."
+  },
+  "watchOut": "$\\sqrt{1 + [f'(x)]^2}$ is not $1 + f'(x)$. You can drop the root only when everything under it is a perfect square."
+ },
+ "parametric-curves-calculus-calcbc": {
+  "title": "Parametric curves",
+  "lessons": [
+   "parametric-curves-calculus-calcbc",
+   "arc-length-surface-area-calcbc"
+  ],
+  "points": [
+   "Slope: $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt}$.",
+   "Second derivative: differentiate $\\frac{dy}{dx}$ with respect to $t$, then divide by $\\frac{dx}{dt}$ again.",
+   "Horizontal tangent: $\\frac{dy}{dt} = 0$ and $\\frac{dx}{dt} \\ne 0$. Vertical tangent: the reverse.",
+   "Eliminate $t$ with algebra or an identity. $x = h + a\\cos t$, $y = k + b\\sin t$ is an ellipse centered at $(h, k)$.",
+   "New position is old position plus $\\int x'(t)\\,dt$ and $\\int y'(t)\\,dt$."
+  ],
+  "example": {
+   "problem": "For $x = t^2 + 3$, $y = t^4 - 2t$, find $\\frac{d^2y}{dx^2}$ at $t = 1$.",
+   "solution": "$\\frac{dy}{dx} = \\frac{4t^3 - 2}{2t} = 2t^2 - \\frac1t$. Its $t$-derivative is $4t + \\frac{1}{t^2}$. Divide by $\\frac{dx}{dt} = 2t$: $\\frac{4t + 1/t^2}{2t}$. At $t = 1$ this is $\\frac{5}{2}$."
+  },
+  "watchOut": "The second derivative is not $\\frac{y''(t)}{x''(t)}$, and you are not done after differentiating $\\frac{dy}{dx}$. Divide by $\\frac{dx}{dt}$ one more time."
+ },
+ "polar-calculus-calcbc": {
+  "title": "Polar curves",
+  "lessons": [
+   "polar-calculus-calcbc",
+   "parametric-curves-calculus-calcbc"
+  ],
+  "points": [
+   "Area: $\\frac12\\int_{\\alpha}^{\\beta} r^2\\,d\\theta$. Between curves: $\\frac12\\int (r_{\\text{out}}^2 - r_{\\text{in}}^2)\\,d\\theta$, with limits where the curves meet.",
+   "Use $x = r\\cos\\theta$ and $y = r\\sin\\theta$. The slope is $\\frac{dy/d\\theta}{dx/d\\theta}$, with the product rule on each.",
+   "$r$ and $\\frac{dr}{d\\theta}$ with the same sign: moving away from the origin. Opposite signs: moving closer.",
+   "$r = a\\cos\\theta$ is a circle of diameter $a$. $\\cos(n\\theta)$ has $n$ petals if $n$ is odd, $2n$ if even."
+  ],
+  "example": {
+   "problem": "Find the area inside one petal of $r = 6\\cos(3\\theta)$.",
+   "solution": "One petal runs between zeros of $r$: $3\\theta = \\pm\\frac{\\pi}{2}$, so $\\theta = \\pm\\frac{\\pi}{6}$. Area $= \\frac12\\int_{-\\pi/6}^{\\pi/6} 36\\cos^2(3\\theta)\\,d\\theta = 9\\int_{-\\pi/6}^{\\pi/6} (1 + \\cos 6\\theta)\\,d\\theta = 9 \\cdot \\frac{\\pi}{3} = 3\\pi$."
+  },
+  "watchOut": "Square each radius before you subtract: $r_1^2 - r_2^2$, not $(r_1 - r_2)^2$. And keep the $\\frac12$ in front."
+ },
+ "vector-valued-functions-calcbc": {
+  "title": "Motion in the plane",
+  "lessons": [
+   "vector-valued-functions-calcbc",
+   "parametric-curves-calculus-calcbc"
+  ],
+  "points": [
+   "Work one component at a time. Velocity is the derivative of position, and acceleration is the derivative of velocity.",
+   "Speed is a number: $\\sqrt{[x'(t)]^2 + [y'(t)]^2}$.",
+   "Displacement is a vector: integrate each component of velocity. Position is start plus displacement.",
+   "Total distance is $\\int_a^b |\\vec{v}(t)|\\,dt$.",
+   "The particle is at rest only if both velocity components are $0$ at the same time."
+  ],
+  "example": {
+   "problem": "A particle has $\\vec{v}(t) = \\langle 6t, 3t^2 - 3 \\rangle$ and starts at $\\langle 1, 2 \\rangle$. Find its position and its speed at $t = 2$.",
+   "solution": "Integrate: $\\int_0^2 6t\\,dt = 12$ and $\\int_0^2 (3t^2 - 3)\\,dt = 8 - 6 = 2$. Position: $\\langle 1 + 12, 2 + 2 \\rangle = \\langle 13, 4 \\rangle$. Velocity at $t = 2$ is $\\langle 12, 9 \\rangle$, so the speed is $\\sqrt{144 + 81} = 15$."
+  },
+  "watchOut": "Do not add the components to get speed, and do not leave speed as a vector. Square, add, then take the root."
+ },
+ "infinite-series-calcbc": {
+  "title": "Infinite series: sums and convergence",
+  "lessons": [
+   "infinite-series-calcbc",
+   "convergence-tests-summary-calcbc"
+  ],
+  "points": [
+   "Geometric: $\\sum ar^n$ converges only if $|r| < 1$, and the sum is $\\frac{\\text{first term}}{1 - r}$.",
+   "$p$-series: $\\sum \\frac{1}{n^p}$ converges only for $p > 1$. The harmonic series $\\sum \\frac1n$ diverges.",
+   "Telescoping: write out partial sums and see what is left. The sum is $\\lim S_n$.",
+   "For fractions in $n$, use Limit Comparison with the ratio of highest powers.",
+   "Factorials or powers: Ratio Test. $L < 1$ converges, $L > 1$ diverges, $L = 1$ tells you nothing."
+  ],
+  "example": {
+   "problem": "Find the sum of $\\sum_{n=2}^{\\infty} 6\\left(\\frac14\\right)^n$.",
+   "solution": "This is geometric with $r = \\frac14$. The first term is at $n = 2$: $6 \\cdot \\frac{1}{16} = \\frac38$. The sum is $\\frac{3/8}{1 - 1/4} = \\frac{3/8}{3/4} = \\frac12$."
+  },
+  "watchOut": "Use the actual first term, not $a$ automatically. If the sum starts at $n = 1$ or $2$, plug that $n$ in before you divide by $1 - r$."
+ },
+ "convergence-tests-summary-calcbc": {
+  "title": "Choosing a convergence test",
+  "lessons": [
+   "convergence-tests-summary-calcbc",
+   "infinite-series-calcbc",
+   "alternating-series-calcbc"
+  ],
+  "points": [
+   "First check the terms. If $\\lim a_n \\ne 0$, the series diverges. If the limit is $0$, you still need another test.",
+   "Factorials or $c^n$: Ratio Test. It fails ($L = 1$) on plain powers of $n$.",
+   "Powers of $n$: compare with $\\sum \\frac{1}{n^p}$. Limit Comparison needs a finite, positive limit, and then both series do the same thing.",
+   "$\\frac{1}{n(\\ln n)^p}$: Integral Test. It needs $f$ positive, continuous and decreasing.",
+   "If $\\sum |a_n|$ converges, so does $\\sum a_n$."
+  ],
+  "example": {
+   "problem": "Does $\\sum_{n=1}^{\\infty} \\frac{3n}{\\sqrt{n^5 + 2}}$ converge?",
+   "solution": "For large $n$ the terms act like $\\frac{3n}{n^{5/2}} = \\frac{3}{n^{3/2}}$. Use Limit Comparison with $b_n = \\frac{1}{n^{3/2}}$: $\\lim \\frac{3n \\cdot n^{3/2}}{\\sqrt{n^5+2}} = 3$, which is finite and positive. $\\sum \\frac{1}{n^{3/2}}$ converges since $p = \\frac32 > 1$, so this series converges too."
+  },
+  "watchOut": "Terms going to $0$ does not prove convergence. $\\sum \\frac1n$ is the standard counterexample. The nth term test can only show divergence."
+ },
+ "alternating-series-calcbc": {
+  "title": "Alternating series and their error",
+  "lessons": [
+   "alternating-series-calcbc",
+   "convergence-tests-summary-calcbc"
+  ],
+  "points": [
+   "Alternating Series Test: if $b_n > 0$, $b_n$ decreases, and $b_n \\to 0$, then $\\sum (-1)^n b_n$ converges.",
+   "Absolute convergence: $\\sum |a_n|$ converges. Conditional: $\\sum a_n$ converges but $\\sum |a_n|$ does not.",
+   "Error bound: $|S - S_n| \\le b_{n+1}$, the size of the first term you left out.",
+   "The sum lies between $S_n$ and $S_{n+1}$. If the last term you added was positive, $S_n$ is too big.",
+   "The bound works only for series that really alternate."
+  ],
+  "example": {
+   "problem": "How many terms of $\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n^2}$ guarantee an error less than $0.01$?",
+   "solution": "After $n$ terms the error is at most $b_{n+1} = \\frac{1}{(n+1)^2}$. You need $\\frac{1}{(n+1)^2} < \\frac{1}{100}$, so $(n+1)^2 > 100$ and $n + 1 > 10$. That means $n \\ge 10$, so $10$ terms are enough."
+  },
+  "watchOut": "Use the next term, $b_{n+1}$, not the last one you added. After $S_4$, the bound comes from term $5$."
+ },
+ "infinite-sequences-calcbc": {
+  "title": "Sequences and their limits",
+  "lessons": [
+   "infinite-sequences-calcbc",
+   "infinite-series-calcbc"
+  ],
+  "points": [
+   "A sequence converges if $\\lim_{n \\to \\infty} a_n$ is a finite number. Treat $n$ like $x$ and use degree rules or L'Hospital's Rule.",
+   "Growth order: $\\ln n$, powers of $n$, $c^n$ with $c > 1$, $n!$, $n^n$. If the faster one is on the bottom, the limit is $0$.",
+   "$r^n \\to 0$ when $|r| < 1$, and $\\left(1 + \\frac1n\\right)^n \\to e$.",
+   "The sequence of terms and the series are different. If $a_n$ has a nonzero limit, $\\sum a_n$ diverges.",
+   "The sum of a series is the limit of its partial sums $S_N$."
+  ],
+  "example": {
+   "problem": "The partial sums of $\\sum a_n$ are $S_N = \\frac{6N + 1}{2N + 5}$. Find $\\sum a_n$ and $\\lim a_n$.",
+   "solution": "The sum is the limit of the partial sums: $\\lim_{N \\to \\infty} \\frac{6N+1}{2N+5} = 3$. Since the series converges, its terms must go to $0$, so $\\lim a_n = 0$."
+  },
+  "watchOut": "Do not mix up $a_n \\to 3$ with a sum of $3$. If the terms go to $3$, the series diverges. If the partial sums go to $3$, the sum is $3$."
+ },
+ "taylor-maclaurin-series-calcbc": {
+  "title": "Taylor and Maclaurin series",
+  "lessons": [
+   "taylor-maclaurin-series-calcbc",
+   "power-series-calcbc",
+   "lagrange-error-bound-calcbc"
+  ],
+  "points": [
+   "The coefficient of $(x-c)^n$ is $\\frac{f^{(n)}(c)}{n!}$. So $f^{(n)}(c) = n!$ times the coefficient.",
+   "Know: $e^x = \\sum \\frac{x^n}{n!}$, $\\sin x = \\sum \\frac{(-1)^n x^{2n+1}}{(2n+1)!}$, $\\cos x = \\sum \\frac{(-1)^n x^{2n}}{(2n)!}$, $\\frac{1}{1-x} = \\sum x^n$.",
+   "Build others by substituting, multiplying, differentiating or integrating. Example: $\\arctan x = \\sum \\frac{(-1)^n x^{2n+1}}{2n+1}$.",
+   "To add up a number series, match it to one of these and find $x$."
+  ],
+  "example": {
+   "problem": "Let $f(x) = x^3\\cos(2x)$. Find $f^{(5)}(0)$.",
+   "solution": "$\\cos(2x) = 1 - \\frac{(2x)^2}{2} + \\cdots = 1 - 2x^2 + \\cdots$. Multiply by $x^3$: $f(x) = x^3 - 2x^5 + \\cdots$. The coefficient of $x^5$ is $-2$, so $f^{(5)}(0) = 5!(-2) = -240$."
+  },
+  "watchOut": "When you substitute, the power applies to everything: $(3x)^n = 3^n x^n$. And do not forget the $n!$ when you go between a coefficient and a derivative."
+ },
+ "power-series-calcbc": {
+  "title": "Power series and intervals of convergence",
+  "lessons": [
+   "power-series-calcbc",
+   "convergence-tests-summary-calcbc",
+   "taylor-maclaurin-series-calcbc"
+  ],
+  "points": [
+   "For $\\sum a_n(x-c)^n$, use the Ratio Test to get $|x - c| < R$. Then test $x = c - R$ and $x = c + R$ one at a time.",
+   "$n!$ in the bottom usually gives $R = \\infty$. $n!$ on top gives $R = 0$.",
+   "You can differentiate or integrate term by term. $R$ stays the same, but the endpoints can change.",
+   "Use $\\frac{1}{1-u} = \\sum u^n$ for $|u| < 1$ to build series for fractions.",
+   "For $y' = \\ldots$ problems, match coefficients of equal powers."
+  ],
+  "example": {
+   "problem": "Find the interval of convergence of $\\sum_{n=1}^{\\infty} \\frac{(x+2)^n}{n^2 \\cdot 3^n}$.",
+   "solution": "The ratio tends to $\\frac{|x+2|}{3}$, so $|x + 2| < 3$ and $-5 < x < 1$. At $x = 1$ the series is $\\sum \\frac{1}{n^2}$, which converges. At $x = -5$ it is $\\sum \\frac{(-1)^n}{n^2}$, which converges absolutely. The interval is $[-5, 1]$."
+  },
+  "watchOut": "The radius is not the interval. Center the interval at $c$: for $(x + 2)^n$ the center is $-2$, not $2$."
+ },
+ "lagrange-error-bound-calcbc": {
+  "title": "Lagrange error bound",
+  "lessons": [
+   "lagrange-error-bound-calcbc",
+   "taylor-maclaurin-series-calcbc",
+   "alternating-series-calcbc"
+  ],
+  "points": [
+   "For the degree $n$ Taylor polynomial about $a$: $|R_n(x)| \\le \\frac{M|x-a|^{n+1}}{(n+1)!}$.",
+   "$M$ is a bound on the next derivative, $|f^{(n+1)}|$, between $a$ and $x$. For sine and cosine use $M = 1$. For $e^x$ on $[0, b]$ use $e^b$.",
+   "To find the degree you need, try $n = 1, 2, 3, \\ldots$ until the bound is small enough.",
+   "If the series alternates with shrinking terms, the first left-out term is an easier bound. $e^{0.3}$ does not alternate, so use Lagrange."
+  ],
+  "example": {
+   "problem": "$|f^{(3)}(t)| \\le 12$ for $2 \\le t \\le 2.5$. Bound the error when $P_2$, centered at $2$, is used for $f(2.5)$.",
+   "solution": "Here $n = 2$, so use the third derivative: $M = 12$, $|x - a| = 0.5$, and $3! = 6$. The bound is $\\frac{12(0.5)^3}{6} = 2(0.125) = 0.25$."
+  },
+  "watchOut": "Everything moves up one: degree $n$ uses the $(n+1)$ derivative, power $n+1$, and $(n+1)!$. Using $n$ in any of them is the usual error."
+ },
+ "series-applications-calcbc": {
+  "title": "Using series to approximate and evaluate",
+  "lessons": [
+   "series-applications-calcbc",
+   "taylor-maclaurin-series-calcbc",
+   "alternating-series-calcbc"
+  ],
+  "points": [
+   "Start from $e^u$, $\\sin u$, $\\cos u$ or $\\frac{1}{1-u}$ and substitute. For example, $e^{-x^2} = 1 - x^2 + \\frac{x^4}{2} - \\cdots$.",
+   "For an integral with no simple antiderivative, integrate the series term by term, then plug in the limits.",
+   "For a limit, replace each function with its first few terms, cancel, and divide by the power of $x$ in the bottom.",
+   "If the result alternates, the error is at most the first term left out."
+  ],
+  "example": {
+   "problem": "Use two nonzero terms of a Maclaurin series to approximate $\\int_0^{1} \\cos(x^3)\\,dx$, and bound the error.",
+   "solution": "$\\cos(x^3) = 1 - \\frac{x^6}{2} + \\frac{x^{12}}{24} - \\cdots$. Integrate from $0$ to $1$: $1 - \\frac{1}{14} + \\frac{1}{312} - \\cdots$. Two terms give $\\frac{13}{14} \\approx 0.929$. The series alternates, so the error is at most $\\frac{1}{312}$."
+  },
+  "watchOut": "Keep the factorials when you integrate. The $\\frac{x^{12}}{24}$ term becomes $\\frac{x^{13}}{13 \\cdot 24}$, so you divide by both numbers."
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "act-english-grammar-act": {
+  "title": "Grammar and usage",
+  "lessons": [
+   "act-english-grammar-act",
+   "act-english-agreement-act",
+   "act-english-verbs-modifiers-act"
+  ],
+  "points": [
+   "The verb agrees with the real subject, not the nearest noun: \"The list of rules is long.\" \"Each\" is singular.",
+   "With \"neither ... nor,\" the verb agrees with the closer noun.",
+   "An opening phrase must describe the noun right after the comma.",
+   "Keep list items in the same form. Use \"better\" for two things and \"best\" for three or more.",
+   "Remove the other person to check a pronoun: \"to me,\" so \"to her and me.\" \"Affect\" is usually a verb, and \"effect\" is usually a noun."
+  ],
+  "example": {
+   "problem": "Fix this: \"Covered in mud, the bath was exactly what the dogs needed, and one of them were already in it.\"",
+   "solution": "1. \"Covered in mud\" must describe the next noun. A bath is not covered in mud, so \"the dogs\" should come next.\n2. The subject of the last verb is \"one,\" so use \"was.\"\n3. Fixed: \"Covered in mud, the dogs needed exactly this bath, and one of them was already in it.\""
+  },
+  "watchOut": "Cross out phrases that start with \"of\" before you choose the verb. They often hide a plural noun next to a singular subject."
+ },
+ "act-english-punctuation-act": {
+  "title": "Punctuation",
+  "lessons": [
+   "act-english-punctuation-act",
+   "act-english-commas-act",
+   "act-english-punctuation-marks-act"
+  ],
+  "points": [
+   "Join two complete sentences with a period, a semicolon, or a comma plus a word such as \"and\" or \"so.\" A comma alone is a comma splice.",
+   "A colon needs a complete sentence before it.",
+   "Extra information gets a comma on both sides or a dash on both sides. Do not mix them.",
+   "Put a comma after an opening clause: \"Although it rained, we played.\"",
+   "\"It's\" means it is. Use 's for one owner and s' for a plural that already ends in s."
+  ],
+  "example": {
+   "problem": "Punctuate this: \"The twins bikes which were new had two flaws a loose chain and a flat tire\"",
+   "solution": "1. The bikes belong to two twins, so write \"twins'.\"\n2. \"Which were new\" is extra, so put a comma on each side.\n3. \"The twins' bikes, which were new, had two flaws\" is a complete sentence before a list, so use a colon.\n4. The twins' bikes, which were new, had two flaws: a loose chain and a flat tire."
+  },
+  "watchOut": "Do not add a comma just because you would pause there. Add one only when you can name the rule."
+ },
+ "act-english-rhetorical-act": {
+  "title": "Rhetorical skills",
+  "lessons": [
+   "act-english-rhetorical-act",
+   "act-english-adding-deleting-purpose-act",
+   "act-english-transitions-organization-act"
+  ],
+  "points": [
+   "Read the goal in the question first. Choose the answer that does exactly that, even if another sounds nicer.",
+   "Keep a sentence if it supports the paragraph's point. Delete it if it wanders or repeats.",
+   "Name the link before you choose a transition: contrast (however), result (consequently), example (for instance).",
+   "To place a sentence, look for words that point back, such as \"this discovery,\" and put it right after what they refer to.",
+   "Match the formality of the rest of the passage."
+  ],
+  "example": {
+   "problem": "A paragraph explains how a town lowered its water use. Should this sentence stay: \"The town also has a popular summer fair\"?",
+   "solution": "1. State the paragraph's point: how the town lowered its water use.\n2. Ask whether the fair explains or supports that. It does not.\n3. So delete it, because it moves away from the topic.\n4. Check the reason too. It is not a repeat, so \"deleted, because it repeats earlier information\" would be wrong."
+  },
+  "watchOut": "In yes or no questions, the reason matters as much as the yes or no. Both parts must be true."
+ },
+ "act-english-strategy-act": {
+  "title": "English section strategy",
+  "lessons": [
+   "act-english-strategy-act",
+   "act-english-word-choice-concision-act",
+   "act-english-pacing-strategy-act"
+  ],
+  "points": [
+   "If several choices are correct, take the shortest one that keeps the full meaning.",
+   "Cut words that repeat each other, such as \"unexpected surprise\" or \"until a later date\" after \"postponed.\"",
+   "LEAST acceptable means three choices work and you want the one that does not. Try each one in the sentence.",
+   "Combine sentences without creating a comma splice or a misplaced modifier.",
+   "Read the whole sentence, and the one before it, before you answer."
+  ],
+  "example": {
+   "problem": "Make this concise: \"At this point in time, the two brothers both share the same room together.\"",
+   "solution": "1. \"At this point in time\" means \"now.\"\n2. \"Both,\" \"the same\" and \"together\" repeat what \"two brothers\" and \"share\" already say.\n3. Revision: \"The two brothers now share a room.\"\n4. Check: nothing from the original meaning is missing."
+  },
+  "watchOut": "Shortest is not always best. Make sure the short choice still says everything needed and does not leave a fragment."
+ },
+ "act-algebra-equations-act": {
+  "title": "Equations, inequalities and key math facts",
+  "lessons": [
+   "act-algebra-equations-act",
+   "act-linear-equations-inequalities-act",
+   "act-quadratics-polynomials-act"
+  ],
+  "points": [
+   "Undo operations in reverse order, and do the same thing to both sides. Flip an inequality when you multiply or divide by a negative.",
+   "For quadratics, set one side to 0, then factor or use $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+   "$|A| < k$ means $-k < A < k$. $|A| > k$ splits into two separate answers.",
+   "Exponents: multiply powers by adding, take a power of a power by multiplying. To compare $4^x$ and $8^x$, use the same base.",
+   "Perpendicular slopes are negative reciprocals."
+  ],
+  "example": {
+   "problem": "Solve $|2x - 5| \\geq 9$.",
+   "solution": "1. \"Greater than\" gives two cases.\n2. First case: $2x - 5 \\geq 9$, so $2x \\geq 14$ and $x \\geq 7$.\n3. Second case: $2x - 5 \\leq -9$, so $2x \\leq -4$ and $x \\leq -2$.\n4. Answer: $x \\leq -2$ or $x \\geq 7$.\n5. Check $x = 8$: $|11| = 11$, which is at least 9."
+  },
+  "watchOut": "Reread what is being asked. Many wrong choices are the value of x when the question wants 2x or another expression."
+ },
+ "act-coordinate-geometry-act": {
+  "title": "Coordinate geometry",
+  "lessons": [
+   "act-coordinate-geometry-act",
+   "act-lines-coordinate-plane-act"
+  ],
+  "points": [
+   "Slope is $\\frac{y_2 - y_1}{x_2 - x_1}$. Subtract in the same order on the top and the bottom.",
+   "Distance is $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$, which is the Pythagorean theorem.",
+   "The midpoint is the average of the x values and the average of the y values.",
+   "In $y = mx + b$, m is the slope and b is where the line crosses the y-axis.",
+   "Parallel lines have equal slopes. For perpendicular lines, flip the slope and change its sign."
+  ],
+  "example": {
+   "problem": "Find the slope and the length of the segment from $(1, -2)$ to $(7, 6)$.",
+   "solution": "1. Change in y: $6 - (-2) = 8$. Change in x: $7 - 1 = 6$.\n2. Slope: $\\frac{8}{6} = \\frac{4}{3}$.\n3. Length: $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$."
+  },
+  "watchOut": "Subtracting a negative adds. Put negative coordinates in parentheses before you subtract."
+ },
+ "act-plane-geometry-act": {
+  "title": "Plane geometry",
+  "lessons": [
+   "act-plane-geometry-act",
+   "act-angles-triangles-polygons-act",
+   "act-circles-area-volume-act"
+  ],
+  "points": [
+   "The angles of a triangle add to 180°. The angles of an n-sided polygon add to $180(n - 2)$ degrees.",
+   "In a right triangle, $a^2 + b^2 = c^2$, where c is the side across from the right angle. Know 3-4-5 and 5-12-13 and their multiples.",
+   "For a circle, area is $\\pi r^2$ and circumference is $2\\pi r$.",
+   "Triangle area is $\\frac{1}{2}bh$, where the height meets the base at a right angle.",
+   "If you are given an area, find the missing length first."
+  ],
+  "example": {
+   "problem": "A circle has circumference $12\\pi$. A square has sides equal to the circle's radius. What is the area of the square?",
+   "solution": "1. $2\\pi r = 12\\pi$, so $r = 6$.\n2. The square has sides of 6.\n3. Its area is $6^2 = 36$ square units."
+  },
+  "watchOut": "Do not mix up radius and diameter, or area and circumference. Write down r first, then use the formula you need."
+ },
+ "act-intermediate-algebra-act": {
+  "title": "Intermediate algebra",
+  "lessons": [
+   "act-intermediate-algebra-act",
+   "act-functions-act",
+   "act-exponentials-logarithms-act"
+  ],
+  "points": [
+   "To find $f(a)$, replace every x with a, in parentheses.",
+   "$\\log_b(x) = y$ means $b^y = x$. The base raised to the answer gives the number inside.",
+   "For $x^2 + bx + c = 0$, the two solutions add to $-b$ and multiply to $c$.",
+   "If a quadratic with rational coefficients has the solution $3 + \\sqrt{2}$, it also has $3 - \\sqrt{2}$.",
+   "For $f(g(x))$, work from the inside out."
+  ],
+  "example": {
+   "problem": "If $f(x) = x^2 - 4x$ and $g(x) = \\log_3(x)$, what is $f(g(9))$?",
+   "solution": "1. Start inside: $g(9) = \\log_3(9)$. Since $3^2 = 9$, $g(9) = 2$.\n2. Now $f(2) = 2^2 - 4(2)$.\n3. That is $4 - 8 = -4$."
+  },
+  "watchOut": "Use parentheses with negatives: $(-1)^2$ is 1, but $-1^2$ is $-1$. This one slip causes many wrong answers."
+ },
+ "act-trigonometry-act": {
+  "title": "Trigonometry",
+  "lessons": [
+   "act-trigonometry-act",
+   "act-right-triangle-trig-act",
+   "act-unit-circle-trig-graphs-act"
+  ],
+  "points": [
+   "Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.",
+   "A 30-60-90 triangle has sides $x$, $x\\sqrt{3}$, $2x$. A 45-45-90 triangle has sides $x$, $x$, $x\\sqrt{2}$.",
+   "So $\\sin 30° = \\frac{1}{2}$, $\\cos 30° = \\frac{\\sqrt{3}}{2}$ and $\\tan 45° = 1$.",
+   "If you know one ratio, draw the triangle, find the third side, then read off the others.",
+   "$\\sin^2\\theta + \\cos^2\\theta = 1$ for every angle."
+  ],
+  "example": {
+   "problem": "In a right triangle, $\\cos A = \\frac{7}{25}$. What is $\\tan A$?",
+   "solution": "1. Adjacent is 7 and hypotenuse is 25.\n2. Opposite: $\\sqrt{25^2 - 7^2} = \\sqrt{576} = 24$.\n3. $\\tan A = \\frac{24}{7}$."
+  },
+  "watchOut": "Label opposite and adjacent from the angle in the question. They switch when you move to the other acute angle."
+ },
+ "act-statistics-probability-act": {
+  "title": "Statistics and probability",
+  "lessons": [
+   "act-statistics-probability-act",
+   "act-statistics-data-act",
+   "act-counting-probability-act"
+  ],
+  "points": [
+   "Mean times the number of items gives the total. Find totals first in any problem with a missing or added value.",
+   "The median is the middle value after you sort. With an even count, average the middle two.",
+   "Probability is the number of ways you want over the number of ways possible.",
+   "For independent events, multiply. For \"exactly 2 of 3,\" count every order that works.",
+   "\"At least one\" is easiest as 1 minus the chance of none."
+  ],
+  "example": {
+   "problem": "A bag has 4 red and 6 blue marbles. Two are drawn without replacement. What is the probability of at least one red?",
+   "solution": "1. Find the chance of no red, meaning both are blue.\n2. First blue: $\\frac{6}{10}$. Second blue: $\\frac{5}{9}$.\n3. Both blue: $\\frac{30}{90} = \\frac{1}{3}$.\n4. At least one red: $1 - \\frac{1}{3} = \\frac{2}{3}$."
+  },
+  "watchOut": "You cannot average two averages when the groups have different sizes. Go back to the totals."
+ },
+ "act-pre-algebra-basics-act": {
+  "title": "Pre-algebra basics",
+  "lessons": [
+   "act-pre-algebra-basics-act",
+   "act-numbers-fractions-percents-act",
+   "act-ratios-rates-proportions-act"
+  ],
+  "points": [
+   "Distribute to every term: $3(2x - 4) = 6x - 12$. Then combine like terms.",
+   "For the least common multiple, take each prime the most times it appears in either number. For the greatest common factor, take only the primes they share.",
+   "A 20% discount means multiply by 0.80. A 5% tax means multiply by 1.05. Multiply the factors instead of adding the percents.",
+   "To undo a percent change, divide by the factor.",
+   "Percent change is the change divided by the original."
+  ],
+  "example": {
+   "problem": "A \\$40 game is marked up 10%, then sold at 25% off. What is the final price, and what single percent change is that?",
+   "solution": "1. Markup: $40 \\times 1.10 = 44$.\n2. Discount: $44 \\times 0.75 = 33$. The price is \\$33.\n3. Change: $33 - 40 = -7$.\n4. $-7 \\div 40 = -0.175$, so it is a 17.5% decrease, not 15%."
+  },
+  "watchOut": "Percents apply to the current amount, not the starting one, so a 10% rise and a 25% cut do not make a 15% cut."
+ },
+ "act-reading-main-ideas-act": {
+  "title": "Main ideas and inferences",
+  "lessons": [
+   "act-reading-main-ideas-act",
+   "act-reading-main-idea-summary-act",
+   "act-reading-inferences-act"
+  ],
+  "points": [
+   "The main idea covers the whole passage. A choice that fits one paragraph is too narrow.",
+   "Look for a turn. If the passage gives a belief and then evidence against it, the main idea is the correction.",
+   "Include the author's limits. If the ending adds \"but not always,\" the answer should too.",
+   "An inference is a small step from the text. You should be able to point to the words behind it.",
+   "Tone comes from word choice. Warm details suggest affection."
+  ],
+  "example": {
+   "problem": "\"People call the old ferry slow. It is. It also runs in fog that keeps the new one tied up, and on those mornings it is the only way to the hospital.\" What is the main idea?",
+   "solution": "1. First point: the ferry is slow, and the author agrees.\n2. Turn: \"It also\" introduces its value.\n3. Main idea: although it is slow, the old ferry provides a service the new one cannot.\n4. \"The old ferry is slow\" is true but leaves out the point."
+  },
+  "watchOut": "A true statement can be a wrong answer. Ask whether it sums up everything, not whether it appears in the passage."
+ },
+ "act-reading-passage-types-act": {
+  "title": "Passage types",
+  "lessons": [
+   "act-reading-passage-types-act",
+   "act-reading-passage-genres-act",
+   "act-reading-paired-arguments-act"
+  ],
+  "points": [
+   "Literary narrative: track characters, feelings and relationships. Actions and objects hint at what is not said.",
+   "Social science: find the claim and the evidence for it.",
+   "Humanities: art, music, writing or ideas. Find the author's opinion.",
+   "Natural science: follow cause, method and result.",
+   "For paired passages, sum up each view in a few words, then ask where they agree and where they differ."
+  ],
+  "example": {
+   "problem": "Writer A: \"School plays teach teamwork.\" Writer B: \"School plays teach teamwork, but they take money from music classes.\" On what do they agree and disagree?",
+   "solution": "1. A: plays have a benefit, which is teamwork.\n2. B: the same benefit, plus a cost.\n3. They agree that plays teach teamwork.\n4. B adds a concern that A never mentions, so do not say A thinks plays are free. A is silent about cost."
+  },
+  "watchOut": "For \"both authors\" questions, check the choice against each passage separately. Wrong answers are often true of only one."
+ },
+ "act-reading-strategy-act": {
+  "title": "Reading section strategy",
+  "lessons": [
+   "act-reading-strategy-act",
+   "act-reading-words-in-context-act",
+   "act-reading-pacing-strategy-act"
+  ],
+  "points": [
+   "Read for the structure and the main point, then go back to the lines a question asks about. Read a little before and after them.",
+   "For word meaning, cover the word, put in your own, then match it. The most common meaning is often a trap.",
+   "For NOT questions, cross off each choice you can find in the passage.",
+   "Reject choices that bring in new information, even if they are true in real life.",
+   "Be careful with \"always,\" \"never\" and \"all.\""
+  ],
+  "example": {
+   "problem": "\"The guide's answers were short, but she would entertain any question, however strange.\" What does \"entertain\" mean here?",
+   "solution": "1. Cover the word: she would ___ any question.\n2. The contrast is between short answers and being open to questions.\n3. Your own word: \"consider\" or \"accept.\"\n4. So \"entertain\" means consider here, not amuse."
+  },
+  "watchOut": "When two choices look right, find the one word in each that could be wrong. One of them usually goes a step too far."
+ },
+ "act-reading-science-tips-act": {
+  "title": "Science passages in Reading",
+  "lessons": [
+   "act-reading-science-tips-act",
+   "act-reading-details-relationships-act",
+   "act-reading-passage-genres-act"
+  ],
+  "points": [
+   "You do not need outside science. Everything you need is in the passage.",
+   "Find what was changed, what was measured and what happened.",
+   "Note how sure the author is. \"May,\" \"suggests\" and \"preliminary\" mean not proven, so pick a careful answer.",
+   "A correlation means two things are linked, not that one causes the other.",
+   "With two explanations, keep track of who claims what and what evidence each one uses."
+  ],
+  "example": {
+   "problem": "\"Crickets chirped faster in the warm room than in the cool one. Only one species was tested.\" What conclusion is safe?",
+   "solution": "1. Changed: temperature. Measured: chirping speed.\n2. Result: warmer meant faster.\n3. Limit: one species.\n4. Safe conclusion: for this species, crickets chirp faster when it is warmer. \"All insects chirp faster in heat\" goes too far."
+  },
+  "watchOut": "Do not choose a fact because you learned it in school. If the passage does not support it, it is wrong."
+ },
+ "act-science-data-act": {
+  "title": "Data representation",
+  "lessons": [
+   "act-science-data-act",
+   "act-science-tables-graphs-act",
+   "act-science-trends-predictions-act"
+  ],
+  "points": [
+   "Before anything else, read the axis labels, units and key.",
+   "Describe the trend in words: as one goes up, the other goes up, goes down, or rises and then falls.",
+   "Between two data points, estimate. Beyond the last point, continue the trend.",
+   "Percent change is the change divided by the starting value.",
+   "For a median, sort first. A steep part of a curve means fast change, and a flat part means little change."
+  ],
+  "example": {
+   "problem": "A plant is 8 cm tall on day 0, 14 cm on day 4, and 20 cm on day 8. Estimate its height on day 6 and on day 10.",
+   "solution": "1. It grows 6 cm every 4 days, which is 1.5 cm a day.\n2. Day 6 is halfway between day 4 and day 8: $14 + 3 = 17$ cm.\n3. Day 10 is 2 days past day 8: $20 + 3 = 23$ cm, if the trend continues."
+  },
+  "watchOut": "Many misses come from reading the wrong line or axis. Put your finger on the label before you read the value."
+ },
+ "act-science-experiments-act": {
+  "title": "Research summaries",
+  "lessons": [
+   "act-science-experiments-act",
+   "act-science-experimental-design-act",
+   "act-science-research-summaries-act"
+  ],
+  "points": [
+   "The independent variable is what the scientists change. The dependent variable is what they measure.",
+   "Everything else should stay the same, so that only one cause is possible.",
+   "The control group does not get the treatment. It is the baseline for comparison.",
+   "Repeating trials shows that a result is reliable and not just luck.",
+   "To compare two experiments, find what was different between them. That is usually what the question is about."
+  ],
+  "example": {
+   "problem": "Salt is added to four cups of ice (0, 5, 10 and 15 g), and the melting time is recorded. Name the two variables, the control and two things to keep the same.",
+   "solution": "1. Changed on purpose: the mass of salt, so it is independent.\n2. Measured: melting time, so it is dependent.\n3. Control: the cup with 0 g of salt.\n4. Keep the same: the amount of ice and the room temperature."
+  },
+  "watchOut": "If two things changed between groups, you cannot say which one caused the result. Look for a second difference before you accept a conclusion."
+ },
+ "act-science-reasoning-act": {
+  "title": "Scientific reasoning and conflicting viewpoints",
+  "lessons": [
+   "act-science-reasoning-act",
+   "act-science-conflicting-viewpoints-act",
+   "act-science-evaluating-hypotheses-act"
+  ],
+  "points": [
+   "Sum up each scientist's view in one line. Evidence weakens a view when it shows something that view says should not happen.",
+   "Evidence that both views predict does not help you choose between them.",
+   "Correlation is not causation. Look for another cause that could explain both.",
+   "Precise means the results are close together. Accurate means they are close to the true value.",
+   "Some questions use basic science, such as half-life, pH or energy forms. After each half-life, half of what was left remains."
+  ],
+  "example": {
+   "problem": "Scientist 1 says frogs vanished because the pond warmed. Scientist 2 blames a fungus. A cool pond nearby has the fungus, and its frogs vanished too. Whom does this help?",
+   "solution": "1. Scientist 1 predicts that frogs in a cool pond survive. They did not.\n2. Scientist 2 predicts that frogs vanish wherever the fungus is. They did.\n3. So the finding supports Scientist 2 and weakens Scientist 1."
+  },
+  "watchOut": "Judge each claim by that scientist's own reasoning, not by what you believe. The question asks what the view predicts."
+ }
+}

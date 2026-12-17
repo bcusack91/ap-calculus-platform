@@ -1,0 +1,132 @@
+[
+ {
+  "question": "A square conducting loop with sides of length $w$ moves at constant speed $v$ into, across, and out of a region of uniform magnetic field directed into the page. The region is $3w$ wide in the direction of motion. Which describes the induced current from the moment the loop starts to enter until it has completely left?",
+  "options": [
+   "Constant one way for time $\\frac{3w}{v}$, then equal in size the other way for $\\frac{w}{v}$",
+   "Constant one way for time $\\frac{w}{v}$, zero for $\\frac{2w}{v}$, then equal in size the other way for $\\frac{w}{v}$",
+   "Constant one way for time $\\frac{w}{v}$, zero for $\\frac{2w}{v}$, then equal in size the same way for $\\frac{w}{v}$",
+   "Zero for time $\\frac{w}{v}$, constant one way for $\\frac{2w}{v}$, then zero again for $\\frac{w}{v}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Current flows only while the flux is changing, which is while the loop is partly inside the field: for $\\frac{w}{v}$ on the way in and $\\frac{w}{v}$ on the way out. The flux grows on entry and shrinks on exit, so Lenz's law gives opposite current directions. While the loop is fully inside, the flux is steady and there is no current, even though the loop is moving through the field.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "A 50-turn coil of area $0.020\\text{ m}^2$ has its plane perpendicular to a magnetic field. The field rises steadily from $0$ to $0.60\\text{ T}$ between $t=0$ and $t=2.0\\text{ s}$, stays at $0.60\\text{ T}$ until $t=5.0\\text{ s}$, and falls steadily to $0$ at $t=6.0\\text{ s}$. What is the largest emf induced in the coil, and when does it occur?",
+  "options": [
+   "$0.60\\text{ V}$, from $5.0\\text{ s}$ to $6.0\\text{ s}$",
+   "$0.012\\text{ V}$, from $5.0\\text{ s}$ to $6.0\\text{ s}$",
+   "$0.30\\text{ V}$, from $0$ to $2.0\\text{ s}$",
+   "$0.60\\text{ V}$, from $2.0\\text{ s}$ to $5.0\\text{ s}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The emf is $NA\\frac{\\Delta B}{\\Delta t}$, so it is largest where the field graph is steepest. In the last second, $\\varepsilon = 50(0.020)\\frac{0.60}{1.0} = 0.60\\text{ V}$, twice the $0.30\\text{ V}$ during the slower rise. From $2.0$ to $5.0\\text{ s}$ the field is at its strongest but is not changing, so the emf is zero. The value $0.012\\text{ V}$ leaves out the 50 turns.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "A conducting rod is pulled at constant speed along two parallel rails joined at one end by a resistor. A uniform magnetic field is perpendicular to the plane of the rails, and friction is negligible. If the rod is pulled at twice the original speed, how do the required pulling force and the power delivered to the resistor change?",
+  "options": [
+   "The force doubles and the power doubles.",
+   "The force becomes 4 times as large and the power becomes 8 times as large.",
+   "The force doubles and the power becomes 4 times as large.",
+   "The force stays the same and the power doubles."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The emf $BLv$ doubles, so the current $\\frac{BLv}{R}$ doubles. The pull must balance the magnetic force $BIL$, which doubles with the current. The resistor's power $I^2R$ becomes 4 times as large, matching $Fv$ with both factors doubled. Saying the force stays the same forgets that the current depends on the speed.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "A horizontal conducting rod slides down two vertical conducting rails that are joined at the top by a resistor of resistance $R$. A uniform horizontal magnetic field $B$ is perpendicular to the plane of the rails, and friction is negligible. The rod reaches a terminal speed $v_t$. If both $B$ and $R$ are doubled, what is the new terminal speed?",
+  "options": [
+   "$2v_t$",
+   "$\\frac{1}{4}v_t$",
+   "$v_t$",
+   "$\\frac{1}{2}v_t$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "At terminal speed the magnetic force balances the weight: $mg = BIL$ with $I = \\frac{BLv_t}{R}$, so $v_t = \\frac{mgR}{B^2L^2}$. Doubling $R$ doubles the speed, and doubling $B$ divides it by 4, for a net factor of $\\frac{1}{2}$. The field counts twice because it affects both the emf and the force, so the two changes do not cancel.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "A bar magnet falls with its north pole facing down along the axis of a fixed horizontal copper ring, passing completely through the ring. As seen from above, what is the direction of the induced current while the magnet approaches and then while it moves away below, and which way does the ring push the magnet?",
+  "options": [
+   "Counterclockwise, then clockwise; the push is upward, then downward",
+   "Counterclockwise both times; the push is upward both times",
+   "Clockwise, then counterclockwise; the push is upward both times",
+   "Counterclockwise, then clockwise; the push is upward both times"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The magnet's field through the ring points down the whole time. As the magnet approaches, this flux grows, so the induced field points up: counterclockwise from above. As the magnet leaves, the flux shrinks, so the induced field points down: clockwise. The force always opposes the relative motion, so the ring repels the approaching magnet and pulls back on the departing one, which is upward in both cases.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "Students release a magnet from different heights $h$ above a coil and use a voltage sensor to record the peak emf as it enters the coil. They want to test the idea that the peak emf is proportional to the magnet's speed at the coil. Air resistance is negligible. Which graph should be a straight line through the origin if the idea is correct?",
+  "options": [
+   "Peak emf versus $\\sqrt{h}$",
+   "Peak emf versus $h^2$",
+   "Peak emf versus $\\frac{1}{h}$",
+   "Peak emf versus $h$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A magnet dropped from rest reaches speed $v = \\sqrt{2gh}$, so $v$ is proportional to $\\sqrt{h}$. If the peak emf is proportional to $v$, it is also proportional to $\\sqrt{h}$, and that graph is straight. Plotting against $h$ itself would be straight only if the emf depended on the magnet's kinetic energy, and here it would give a curve that flattens.",
+  "domain": "magnetism",
+  "topicSlug": "electromagnetic-induction"
+ },
+ {
+  "question": "Students measure object distances $s_o$ and image distances $s_i$ for a converging lens and plot $\\frac{1}{s_i}$ against $\\frac{1}{s_o}$. The best-fit line crosses the vertical axis at $0.10\\text{ cm}^{-1}$. Where will the image form if an object is placed $14\\text{ cm}$ from the lens?",
+  "options": [
+   "$5.8\\text{ cm}$ from the lens",
+   "$35\\text{ cm}$ from the lens",
+   "$4.0\\text{ cm}$ from the lens",
+   "$24\\text{ cm}$ from the lens"
+  ],
+  "correctAnswer": 1,
+  "explanation": "From $\\frac{1}{s_i} = \\frac{1}{f} - \\frac{1}{s_o}$, the vertical intercept is $\\frac{1}{f}$, so $f = 10\\text{ cm}$. Then $\\frac{1}{s_i} = \\frac{1}{10} - \\frac{1}{14} = \\frac{4}{140}$, and $s_i = 35\\text{ cm}$. Adding the two fractions instead of subtracting gives $5.8\\text{ cm}$, and adding or subtracting the distances themselves gives $24$ or $4.0\\text{ cm}$.",
+  "domain": "optics",
+  "topicSlug": "lenses"
+ },
+ {
+  "question": "An object stands $15\\text{ cm}$ in front of a converging lens with focal length $10\\text{ cm}$. A second identical lens is placed $45\\text{ cm}$ beyond the first on the same axis. Compared with the original object, the final image is:",
+  "options": [
+   "Inverted and 2 times as tall",
+   "Upright and the same height",
+   "Upright and 4 times as tall",
+   "Inverted and 4 times as tall"
+  ],
+  "correctAnswer": 2,
+  "explanation": "For the first lens, $\\frac{1}{s_i} = \\frac{1}{10} - \\frac{1}{15}$ gives $s_i = 30\\text{ cm}$ and a magnification of $-2$. That image is $45 - 30 = 15\\text{ cm}$ in front of the second lens, so the same thing happens again: another factor of $-2$. The total is $(-2)(-2) = +4$, which means upright and 4 times as tall. Stopping after one lens gives the inverted image that is 2 times as tall.",
+  "domain": "optics",
+  "topicSlug": "lenses"
+ },
+ {
+  "question": "A glass converging lens has a focal length of $12\\text{ cm}$ in air. When it is under water, its focal length is about $48\\text{ cm}$ because glass and water have similar indices of refraction. An object is $18\\text{ cm}$ from the lens. How does the image change when the whole setup is moved from air into water?",
+  "options": [
+   "It stays real and inverted, but forms closer to the lens",
+   "From virtual and upright to real and inverted",
+   "From real and inverted to virtual and upright",
+   "It stays real and inverted, but forms farther from the lens"
+  ],
+  "correctAnswer": 2,
+  "explanation": "In air the object at $18\\text{ cm}$ is outside the $12\\text{ cm}$ focal length, so the image is real and inverted ($s_i = 36\\text{ cm}$). In water the object is inside the $48\\text{ cm}$ focal length, so the weaker bending cannot make the rays meet, and the image is virtual and upright ($s_i = -29\\text{ cm}$). The image would stay real only if the object were still beyond the focal point.",
+  "domain": "optics",
+  "topicSlug": "lenses"
+ },
+ {
+  "question": "An object moves along the axis of a converging lens of focal length $f$ from a distance of $3f$ to a distance of $1.5f$. What happens to the real image on the other side of the lens?",
+  "options": [
+   "It moves away from the lens and shrinks from twice the object's height to half its height.",
+   "It moves toward the lens and grows from one third of the object's height to its full height.",
+   "It moves toward the lens and grows from half the object's height to twice its height.",
+   "It moves away from the lens and grows from half the object's height to twice its height."
+  ],
+  "correctAnswer": 3,
+  "explanation": "At $s_o = 3f$, the lens equation gives $s_i = 1.5f$ and a size ratio of $\\frac{1.5f}{3f} = \\frac{1}{2}$. At $s_o = 1.5f$, it gives $s_i = 3f$ and a ratio of $2$. So the image moves outward and grows as the object comes in toward the focal point. The object and its image always move in the same direction along the axis, so the image cannot move toward the lens.",
+  "domain": "optics",
+  "topicSlug": "lenses"
+ }
+]

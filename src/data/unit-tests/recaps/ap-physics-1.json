@@ -1,0 +1,536 @@
+{
+ "one-dimensional-motion": {
+  "title": "One-dimensional motion",
+  "lessons": [
+   "one-dimensional-motion",
+   "motion-graphs"
+  ],
+  "points": [
+   "**Displacement** is final position minus initial position and has a sign. **Distance** is the total path length.",
+   "For constant acceleration: $v = v_0 + at$, $\\Delta x = v_0t + \\frac{1}{2}at^2$, and $v^2 = v_0^2 + 2a\\Delta x$. Choose the one that leaves out the quantity you neither know nor want.",
+   "Average velocity is $\\frac{\\Delta x}{\\Delta t}$. It equals $\\frac{v_0+v}{2}$ only when acceleration is constant.",
+   "An object speeds up when $v$ and $a$ have the same sign and slows down when the signs are opposite.",
+   "In free fall $a = -g$ the whole way (up positive), even at the top where $v = 0$."
+  ],
+  "example": {
+   "problem": "A cart moving at $4\\text{ m/s}$ speeds up at $3\\text{ m/s}^2$ for $2\\text{ s}$, then coasts for $5\\text{ s}$. How far does it go in all?",
+   "solution": "While speeding up: $\\Delta x = 4(2) + \\frac{1}{2}(3)(2)^2 = 14\\text{ m}$. Its new speed is $v = 4 + 3(2) = 10\\text{ m/s}$. While coasting: $10(5) = 50\\text{ m}$. Total: $64\\text{ m}$."
+  },
+  "watchOut": "Negative acceleration does not always mean slowing down. Compare the sign of $a$ with the sign of $v$ before you decide."
+ },
+ "motion-graphs": {
+  "title": "Motion graphs",
+  "lessons": [
+   "motion-graphs",
+   "one-dimensional-motion"
+  ],
+  "points": [
+   "**Slope** of a position-time graph is velocity. Slope of a velocity-time graph is acceleration.",
+   "**Area** under a velocity-time graph is displacement. Area under an acceleration-time graph is the change in velocity.",
+   "Area below the time axis is negative. For displacement, add areas with their signs. For distance, add their sizes.",
+   "A position graph that curves upward has positive acceleration; one that curves downward has negative acceleration. A straight line means constant velocity.",
+   "An object turns around where its velocity graph crosses zero, which is a peak or valley on its position graph."
+  ],
+  "example": {
+   "problem": "A velocity-time graph is a straight line from $+8\\text{ m/s}$ at $t=0$ to $-4\\text{ m/s}$ at $t=6\\text{ s}$. Find the displacement and the distance.",
+   "solution": "The slope is $-2\\text{ m/s}^2$, so $v=0$ at $t=4\\text{ s}$. Area above the axis: $\\frac{1}{2}(4)(8)=16\\text{ m}$. Area below: $\\frac{1}{2}(2)(-4)=-4\\text{ m}$. Displacement: $16-4=12\\text{ m}$. Distance: $16+4=20\\text{ m}$."
+  },
+  "watchOut": "Read the vertical axis label first. A flat line means at rest on a position graph, but constant velocity on a velocity graph."
+ },
+ "two-dimensional-motion": {
+  "title": "Two-dimensional motion and vectors",
+  "lessons": [
+   "two-dimensional-motion",
+   "projectile-motion"
+  ],
+  "points": [
+   "Split a vector into components: with $\\theta$ measured from the $x$-axis, $A_x = A\\cos\\theta$ and $A_y = A\\sin\\theta$.",
+   "Add vectors by adding components. Then $R = \\sqrt{R_x^2+R_y^2}$ and $\\tan\\theta = \\frac{R_y}{R_x}$.",
+   "Two vectors give the biggest sum when parallel and the smallest when opposite.",
+   "**Relative velocity:** $\\vec{v}_{A\\text{ rel }B} = \\vec{v}_A - \\vec{v}_B$. An object's ground velocity is its velocity through the air or water plus the velocity of that air or water.",
+   "Horizontal and vertical motions are independent and share only the time."
+  ],
+  "example": {
+   "problem": "A boat points straight across a $60\\text{ m}$ wide river at $3\\text{ m/s}$ relative to the water. The current is $4\\text{ m/s}$. How long does the crossing take, and how far downstream does the boat land?",
+   "solution": "Only the $3\\text{ m/s}$ component carries the boat across: $t = \\frac{60}{3} = 20\\text{ s}$. The current carries it downstream: $4(20) = 80\\text{ m}$. Its ground speed is $\\sqrt{3^2+4^2} = 5\\text{ m/s}$, but you do not need that for the time."
+  },
+  "watchOut": "Perpendicular vectors do not add like plain numbers. Use components or the Pythagorean theorem, and check which side the angle is measured from."
+ },
+ "projectile-motion": {
+  "title": "Projectile motion",
+  "lessons": [
+   "projectile-motion",
+   "two-dimensional-motion"
+  ],
+  "points": [
+   "Start with $v_{0x} = v_0\\cos\\theta$ and $v_{0y} = v_0\\sin\\theta$.",
+   "Horizontal: $a_x = 0$, so $v_x$ never changes and $\\Delta x = v_{0x}t$. Vertical: $a_y = -g$, so use the free-fall equations.",
+   "At the top $v_y = 0$, but the speed is still $v_{0x}$ and the acceleration is still $g$ downward.",
+   "On level ground the flight time is $\\frac{2v_0\\sin\\theta}{g}$, the range is largest at $45^\\circ$, and complementary angles such as $25^\\circ$ and $65^\\circ$ share a range.",
+   "The height lost sets the fall time, so a dropped ball and a ball thrown horizontally land together."
+  ],
+  "example": {
+   "problem": "A ball rolls off a $1.25\\text{ m}$ high table at $3\\text{ m/s}$. Where does it land, and how fast is it moving then? ($g=10\\text{ m/s}^2$)",
+   "solution": "Time to fall: $1.25 = \\frac{1}{2}(10)t^2$, so $t = 0.5\\text{ s}$. Horizontal distance: $3(0.5) = 1.5\\text{ m}$. Vertical velocity: $v_y = 10(0.5) = 5\\text{ m/s}$. Speed: $\\sqrt{3^2+5^2} \\approx 5.8\\text{ m/s}$."
+  },
+  "watchOut": "Never put the full launch speed into a vertical equation. A ball launched horizontally has $v_{0y}=0$, no matter how fast it leaves."
+ },
+ "newtons-first-second-laws": {
+  "title": "Newton's first and second laws",
+  "lessons": [
+   "newtons-first-second-laws",
+   "newtons-third-law"
+  ],
+  "points": [
+   "If the net force is zero, velocity stays constant. The object may be at rest or moving steadily in a straight line.",
+   "$\\vec{F}_{net} = m\\vec{a}$. Draw a free-body diagram, pick axes, then add the forces along each axis.",
+   "Mass measures inertia and never changes with location. Weight is the force $mg$.",
+   "A scale reads the normal force. In an elevator with upward acceleration $a$, $N = m(g+a)$; in free fall it reads zero.",
+   "Acceleration points along the **net force**, which need not match the direction of motion. A rising ball has a net force downward."
+  ],
+  "example": {
+   "problem": "A $5\\text{ kg}$ crate is lifted by a rope with $70\\text{ N}$ of tension. Find its acceleration. ($g=10\\text{ m/s}^2$)",
+   "solution": "Weight: $mg = 50\\text{ N}$ down. Net force: $70 - 50 = 20\\text{ N}$ up. Acceleration: $a = \\frac{20}{5} = 4\\text{ m/s}^2$ upward. That does not tell you the crate is moving up; it could be moving down and slowing."
+  },
+  "watchOut": "Do not add a 'force of motion' to your diagram. Every force must come from some object touching or pulling on the one you chose."
+ },
+ "newtons-third-law": {
+  "title": "Newton's third law and connected objects",
+  "lessons": [
+   "newtons-third-law",
+   "newtons-first-second-laws"
+  ],
+  "points": [
+   "If A pushes B, B pushes A with an equal and opposite force of the same type. This holds for any masses and during any collision.",
+   "Action and reaction act on **different objects**, so they never cancel. Weight and normal force both act on one object, so they are not a pair.",
+   "Equal forces can cause unequal accelerations because $a = F/m$.",
+   "For connected objects, first use the whole system: $a = \\frac{F_{net,\\,external}}{m_{total}}$. Then isolate one object to find the tension or contact force.",
+   "A hanging block that accelerates downward has string tension less than its weight."
+  ],
+  "example": {
+   "problem": "A $15\\text{ N}$ force pushes a $3\\text{ kg}$ block, which pushes a $2\\text{ kg}$ block in front of it. The floor is frictionless. What is the force between the blocks?",
+   "solution": "Whole system: $a = \\frac{15}{3+2} = 3\\text{ m/s}^2$. Only the contact force acts horizontally on the $2\\text{ kg}$ block: $F = 2(3) = 6\\text{ N}$. Check with the $3\\text{ kg}$ block: $15 - 6 = 9\\text{ N} = 3(3)$."
+  },
+  "watchOut": "The push on the back block is not passed along in full. Some of it accelerates that block, so the contact force is smaller than the push."
+ },
+ "friction": {
+  "title": "Friction",
+  "lessons": [
+   "friction",
+   "inclined-planes"
+  ],
+  "points": [
+   "Friction acts parallel to the surfaces and opposes sliding (or the sliding that would start) between them.",
+   "**Static** friction adjusts to whatever keeps the surfaces from slipping, up to $f_{s,max} = \\mu_sN$. **Kinetic** friction is $f_k = \\mu_kN$. Usually $\\mu_s > \\mu_k$.",
+   "Compare the push with $\\mu_sN$ first. If the push is smaller, friction equals the push and nothing moves.",
+   "$N$ is not always $mg$. Pulling up at an angle lowers it: $N = mg - F\\sin\\theta$. Contact area does not matter.",
+   "Sliding to a stop on level ground: $a = \\mu_kg$, so $d = \\frac{v^2}{2\\mu_kg}$."
+  ],
+  "example": {
+   "problem": "A $10\\text{ kg}$ box sits on a floor with $\\mu_s=0.4$ and $\\mu_k=0.3$. Find the friction force when you push with $30\\text{ N}$, then with $50\\text{ N}$. ($g=10\\text{ m/s}^2$)",
+   "solution": "$N = 100\\text{ N}$, so the most static friction can give is $0.4(100) = 40\\text{ N}$. A $30\\text{ N}$ push is below that: the box stays put and friction is $30\\text{ N}$. A $50\\text{ N}$ push beats $40\\text{ N}$: the box slides and friction is $0.3(100) = 30\\text{ N}$."
+  },
+  "watchOut": "Do not use $\\mu_sN$ as the friction on an object that is sitting still. That is only the maximum; the actual force matches the push."
+ },
+ "inclined-planes": {
+  "title": "Inclined planes",
+  "lessons": [
+   "inclined-planes",
+   "friction"
+  ],
+  "points": [
+   "Tilt your axes so one runs along the slope. Gravity splits into $mg\\sin\\theta$ down the slope and $mg\\cos\\theta$ into it.",
+   "With no other push or pull, $N = mg\\cos\\theta$.",
+   "Frictionless: $a = g\\sin\\theta$, whatever the mass. Sliding down with friction: $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$.",
+   "Friction points opposite the sliding, so it acts **down** the slope on a block moving up.",
+   "A resting block starts to slip when $\\tan\\theta = \\mu_s$. Until then, static friction equals $mg\\sin\\theta$."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ block slides up a $30^\\circ$ ramp with $\\mu_k = 0.2$. Find its acceleration while it is moving up. ($g=10\\text{ m/s}^2$)",
+   "solution": "Down the slope, gravity pulls with $2(10)(0.5) = 10\\text{ N}$. $N = 20\\cos30^\\circ = 17.3\\text{ N}$, so friction is $0.2(17.3) = 3.5\\text{ N}$, also down the slope because the block moves up. Then $a = \\frac{13.5}{2} \\approx 6.7\\text{ m/s}^2$ down the slope."
+  },
+  "watchOut": "Check sine and cosine with a flat ramp: at $\\theta=0$ the pull along the slope must vanish, so that component uses $\\sin\\theta$."
+ },
+ "uniform-circular-motion": {
+  "title": "Uniform circular motion",
+  "lessons": [
+   "uniform-circular-motion",
+   "centripetal-force"
+  ],
+  "points": [
+   "The speed is constant but the direction of the velocity changes, so the object accelerates.",
+   "Velocity is tangent to the circle. Acceleration points to the center with size $a_c = \\frac{v^2}{r} = \\omega^2r$.",
+   "$v = \\frac{2\\pi r}{T} = \\omega r$, where $\\omega$ is in rad/s. Convert rpm by multiplying by $\\frac{2\\pi}{60}$.",
+   "At fixed $r$, doubling $v$ makes $a_c$ four times as large. At fixed $v$, halving $r$ doubles it.",
+   "The inward force is perpendicular to the motion, so it does no work. If speed also changes, combine $a_c$ with the tangential acceleration using the Pythagorean theorem."
+  ],
+  "example": {
+   "problem": "A toy plane flies in a circle of radius $2\\text{ m}$ and completes one lap every $4\\text{ s}$. Find its speed and acceleration.",
+   "solution": "$v = \\frac{2\\pi(2)}{4} = 3.1\\text{ m/s}$. Then $a_c = \\frac{v^2}{r} = \\frac{(3.14)^2}{2} \\approx 4.9\\text{ m/s}^2$, pointing at the center of the circle at every instant."
+  },
+  "watchOut": "Constant speed is not constant velocity. The acceleration is zero only if the path is straight and the speed is steady."
+ },
+ "centripetal-force": {
+  "title": "Centripetal force",
+  "lessons": [
+   "centripetal-force",
+   "uniform-circular-motion"
+  ],
+  "points": [
+   "Centripetal force is not an extra force. It is the **net inward force** from real ones: tension, gravity, normal force, or friction. Set that net force equal to $\\frac{mv^2}{r}$.",
+   "Flat curve: static friction turns the car, so $v_{max} = \\sqrt{\\mu_sgr}$. Frictionless banked curve: $\\tan\\theta = \\frac{v^2}{rg}$.",
+   "Bottom of a vertical circle: $T - mg = \\frac{mv^2}{r}$. Top of a loop: $N + mg = \\frac{mv^2}{r}$, and contact is just kept when $v = \\sqrt{gr}$.",
+   "Top of a hill: $mg - N = \\frac{mv^2}{r}$.",
+   "If the inward force disappears, the object leaves along the tangent."
+  ],
+  "example": {
+   "problem": "A $0.2\\text{ kg}$ ball on a $0.5\\text{ m}$ string moves at $4\\text{ m/s}$ at the top of a vertical circle. Find the tension there. ($g=10\\text{ m/s}^2$)",
+   "solution": "At the top, tension and gravity both point down toward the center: $T + mg = \\frac{mv^2}{r}$. The needed force is $\\frac{0.2(16)}{0.5} = 6.4\\text{ N}$. Gravity supplies $2\\text{ N}$, so $T = 4.4\\text{ N}$."
+  },
+  "watchOut": "Never draw 'centripetal force' as its own arrow on a free-body diagram. List the real forces, then set their inward total equal to $\\frac{mv^2}{r}$."
+ },
+ "universal-gravitation": {
+  "title": "Gravitation and orbits",
+  "lessons": [
+   "universal-gravitation",
+   "centripetal-force"
+  ],
+  "points": [
+   "$F = \\frac{Gm_1m_2}{r^2}$, with $r$ measured between **centers**. The field is $g = \\frac{GM}{r^2}$, so three times the distance gives one ninth of $g$.",
+   "Circular orbit: gravity is the centripetal force, so $v = \\sqrt{\\frac{GM}{r}}$ and $T^2 \\propto r^3$. The satellite's mass cancels.",
+   "With $U = -\\frac{GMm}{r}$, a circular orbit has $K = -\\frac{1}{2}U$ and $E = -\\frac{GMm}{2r}$.",
+   "Escape speed is $\\sqrt{\\frac{2GM}{R}}$.",
+   "In an elliptical orbit, angular momentum is conserved: at the nearest and farthest points, $v_1r_1 = v_2r_2$."
+  ],
+  "example": {
+   "problem": "A satellite orbits at radius $r$ with period $T$. Find its speed and period in an orbit of radius $9r$, compared with the original.",
+   "solution": "Speed: $v \\propto \\frac{1}{\\sqrt{r}}$, so the new speed is $\\frac{1}{\\sqrt{9}} = \\frac{1}{3}$ of the original. Period: $T^2 \\propto r^3$, so $T' = 9^{3/2}\\,T = 27T$. Check: the path is 9 times as long and the speed is one third, so the time is 27 times as long."
+  },
+  "watchOut": "Altitude is not orbital radius. Add the planet's radius to the height above the surface before using any of these formulas."
+ },
+ "work-and-kinetic-energy": {
+  "title": "Work and kinetic energy",
+  "lessons": [
+   "work-and-kinetic-energy",
+   "conservation-of-energy"
+  ],
+  "points": [
+   "$W = Fd\\cos\\theta$, where $\\theta$ is the angle between the force and the displacement. Only the component along the motion does work.",
+   "Work is positive when the force helps the motion, negative when it opposes it, and zero when it is perpendicular.",
+   "$K = \\frac{1}{2}mv^2$, so doubling the speed makes $K$ four times as large.",
+   "**Work-energy theorem:** the net work, from all forces, equals $\\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$. Constant speed means zero net work.",
+   "Power is the rate of doing work: $P = \\frac{W}{t} = Fv$."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ block moving at $3\\text{ m/s}$ is pushed $4\\text{ m}$ forward by a $10\\text{ N}$ force while $2\\text{ N}$ of friction acts. Find its final speed.",
+   "solution": "Net work: $(10)(4) - (2)(4) = 32\\text{ J}$. Starting kinetic energy: $\\frac{1}{2}(2)(3)^2 = 9\\text{ J}$. Final: $9 + 32 = 41\\text{ J}$. So $\\frac{1}{2}(2)v^2 = 41$ and $v = \\sqrt{41} \\approx 6.4\\text{ m/s}$."
+  },
+  "watchOut": "Find $\\Delta K$ by squaring each speed first, then subtracting. $\\frac{1}{2}m(v_f - v_i)^2$ gives the wrong answer."
+ },
+ "gravitational-potential-energy": {
+  "title": "Gravitational potential energy",
+  "lessons": [
+   "gravitational-potential-energy",
+   "conservation-of-energy"
+  ],
+  "points": [
+   "Near Earth, $\\Delta U = mg\\Delta y$. Only the **change in height** matters, not the path or the length of a ramp.",
+   "You choose where $U=0$. Moving that level changes every value of $U$ but no difference in $U$, and $U$ is negative below it.",
+   "Work done by gravity is $-\\Delta U$: positive on the way down, negative on the way up.",
+   "With no friction or air resistance, $K$ gained equals $U$ lost, so $v = \\sqrt{2gh}$ for a drop from rest. Mass cancels.",
+   "If $K$ at the bottom is less than $mgh$, the difference was dissipated."
+  ],
+  "example": {
+   "problem": "A ball is dropped from $8\\text{ m}$. At what height is its kinetic energy three times its potential energy (ground level is zero)?",
+   "solution": "Total energy is $mg(8)$. If $K = 3U$, then $K + U = 4U = mg(8)$, so $U = mg(2)$. The height is $2\\text{ m}$. At that point it has fallen $6\\text{ m}$, and $6:2$ is the $3:1$ ratio you wanted."
+  },
+  "watchOut": "On a ramp, use the vertical drop in $mgh$, never the distance along the slope."
+ },
+ "elastic-potential-energy": {
+  "title": "Springs and elastic energy",
+  "lessons": [
+   "elastic-potential-energy",
+   "conservation-of-energy"
+  ],
+  "points": [
+   "Hooke's law: $F = -kx$, with $x$ measured from the natural length. The force points back toward equilibrium.",
+   "$U_s = \\frac{1}{2}kx^2$, which is the area under the force-stretch line. Tripling $x$ makes the stored energy 9 times as large.",
+   "Going between two compressions, the spring does work $\\frac{1}{2}kx_1^2 - \\frac{1}{2}kx_2^2$.",
+   "On a frictionless surface, $\\frac{1}{2}kx^2 + \\frac{1}{2}mv^2$ stays constant. The speed is greatest where $x = 0$.",
+   "For a mass hanging at rest, $kx = mg$."
+  ],
+  "example": {
+   "problem": "A spring with $k = 200\\text{ N/m}$ is compressed $0.30\\text{ m}$ and launches a $2\\text{ kg}$ block on a frictionless floor. How fast is the block moving when the spring is still compressed $0.10\\text{ m}$?",
+   "solution": "Energy at the start: $\\frac{1}{2}(200)(0.30)^2 = 9\\text{ J}$. Still in the spring: $\\frac{1}{2}(200)(0.10)^2 = 1\\text{ J}$. So $K = 8\\text{ J} = \\frac{1}{2}(2)v^2$, and $v = 2.8\\text{ m/s}$."
+  },
+  "watchOut": "Subtract energies, not compressions. $\\frac{1}{2}k(0.30-0.10)^2$ is not the energy released, because $U_s$ depends on $x^2$."
+ },
+ "conservation-of-energy": {
+  "title": "Conservation of energy",
+  "lessons": [
+   "conservation-of-energy",
+   "gravitational-potential-energy",
+   "elastic-potential-energy"
+  ],
+  "points": [
+   "When only gravity and ideal springs do work, $K + U_g + U_s$ stays the same.",
+   "With friction, drag, or an outside push: $E_i + W_{other} = E_f$. Friction over a distance $d$ removes $f_kd$.",
+   "Pick a start point and an end point, list the energies at each, and ignore everything in between.",
+   "The final speed on a frictionless slope depends on the height dropped, not on the shape of the slope or the mass.",
+   "Energy that seems lost, such as after a bounce, has become thermal energy and sound."
+  ],
+  "example": {
+   "problem": "A $1\\text{ kg}$ block slides from rest down a frictionless $1.8\\text{ m}$ high ramp, then crosses a rough floor with $\\mu_k=0.3$. How far does it go? ($g=10\\text{ m/s}^2$)",
+   "solution": "Energy at the top: $mgh = 1(10)(1.8) = 18\\text{ J}$. At the end it is at rest, so friction took all of it: $\\mu_kmgd = 0.3(10)d = 3d$. Then $3d = 18$ and $d = 6\\text{ m}$."
+  },
+  "watchOut": "Do not use $mgh = \\frac{1}{2}mv^2$ when friction acts. Subtract the energy friction removes first."
+ },
+ "power-physics": {
+  "title": "Power",
+  "lessons": [
+   "power-physics",
+   "work-and-kinetic-energy"
+  ],
+  "points": [
+   "Average power is energy transferred divided by time: $P = \\frac{W}{\\Delta t} = \\frac{\\Delta E}{\\Delta t}$. One watt is $1\\text{ J/s}$.",
+   "Instantaneous power is $P = Fv\\cos\\theta$. With a constant net force from rest, the power at the end is twice the average.",
+   "Lifting at constant speed takes $P = mgv$. On a ramp, use the pull along the slope.",
+   "At fixed power, a larger force means a lower speed, which is why cars shift to low gear on hills.",
+   "Power is negative when the force opposes the motion, such as gravity on a rising ball."
+  ],
+  "example": {
+   "problem": "A motor lifts a $50\\text{ kg}$ load $6\\text{ m}$ at constant speed in $10\\text{ s}$, and $100\\text{ W}$ goes to friction in the motor. What total power does it use? ($g=10\\text{ m/s}^2$)",
+   "solution": "Useful work: $mgh = 50(10)(6) = 3000\\text{ J}$. Useful power: $\\frac{3000}{10} = 300\\text{ W}$. Add the friction loss: $300 + 100 = 400\\text{ W}$."
+  },
+  "watchOut": "Convert minutes to seconds before dividing. Then ask whether the question wants average power or the power at one instant."
+ },
+ "momentum-and-impulse": {
+  "title": "Momentum and impulse",
+  "lessons": [
+   "momentum-and-impulse",
+   "conservation-of-momentum"
+  ],
+  "points": [
+   "Momentum $\\vec{p} = m\\vec{v}$ is a vector, so direction (sign) matters.",
+   "Impulse equals the change in momentum: $\\vec{J} = \\vec{F}_{avg}\\Delta t = \\Delta\\vec{p} = m\\vec{v}_f - m\\vec{v}_i$.",
+   "The **area** under a force-time graph is the impulse. Area below the axis counts as negative.",
+   "For the same $\\Delta p$, a longer contact time means a smaller average force. That is how airbags and crumple zones work.",
+   "Bouncing back takes more impulse than stopping, because the velocity reverses. Equal impulses give equal momentum changes, but the lighter object gains more kinetic energy."
+  ],
+  "example": {
+   "problem": "A $0.4\\text{ kg}$ ball moving at $+10\\text{ m/s}$ bounces back at $-5\\text{ m/s}$ after $0.02\\text{ s}$ of contact. Find the average force on it.",
+   "solution": "$\\Delta p = m(v_f - v_i) = 0.4(-5 - 10) = -6\\text{ kg·m/s}$. Then $F = \\frac{\\Delta p}{\\Delta t} = \\frac{-6}{0.02} = -300\\text{ N}$. The size is $300\\text{ N}$, directed opposite the ball's original motion."
+  },
+  "watchOut": "On a rebound the velocities have opposite signs, so their sizes add. Using $10 - 5$ instead of $10 + 5$ is the classic error."
+ },
+ "conservation-of-momentum": {
+  "title": "Conservation of momentum",
+  "lessons": [
+   "conservation-of-momentum",
+   "collisions"
+  ],
+  "points": [
+   "If no net **external** force acts on a system, its total momentum is constant. Forces between the parts cannot change it.",
+   "Write $m_1v_1 + m_2v_2$ before equals the same sum after, with a sign for each direction.",
+   "Objects that stick share one final velocity: $v_f = \\frac{m_1v_1 + m_2v_2}{m_1+m_2}$.",
+   "Starting from rest, recoiling objects have equal and opposite momenta, so the lighter one is faster and carries more kinetic energy.",
+   "In two dimensions, conserve the $x$ and $y$ components separately."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ puck moving east at $4\\text{ m/s}$ and a $1\\text{ kg}$ puck moving north at $6\\text{ m/s}$ collide and stick. Find their final speed.",
+   "solution": "East: $2(4) = 8\\text{ kg·m/s}$. North: $1(6) = 6\\text{ kg·m/s}$. The total momentum is $\\sqrt{8^2+6^2} = 10\\text{ kg·m/s}$. The combined mass is $3\\text{ kg}$, so $v = \\frac{10}{3} \\approx 3.3\\text{ m/s}$."
+  },
+  "watchOut": "Momentum conservation does not mean kinetic energy is conserved. For a ballistic pendulum, use momentum for the hit and energy only for the swing afterward."
+ },
+ "collisions": {
+  "title": "Collisions",
+  "lessons": [
+   "collisions",
+   "conservation-of-momentum"
+  ],
+  "points": [
+   "Momentum is conserved in every collision with no net external force. Kinetic energy is conserved only in **elastic** ones.",
+   "To classify a collision, compute total $K$ before and after. The same means elastic; less means inelastic; stuck together means perfectly inelastic, the largest loss possible.",
+   "Elastic and head-on: the objects separate at the same relative speed at which they approached. Equal masses trade velocities.",
+   "Kinetic energy is not a vector, so add the $\\frac{1}{2}mv^2$ terms without signs.",
+   "A springy push between resting carts increases $K$ while the total momentum stays zero."
+  ],
+  "example": {
+   "problem": "A $2\\text{ kg}$ cart at $+3\\text{ m/s}$ hits a $4\\text{ kg}$ cart at rest and rebounds at $-1\\text{ m/s}$. Is the collision elastic?",
+   "solution": "Momentum: $2(3) = 2(-1) + 4v$, so $v = 2\\text{ m/s}$. Before: $K = \\frac{1}{2}(2)(9) = 9\\text{ J}$. After: $\\frac{1}{2}(2)(1) + \\frac{1}{2}(4)(4) = 9\\text{ J}$. The kinetic energy matches, so it is elastic."
+  },
+  "watchOut": "Bouncing apart does not prove a collision is elastic. Check the kinetic energy, and keep the minus sign on a rebound velocity."
+ },
+ "torque-and-equilibrium": {
+  "title": "Torque and rotational equilibrium",
+  "lessons": [
+   "torque-and-equilibrium",
+   "angular-momentum"
+  ],
+  "points": [
+   "$\\tau = rF\\sin\\theta$, where $\\theta$ is the angle between the lever arm and the force. A force aimed through the pivot gives no torque.",
+   "Equilibrium needs **both** $\\sum F = 0$ and $\\sum\\tau = 0$. Put the pivot where an unknown force acts to remove it from the torque equation.",
+   "A uniform beam's weight acts at its center.",
+   "Rotational inertia of point masses is $I = \\sum mr^2$. Shifting the axis by $d$ from the center of mass adds $Md^2$.",
+   "If the torques do not balance, $\\tau_{net} = I\\alpha$."
+  ],
+  "example": {
+   "problem": "A uniform $3\\text{ m}$ beam weighing $60\\text{ N}$ is hinged at its left end and held level by a vertical rope at its right end. A $90\\text{ N}$ load hangs $1\\text{ m}$ from the hinge. Find the rope tension.",
+   "solution": "Take torques about the hinge. Clockwise: $60(1.5) + 90(1) = 180\\text{ N·m}$. Counterclockwise: $T(3)$. So $T = 60\\text{ N}$. The hinge supplies the rest: $150 - 60 = 90\\text{ N}$ upward."
+  },
+  "watchOut": "Do not forget the beam's own weight. It acts at the middle of the beam, not at the pivot or at the end."
+ },
+ "rotational-kinematics": {
+  "title": "Rotational motion and rolling",
+  "lessons": [
+   "rotational-kinematics",
+   "angular-momentum"
+  ],
+  "points": [
+   "Constant $\\alpha$ uses familiar equations: $\\omega = \\omega_0 + \\alpha t$, $\\Delta\\theta = \\omega_0t + \\frac{1}{2}\\alpha t^2$, $\\omega^2 = \\omega_0^2 + 2\\alpha\\Delta\\theta$. Use radians; one revolution is $2\\pi$.",
+   "A point at radius $r$ has $v = r\\omega$ and $a_t = r\\alpha$, plus $a_c = \\omega^2r$.",
+   "Spinning energy is $\\frac{1}{2}I\\omega^2$, and a torque does work $\\tau\\Delta\\theta$.",
+   "Rolling without slipping: $v = r\\omega$ and $K = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2$. Down a ramp, the smaller $\\frac{I}{mr^2}$ wins: sphere, then disk, then hoop."
+  ],
+  "example": {
+   "problem": "A solid disk ($I = \\frac{1}{2}mr^2$) rolls from rest down a ramp of height $1.2\\text{ m}$ without slipping. Find its speed at the bottom. ($g=10\\text{ m/s}^2$)",
+   "solution": "With $\\omega = \\frac{v}{r}$, the spinning part is $\\frac{1}{2}(\\frac{1}{2}mr^2)\\frac{v^2}{r^2} = \\frac{1}{4}mv^2$. Total: $mgh = \\frac{3}{4}mv^2$. So $v^2 = \\frac{4}{3}(10)(1.2) = 16$ and $v = 4\\text{ m/s}$."
+  },
+  "watchOut": "A rolling object is slower at the bottom than a sliding one. Include the rotational energy before you solve for $v$."
+ },
+ "angular-momentum": {
+  "title": "Rotational dynamics and angular momentum",
+  "lessons": [
+   "angular-momentum",
+   "torque-and-equilibrium",
+   "rotational-kinematics"
+  ],
+  "points": [
+   "$\\tau_{net} = I\\alpha$ is Newton's second law for rotation. With a hanging block, write $F = ma$ for the block, $\\tau = I\\alpha$ for the pulley, and link them with $a = R\\alpha$.",
+   "$L = I\\omega$ for a spinning object and $L = mvr_\\perp$ for a moving particle.",
+   "A torque changes angular momentum: $\\tau\\Delta t = \\Delta L$, the area under a torque-time graph.",
+   "With no net external torque, $I_1\\omega_1 = I_2\\omega_2$. Pulling mass inward lowers $I$, raises $\\omega$, and raises kinetic energy because muscles do work.",
+   "When disks stick together, $L$ is conserved but kinetic energy is lost."
+  ],
+  "example": {
+   "problem": "A merry-go-round with $I = 300\\text{ kg·m}^2$ turns at $2\\text{ rad/s}$. A $25\\text{ kg}$ child steps straight down onto it $2\\text{ m}$ from the axis. Find the new angular speed.",
+   "solution": "The child adds $mr^2 = 25(2)^2 = 100\\text{ kg·m}^2$. Angular momentum is conserved: $300(2) = (300+100)\\omega$. So $\\omega = 1.5\\text{ rad/s}$. Kinetic energy falls from $600\\text{ J}$ to $450\\text{ J}$."
+  },
+  "watchOut": "The tension in a string turning a pulley is not the hanging block's weight. If the block accelerates down, the tension is smaller than $mg$."
+ },
+ "introduction-to-shm": {
+  "title": "Simple harmonic motion",
+  "lessons": [
+   "introduction-to-shm",
+   "energy-in-shm"
+  ],
+  "points": [
+   "SHM happens when the restoring force is proportional to displacement and points back: $F = -kx$.",
+   "Spring: $T = 2\\pi\\sqrt{\\frac{m}{k}}$. Pendulum at small angles: $T = 2\\pi\\sqrt{\\frac{L}{g}}$. Amplitude affects neither. Pendulum mass does not matter, and $g$ does not matter for a spring.",
+   "At $x = \\pm A$: $v = 0$ and acceleration is largest. At $x = 0$: speed is largest and $a = 0$.",
+   "For $x = A\\cos(\\omega t)$, $\\omega = \\frac{2\\pi}{T}$, $v_{max} = A\\omega$, and $a_{max} = A\\omega^2$.",
+   "Acceleration is always opposite in sign to displacement."
+  ],
+  "example": {
+   "problem": "A $0.5\\text{ kg}$ block on a spring with $k = 200\\text{ N/m}$ has amplitude $0.1\\text{ m}$. Find the period, maximum speed, and maximum acceleration.",
+   "solution": "$\\omega = \\sqrt{\\frac{200}{0.5}} = 20\\text{ rad/s}$. Period: $T = \\frac{2\\pi}{20} = 0.31\\text{ s}$. Maximum speed: $A\\omega = 0.1(20) = 2\\text{ m/s}$. Maximum acceleration: $A\\omega^2 = 0.1(400) = 40\\text{ m/s}^2$."
+  },
+  "watchOut": "Going from center to one side is only a **quarter** of a period. Count a full out-and-back trip before you write down $T$."
+ },
+ "energy-in-shm": {
+  "title": "Energy in simple harmonic motion",
+  "lessons": [
+   "energy-in-shm",
+   "introduction-to-shm",
+   "elastic-potential-energy"
+  ],
+  "points": [
+   "Total energy is fixed by stiffness and amplitude: $E = \\frac{1}{2}kA^2$. Triple $A$ and $E$ is 9 times as large.",
+   "At any position, $\\frac{1}{2}kx^2 + \\frac{1}{2}mv^2 = \\frac{1}{2}kA^2$. At $x = \\pm A$ the energy is all potential; at $x = 0$ it is all kinetic.",
+   "So $v_{max} = A\\sqrt{\\frac{k}{m}}$ and $v = \\sqrt{\\frac{k}{m}(A^2 - x^2)}$.",
+   "Potential energy depends on $x^2$: at $x = \\frac{A}{2}$ it is $\\frac{1}{4}$ of the total. The two are equal at $x = \\frac{A}{\\sqrt{2}}$.",
+   "Kinetic energy peaks twice in each full cycle."
+  ],
+  "example": {
+   "problem": "A block on a spring with $k = 80\\text{ N/m}$ has amplitude $0.10\\text{ m}$. Find its kinetic energy at $x = 0.06\\text{ m}$.",
+   "solution": "Total: $\\frac{1}{2}(80)(0.10)^2 = 0.40\\text{ J}$. Potential at $0.06\\text{ m}$: $\\frac{1}{2}(80)(0.06)^2 = 0.144\\text{ J}$. Kinetic: $0.40 - 0.144 = 0.256\\text{ J}$. That is $1 - 0.6^2 = 64\\%$ of the total."
+  },
+  "watchOut": "Halfway out is not half the energy. Square the fraction: at $x = \\frac{A}{2}$ only a quarter is potential and three quarters is kinetic."
+ },
+ "fluids-density-and-pressure": {
+  "title": "Density and pressure in fluids",
+  "lessons": [
+   "fluids-density-and-pressure",
+   "fluids-buoyancy"
+  ],
+  "points": [
+   "Density is $\\rho = \\frac{m}{V}$ and pressure is $P = \\frac{F}{A}$, measured in pascals ($\\text{N/m}^2$).",
+   "Gauge pressure in a fluid at rest is $\\rho gh$. Absolute pressure adds the atmosphere: $P = P_0 + \\rho gh$.",
+   "Pressure depends on **depth and density only**, not on the container's shape or the amount of fluid.",
+   "Hydraulic lift: the pressure is the same at both pistons, so $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$. The larger piston gives more force but moves a smaller distance.",
+   "In a U-tube, the less dense liquid stands taller."
+  ],
+  "example": {
+   "problem": "A layer of oil ($800\\text{ kg/m}^3$) $0.5\\text{ m}$ deep floats on $2\\text{ m}$ of water in an open tank. Find the gauge pressure at the bottom. ($g=10\\text{ m/s}^2$)",
+   "solution": "Oil layer: $800(10)(0.5) = 4000\\text{ Pa}$. Water layer: $1000(10)(2) = 20{,}000\\text{ Pa}$. The pressures add: $24{,}000\\text{ Pa}$. For absolute pressure, add about $1.0\\times10^5\\text{ Pa}$ of atmosphere."
+  },
+  "watchOut": "Check whether the question asks for gauge or absolute pressure, and convert $\\text{cm}^2$ to $\\text{m}^2$ (divide by $10{,}000$) before you divide force by area."
+ },
+ "fluids-buoyancy": {
+  "title": "Buoyancy",
+  "lessons": [
+   "fluids-buoyancy",
+   "fluids-density-and-pressure"
+  ],
+  "points": [
+   "The buoyant force equals the weight of the fluid displaced: $F_b = \\rho_{fluid}V_{submerged}\\,g$. Use the **fluid's** density.",
+   "Floating: $F_b$ equals the object's weight, so the fraction submerged is $\\frac{\\rho_{object}}{\\rho_{fluid}}$.",
+   "Fully submerged and hanging from a string: $T = mg - F_b$. Held down by a string: $T = F_b - mg$.",
+   "The drop in a scale reading when an object goes under equals $F_b$, which gives you its volume.",
+   "Buoyancy exists because pressure is larger on the bottom face than on the top."
+  ],
+  "example": {
+   "problem": "A $4\\text{ kg}$ rock reads $25\\text{ N}$ on a spring scale while fully under water. Find its density. ($g=10\\text{ m/s}^2$)",
+   "solution": "Weight in air: $40\\text{ N}$. Buoyant force: $40 - 25 = 15\\text{ N}$. Volume: $V = \\frac{15}{1000(10)} = 1.5\\times10^{-3}\\text{ m}^3$. Density: $\\frac{4}{1.5\\times10^{-3}} \\approx 2700\\text{ kg/m}^3$."
+  },
+  "watchOut": "A heavier object does not automatically get a bigger or smaller buoyant force. Only the displaced volume and the fluid's density matter."
+ },
+ "fluids-continuity": {
+  "title": "Continuity and flow rate",
+  "lessons": [
+   "fluids-continuity",
+   "fluids-bernoulli"
+  ],
+  "points": [
+   "Volume flow rate is $Q = Av = \\frac{V}{t}$, in $\\text{m}^3\\text{/s}$. Mass flow rate is $\\rho Av$.",
+   "An incompressible fluid moves the same volume past every point each second: $A_1v_1 = A_2v_2$. Narrow means fast.",
+   "Area goes as the square of the diameter. Half the diameter means one quarter of the area and **four times** the speed.",
+   "At a junction, total flow in equals total flow out. For $n$ equal branches, $A_1v_1 = nA_2v_2$.",
+   "A falling stream narrows because it speeds up. Blood is slow in capillaries because their total area is huge."
+  ],
+  "example": {
+   "problem": "Water moves at $2\\text{ m/s}$ in a pipe of diameter $6\\text{ cm}$, then enters a pipe of diameter $2\\text{ cm}$. Find the new speed.",
+   "solution": "The diameter is $\\frac{1}{3}$ as big, so the area is $\\frac{1}{9}$ as big. Keeping $Av$ constant means the speed is 9 times as large: $v = 18\\text{ m/s}$. You never need the area itself or $\\pi$."
+  },
+  "watchOut": "Read whether you are given area, radius, or diameter. A ratio of radii or diameters must be squared before you use it."
+ },
+ "fluids-bernoulli": {
+  "title": "Bernoulli's equation",
+  "lessons": [
+   "fluids-bernoulli",
+   "fluids-continuity"
+  ],
+  "points": [
+   "$P + \\frac{1}{2}\\rho v^2 + \\rho gy$ is constant along a streamline of steady, ideal flow. It is energy conservation per unit volume.",
+   "Level pipe: where the fluid is faster, the pressure is lower. $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2)$.",
+   "Same speed, different height: pressure drops by $\\rho g\\Delta y$ on the way up.",
+   "A hole at depth $h$ below an open surface gives exit speed $v = \\sqrt{2gh}$, just like a dropped object.",
+   "You often need $A_1v_1 = A_2v_2$ first to find the missing speed."
+  ],
+  "example": {
+   "problem": "Water at $2\\text{ m/s}$ and $150\\text{ kPa}$ flows through a level pipe into a section with half the area. Find the pressure there. ($\\rho=1000\\text{ kg/m}^3$)",
+   "solution": "Continuity: half the area means $v_2 = 4\\text{ m/s}$. Bernoulli: $P_2 = P_1 - \\frac{1}{2}(1000)(4^2 - 2^2)$. That is $150{,}000 - 6000 = 144{,}000\\text{ Pa}$, or $144\\text{ kPa}$. Faster water, lower pressure, as expected."
+  },
+  "watchOut": "Square each speed before subtracting. $\\frac{1}{2}\\rho(v_2 - v_1)^2$ is wrong, and so is the idea that squeezing a flow raises its pressure."
+ }
+}

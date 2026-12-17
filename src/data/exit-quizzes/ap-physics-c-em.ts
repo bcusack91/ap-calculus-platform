@@ -586,8 +586,8 @@ export const apPhysicsCEMQuestionPool: APPhysicsCEMExitQuestion[] = [
   {
     question: 'The potential difference between two points A and B in a uniform electric field E is given by:',
     options: ['$V_A$ − $V_B$ = $-\\int_{A}^{B}$ E⃗·d𝑙⃗', '$V_A$ − $V_B$ = $\\int_{A}^{B}$ E⃗·d𝑙⃗', '$V_A$ − $V_B$ = E × d', '$V_A$ − $V_B$ = −E/d'],
-    correctAnswer: 0,
-    explanation: 'By definition, the potential difference is $V_A$ − $V_B$ = $-\\int_{A}^{B}$ E⃗·d𝑙⃗.',
+    correctAnswer: 1,
+    explanation: 'By definition, $V_B$ − $V_A$ = $-\\int_{A}^{B}$ E⃗·d𝑙⃗. Reversing the difference removes the minus sign: $V_A$ − $V_B$ = $\\int_{A}^{B}$ E⃗·d𝑙⃗. Check: moving along the field, potential drops, so $V_A$ is higher and the integral is positive.',
     difficulty: 'medium',
     domain: 'electric-potential',
     topicSlug: 'physics-c-electric-potential',

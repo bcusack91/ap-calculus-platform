@@ -1,0 +1,389 @@
+{
+ "englang-intro-rhetoric": {
+  "title": "Introduction to rhetoric",
+  "lessons": [
+   "englang-intro-rhetoric"
+  ],
+  "points": [
+   "Rhetoric is how a writer uses choices to move a particular audience toward a purpose. Ask who is speaking, to whom, when, and what they want.",
+   "Ethos builds trust, pathos stirs feeling, and logos uses facts and reasons.",
+   "\"Primarily serves to\" asks what a detail does for the purpose, not what it says.",
+   "The best evidence answers what this audience cares about. A doubtful audience needs its concerns recognized first.",
+   "A claim can be argued against. A fact or a \"many sides\" statement cannot serve as a thesis."
+  ],
+  "example": {
+   "problem": "A bus driver tells the city council, \"I drove Route 4 for twenty-two years, and I have never seen it this crowded.\" What does the opening phrase mainly do?",
+   "solution": "1. The audience is a council that must decide whether to trust him.\n2. \"Twenty-two years\" is about his experience, not about crowding itself.\n3. So the detail works as ethos: it shows he can judge what is normal on the route.\n4. A good answer names that effect: it makes his warning about crowding believable."
+  },
+  "watchOut": "Naming a device or an appeal is only half an answer. Always add what it does to this audience and how that helps the purpose."
+ },
+ "englang-rhetorical-situation": {
+  "title": "Rhetorical situation in reading",
+  "lessons": [
+   "englang-intro-rhetoric",
+   "englang-writing-for-audience"
+  ],
+  "points": [
+   "SOAPSTone stands for speaker, occasion, audience, purpose, subject and tone.",
+   "Exigence is the specific event or problem that pushed the writer to write now. Context is the wider background.",
+   "When two versions of a message differ, look at what each audience already knows and needs.",
+   "Words such as \"we\" and \"us\" place the speaker inside the group.",
+   "Dates matter. A detail that seems odd today may have fit that moment exactly, so judge a text by its first audience."
+  ],
+  "example": {
+   "problem": "The week after a school ends its late bus, a parent writes to the board. Her town has had shrinking school budgets for ten years. What is the exigence, and what is the context?",
+   "solution": "1. Ask what made her write this week: the end of the late bus.\n2. That recent event is the exigence.\n3. Ten years of shrinking budgets helps explain the decision, but it did not set off the letter.\n4. That long background is the context."
+  },
+  "watchOut": "Do not pick the broad topic when you are asked for the exigence. Pick the event that made the writer speak up at that moment."
+ },
+ "englang-rhetorical-situation-writing": {
+  "title": "Planning your own argument for an audience",
+  "lessons": [
+   "englang-writing-for-audience",
+   "englang-developing-arguments"
+  ],
+  "points": [
+   "Decide on your audience and purpose before you choose evidence.",
+   "Match your reasons to what those readers care about: costs for a budget committee, performance for coaches, safety for parents.",
+   "Start with why the issue matters now. \"Since the beginning of time\" openings say nothing.",
+   "Respect people who disagree. Admit a fair point, then answer it, which is called concession and rebuttal.",
+   "A thesis with realistic limits, such as a phased plan, sounds more credible than an absolute one."
+  ],
+  "example": {
+   "problem": "You want the owner of a small grocery to let students hang art in the store. Which reason fits him better: \"Art is good for teenagers\" or \"Families will come in to see their child's work\"?",
+   "solution": "1. Ask what he needs: customers in the store.\n2. The first reason is about students, so it asks him for a favor.\n3. The second connects your goal to his, because visiting families may also shop.\n4. Choose the second, and keep your main request the same."
+  },
+  "watchOut": "Insulting the other side may feel strong, but it loses the very readers you need. Recognize their concern before you answer it."
+ },
+ "englang-writing-for-audience": {
+  "title": "Adapting a message to its audience",
+  "lessons": [
+   "englang-writing-for-audience"
+  ],
+  "points": [
+   "Keep your position the same. Change the evidence, vocabulary and tone to suit the readers.",
+   "Experts want methods and limits. The general public wants plain words and familiar comparisons.",
+   "In a crisis, give clear instructions first and save the explanations for later.",
+   "End with an action this audience can actually take.",
+   "Adapting is honest. Hiding evidence that goes against you is manipulation."
+  ],
+  "example": {
+   "problem": "Rewrite for parents of kindergartners: \"Pediculosis incidence is elevated, and prompt mitigation is advised.\"",
+   "solution": "1. Find the meaning: more children have head lice, so treat it quickly.\n2. Parents need plain words and a clear step.\n3. Revision: \"Several children have head lice. Please check your child's hair tonight and call us if you find any.\"\n4. The facts are the same. The words and the action now fit the reader."
+  },
+  "watchOut": "A simpler version must still be accurate. Reject a choice that sounds friendly but changes the facts or leaves out something important."
+ },
+ "englang-rhetorical-analysis-essay": {
+  "title": "Rhetorical analysis and argument essays",
+  "lessons": [
+   "englang-rhetorical-analysis-essay"
+  ],
+  "points": [
+   "In rhetorical analysis you explain how a writer's choices work. You do not say whether the writer is right.",
+   "A strong thesis names specific choices and links them to the purpose.",
+   "Commentary says why a choice moves this audience. If nothing is left when you remove the quotations, you have no analysis.",
+   "Each essay has 6 points: 1 for the thesis, 4 for evidence and commentary, 1 for sophistication, which rewards tension or wider significance.",
+   "In the argument essay, one well-explained example beats a list."
+  ],
+  "example": {
+   "problem": "Turn this into commentary: \"The coach repeats the word 'again.'\" She is speaking to a team that has just lost.",
+   "solution": "1. The choice: repeating \"again.\"\n2. The audience: players who may want to quit.\n3. The effect: the word first recalls their losses, then comes to mean getting back up.\n4. Commentary: \"By repeating 'again,' the coach turns a word for failure into a promise to return, so tired players hear effort instead of defeat.\""
+  },
+  "watchOut": "Agreeing with the author is not analysis. Replace \"she is right that\" with \"she does this in order to.\""
+ },
+ "englang-claims-evidence": {
+  "title": "Claims, evidence and reasoning",
+  "lessons": [
+   "englang-claims-evidence"
+  ],
+  "points": [
+   "A causal claim says one thing led to another. To support it, compare with similar places that did not make the change.",
+   "Two things happening together does not prove that one caused the other.",
+   "Check evidence four ways: is it relevant to this exact claim, recent, typical, and from a source who would know?",
+   "Commentary explains how evidence supports the claim. It should not restate it or wander to a new point.",
+   "Qualify claims with words such as \"some\" or \"often.\" Answer any objection you raise."
+  ],
+  "example": {
+   "problem": "Claim: \"The new reading hour raised library visits.\" Visits rose 15 percent after it began. The library also moved next to a school that month. What is the problem?",
+   "solution": "1. The claim is causal: reading hour, then more visits.\n2. Two things changed at the same time.\n3. The move next to a school could also bring in visitors.\n4. So the rise does not prove the claim. Comparing visits during the reading hour with visits at other times would help."
+  },
+  "watchOut": "A bigger share is not always a bigger number. Read exactly what a percentage measures before you choose a conclusion."
+ },
+ "englang-claims-evidence-reading": {
+  "title": "Reading for claims and evidence",
+  "lessons": [
+   "englang-claims-evidence",
+   "englang-argument-structure"
+  ],
+  "points": [
+   "Find the writer's main claim first. It is the position being argued, not the topic.",
+   "Then ask what each detail or paragraph does: gives an example, admits a drawback, answers an objection, or shows an effect.",
+   "\"Admittedly\" signals a concession. \"But\" or \"yet\" after it usually signals the rebuttal.",
+   "Question experts who speak outside their field, old surveys, and examples picked because they are extreme.",
+   "If groups differ in other ways, a link between two things may have another cause."
+  ],
+  "example": {
+   "problem": "\"Night markets bring noise, it is true. They also keep forty families in business.\" What does each sentence do, and what is the claim?",
+   "solution": "1. \"It is true\" admits a drawback, so the first sentence is a concession.\n2. The second sentence offers a benefit that outweighs it.\n3. The writer spends the final, stronger position on the benefit.\n4. The claim is that night markets are worth keeping in spite of the noise."
+  },
+  "watchOut": "A detail can be true and interesting and still not support the claim. Ask whether it would change a doubter's mind."
+ },
+ "englang-claims-evidence-writing": {
+  "title": "Writing claims and commentary",
+  "lessons": [
+   "englang-claims-evidence",
+   "englang-developing-arguments"
+  ],
+  "points": [
+   "A defensible thesis takes a position that someone could dispute and avoids words like \"always.\"",
+   "After each piece of evidence, explain how it supports the claim. Evidence and commentary is worth the most points, 4 of 6.",
+   "Report data exactly. A survey of 30 students at one school speaks only for them.",
+   "Use different kinds of evidence, not one story repeated.",
+   "If you concede a point, answer it in the next sentence. If research complicates your thesis, revise the thesis."
+  ],
+  "example": {
+   "problem": "Evidence: \"After the school opened a repair shop, students fixed 140 laptops that would have been replaced.\" Claim: the shop is worth its cost. Write one sentence of commentary.",
+   "solution": "1. Link the number to cost, since the claim is about cost.\n2. A fixed laptop is a laptop the school does not have to buy.\n3. Commentary: \"Every repaired laptop is one the school did not have to buy, so the shop pays the district back with each repair.\""
+  },
+  "watchOut": "Do not write \"this proves my point.\" Say what the evidence shows and why that matters for the claim."
+ },
+ "englang-synthesis": {
+  "title": "Using sources in synthesis",
+  "lessons": [
+   "englang-synthesis-essay",
+   "englang-claims-evidence"
+  ],
+  "points": [
+   "Read the prompt first to see what position you must take.",
+   "Organize by your reasons, not by source. One paragraph can use two sources together.",
+   "Make sources talk to each other: one can limit, explain or challenge another.",
+   "Match your wording to the data. One district, one year or an old survey cannot prove a claim about everyone.",
+   "When a source disagrees with you, admit its point and answer it. That shows complexity and keeps your position."
+  ],
+  "example": {
+   "problem": "Source A: a toy library cut waste by 8 percent. Source B: the drop came only in towns where the library was within walking distance. Write one sentence that uses both.",
+   "solution": "1. Source A gives a benefit.\n2. Source B limits when it happens.\n3. Join them with your own claim in charge: \"Toy libraries can reduce waste (Source A), but towns should place them within walking distance, since the benefit disappears where they are hard to reach (Source B).\""
+  },
+  "watchOut": "Summarizing Source A, then B, then C is not synthesis. Each paragraph should begin with your reason, with sources brought in to support it."
+ },
+ "englang-synthesis-essay": {
+  "title": "Writing the synthesis essay",
+  "lessons": [
+   "englang-synthesis-essay"
+  ],
+  "points": [
+   "Spend the reading time grouping sources by idea, then sketch a thesis before you write.",
+   "The essay must defend the same position from the introduction to the conclusion.",
+   "After each citation, add your own commentary. Saying the source again in new words earns little.",
+   "Read a chart carefully and claim only what it shows.",
+   "Answer an opposing source by granting its concern and adjusting your plan. Close by saying what is at stake, not by repeating your points."
+  ],
+  "example": {
+   "problem": "Thesis: the city should plant more street trees. Source C says tree roots damage sidewalks. How can you use Source C and keep your thesis?",
+   "solution": "1. Grant the point: roots do damage some sidewalks.\n2. Offer an adjustment: choose trees with deep or small roots.\n3. Sentence: \"Roots can crack pavement (Source C), so the city should plant species with deeper roots, which would keep the shade without the repair bills.\"\n4. The thesis still stands, and it is now more precise."
+  },
+  "watchOut": "Check the last paragraph against the thesis. Essays often drift to a new topic near the end."
+ },
+ "englang-developing-arguments": {
+  "title": "Developing an argument",
+  "lessons": [
+   "englang-developing-arguments"
+  ],
+  "points": [
+   "Start with a thesis that takes a side and hints at the reasons.",
+   "A body paragraph goes claim, evidence, commentary, then a link back to the thesis.",
+   "Two or three reasons explained in depth beat five thin ones. Order them so each builds on the last.",
+   "A specific example, with a place or a number, beats \"in many ways.\"",
+   "Use a contrasting case to show where your claim holds. Look for other causes before saying one thing produced another."
+  ],
+  "example": {
+   "problem": "Since a town opened bike lanes, bike crashes rose from 20 to 30 a year, while the number of riders went from 1,000 to 3,000. Are riders less safe?",
+   "solution": "1. Before: 20 crashes per 1,000 riders, or 2 percent.\n2. After: 30 crashes per 3,000 riders, or 1 percent.\n3. Total crashes rose, but the risk for each rider fell by half.\n4. Good commentary explains that difference instead of quoting only the increase from 20 to 30."
+  },
+  "watchOut": "A last sentence that starts a new topic weakens a paragraph. End by tying the evidence back to the thesis."
+ },
+ "englang-reasoning-org-reading": {
+  "title": "How passages are organized",
+  "lessons": [
+   "englang-argument-structure"
+  ],
+  "points": [
+   "For \"primarily functions to\" questions, say what the sentence does for the ones around it: narrows a claim, gives a case, answers an objection, or shifts direction.",
+   "\"Consequently\" signals effects, \"for instance\" an example, \"but\" a turn or a limit.",
+   "Specific cases followed by a broad claim is one pattern. A broad claim followed by a case is the reverse.",
+   "To find a weak link, look for the step that is missing between the evidence and the conclusion.",
+   "Check what words like \"this\" point back to."
+  ],
+  "example": {
+   "problem": "\"The mill closed in May. By August two cafes were gone. By winter, so was the bus.\" How is this organized, and what does the last sentence do?",
+   "solution": "1. The dates run in order: May, August, winter.\n2. Each loss follows from the one before, so it is cause and effect, not just a list.\n3. The last sentence adds the furthest effect, from one mill to a public service.\n4. It shows how widely the closing spread."
+  },
+  "watchOut": "Do not choose an answer that only repeats what the sentence says. The question wants its job in the passage."
+ },
+ "englang-reasoning-org-writing": {
+  "title": "Organizing your own essay",
+  "lessons": [
+   "englang-argument-structure",
+   "englang-developing-arguments"
+  ],
+  "points": [
+   "Each topic sentence should give a reason for the thesis, not just announce a subject.",
+   "Pick transitions by the logic: \"however\" for contrast, \"consequently\" for a result, \"for example\" for a case.",
+   "Answer critics after the paragraphs that support your answer.",
+   "One paragraph, one idea. Move material that belongs somewhere else.",
+   "A conclusion should say why the argument matters. Make sure each pronoun points to only one thing."
+  ],
+  "example": {
+   "problem": "\"The clinic added evening hours. _____, missed appointments fell by half.\" Which fits, \"However\" or \"As a result\"? What sentence could explain why it happened?",
+   "solution": "1. Evening hours came first, and fewer missed visits followed. That is cause and effect.\n2. \"However\" would signal a contrast, which is wrong here.\n3. Use \"As a result.\"\n4. Explanation: \"Patients who work during the day could finally come without losing pay.\""
+  },
+  "watchOut": "Read the two sentences without the transition first. Decide how they are related, then look for the word that says it."
+ },
+ "englang-argument-structure": {
+  "title": "Argument structures: Toulmin, Rogerian, classical",
+  "lessons": [
+   "englang-argument-structure"
+  ],
+  "points": [
+   "In the Toulmin model, the data supports the claim, and the warrant is the idea that connects them. Backing supports the warrant, and a qualifier limits the claim.",
+   "To find an unstated assumption, ask what must be true for the evidence to lead to the claim.",
+   "A Rogerian argument starts with common ground and moves toward a compromise.",
+   "The classical order is introduction, background, thesis, confirmation (proof), refutation (answering objections), conclusion.",
+   "Problem and solution essays should also answer objections."
+  ],
+  "example": {
+   "problem": "\"The pool was closed for repairs in June, and swim team sign-ups fell. Reopen it sooner next year.\" Name the data, the claim and the warrant.",
+   "solution": "1. Data: the pool closed in June, and sign-ups fell.\n2. Claim: reopen it sooner next year.\n3. Warrant: the closing caused the drop in sign-ups.\n4. The writer never states the warrant. If sign-ups fell because the fee went up, the argument fails."
+  },
+  "watchOut": "Someone can accept your facts and still reject your claim. That usually means the warrant is the part they doubt."
+ },
+ "englang-logical-fallacies": {
+  "title": "Logical fallacies",
+  "lessons": [
+   "englang-logical-fallacies"
+  ],
+  "points": [
+   "Ad hominem attacks the person instead of the idea. A straw man changes the opponent's position so it is easier to attack.",
+   "A hasty generalization makes a rule from too few cases. A false dilemma offers only two choices.",
+   "Post hoc says that because B came after A, A caused B. Bandwagon treats popularity as proof.",
+   "A slippery slope predicts an extreme chain with no support. With real evidence, a prediction is not a fallacy.",
+   "A fallacy can still move listeners. Explain the effect as well as the flaw."
+  ],
+  "example": {
+   "problem": "\"My opponent wants to shorten the parade route. Clearly he hates our town's traditions.\" What is the flaw?",
+   "solution": "1. His actual proposal: a shorter route.\n2. What the speaker says he wants: to end traditions, a much more extreme position.\n3. Changing the position to one that is easier to attack is a straw man.\n4. A fair reply would discuss the shorter route itself, such as its cost or who would miss out."
+  },
+  "watchOut": "Do not stop at the label. The exam rewards saying exactly what goes wrong in the reasoning."
+ },
+ "englang-diction-syntax": {
+  "title": "Diction and syntax",
+  "lessons": [
+   "englang-diction-syntax"
+  ],
+  "points": [
+   "Diction is word choice. Words with the same basic meaning can carry different feelings: \"reduced\" is neutral, \"gutted\" is angry.",
+   "Syntax is sentence structure. Long sentences build up, and a short one after them hits hard.",
+   "Anaphora repeats an opening. It builds rhythm, urgency or resolve.",
+   "A periodic sentence saves its main idea for the end, so the ending gets the stress.",
+   "When the wording changes partway through, ask what the change shows about the writer's attitude."
+  ],
+  "example": {
+   "problem": "\"After the surveys, after the hearings, after the polite letters, nothing.\" Explain the effect of the syntax.",
+   "solution": "1. Three matching phrases pile up, each one an effort people made.\n2. The reader waits for a result.\n3. The sentence ends on a single word, \"nothing.\"\n4. So the structure copies the experience: long effort, then no answer. That makes the disappointment feel sharp."
+  },
+  "watchOut": "\"This is good diction\" says nothing. Quote the word, name the feeling it carries, and say what it makes the audience believe."
+ },
+ "englang-style-reading": {
+  "title": "Analyzing style in a passage",
+  "lessons": [
+   "englang-diction-syntax",
+   "englang-tone-voice-analysis"
+  ],
+  "points": [
+   "Ask how the passage would feel in plainer words. The difference is the effect of the style.",
+   "Jargon suits experts. Plain words and images suit a general reader.",
+   "Rhetorical questions make the audience face a point. Repetition can stress, mock or build.",
+   "Irony says one thing and means another. Look for praise that does not match the facts.",
+   "To find a shift in tone, look for the sentence where the attitude changes, often after \"but\" or \"then.\""
+  ],
+  "example": {
+   "problem": "\"The city has bravely formed a ninth committee to study the broken swing.\" What is the tone, and which word shows it?",
+   "solution": "1. Compare the word with the fact: forming a committee takes no bravery.\n2. \"Ninth\" suggests that eight others did nothing.\n3. The praise is not sincere, so the tone is sarcastic.\n4. \"Bravely\" is the key word, because it is too grand for what happened."
+  },
+  "watchOut": "Drop any answer that names a device without an effect, and any answer that claims a stronger feeling than the words support."
+ },
+ "englang-style-writing": {
+  "title": "Revising for style",
+  "lessons": [
+   "englang-diction-syntax",
+   "englang-writing-for-audience"
+  ],
+  "points": [
+   "Replace vague words with exact ones: who, what, how much. Adding \"really\" adds nothing.",
+   "Use the same grammatical form for items in a list.",
+   "Put the most important idea last in the sentence, and the most serious item last in a list.",
+   "Keep the register steady. Slang in a formal essay breaks the tone.",
+   "To add a competing concern, use \"although\" and keep your own claim in the main clause."
+  ],
+  "example": {
+   "problem": "Revise for parallel structure and emphasis: \"The storm killed two people, flooding the school, and it was a delay for the mail.\"",
+   "solution": "1. Use the same verb form for all three: delayed, flooded, killed.\n2. Order them from least to most serious.\n3. Revision: \"The storm delayed the mail, flooded the school, and killed two people.\"\n4. The list now builds to what matters most."
+  },
+  "watchOut": "Long words do not make a style sophisticated. Choose the version that is clear and matches the tone around it."
+ },
+ "englang-tone-voice-analysis": {
+  "title": "Tone and voice",
+  "lessons": [
+   "englang-tone-voice-analysis"
+  ],
+  "points": [
+   "Tone is the writer's attitude toward the subject. Mood is what the reader feels. They can differ.",
+   "Voice is the writer's steady style across pieces. Tone changes with the topic.",
+   "Prove tone with specific words. \"Critical\" finds fault, while \"contemptuous\" shows scorn, so pick the strength the words support.",
+   "Short, flat sentences can sound tired or angry. A fair concession sounds reasonable.",
+   "For a shift, name both ends: from confident to doubtful. Then connect it to the purpose."
+  ],
+  "example": {
+   "problem": "\"I loved that ferry. I loved it the way you love a dog that bites.\" What is the tone?",
+   "solution": "1. The first sentence is simple affection.\n2. The comparison adds harm: the ferry caused trouble.\n3. Both feelings are present, so a one-sided word such as \"angry\" or \"adoring\" is wrong.\n4. The tone is wry affection: fond, but honest about the faults."
+  },
+  "watchOut": "Two tone words can both seem possible. Choose the one you can support by pointing to a word in the passage."
+ },
+ "englang-ethos-pathos-logos": {
+  "title": "Ethos, pathos and logos",
+  "lessons": [
+   "englang-ethos-pathos-logos"
+  ],
+  "points": [
+   "Ethos is trust: experience, fairness, careful sourcing. A writer can earn it within the text, with no title at all.",
+   "Pathos is feeling, often through one person's story. Too much of it with no facts can make readers feel used.",
+   "Logos is reasoning: data, examples, cause and effect. With nothing human in it, an argument can feel cold.",
+   "One sentence can do two jobs, such as experience that also moves us.",
+   "Strong arguments combine appeals. Explain how they work together on the audience."
+  ],
+  "example": {
+   "problem": "\"As a school nurse, I treated 30 asthma attacks last year. One was a first grader who thought she was dying.\" Name the appeals.",
+   "solution": "1. \"As a school nurse\" gives experience: ethos.\n2. \"30 asthma attacks\" is a count that shows how big the problem is: logos.\n3. The first grader is one frightened child: pathos.\n4. Together, the trusted speaker and the number make the story seem typical, not rare."
+  },
+  "watchOut": "A number is not automatically convincing, and a story is not automatically weak. Ask what this audience still needs to hear."
+ },
+ "englang-rhetorical-devices": {
+  "title": "Rhetorical devices and their effects",
+  "lessons": [
+   "englang-rhetorical-devices",
+   "englang-diction-syntax"
+  ],
+  "points": [
+   "Anaphora repeats an opening and builds force. Extra \"and\"s (polysyndeton) give each item its own weight.",
+   "Antithesis sets opposites in matching halves. Understatement uses mild words for something serious.",
+   "Metonymy names something by a thing linked to it, such as \"the crown\" for a monarchy.",
+   "Satire says something shocking with a straight face to attack it. A main clause gets more emphasis than an \"although\" clause.",
+   "A comparison works only if the audience knows what it refers to."
+  ],
+  "example": {
+   "problem": "\"They promised us a doctor; they sent us a pamphlet.\" Name the device and explain the effect.",
+   "solution": "1. The two halves match: they promised us, they sent us.\n2. The ends are opposites in value: a doctor and a pamphlet.\n3. That is antithesis.\n4. The matching form makes it easy to compare what was promised with what came, so the failure looks insulting."
+  },
+  "watchOut": "The same device can have different effects. Explain it from this sentence and this audience, not from a memorized definition."
+ }
+}

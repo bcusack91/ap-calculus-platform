@@ -1,5 +1,7 @@
 import { algebra1QuestionBank } from '@/data/competitive-questions/algebra1-bank'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
+import { withExplanations } from '@/lib/unit-tests/extras'
+import explanations from '@/data/unit-tests/explanations/algebra-1.json'
 
 /**
  * Algebra 1 unit tests.
@@ -88,5 +90,5 @@ export const ALGEBRA_1_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'Algebra 1',
   unitTestRoute: '/algebra1-unit-tests',
   units: ALGEBRA_1_UNITS,
-  pool,
+  pool: withExplanations(pool, explanations),
 }

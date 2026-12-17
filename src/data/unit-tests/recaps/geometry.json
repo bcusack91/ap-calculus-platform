@@ -1,0 +1,189 @@
+{
+ "angle-relationships-geometry": {
+  "title": "Angle relationships",
+  "lessons": [
+   "angle-relationships-geometry",
+   "parallel-lines-transversals"
+  ],
+  "points": [
+   "**Complementary** angles add to $90°$. **Supplementary** angles add to $180°$.",
+   "A **linear pair** is two angles side by side on a straight line, so they add to $180°$. **Vertical** angles are across from each other where two lines cross, and they are equal.",
+   "Acute is under $90°$, right is $90°$, obtuse is between $90°$ and $180°$, straight is $180°$, and reflex is between $180°$ and $360°$.",
+   "All the angles around a point add to $360°$. A bisector cuts an angle into two equal halves.",
+   "With $x$ in the angles, first decide whether they are equal or have a fixed sum. Then write the equation."
+  ],
+  "example": {
+   "problem": "Two lines cross. One angle is $(4x + 5)°$ and the angle next to it is $(6x - 25)°$. Find both angles.",
+   "solution": "Neighbors on a line are supplementary: $(4x + 5) + (6x - 25) = 180$. So $10x - 20 = 180$ and $x = 20$. The angles are $4(20) + 5 = 85°$ and $6(20) - 25 = 95°$. Check: $85 + 95 = 180$."
+  },
+  "watchOut": "Mixing up $90°$ and $180°$. Remember: C for complementary and corner ($90°$), S for supplementary and straight ($180°$). Then check whether the question asks for $x$ or for the angle."
+ },
+ "parallel-lines-transversals": {
+  "title": "Parallel lines and transversals",
+  "lessons": [
+   "parallel-lines-transversals",
+   "angle-relationships-geometry"
+  ],
+  "points": [
+   "When a transversal cuts parallel lines, **corresponding**, **alternate interior** and **alternate exterior** angles are equal.",
+   "**Same-side (co-interior)** angles add to $180°$.",
+   "It works backward too: if corresponding angles are equal, or co-interior angles add to $180°$, the lines are parallel.",
+   "Parallel lines have equal slopes and different intercepts. Perpendicular slopes are opposite reciprocals, with product $-1$. A horizontal line has slope 0, and a vertical line has undefined slope.",
+   "To write an equation through a point, find the slope, then put the point into $y = mx + b$ to get $b$."
+  ],
+  "example": {
+   "problem": "Find the line through $(6, 1)$ that is perpendicular to $y = -3x + 4$.",
+   "solution": "The given slope is $-3$, so the perpendicular slope is $\\frac{1}{3}$. Put $(6, 1)$ into $y = \\frac{1}{3}x + b$: $1 = 2 + b$, so $b = -1$. The line is $y = \\frac{1}{3}x - 1$."
+  },
+  "watchOut": "Setting same-side interior angles equal. Those add to $180°$. In a drawing, if one angle looks acute and the other looks obtuse, they cannot be equal."
+ },
+ "triangle-angle-sum": {
+  "title": "Triangle angle sum",
+  "lessons": [
+   "triangle-angle-sum"
+  ],
+  "points": [
+   "The three angles of any triangle add to $180°$. In a right triangle, the two acute angles add to $90°$.",
+   "An **exterior angle** equals the sum of the two interior angles that are not next to it. The three exterior angles add to $360°$.",
+   "Equal sides face equal angles. So an isosceles triangle has two equal base angles, and an equilateral triangle has three $60°$ angles.",
+   "For a ratio like $2:3:4$, call the angles $2x$, $3x$ and $4x$, and set the sum equal to $180$.",
+   "Name the triangle by its largest angle: acute, right or obtuse."
+  ],
+  "example": {
+   "problem": "An isosceles triangle has a vertex angle of $(2x)°$ and base angles of $(x + 18)°$ each. Find the vertex angle.",
+   "solution": "Add all three angles: $2x + (x + 18) + (x + 18) = 180$. So $4x + 36 = 180$, $4x = 144$ and $x = 36$. The vertex angle is $2(36) = 72°$. Check: $72 + 54 + 54 = 180$."
+  },
+  "watchOut": "In an isosceles triangle, students forget there are two base angles. Given the vertex angle, subtract it from $180°$ and then divide by 2."
+ },
+ "similar-triangles-geometry": {
+  "title": "Similar triangles and scale factor",
+  "lessons": [
+   "similar-triangles-geometry",
+   "similar-figures-scale-factor-geo"
+  ],
+  "points": [
+   "Similar triangles have equal angles and proportional sides. The scale factor is new side over matching old side.",
+   "Prove similarity with **AA** (two equal angles), **SAS** (two proportional sides and the equal angle between them) or **SSS** (all three pairs proportional).",
+   "If the sides have ratio $k$, perimeters have ratio $k$, areas have ratio $k^2$ and volumes have ratio $k^3$.",
+   "To go back from an area ratio to a side ratio, take square roots.",
+   "The altitude to the hypotenuse of a right triangle makes two triangles similar to each other and to the original."
+  ],
+  "example": {
+   "problem": "Two similar triangles have areas $45$ and $80$. The base of the smaller triangle is $9$. Find the matching base of the larger triangle.",
+   "solution": "Simplify the area ratio: $45:80 = 9:16$. Take square roots for the side ratio: $3:4$. Set up $\\frac{9}{b} = \\frac{3}{4}$, so $3b = 36$ and $b = 12$."
+  },
+  "watchOut": "Using the side ratio for area. Double the sides and the area becomes 4 times as big, not 2. Before you calculate, ask whether you are comparing lengths, areas or volumes."
+ },
+ "pythagorean-theorem": {
+  "title": "The Pythagorean theorem",
+  "lessons": [
+   "pythagorean-theorem",
+   "special-right-triangles"
+  ],
+  "points": [
+   "In a right triangle, $a^2 + b^2 = c^2$, where $c$ is the hypotenuse, the side across from the right angle.",
+   "Missing hypotenuse: add the squares, then take the root. Missing leg: subtract the squares, then take the root.",
+   "To test for a right triangle, check whether the two smaller squares add to the largest square.",
+   "Know the triples $3,4,5$; $5,12,13$; $8,15,17$; $7,24,25$ and their multiples.",
+   "The distance between two points is $\\sqrt{(\\Delta x)^2 + (\\Delta y)^2}$. The diagonal of a rectangle or square is a hypotenuse too."
+  ],
+  "example": {
+   "problem": "A rectangular gate is 20 inches wide and has a 29-inch diagonal brace. How tall is the gate?",
+   "solution": "The brace is the hypotenuse, so the height is a leg. Subtract the squares: $29^2 - 20^2 = 841 - 400 = 441$. Take the root: $\\sqrt{441} = 21$ inches. Check: $20^2 + 21^2 = 841$."
+  },
+  "watchOut": "Adding the squares when the hypotenuse is already given. Find the longest side first. If you know it, subtract. A leg can never come out longer than the hypotenuse."
+ },
+ "special-right-triangles": {
+  "title": "Special right triangles",
+  "lessons": [
+   "special-right-triangles",
+   "pythagorean-theorem"
+  ],
+  "points": [
+   "**45-45-90**: the sides are $x, x, x\\sqrt{2}$. Leg to hypotenuse: multiply by $\\sqrt{2}$. Hypotenuse to leg: divide by $\\sqrt{2}$.",
+   "**30-60-90**: the sides are $x, x\\sqrt{3}, 2x$. The short leg $x$ faces $30°$, the long leg faces $60°$ and the hypotenuse is double the short leg.",
+   "In a 30-60-90 triangle, always find the short leg first.",
+   "A square's diagonal makes two 45-45-90 triangles. An equilateral triangle's altitude makes two 30-60-90 triangles, so the altitude is $\\frac{s\\sqrt{3}}{2}$."
+  ],
+  "example": {
+   "problem": "An equilateral triangle has an altitude of $9$. Find its side length.",
+   "solution": "The altitude is the long leg of a 30-60-90 triangle, so the short leg is $\\frac{9}{\\sqrt{3}} = \\frac{9\\sqrt{3}}{3} = 3\\sqrt{3}$. The side of the triangle is the hypotenuse, which is double that: $6\\sqrt{3}$."
+  },
+  "watchOut": "Swapping $\\sqrt{2}$ and $\\sqrt{3}$. Two equal legs go with $\\sqrt{2}$; angles of $30°$ and $60°$ go with $\\sqrt{3}$. Also, only the short leg gets doubled to make the hypotenuse."
+ },
+ "trigonometric-ratios-geo": {
+  "title": "Sine, cosine and tangent",
+  "lessons": [
+   "trigonometric-ratios-geo",
+   "special-right-triangles"
+  ],
+  "points": [
+   "SOH-CAH-TOA: $\\sin\\theta = \\frac{\\text{opp}}{\\text{hyp}}$, $\\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}}$, $\\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}$. Opposite and adjacent depend on which angle you use.",
+   "Know these: $\\sin 30° = \\cos 60° = \\frac{1}{2}$, $\\sin 60° = \\cos 30° = \\frac{\\sqrt{3}}{2}$, $\\sin 45° = \\cos 45° = \\frac{\\sqrt{2}}{2}$, $\\tan 45° = 1$.",
+   "For every angle, $\\sin^2\\theta + \\cos^2\\theta = 1$. Also $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$, so $\\tan 90°$ is undefined.",
+   "To find a side, pick the ratio that uses the side you know and the side you want. To find an angle, use an inverse."
+  ],
+  "example": {
+   "problem": "A kite string is 60 feet long and makes a $30°$ angle with the ground. How high is the kite?",
+   "solution": "The string is the hypotenuse, and the height is opposite the $30°$ angle, so use sine: $\\sin 30° = \\frac{h}{60}$. Then $h = 60 \\cdot \\frac{1}{2} = 30$ feet."
+  },
+  "watchOut": "Labeling sides from the wrong angle. Put your finger on the angle: the side across from it is opposite, and the side touching it that is not the hypotenuse is adjacent."
+ },
+ "properties-quadrilaterals": {
+  "title": "Properties and areas of quadrilaterals",
+  "lessons": [
+   "properties-quadrilaterals",
+   "area-triangles-quadrilaterals"
+  ],
+  "points": [
+   "The angles of a quadrilateral add to $360°$. A **parallelogram** has opposite sides parallel and equal, opposite angles equal, neighboring angles adding to $180°$, and diagonals that bisect each other.",
+   "A **rectangle** adds right angles and equal diagonals. A **rhombus** adds equal sides and perpendicular diagonals. A **square** has all of these.",
+   "A **trapezoid** has one pair of parallel sides. A **kite** has two pairs of equal neighboring sides.",
+   "Areas: parallelogram $bh$, trapezoid $\\frac{(b_1 + b_2)h}{2}$, rhombus $\\frac{d_1 d_2}{2}$."
+  ],
+  "example": {
+   "problem": "A rhombus has diagonals of length $10$ and $24$. Find its area and its perimeter.",
+   "solution": "Area: $\\frac{10 \\cdot 24}{2} = 120$. The diagonals are perpendicular and bisect each other, so each side is the hypotenuse of a right triangle with legs 5 and 12: $\\sqrt{25 + 144} = 13$. Perimeter: $4 \\cdot 13 = 52$."
+  },
+  "watchOut": "Using a slanted side as the height. The height must be perpendicular to the base. Also, \"equal diagonals\" goes with rectangles and \"perpendicular diagonals\" with rhombuses."
+ },
+ "polygon-angle-sums": {
+  "title": "Polygon angle sums",
+  "lessons": [
+   "polygon-angle-sums",
+   "triangle-angle-sum"
+  ],
+  "points": [
+   "The interior angles of an $n$-sided polygon add to $(n - 2) \\cdot 180°$, because it splits into $n - 2$ triangles.",
+   "The exterior angles of any convex polygon add to $360°$, no matter how many sides it has.",
+   "In a **regular** polygon (all sides and all angles equal), each exterior angle is $\\frac{360°}{n}$. Each interior angle is $180°$ minus that.",
+   "To find the number of sides, get the exterior angle first, then $n = \\frac{360°}{\\text{exterior angle}}$.",
+   "Convex polygons have every interior angle under $180°$. A concave one has an interior angle over $180°$."
+  ],
+  "example": {
+   "problem": "Each interior angle of a regular polygon measures $160°$. How many sides does it have, and what is the sum of its interior angles?",
+   "solution": "Each exterior angle is $180° - 160° = 20°$. The number of sides is $360 \\div 20 = 18$. The interior sum is $(18 - 2) \\cdot 180° = 2880°$. Check: $18 \\cdot 160° = 2880°$."
+  },
+  "watchOut": "Dividing $360°$ by the interior angle. The $360°$ total belongs to the exterior angles, so subtract the interior angle from $180°$ before you divide."
+ },
+ "circle-basics-geometry": {
+  "title": "Circle measurements, parts and equations",
+  "lessons": [
+   "circle-basics-geometry",
+   "tangent-lines",
+   "circle-theorems-arcs-geo"
+  ],
+  "points": [
+   "$C = 2\\pi r = \\pi d$ and $A = \\pi r^2$. If you are given the diameter, halve it before finding the area.",
+   "A central angle of $\\theta°$ cuts off $\\frac{\\theta}{360}$ of the circle. Multiply that fraction by the circumference for arc length, or by the area for a sector.",
+   "Center $(h, k)$ and radius $r$: $(x - h)^2 + (y - k)^2 = r^2$.",
+   "A chord joins two points on the circle, a secant is a line through two points, and a tangent touches once.",
+   "A radius meets a tangent at $90°$, and two tangents from the same outside point are equal. These often set up the Pythagorean theorem."
+  ],
+  "example": {
+   "problem": "A sector has a $40°$ central angle in a circle of radius $9$. Find its arc length and its area.",
+   "solution": "The fraction of the circle is $\\frac{40}{360} = \\frac{1}{9}$. Arc length: $\\frac{1}{9} \\cdot 2\\pi(9) = 2\\pi$. Area: $\\frac{1}{9} \\cdot \\pi(9)^2 = 9\\pi$."
+  },
+  "watchOut": "Squaring when you should double, or using the diameter as the radius. Area is in square units, so it has $r^2$. In an equation, the right side is $r^2$, so take its root."
+ }
+}

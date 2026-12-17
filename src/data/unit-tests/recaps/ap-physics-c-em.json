@@ -1,0 +1,213 @@
+{
+ "physics-c-electric-field-coulomb": {
+  "title": "Coulomb's law and electric fields",
+  "lessons": [
+   "physics-c-electric-field-coulomb",
+   "physics-c-gauss-law"
+  ],
+  "points": [
+   "$F = \\frac{k|q_1q_2|}{r^2}$ and $E = \\frac{kQ}{r^2}$, with $\\vec{F} = q\\vec{E}$. Add fields as vectors.",
+   "Identical conducting spheres that touch share their total charge equally.",
+   "Continuous charge: $dE = \\frac{k\\,dq}{r^2}$. Use symmetry to drop components that cancel, then integrate the rest.",
+   "Results to know: ring on its axis $\\frac{kQx}{(x^2+R^2)^{3/2}}$, semicircle at its center $\\frac{2k\\lambda}{R}$, long line $\\frac{\\lambda}{2\\pi\\varepsilon_0r}$.",
+   "Unlike charges have their zero-field point outside the pair, on the side of the smaller charge. Like charges have it between them."
+  ],
+  "example": {
+   "problem": "Charges $+9q$ at $x=0$ and $-q$ at $x=d$. Where on the axis is $E=0$?",
+   "solution": "It must be beyond the smaller charge, at $x > d$. Set the sizes equal: $\\frac{9}{x^2} = \\frac{1}{(x-d)^2}$. Take the root: $3(x-d) = x$, so $x = \\frac{3}{2}d$. Check: the distances are $1.5d$ and $0.5d$, a ratio of 3, and $3^2 = 9$."
+  },
+  "watchOut": "When you integrate a charged arc or ring, include the cosine that picks out the surviving component. Adding magnitudes overestimates the field."
+ },
+ "physics-c-gauss-law": {
+  "title": "Gauss's law and conductors",
+  "lessons": [
+   "physics-c-gauss-law",
+   "physics-c-electric-field-coulomb"
+  ],
+  "points": [
+   "$\\oint\\vec{E}\\cdot d\\vec{A} = \\frac{Q_{enc}}{\\varepsilon_0}$. Outside charges add no net flux, though they do affect $\\vec{E}$.",
+   "Use it to find $E$ only with spherical, cylindrical, or planar symmetry.",
+   "For changing density, $Q_{enc} = \\int\\rho\\,dV$, with $dV = 4\\pi r^2\\,dr$ for a sphere.",
+   "Sheet: $\\frac{\\sigma}{2\\varepsilon_0}$. Just outside a conductor: $\\frac{\\sigma}{\\varepsilon_0}$. Inside a shell's empty cavity: $0$.",
+   "Conductors at equilibrium: $E = 0$ in the metal, the surface is one potential, and the inner wall of a cavity holds the opposite of the charge inside it."
+  ],
+  "example": {
+   "problem": "A solid insulating sphere has $\\rho = br^2$, where $b$ is constant. Find $E$ at radius $r$ inside it.",
+   "solution": "Charge enclosed: $\\int_0^r br^2(4\\pi r^2)\\,dr = \\frac{4}{5}\\pi br^5$. Gauss's law: $E(4\\pi r^2) = \\frac{4\\pi br^5}{5\\varepsilon_0}$. So $E = \\frac{br^3}{5\\varepsilon_0}$, which is zero at the center as symmetry requires."
+  },
+  "watchOut": "Zero net flux does not mean zero field. Also, do not multiply a changing $\\rho$ by the volume; integrate it over shells."
+ },
+ "physics-c-electric-potential": {
+  "title": "Electric potential and energy",
+  "lessons": [
+   "physics-c-electric-potential",
+   "physics-c-electric-field-coulomb"
+  ],
+  "points": [
+   "$V = \\frac{kQ}{r}$ for a point charge. Potential is a scalar, so add values with their signs: $V = \\int\\frac{k\\,dq}{r}$.",
+   "$E_x = -\\frac{\\partial V}{\\partial x}$ and $V_B - V_A = -\\int_A^B\\vec{E}\\cdot d\\vec{l}$. The field points toward lower $V$.",
+   "Energy: $\\Delta U = q\\Delta V$. For several charges, add $\\frac{kq_iq_j}{r_{ij}}$ once per pair.",
+   "Equipotentials are perpendicular to $\\vec{E}$ and crowd together where $E$ is strong. Moving along one takes no work.",
+   "Inside a charged shell $V$ is constant at $\\frac{kQ}{R}$, even though $E = 0$."
+  ],
+  "example": {
+   "problem": "In a region $V(x) = 50 - 20x^2$ (V, with $x$ in m). Find $E_x$ at $x = 0.5\\text{ m}$ and the kinetic energy a proton gains going from $x=0$ to $x=0.5\\text{ m}$.",
+   "solution": "$E_x = -\\frac{dV}{dx} = 40x$, which is $+20\\text{ V/m}$ at $0.5\\text{ m}$. The potential goes from $50\\text{ V}$ to $45\\text{ V}$, so $\\Delta V = -5\\text{ V}$. The proton loses $5\\text{ eV}$ of potential energy and gains $5\\text{ eV}$ of kinetic energy."
+  },
+  "watchOut": "$V = 0$ does not mean $E = 0$. The field depends on how $V$ changes, not on its value."
+ },
+ "physics-c-capacitors-dielectrics": {
+  "title": "Capacitors and dielectrics",
+  "lessons": [
+   "physics-c-capacitors-dielectrics",
+   "physics-c-electric-potential"
+  ],
+  "points": [
+   "$C = \\frac{Q}{V}$ depends on geometry: $\\frac{\\kappa\\varepsilon_0A}{d}$ for plates, $4\\pi\\varepsilon_0\\frac{ab}{b-a}$ for spheres, $\\frac{2\\pi\\varepsilon_0L}{\\ln(b/a)}$ for cylinders.",
+   "Energy: $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C}$. Parallel capacitors add; series capacitors add as reciprocals.",
+   "Battery **connected**: $V$ is fixed, so a dielectric multiplies $Q$ and $U$ by $\\kappa$. **Disconnected**: $Q$ is fixed, so $V$, $E$, and $U$ are divided by $\\kappa$.",
+   "Joining two capacitors conserves charge, not energy. The final voltage is $\\frac{Q_{total}}{C_1+C_2}$.",
+   "A slab filling part of the gap thickness acts as series; part of the area acts as parallel."
+  ],
+  "example": {
+   "problem": "A $3\\ \\mu\\text{F}$ capacitor at $60\\text{ V}$ is connected to an uncharged $6\\ \\mu\\text{F}$ capacitor. Find the final voltage and the energy lost.",
+   "solution": "Charge: $3(60) = 180\\ \\mu\\text{C}$. Final voltage: $\\frac{180}{9} = 20\\text{ V}$. Energy before: $\\frac{1}{2}(3)(60)^2 = 5400\\ \\mu\\text{J}$. After: $\\frac{1}{2}(9)(20)^2 = 1800\\ \\mu\\text{J}$. So $3600\\ \\mu\\text{J} = 3.6\\text{ mJ}$ is lost as heat in the wires."
+  },
+  "watchOut": "Ask first whether the battery is still attached. That decides whether $V$ or $Q$ stays the same, and energy goes opposite ways in the two cases."
+ },
+ "physics-c-dc-circuits": {
+  "title": "Resistance and DC circuits",
+  "lessons": [
+   "physics-c-dc-circuits",
+   "physics-c-rc-circuits"
+  ],
+  "points": [
+   "$V = IR$ and $P = IV = I^2R = \\frac{V^2}{R}$. Uniform wire: $R = \\frac{\\rho L}{A}$; if $\\rho$ or $A$ varies, integrate $dR = \\frac{\\rho\\,dx}{A}$.",
+   "Series: same current, resistances add. Parallel: same voltage, reciprocals add. The smaller parallel resistor uses more power.",
+   "Junction rule: charge is conserved. Loop rule: voltage changes add to zero. Opposing batteries subtract.",
+   "Real battery: $V = \\varepsilon - Ir$, with $I^2r$ wasted inside.",
+   "An uncharged capacitor acts like a wire at first and like a gap after a long time."
+  ],
+  "example": {
+   "problem": "A battery has $\\varepsilon = 12\\text{ V}$ and $r = 1\\ \\Omega$. It drives a $2\\ \\Omega$ resistor in series with a parallel pair of $6\\ \\Omega$ resistors. Find the terminal voltage.",
+   "solution": "The parallel pair is $3\\ \\Omega$. Total resistance: $1 + 2 + 3 = 6\\ \\Omega$, so $I = 2\\text{ A}$. Terminal voltage: $12 - 2(1) = 10\\text{ V}$. Check the outside circuit: $2(2+3) = 10\\text{ V}$."
+  },
+  "watchOut": "A bulb's power rating holds only at its rated voltage. In series, compare with $I^2R$, so the higher-resistance (lower-wattage) bulb is brighter."
+ },
+ "physics-c-rc-circuits": {
+  "title": "RC circuits",
+  "lessons": [
+   "physics-c-rc-circuits",
+   "physics-c-dc-circuits",
+   "physics-c-capacitors-dielectrics"
+  ],
+  "points": [
+   "Charging: $\\varepsilon = R\\frac{dq}{dt} + \\frac{q}{C}$, so $q = C\\varepsilon(1 - e^{-t/RC})$ and $I = \\frac{\\varepsilon}{R}e^{-t/RC}$.",
+   "Discharging: $q$, $V$, and $I$ all go as $e^{-t/RC}$.",
+   "$\\tau = RC$. After $1\\tau$: 63% charged, or 37% left. For a chosen fraction, take a natural log: half is $0.69\\tau$.",
+   "With extra resistors, use the resistance the capacitor sees when the battery is replaced by a wire.",
+   "A full discharge turns $\\frac{1}{2}CV_0^2$ into heat. While charging, the resistor voltage is $\\varepsilon - V_C$."
+  ],
+  "example": {
+   "problem": "A $4\\ \\mu\\text{F}$ capacitor charges through $500\\text{ k}\\Omega$ from a $12\\text{ V}$ battery. When does it reach $9\\text{ V}$, and what is the current then?",
+   "solution": "$\\tau = (5\\times10^5)(4\\times10^{-6}) = 2\\text{ s}$. Set $9 = 12(1 - e^{-t/2})$, so $e^{-t/2} = \\frac{1}{4}$ and $t = 2\\ln 4 = 2.8\\text{ s}$. The resistor has $3\\text{ V}$ left, so $I = \\frac{3}{5\\times10^5} = 6\\ \\mu\\text{A}$."
+  },
+  "watchOut": "Stored energy goes as the square of the charge, so it decays twice as fast: $e^{-2t/RC}$, not $e^{-t/RC}$."
+ },
+ "physics-c-magnetic-forces": {
+  "title": "Magnetic forces",
+  "lessons": [
+   "physics-c-magnetic-forces",
+   "physics-c-magnetic-field-sources"
+  ],
+  "points": [
+   "$\\vec{F} = q\\vec{v}\\times\\vec{B}$, with size $qvB\\sin\\theta$. It is perpendicular to $\\vec{v}$, so it does no work. Reverse the direction for negative charge.",
+   "Circle: $r = \\frac{mv}{qB}$ and $T = \\frac{2\\pi m}{qB}$, which does not depend on speed. At an angle, the path is a helix.",
+   "Velocity selector: only $v = \\frac{E}{B}$ goes straight. A mass spectrometer then separates by $r \\propto m$.",
+   "Wire: $\\vec{F} = I\\vec{L}\\times\\vec{B}$. Loop: torque $NIAB\\sin\\theta$.",
+   "Accelerated through $V$: $\\frac{1}{2}mv^2 = qV$. Hall voltage: $\\frac{IB}{nqt}$."
+  ],
+  "example": {
+   "problem": "A proton and a deuteron (same charge, twice the mass) are accelerated from rest through the same voltage and enter the same field. Find the ratio of their radii.",
+   "solution": "$qV = \\frac{1}{2}mv^2$ gives $mv = \\sqrt{2mqV}$. Then $r = \\frac{mv}{qB} = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}}$, so $r \\propto \\sqrt{m}$. The deuteron's radius is $\\sqrt{2} \\approx 1.4$ times the proton's."
+  },
+  "watchOut": "Decide what the particles share: speed, momentum, or energy. The radius ratio is different in each case, so start from $r = \\frac{mv}{qB}$."
+ },
+ "physics-c-magnetic-field-sources": {
+  "title": "Sources of magnetic fields",
+  "lessons": [
+   "physics-c-magnetic-field-sources",
+   "physics-c-magnetic-forces"
+  ],
+  "points": [
+   "Biot-Savart: $d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$. Straight segments pointing at the field point contribute nothing. An arc of angle $\\theta$ gives $\\frac{\\mu_0I\\theta}{4\\pi R}$; a full loop gives $\\frac{\\mu_0I}{2R}$.",
+   "Ampere's law: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I_{enc}$. Long wire: $\\frac{\\mu_0I}{2\\pi r}$. Inside a uniform wire $B \\propto r$.",
+   "Solenoid: $\\mu_0nI$ inside, about zero outside. Toroid: $\\frac{\\mu_0NI}{2\\pi r}$.",
+   "Parallel currents attract, opposite ones repel: $\\frac{F}{L} = \\frac{\\mu_0I_1I_2}{2\\pi d}$.",
+   "Net magnetic flux through any closed surface is zero."
+  ],
+  "example": {
+   "problem": "A long wire of radius $R$ carries current $I$ spread evenly. Compare $B$ at $r = \\frac{R}{2}$ with $B$ at $r = 2R$.",
+   "solution": "Inside, $I_{enc} = I\\frac{r^2}{R^2} = \\frac{I}{4}$, so $B = \\frac{\\mu_0(I/4)}{2\\pi(R/2)} = \\frac{\\mu_0I}{4\\pi R}$. Outside, $B = \\frac{\\mu_0I}{2\\pi(2R)} = \\frac{\\mu_0I}{4\\pi R}$. They are equal. The field is strongest at the surface."
+  },
+  "watchOut": "Fields from several wires are vectors. Use the right-hand rule on each wire before adding; midway between equal parallel currents they cancel."
+ },
+ "physics-c-faraday-lenz": {
+  "title": "Faraday's law and Lenz's law",
+  "lessons": [
+   "physics-c-faraday-lenz",
+   "physics-c-inductance-rl-circuits"
+  ],
+  "points": [
+   "$\\varepsilon = -N\\frac{d\\Phi_B}{dt}$ with $\\Phi_B = \\int\\vec{B}\\cdot d\\vec{A}$. If $B$ varies across a loop, as near a wire, integrate over strips.",
+   "Lenz's law: the induced current opposes the **change** in flux.",
+   "Moving rod: $\\varepsilon = BLv$, $I = \\frac{BLv}{R}$, drag force $\\frac{B^2L^2v}{R}$, power $\\frac{B^2L^2v^2}{R}$. Rotating disk: $\\frac{1}{2}B\\omega R^2$.",
+   "A changing $B$ creates circular electric fields: $E = \\frac{r}{2}\\frac{dB}{dt}$ inside the region, falling as $\\frac{1}{r}$ outside.",
+   "Charge that flows: $\\frac{N\\Delta\\Phi}{R}$, however fast the change. Inductor: $\\varepsilon = -L\\frac{dI}{dt}$."
+  ],
+  "example": {
+   "problem": "A 10-turn coil of area $0.02\\text{ m}^2$ faces a field $B = 0.3t^2$ (T, with $t$ in s). Its resistance is $0.5\\ \\Omega$. Find the current at $t = 2\\text{ s}$.",
+   "solution": "$\\frac{dB}{dt} = 0.6t = 1.2\\text{ T/s}$. Emf: $NA\\frac{dB}{dt} = 10(0.02)(1.2) = 0.24\\text{ V}$. Current: $\\frac{0.24}{0.5} = 0.48\\text{ A}$, in the direction whose field opposes the growing flux."
+  },
+  "watchOut": "Differentiate $B(t)$ before plugging in the time. The emf depends on how fast $B$ changes, not on how large $B$ is."
+ },
+ "physics-c-inductance-rl-circuits": {
+  "title": "Inductance and RL circuits",
+  "lessons": [
+   "physics-c-inductance-rl-circuits",
+   "physics-c-faraday-lenz"
+  ],
+  "points": [
+   "An inductor opposes changes in current: $\\varepsilon_L = -L\\frac{dI}{dt}$. Its current cannot jump.",
+   "Just after a switch closes, it acts like a gap and takes the full emf. After a long time it acts like a plain wire.",
+   "Growing: $I = \\frac{\\varepsilon}{R}(1 - e^{-Rt/L})$. Decaying: $I = I_0e^{-Rt/L}$. Time constant: $\\tau = \\frac{L}{R}$.",
+   "Energy: $U = \\frac{1}{2}LI^2$, all of which becomes heat when the current dies out.",
+   "Solenoid: $L = \\frac{\\mu_0N^2A}{\\ell}$, so doubling the turns at fixed length gives 4 times the inductance."
+  ],
+  "example": {
+   "problem": "A $0.40\\text{ H}$ inductor and an $8\\ \\Omega$ resistor are connected to $24\\text{ V}$. Find $\\frac{dI}{dt}$ when the current is $1\\text{ A}$, and the final stored energy.",
+   "solution": "Loop rule: $24 - 8(1) = L\\frac{dI}{dt}$, so $\\frac{dI}{dt} = \\frac{16}{0.40} = 40\\text{ A/s}$. Final current: $\\frac{24}{8} = 3\\text{ A}$. Stored energy: $\\frac{1}{2}(0.40)(3)^2 = 1.8\\text{ J}$."
+  },
+  "watchOut": "A larger $R$ makes an RL circuit **faster**, the opposite of RC. The time constant is $\\frac{L}{R}$, not $LR$."
+ },
+ "physics-c-maxwell-equations": {
+  "title": "Maxwell's equations",
+  "lessons": [
+   "physics-c-maxwell-equations",
+   "physics-c-faraday-lenz",
+   "physics-c-gauss-law"
+  ],
+  "points": [
+   "Gauss, electric: $\\oint\\vec{E}\\cdot d\\vec{A} = \\frac{Q_{enc}}{\\varepsilon_0}$. Charges make electric flux.",
+   "Gauss, magnetic: $\\oint\\vec{B}\\cdot d\\vec{A} = 0$. There are no magnetic monopoles, so field lines close on themselves.",
+   "Faraday: $\\oint\\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$. Changing magnetic flux makes a circulating electric field.",
+   "Ampere-Maxwell: $\\oint\\vec{B}\\cdot d\\vec{l} = \\mu_0I + \\mu_0\\varepsilon_0\\frac{d\\Phi_E}{dt}$. Currents **and** changing electric flux make magnetic fields, as in a charging capacitor's gap.",
+   "Gauss's and Ampere's laws give the field directly only with high symmetry."
+  ],
+  "example": {
+   "problem": "A long solenoid with $n$ turns per meter carries $I = bt$. Find the induced electric field at distance $r$ from its axis, inside.",
+   "solution": "Ampere's law gives $B = \\mu_0nbt$, so $\\frac{dB}{dt} = \\mu_0nb$. Faraday's law on a circle of radius $r$: $E(2\\pi r) = \\pi r^2\\mu_0nb$. So $E = \\frac{1}{2}\\mu_0nbr$, in circles around the axis."
+  },
+  "watchOut": "Match each law to its integral. $d\\vec{A}$ over a closed surface is a Gauss law; $d\\vec{l}$ around a closed loop is Faraday or Ampere-Maxwell."
+ }
+}

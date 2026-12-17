@@ -1,6 +1,8 @@
 import { csaQuestionPool } from '@/data/exit-quizzes/ap-computer-science-a'
 import { AP_CSA_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-computer-science-a-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-computer-science-a.json'
 
 // Units follow the 2025-26 AP CSA Course and Exam Description (four units;
 // inheritance was removed from the course). The exit pool still uses the old
@@ -32,5 +34,5 @@ export const AP_CSA_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Computer Science A',
   unitTestRoute: '/ap-csa-unit-tests',
   units: AP_CSA_UNITS,
-  pool: [...assignUnits(csaQuestionPool, AP_CSA_UNIT_ASSIGNMENT), ...AP_CSA_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(csaQuestionPool, AP_CSA_UNIT_ASSIGNMENT), ...AP_CSA_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

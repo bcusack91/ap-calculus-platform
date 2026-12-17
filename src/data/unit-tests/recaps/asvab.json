@@ -1,0 +1,599 @@
+{
+ "asvab-wk-vocabulary-in-context": {
+  "title": "Vocabulary in context",
+  "lessons": [
+   "asvab-wk-vocabulary-in-context"
+  ],
+  "points": [
+   "Cover the choices. Read the sentence and put your own simple word in the blank. Then find the choice closest to it.",
+   "Look for built-in definitions after commas, dashes, \"or\" and \"that is.\"",
+   "Contrast words such as \"but,\" \"although\" and \"unlike\" tell you the word means the opposite of something nearby.",
+   "Some words have several meanings. \"Check\" can mean stop, \"spare\" can mean thin, \"cast\" can mean submit. Use the meaning that fits this sentence, not the one you think of first.",
+   "Test your answer by reading it back into the sentence."
+  ],
+  "example": {
+   "problem": "\"The report was **candid**; unlike earlier ones, it hid none of the mistakes.\" **Candid** most nearly means: honest, lengthy, secret or angry?",
+   "solution": "The sentence says this report hid nothing, unlike the earlier ones. Your own word might be \"open\" or \"truthful.\" \"Secret\" is the opposite. \"Lengthy\" and \"angry\" could describe a report, but nothing in the sentence points to them. \"Honest\" fits when you read it back in."
+  },
+  "watchOut": "Do not pick a word just because it makes a sensible sentence. Several choices can fit loosely. The answer must match the meaning of the bold word."
+ },
+ "asvab-wk-word-parts": {
+  "title": "Roots, prefixes and suffixes",
+  "lessons": [
+   "asvab-wk-word-parts"
+  ],
+  "points": [
+   "Break the word into parts, then build a rough meaning.",
+   "Prefixes: pre- (before), sub- (under), counter- (against), ex- (out), mono- (one), micro- (small), il-, in-, im-, un- (not), ana- (against or back).",
+   "Roots: port (carry), ject (throw), rupt (break), spect (look), chron (time), magni (great), auto (self), crat (ruler), log (speech), liter (letters).",
+   "Suffixes show the job: -less (without), -able or -ible (can be), -ify (make).",
+   "In- is tricky. It can mean \"not\" (indelible) or \"into\" (inflate, introspective)."
+  ],
+  "example": {
+   "problem": "**Retrospect** most nearly means: a look back, a second chance, a wide view or a strong respect?",
+   "solution": "Split it: retro- means backward and spect means look, as in inspect or spectator. Together: looking backward. \"A look back\" matches. \"A wide view\" uses the look part but ignores retro-. \"Respect\" only sounds similar."
+  },
+  "watchOut": "Word parts give a clue, not a guarantee. \"Disinterested\" means impartial, not bored. If the parts and the sentence disagree, trust the sentence."
+ },
+ "asvab-wk-synonym-strategies": {
+  "title": "Synonyms and test strategy",
+  "lessons": [
+   "asvab-wk-synonym-strategies",
+   "asvab-wk-word-parts"
+  ],
+  "points": [
+   "With no sentence to help, make one up, or recall where you heard the word: covert operation, vivid dream, docile dog.",
+   "Say your own short definition before reading the choices.",
+   "Unsure? Decide whether the word feels positive, negative or neutral, then drop choices with a different feel. \"Dubious\" and \"loathe\" are negative; \"valiant\" and \"humble\" are positive.",
+   "Check strength as well. \"Loathe\" is far stronger than \"dislike.\"",
+   "Look-alikes are traps: compliment (praise) is not complement (something that completes)."
+  ],
+  "example": {
+   "problem": "**Tenacious** most nearly means: stubbornly firm, easily upset, very thin or slightly late?",
+   "solution": "Think of where you have heard it: a tenacious defender never lets go. That is a word for holding on, and it has a strong, mostly positive feel. \"Easily upset\" is the wrong feel, and \"very thin\" is for \"tenuous,\" a look-alike. \"Stubbornly firm\" matches."
+  },
+  "watchOut": "Opposites are often among the choices. A word that means the reverse feels familiar, so slow down and check which way the word points."
+ },
+ "asvab-pc-main-idea": {
+  "title": "Main idea and purpose",
+  "lessons": [
+   "asvab-pc-main-idea"
+  ],
+  "points": [
+   "Ask: what is this about (topic), and what does the author say about it (main idea)?",
+   "The main idea covers the whole passage. A detail from one sentence is too narrow. A claim about more than the passage covers is too broad.",
+   "It is often in the first or last sentence, but it can come second, after a common belief is corrected. Sometimes you must sum it up yourself.",
+   "Purpose: facts and steps inform, \"should\" and \"must\" persuade, sights and sounds describe.",
+   "Details are there to support something. Ask what point they help make."
+  ],
+  "example": {
+   "problem": "\"Ice looks solid, but not all ice is safe. Clear ice is strong. White ice holds air and is about half as strong. Gray ice should never be walked on.\" What is the main idea?",
+   "solution": "Every sentence compares kinds of ice by safety. The second half of the opening sentence states it: not all ice is safe. A good answer is \"The safety of ice depends on its type.\" \"White ice holds air\" is one detail. \"Winter is dangerous\" is far too broad."
+  },
+  "watchOut": "An answer can be true and still not be the main idea. If it covers only one sentence, reject it."
+ },
+ "asvab-pc-details": {
+  "title": "Stated details and sequence",
+  "lessons": [
+   "asvab-pc-details"
+  ],
+  "points": [
+   "Read the question first, pick a key word, and go back to that line. The answer is in the passage, usually in different words.",
+   "Keep people and jobs straight: who did it, who received it, who only watched.",
+   "For order, look for before, after, then, until and by the time. The order of the sentences may not be the order of events.",
+   "For EXCEPT questions, cross off each choice you find in the passage. The one left over is the answer.",
+   "Watch limits such as \"only,\" \"at least\" and \"weekdays.\""
+  ],
+  "example": {
+   "problem": "\"Before loading the truck, Reyes checked the tires. She signed the log after loading was done, then handed the keys to Cole.\" What did Reyes do right before handing over the keys?",
+   "solution": "Put the events in order: checked tires, loaded the truck, signed the log, handed over the keys. The event just before the keys is signing the log. \"Checked the tires\" is mentioned first, but it happened much earlier."
+  },
+  "watchOut": "Wrong choices often copy exact words from the passage but change who, when or how many. Check the whole choice against the line."
+ },
+ "asvab-pc-inference": {
+  "title": "Inference, tone and word meaning",
+  "lessons": [
+   "asvab-pc-inference",
+   "asvab-wk-vocabulary-in-context"
+  ],
+  "points": [
+   "An inference is the small step the facts force you to take. If you need extra facts, you have gone too far.",
+   "Careful wording usually wins: \"may,\" \"most\" and \"in this test\" are safer than \"always\" and \"proves.\"",
+   "Tone comes from word choice. Plain facts are objective, \"too soon to know\" is cautious, praise for something awful is sarcastic.",
+   "For a word \"as used in the passage,\" put each choice into the sentence. \"Table\" can mean postpone, \"draft\" can mean write.",
+   "An assumption is something the argument needs but never says."
+  ],
+  "example": {
+   "problem": "\"Marcus set his alarm for 4:00, packed his bag the night before, and laid his interview suit over the chair.\" What can you reasonably infer?",
+   "solution": "The facts: an early alarm, a packed bag, an interview suit ready. Together they suggest he cares about the interview and wants to be on time. \"Marcus will get the job\" needs facts you do not have. \"Marcus always wakes up early\" goes too far from one night."
+  },
+  "watchOut": "Do not answer from your own opinion or experience. Point to the words in the passage that support your choice. If you cannot, choose again."
+ },
+ "asvab-ar-whole-number-problems": {
+  "title": "Word problems with whole numbers",
+  "lessons": [
+   "asvab-ar-whole-number-problems"
+  ],
+  "points": [
+   "Write down what is asked and its unit before you calculate.",
+   "Work in steps: find each cost, add, then subtract from the money paid. Multiply before you add.",
+   "When things must hold everyone or everything (cars, packs, boxes), round up, even for a small remainder.",
+   "Elapsed time: count to the next full hour, then count hours, then the extra minutes.",
+   "Units: 3 ft = 1 yd, and 9 square feet = 1 square yard. Overtime pays only on hours past the limit."
+  ],
+  "example": {
+   "problem": "A unit needs 310 meals. Meals come in cases of 24 that cost \\$55 each. What is the least the unit can spend?",
+   "solution": "Cases needed: $310 \\div 24 = 12$ with 22 left over. Twelve cases give only 288 meals, so buy 13. Cost: $13 \\times 55 = 715$. The unit spends \\$715."
+  },
+  "watchOut": "Do not stop after the first step. The result of step one is almost always one of the choices. Reread the question before you answer."
+ },
+ "asvab-ar-fractions-decimals": {
+  "title": "Fractions and decimals in context",
+  "lessons": [
+   "asvab-ar-fractions-decimals"
+  ],
+  "points": [
+   "\"Of\" means multiply: $\\frac{3}{8}$ of 40 is $\\frac{3}{8} \\times 40 = 15$.",
+   "\"How many pieces fit\" means divide: flip the second fraction and multiply.",
+   "Adding or subtracting needs a common denominator. Change mixed numbers to improper fractions when you multiply or divide.",
+   "If a fraction is taken from \"the rest\" or \"what is left,\" find the remainder first.",
+   "If you know a part and want the whole, divide: 15 is $\\frac{3}{8}$ of $15 \\div \\frac{3}{8} = 40$. For money, line up the decimal points."
+  ],
+  "example": {
+   "problem": "A tank holds 60 gallons. A crew uses $\\frac{1}{4}$ of it in the morning and $\\frac{2}{5}$ of what is left in the afternoon. How many gallons remain?",
+   "solution": "Morning: $\\frac{1}{4} \\times 60 = 15$ used, 45 left. Afternoon: $\\frac{2}{5} \\times 45 = 18$ used. Left: $45 - 18 = 27$ gallons."
+  },
+  "watchOut": "The second fraction applies to what was left, not to the starting amount. Write the new amount down after each step."
+ },
+ "asvab-ar-percents-interest": {
+  "title": "Percents, discounts and interest",
+  "lessons": [
+   "asvab-ar-percents-interest"
+  ],
+  "points": [
+   "Percent of a number: change it to a decimal and multiply. Part $\\div$ whole $\\times\\ 100$ gives the percent.",
+   "Percent change = change $\\div$ original $\\times\\ 100$.",
+   "Shortcut: 25% off leaves 75%, so multiply by 0.75. A 20% markup means multiply by 1.20. Do changes one after another; never add the percents.",
+   "Working backward: sale price $\\div$ percent left = original price.",
+   "Simple interest: $I = Prt$, with $t$ in years, so 18 months is 1.5. Repaying a loan means principal plus interest."
+  ],
+  "example": {
+   "problem": "After a 30% discount, a tent costs \\$84. What was the original price? What would it cost with 5% tax on the sale price?",
+   "solution": "A 30% discount leaves 70%, so $0.70 \\times \\text{price} = 84$. Price: $84 \\div 0.70 = 120$, or \\$120. Tax: $84 \\times 1.05 = 88.20$, so the total is \\$88.20."
+  },
+  "watchOut": "To undo a discount, do not add the percent back to the sale price. Adding 30% to \\$84 gives \\$109.20, which is wrong. Divide by 0.70."
+ },
+ "asvab-ar-ratios-rates": {
+  "title": "Ratios, proportions and rates",
+  "lessons": [
+   "asvab-ar-ratios-rates"
+  ],
+  "points": [
+   "Ratio with a total: add the parts. For 7 to 3 with 60 acres, each part is $60 \\div 10 = 6$.",
+   "Proportion: keep the same units on top, then cross multiply.",
+   "Distance = rate $\\times$ time. Change minutes to hours first: 40 minutes is $\\frac{2}{3}$ hour.",
+   "Moving toward each other: add the speeds. Catching up: subtract them.",
+   "Working together: add the rates. Jobs of 30 and 60 minutes give $\\frac{1}{30} + \\frac{1}{60} = \\frac{1}{20}$, so 20 minutes."
+  ],
+  "example": {
+   "problem": "A truck drives 120 miles out at 40 mph and returns on the same road at 60 mph. What is its average speed for the whole trip?",
+   "solution": "Time out: $120 \\div 40 = 3$ hours. Time back: $120 \\div 60 = 2$ hours. Total distance: 240 miles in 5 hours. Average: $240 \\div 5 = 48$ mph. It is below 50 because the truck spent more time at the slower speed."
+  },
+  "watchOut": "Never average two speeds by adding and halving. Use total distance over total time. Also check the order in a ratio: \"red to blue\" puts red first."
+ },
+ "asvab-ar-averages-probability": {
+  "title": "Averages, counting and probability",
+  "lessons": [
+   "asvab-ar-averages-probability"
+  ],
+  "points": [
+   "Average = total $\\div$ count, so total = average $\\times$ count. Most hard average problems start by finding totals.",
+   "Median: put the numbers in order and take the middle one.",
+   "Counting: multiply the choices at each step. If nothing repeats, each step has one fewer choice. If order does not matter, divide out the repeats.",
+   "Probability = wanted outcomes $\\div$ all outcomes. \"Not\" means 1 minus the probability.",
+   "Two events in a row: multiply. Without replacement, both numbers drop for the second draw."
+  ],
+  "example": {
+   "problem": "After 5 tests, a student averages 82. What must she score on the sixth test to average 84?",
+   "solution": "Total needed for six tests: $84 \\times 6 = 504$. Total so far: $82 \\times 5 = 410$. Needed: $504 - 410 = 94$."
+  },
+  "watchOut": "Do not average two averages when the groups are different sizes. Find each group's total, add the totals, then divide by everyone."
+ },
+ "asvab-mk-number-properties": {
+  "title": "Number properties, exponents and roots",
+  "lessons": [
+   "asvab-mk-number-properties"
+  ],
+  "points": [
+   "Order of operations: parentheses, exponents, then multiply and divide from left to right, then add and subtract from left to right.",
+   "Signs: an even number of negatives multiplies to a positive. Subtracting a negative means adding.",
+   "GCF is the largest number that divides them all. LCM is the smallest number they all divide into; use it for \"when do they happen together.\"",
+   "Exponents: $a^m a^n = a^{m+n}$, $\\frac{a^m}{a^n} = a^{m-n}$, $(a^m)^n = a^{mn}$.",
+   "Roots: pull out perfect squares, $\\sqrt{50} = 5\\sqrt{2}$. Scientific notation keeps one digit before the decimal point."
+  ],
+  "example": {
+   "problem": "Simplify $2\\sqrt{45} - \\sqrt{20}$.",
+   "solution": "Find perfect squares inside: $\\sqrt{45} = \\sqrt{9 \\cdot 5} = 3\\sqrt{5}$ and $\\sqrt{20} = \\sqrt{4 \\cdot 5} = 2\\sqrt{5}$. Then $2(3\\sqrt{5}) - 2\\sqrt{5} = 6\\sqrt{5} - 2\\sqrt{5} = 4\\sqrt{5}$."
+  },
+  "watchOut": "You cannot subtract under separate roots: $\\sqrt{45} - \\sqrt{20}$ is not $\\sqrt{25}$. Simplify each root, then combine like ones."
+ },
+ "asvab-mk-algebra-equations": {
+  "title": "Linear equations and inequalities",
+  "lessons": [
+   "asvab-mk-algebra-equations"
+  ],
+  "points": [
+   "Do the same thing to both sides. Clear parentheses, collect $x$ on one side, then divide. With fractions, multiply everything by the common denominator.",
+   "Put negative values in parentheses: if $x = -4$, then $x^2 = (-4)^2 = 16$.",
+   "Words: \"nine less than a number\" is $n - 9$. Consecutive even integers are $n$, $n+2$, $n+4$.",
+   "Flip the inequality sign only when you multiply or divide by a negative. A closed dot means \"or equal to.\"",
+   "Two equations: substitute, or add them so one letter cancels."
+  ],
+  "example": {
+   "problem": "A stand sold 50 drinks. Coffee costs \\$3 and juice costs \\$5. Sales came to \\$190. How many juices were sold?",
+   "solution": "Let $j$ be juices, so coffees are $50 - j$. Money: $5j + 3(50 - j) = 190$. Expand: $5j + 150 - 3j = 190$. Then $2j = 40$ and $j = 20$. Check: $20 \\times 5 + 30 \\times 3 = 100 + 90 = 190$."
+  },
+  "watchOut": "Check what the question wants. It may ask for $y$, $x + y$ or the longer piece, and the value of $x$ alone is usually one of the wrong choices."
+ },
+ "asvab-mk-algebra-expressions": {
+  "title": "Polynomials, factoring and quadratics",
+  "lessons": [
+   "asvab-mk-algebra-expressions"
+  ],
+  "points": [
+   "Like terms have the same letters and powers. Minus before parentheses changes every sign inside.",
+   "Multiply every term by every term: $(x + 7)(x - 3) = x^2 + 4x - 21$.",
+   "Factor $x^2 + bx + c$: find two numbers that multiply to $c$ and add to $b$.",
+   "Patterns: $a^2 - b^2 = (a - b)(a + b)$ and $(a - b)^2 = a^2 - 2ab + b^2$.",
+   "To solve a quadratic, get 0 on one side, factor, and set each factor to 0. Cancel factors in a fraction, never single terms."
+  ],
+  "example": {
+   "problem": "Solve $2x^2 + 5x - 12 = 0$.",
+   "solution": "Multiply $2 \\times (-12) = -24$. Two numbers that multiply to $-24$ and add to 5 are 8 and $-3$. Split: $2x^2 + 8x - 3x - 12 = 2x(x + 4) - 3(x + 4) = (2x - 3)(x + 4)$. So $x = \\frac{3}{2}$ or $x = -4$."
+  },
+  "watchOut": "$(y - 6)^2$ is not $y^2 + 36$. Write it out as $(y - 6)(y - 6)$ so you keep the middle term. The factor $x - 4$ gives $x = 4$, not $-4$."
+ },
+ "asvab-mk-geometry-shapes": {
+  "title": "Angles, triangles and polygons",
+  "lessons": [
+   "asvab-mk-geometry-shapes"
+  ],
+  "points": [
+   "Complementary angles add to $90^\\circ$, supplementary to $180^\\circ$. Vertical angles are equal. Parallel lines cut by a transversal make only two angle sizes, which add to $180^\\circ$.",
+   "Triangle angles add to $180^\\circ$. An exterior angle equals the two far interior angles added together.",
+   "A third side must be less than the sum and more than the difference of the other two.",
+   "Right triangles: $a^2 + b^2 = c^2$, with $c$ the hypotenuse. Know 3-4-5, 5-12-13 and 8-15-17.",
+   "Polygon with $n$ sides: interior angles add to $(n - 2) \\times 180^\\circ$, and exterior angles add to $360^\\circ$."
+  ],
+  "example": {
+   "problem": "Each interior angle of a regular polygon is $140^\\circ$. How many sides does it have?",
+   "solution": "Interior and exterior angles make a straight line, so each exterior angle is $180^\\circ - 140^\\circ = 40^\\circ$. Exterior angles always add to $360^\\circ$, so the number of sides is $360 \\div 40 = 9$."
+  },
+  "watchOut": "When the hypotenuse is given, subtract: $b^2 = c^2 - a^2$. Adding the squares is right only when you are looking for the hypotenuse."
+ },
+ "asvab-mk-geometry-measurement": {
+  "title": "Area, volume, circles and coordinates",
+  "lessons": [
+   "asvab-mk-geometry-measurement"
+  ],
+  "points": [
+   "Area: rectangle $lw$, triangle $\\frac{1}{2}bh$, parallelogram $bh$, trapezoid $\\frac{1}{2}(b_1 + b_2)h$, circle $\\pi r^2$. Circumference is $2\\pi r$.",
+   "Volume: box $lwh$, cylinder $\\pi r^2 h$. Surface area of a box adds all six faces.",
+   "Odd shapes: split them into pieces, or subtract the missing part.",
+   "Slope = change in $y$ over change in $x$. Midpoint averages the coordinates. Distance uses the Pythagorean theorem.",
+   "Doubling a radius multiplies area by 4."
+  ],
+  "example": {
+   "problem": "A circle has a circumference of $12\\pi$ feet. Find its area. Then find the volume of a cylinder 5 feet tall with that base.",
+   "solution": "Work back to the radius: $2\\pi r = 12\\pi$, so $r = 6$ feet. Area: $\\pi r^2 = 36\\pi$ square feet. Volume: base area times height, $36\\pi \\times 5 = 180\\pi$ cubic feet."
+  },
+  "watchOut": "Check whether you were given the radius or the diameter. And use the straight-up height of a triangle or parallelogram, never the slanted side."
+ },
+ "asvab-gs-life-science": {
+  "title": "Cells, body systems and ecology",
+  "lessons": [
+   "asvab-gs-life-science"
+  ],
+  "points": [
+   "Plant cells have a cell wall and chloroplasts; animal cells do not. The Golgi packages proteins. In salty water, cells lose water and shrink.",
+   "Mitosis makes identical cells with 46 chromosomes; meiosis makes eggs and sperm with 23. DNA pairs: A with T, C with G.",
+   "Dominant alleles show with just one copy. Bb $\\times$ Bb gives $\\frac{1}{4}$ recessive; Bb $\\times$ bb gives $\\frac{1}{2}$.",
+   "Red cells carry oxygen using iron, white cells fight infection. Gas exchange happens in the alveoli.",
+   "Producers (plants, algae) make food. Photosynthesis takes in carbon dioxide. Viruses need a host cell."
+  ],
+  "example": {
+   "problem": "In peas, purple flowers (P) are dominant over white (p). Two Pp plants produce 120 offspring. About how many will be white?",
+   "solution": "Each parent passes on P or p with equal chance. The four combinations are PP, Pp, Pp and pp. Only pp is white, which is $\\frac{1}{4}$. Expected white plants: $\\frac{1}{4} \\times 120 = 30$."
+  },
+  "watchOut": "Bats and whales are mammals, and fungi such as yeast are not plants. Sort living things by how they feed, breathe and reproduce, not by how they look."
+ },
+ "asvab-gs-earth-space": {
+  "title": "Earth and space science",
+  "lessons": [
+   "asvab-gs-earth-space"
+  ],
+  "points": [
+   "Rocks: igneous from cooled melt, sedimentary from pressed layers, metamorphic from heat and pressure (granite becomes gneiss). Magma is below ground, lava above.",
+   "Weathering breaks rock; erosion carries it away. Rust is chemical weathering.",
+   "Plates ride on the asthenosphere. An ocean plate sinking under a continent makes trenches and volcanoes. Each step in earthquake magnitude means 10 times the shaking.",
+   "Warm fronts bring long, light rain. Air pressure drops with height. Most fresh water is ice.",
+   "Seasons come from Earth's tilt. The Sun runs on hydrogen fusion. Comet tails point away from the Sun."
+  ],
+  "example": {
+   "problem": "How many times larger is the ground shaking of a magnitude 7 earthquake than that of a magnitude 4?",
+   "solution": "Each whole step up in magnitude multiplies the shaking (amplitude) by 10. From 4 to 7 is three steps: $10 \\times 10 \\times 10 = 1{,}000$ times. The difference in magnitudes is only 3, but the shaking is a thousand times larger."
+  },
+  "watchOut": "Summer is not caused by Earth being closer to the Sun. Earth is actually closest in January. The tilt of the axis makes the seasons."
+ },
+ "asvab-gs-chemistry": {
+  "title": "Matter, atoms and reactions",
+  "lessons": [
+   "asvab-gs-chemistry"
+  ],
+  "points": [
+   "Atomic number = protons. Mass number = protons + neutrons. Isotopes differ in neutrons. Charge = protons minus electrons.",
+   "Density = mass $\\div$ volume. For equal masses, the less dense one takes up more space.",
+   "Freezing and condensing release heat; melting and boiling absorb it.",
+   "Ionic bonds transfer electrons (metal with nonmetal); covalent bonds share them (two nonmetals).",
+   "pH below 7 is acidic, above 7 basic, such as ammonia. Reactions speed up with heat, surface area, concentration or a catalyst. Filters catch solids, not dissolved salt."
+  ],
+  "example": {
+   "problem": "An ion has 16 protons, 17 neutrons and 18 electrons. Find its mass number and charge.",
+   "solution": "Mass number: protons plus neutrons, $16 + 17 = 33$. Electrons weigh almost nothing, so leave them out. Charge: protons minus electrons, $16 - 18 = -2$. It has two extra electrons, so the charge is $-2$."
+  },
+  "watchOut": "In a formula such as $2\\text{Al}_2\\text{O}_3$, the big number multiplies everything after it: $2 \\times 3 = 6$ oxygen atoms. The small number counts only the atom just before it."
+ },
+ "asvab-gs-physics": {
+  "title": "Motion, energy, heat and waves",
+  "lessons": [
+   "asvab-gs-physics"
+  ],
+  "points": [
+   "Acceleration = change in speed $\\div$ time. $F = ma$: for the same force, 4 times the mass means $\\frac{1}{4}$ the acceleration. Weight = mass $\\times\\ 9.8$.",
+   "Constant speed in a straight line means the forces balance.",
+   "Kinetic energy is $\\frac{1}{2}mv^2$: triple the speed, 9 times the energy. Energy used = power $\\times$ time.",
+   "Waves: speed = frequency $\\times$ wavelength. In the same air, higher frequency means a shorter wave and a higher pitch.",
+   "$F = \\frac{9}{5}C + 32$. Opposite charges attract. Silver conducts best; wood and plastic insulate."
+  ],
+  "example": {
+   "problem": "A 3 kg cart speeds up from 2 m/s to 10 m/s in 4 seconds. Find its acceleration and the net force on it.",
+   "solution": "Change in speed: $10 - 2 = 8$ m/s. Acceleration: $8 \\div 4 = 2\\ \\text{m/s}^2$. Net force: $F = ma = 3 \\times 2 = 6$ N."
+  },
+  "watchOut": "When converting a temperature change, do not add 32. A rise of $10^\\circ\\text{C}$ is a rise of $18^\\circ\\text{F}$. Add 32 only for an actual thermometer reading."
+ },
+ "asvab-ei-electricity-basics": {
+  "title": "Voltage, current, resistance and Ohm's law",
+  "lessons": [
+   "asvab-ei-electricity-basics"
+  ],
+  "points": [
+   "Ohm's law: $V = IR$, so $I = V/R$ and $R = V/I$. Voltage pushes, current flows, resistance opposes.",
+   "Half the resistance at the same voltage means twice the current.",
+   "Watch prefixes: 1 A = 1,000 mA, and 1 kΩ = 1,000 Ω. Volts $\\div$ kilohms gives milliamps.",
+   "Wire: longer means more resistance, thicker means less. A higher gauge number is a thinner wire.",
+   "Cells in series add their voltages; a cell put in backward subtracts. Electrons flow from negative to positive. Ammeters go in series, voltmeters in parallel. Charge = current $\\times$ time."
+  ],
+  "example": {
+   "problem": "A heater draws 5 A from a 120 V outlet. What is its resistance? What current would it draw from 60 V?",
+   "solution": "Resistance: $R = V/I = 120/5 = 24$ Ω. The heater's resistance stays the same at 60 V, so $I = V/R = 60/24 = 2.5$ A. Half the voltage gives half the current."
+  },
+  "watchOut": "Do not multiply volts by ohms to get amps. Multiply only to find voltage. A 30 V source on 6 Ω gives 5 A, not 180 A."
+ },
+ "asvab-ei-circuits": {
+  "title": "Series and parallel circuits and power",
+  "lessons": [
+   "asvab-ei-circuits",
+   "asvab-ei-electricity-basics"
+  ],
+  "points": [
+   "Series: one path, same current everywhere, resistances add, voltages share. One break stops everything.",
+   "Parallel: same voltage on each branch, currents add, and the total resistance is less than the smallest branch. $n$ equal resistors give $R/n$. Other branches keep working.",
+   "Power: $P = VI = I^2R$, in watts. In series, the largest resistor gets hottest.",
+   "Energy cost: kilowatts $\\times$ hours $\\times$ price.",
+   "A short circuit has almost no resistance, so current jumps. A load turns electricity into light, heat or motion."
+  ],
+  "example": {
+   "problem": "A 24 V battery feeds a 4 Ω resistor in series with two 8 Ω resistors that are in parallel with each other. Find the battery current and the power in the 4 Ω resistor.",
+   "solution": "Two equal 8 Ω resistors in parallel: $8 \\div 2 = 4$ Ω. Total: $4 + 4 = 8$ Ω. Current: $24 \\div 8 = 3$ A. All of it passes through the 4 Ω resistor: $P = I^2R = 3^2 \\times 4 = 36$ W."
+  },
+  "watchOut": "Two 10 Ω resistors in parallel make 5 Ω, not 20 Ω. If your parallel answer is larger than any single branch, start over."
+ },
+ "asvab-ei-components": {
+  "title": "Electronic parts, symbols, AC and DC",
+  "lessons": [
+   "asvab-ei-components"
+  ],
+  "points": [
+   "Fuse: melts to protect wiring; replace it with the same rating. GFCI: protects people. Relay: a small current controls a big one.",
+   "Capacitor: stores charge, blocks steady DC, adds in parallel. Inductor (henries): passes DC, resists AC. Diode: one-way; four make a bridge rectifier. Potentiometer: three terminals.",
+   "Transformer (AC only): voltage follows the turns ratio, and current goes the opposite way.",
+   "US outlets: 120 V AC, 60 Hz. Cars: about 12 V DC. Frequency = $1 \\div$ period. Ground wire is green or bare.",
+   "Resistor bands: two digits, a multiplier, then tolerance."
+  ],
+  "example": {
+   "problem": "A transformer has 600 turns on the primary and 150 on the secondary. The primary gets 120 V and draws 2 A. Find the secondary voltage and current, ignoring losses.",
+   "solution": "Turns ratio: $150/600 = \\frac{1}{4}$, so the voltage drops to $120 \\times \\frac{1}{4} = 30$ V. Power in equals power out: $120 \\times 2 = 240$ W. Current: $240 \\div 30 = 8$ A. Voltage fell by 4, so current rose by 4."
+  },
+  "watchOut": "In the resistor code, the third band is the number of zeros, not a digit. Orange, white, brown is 39 plus one zero: 390 Ω."
+ },
+ "asvab-ai-engine": {
+  "title": "Engines and combustion",
+  "lessons": [
+   "asvab-ai-engine"
+  ],
+  "points": [
+   "Four strokes: intake, compression, power, exhaust. That takes two crankshaft turns, so each cylinder fires once every two turns. Both valves are closed during compression and power.",
+   "The timing belt or chain links camshaft to crankshaft. The flywheel smooths the power pulses.",
+   "Displacement = one cylinder's volume $\\times$ number of cylinders.",
+   "Gasoline uses spark plugs; diesel ignites by compression, and glow plugs help cold starts. Preignition is a hot spot firing early. Octane measures knock resistance, not energy.",
+   "In 5W-30, 5W is cold flow. Blue smoke means burning oil."
+  ],
+  "example": {
+   "problem": "A four-cylinder, four-stroke engine runs at 3,000 rpm. How many power strokes happen each minute in the whole engine?",
+   "solution": "Each cylinder makes one power stroke every two crankshaft turns: $3{,}000 \\div 2 = 1{,}500$ per minute. With four cylinders: $1{,}500 \\times 4 = 6{,}000$ power strokes per minute."
+  },
+  "watchOut": "Smoke color is a clue: blue means oil, white that does not clear means coolant, black means too much fuel. Do not blame the fuel system for blue smoke."
+ },
+ "asvab-ai-drivetrain-chassis": {
+  "title": "Drivetrain, brakes, steering and suspension",
+  "lessons": [
+   "asvab-ai-drivetrain-chassis"
+  ],
+  "points": [
+   "Power path: engine, clutch or torque converter, transmission, driveshaft, differential, wheels. Four-wheel drive adds a transfer case.",
+   "Output speed = engine speed $\\div$ gear ratio. A ratio under 1 (overdrive) spins the output faster than the engine.",
+   "The differential lets the outer wheel turn faster in a curve. U-joints sit on the driveshaft; CV joints need whole boots.",
+   "Disc brakes squeeze pads on a rotor. Old fluid holds water and boils sooner. A pulsing pedal in a panic stop is normal ABS.",
+   "Tires: center wear means overinflated, edge wear underinflated, cupping worn shocks."
+  ],
+  "example": {
+   "problem": "An engine turns at 3,000 rpm. The transmission is in a 2 : 1 gear and the differential ratio is 3 : 1. How fast do the wheels turn when driving straight?",
+   "solution": "Divide by each ratio in order. Transmission output: $3{,}000 \\div 2 = 1{,}500$ rpm. After the differential: $1{,}500 \\div 3 = 500$ rpm. The wheels turn at 500 rpm, with much more torque than the engine makes alone."
+  },
+  "watchOut": "A shake at highway speed usually means wheel balance. Pulling to one side points to alignment, tire pressure or a sticking brake. Match the symptom before choosing the repair."
+ },
+ "asvab-ai-systems": {
+  "title": "Electrical, fuel, cooling and exhaust systems",
+  "lessons": [
+   "asvab-ai-systems"
+  ],
+  "points": [
+   "The battery runs the starter, which turns the flywheel. The belt-driven alternator then recharges the battery at about 14 volts. A battery that tests good but keeps dying points to the alternator.",
+   "Ideal air to fuel is about 14.7 to 1 by weight. Rich means extra fuel (cold starts); lean means extra air (misfires, heat).",
+   "The thermostat opens when coolant is warm; the radiator sheds the heat. Pressure raises the boiling point.",
+   "The catalytic converter cleans exhaust; the muffler only quiets it. High heat makes NOx.",
+   "Oil light on: stop the engine."
+  ],
+  "example": {
+   "problem": "A car overheats in slow traffic but runs at normal temperature on the highway. Is a weak radiator fan or a partly clogged radiator more likely?",
+   "solution": "On the highway, moving air cools the radiator without the fan. In slow traffic, only the fan moves air. Since the trouble appears only in slow traffic, suspect the fan. A clogged radiator usually shows up at highway speed, when the engine makes the most heat."
+  },
+  "watchOut": "When jump-starting, put the last clamp on bare engine metal, away from the dead battery. Batteries give off hydrogen, and a spark next to one can make it explode."
+ },
+ "asvab-si-tools": {
+  "title": "Hand and power tools",
+  "lessons": [
+   "asvab-si-tools"
+  ],
+  "points": [
+   "Match the tool to the job. Rubber mallet: no marks. Dead-blow hammer: no bounce. Diagonal cutters: flush cuts. Torque wrench: a click means stop, the set value is reached.",
+   "Saws: rip cuts with the grain, crosscut across it, back saw in a miter box, hacksaw for metal. Thin metal needs fine teeth.",
+   "Drill a pilot hole to prevent splitting. A Forstner bit makes flat-bottomed holes.",
+   "Plumb is vertical, level is horizontal.",
+   "Safety: clamp small work, put handles on files, store oily rags in a sealed metal can."
+  ],
+  "example": {
+   "problem": "On a ruler marked in sixteenths, a bolt starts at $1\\frac{3}{8}$ inches and ends at $2\\frac{1}{16}$ inches. How long is it?",
+   "solution": "Change both to sixteenths: $1\\frac{3}{8} = \\frac{22}{16}$ and $2\\frac{1}{16} = \\frac{33}{16}$. Subtract: $\\frac{33}{16} - \\frac{22}{16} = \\frac{11}{16}$ inch."
+  },
+  "watchOut": "With an adjustable wrench, pull so the strain falls on the fixed jaw. Strain on the movable jaw makes it slip. And never use a screwdriver to pry."
+ },
+ "asvab-si-materials-fasteners": {
+  "title": "Materials, fasteners and shop processes",
+  "lessons": [
+   "asvab-si-materials-fasteners"
+  ],
+  "points": [
+   "Nails: box nails are thinner than common nails. Casing and finish nails can be set below the surface. Common sizes: 6d is 2 in., 8d is 2 1/2, 10d is 3, 16d is 3 1/2.",
+   "Bolts: 3/8-16 means 3/8 inch thick with 16 threads per inch. Dies cut outside threads, taps inside ones.",
+   "Real lumber is smaller: a 2 by 4 is 1 1/2 by 3 1/2 inches.",
+   "Board feet = thickness (in.) $\\times$ width (in.) $\\times$ length (ft) $\\div\\ 12$.",
+   "Ferrous metals contain iron. Bronze is copper and tin; brass is copper and zinc. Higher gauge is thinner metal; lower grit is coarser."
+  ],
+  "example": {
+   "problem": "A wall is 24 feet long, with studs every 16 inches and one at each end. How many studs are needed? How many board feet are in one 2 by 6 that is 8 feet long?",
+   "solution": "Length in inches: $24 \\times 12 = 288$. Spaces: $288 \\div 16 = 18$. Add one stud to close the end: 19 studs. Board feet use nominal sizes: $2 \\times 6 \\times 8 \\div 12 = 8$ board feet."
+  },
+  "watchOut": "When you count studs or fence posts, the number of spaces is one fewer than the number of posts. Remember to add one."
+ },
+ "asvab-mc-forces-motion": {
+  "title": "Forces, work, energy and pressure",
+  "lessons": [
+   "asvab-mc-forces-motion"
+  ],
+  "points": [
+   "Balanced forces mean no change in motion. Opposite forces subtract. Inertia keeps things doing what they were doing.",
+   "Friction acts against sliding and does not depend on contact area.",
+   "Work = force $\\times$ distance in the direction of the force. Holding still does no work. Power = work $\\div$ time; 1 hp is 550 ft·lb per second.",
+   "Pressure = force $\\div$ area, so a thin edge cuts better. Squeezing a gas into half the space at the same temperature doubles its pressure.",
+   "Triple the speed, 9 times the kinetic energy. Efficiency = work out $\\div$ work in. Cables pull (tension)."
+  ],
+  "example": {
+   "problem": "A winch lifts an 1,100 lb load 15 feet in 10 seconds. How much work does it do, and how much horsepower does it use?",
+   "solution": "Work: $1{,}100 \\times 15 = 16{,}500$ ft·lb. Power: $16{,}500 \\div 10 = 1{,}650$ ft·lb per second. Horsepower: $1{,}650 \\div 550 = 3$ hp."
+  },
+  "watchOut": "For work, use the force along the motion. Pushing a 200 lb crate across a floor with 30 lb of force uses 30, not 200. The weight counts only when you lift."
+ },
+ "asvab-mc-simple-machines": {
+  "title": "Levers, pulleys, ramps and screws",
+  "lessons": [
+   "asvab-mc-simple-machines"
+  ],
+  "points": [
+   "Mechanical advantage (MA) = load $\\div$ effort. Whatever you save in force, you pay in distance: MA 3 means pulling 3 times as far.",
+   "Levers balance when force $\\times$ distance from the fulcrum is equal on both sides. First class: fulcrum in the middle (seesaw). Second: load in the middle. Third: effort in the middle, MA below 1.",
+   "Pulleys: count the ropes holding up the moving block. One fixed pulley only changes direction.",
+   "Ramp: MA = length $\\div$ height.",
+   "Wheel and axle: MA = wheel radius $\\div$ axle radius. Screws advance one pitch per turn."
+  ],
+  "example": {
+   "problem": "A 360 lb load is pushed up a frictionless ramp that is 12 feet long and 3 feet high. What effort is needed? How much work is done?",
+   "solution": "$\\text{MA} = 12 \\div 3 = 4$. Effort: $360 \\div 4 = 90$ lb. Work: $90 \\times 12 = 1{,}080$ ft·lb. Lifting it straight up would take $360 \\times 3 = 1{,}080$ ft·lb, the same work. The ramp saves force, not work."
+  },
+  "watchOut": "Measure lever distances from the fulcrum, not from the end of the bar. Drawings often label the whole bar to catch you."
+ },
+ "asvab-mc-gears-fluids": {
+  "title": "Gears, fluids and structures",
+  "lessons": [
+   "asvab-mc-gears-fluids"
+  ],
+  "points": [
+   "Meshed gears turn opposite ways, so in a row of gears every other one turns the same way. An open belt keeps the same direction.",
+   "Teeth $\\times$ rpm is equal for two meshed gears, so the small gear spins faster. Pulleys work the same way with diameters.",
+   "Springs stretch in proportion to the load.",
+   "Water pressure depends on depth only, not the shape of the tank. A narrower nozzle speeds up flow.",
+   "Hydraulic lift: force grows with piston area, distance shrinks. Things float when they displace their own weight in water. Triangles make stiff frames."
+  ],
+  "example": {
+   "problem": "A hydraulic lift has pistons of 3 and 60 square inches. You push the small one with 40 lb, 10 inches down. What force does the large piston give, and how far does it rise?",
+   "solution": "Area ratio: $60 \\div 3 = 20$. Force: $40 \\times 20 = 800$ lb. Distance: $10 \\div 20 = 0.5$ inch. Check the work: $40 \\times 10 = 400$ and $800 \\times 0.5 = 400$. They match."
+  },
+  "watchOut": "A bigger driven gear turns slower, not faster. Before you calculate, decide whether the answer should be larger or smaller, then check."
+ },
+ "asvab-ao-connections": {
+  "title": "Connecting parts at matching letters",
+  "lessons": [
+   "asvab-ao-connections"
+  ],
+  "points": [
+   "You get two shapes, each with a lettered point, and a line. The answer joins point A to point B with the line.",
+   "Check one shape at a time. Is the point in the exact same spot: a corner, the middle of a side, or inside the shape?",
+   "Shapes may be turned, but never flipped into a mirror image.",
+   "Then check the other shape the same way. Cross off a figure as soon as one thing is wrong.",
+   "The line must end exactly at each lettered point, not at a nearby corner or side."
+  ],
+  "example": {
+   "problem": "A right triangle has point A at its square corner. A rectangle has point B at the middle of a short side. Describe what the correct figure must show, and one wrong figure.",
+   "solution": "The line must start at the square corner of the triangle and end halfway along a short side of the rectangle. Both shapes may be rotated any way. Wrong figures would have the line touch a sharp corner of the triangle, or the middle of a long side of the rectangle."
+  },
+  "watchOut": "Wrong figures often move a point just slightly, such as from the middle of a side to near a corner. Compare the exact spot, not the general area."
+ },
+ "asvab-ao-shapes": {
+  "title": "Fitting shapes together",
+  "lessons": [
+   "asvab-ao-shapes"
+  ],
+  "points": [
+   "Count first. The answer must use every piece, with no extras.",
+   "Pick the oddest piece, such as a curve, a slant or an L, and look for it in each figure.",
+   "Pieces may slide and turn. They may not be flipped over, resized or overlapped.",
+   "Match edges: sides that touch should be the same length. Two matching right triangles make a rectangle along their long sides.",
+   "Wedges that fill a circle add to $360^\\circ$; those that fill a half circle add to $180^\\circ$. Compare total area when figures look close."
+  ],
+  "example": {
+   "problem": "The pieces are a 3 by 3 square and two matching right triangles, each with legs of 3. Could they form a 3 by 6 rectangle?",
+   "solution": "Put the two triangles together along their long, slanted sides: they make a second 3 by 3 square. Set it beside the first square and the shape is 3 by 6. Check the area: $9 + 4.5 + 4.5 = 18$ and $3 \\times 6 = 18$. It works."
+  },
+  "watchOut": "A figure can have the right number of pieces but one that is too big or too small. After counting, compare the size of each piece."
+ }
+}

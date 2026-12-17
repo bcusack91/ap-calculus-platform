@@ -1,0 +1,237 @@
+{
+ "micro-scarcity-marginal-analysis": {
+  "title": "Scarcity, trade, and marginal analysis",
+  "lessons": [
+   "micro-scarcity-marginal-analysis"
+  ],
+  "points": [
+   "Opportunity cost is the value of the next-best option only. Ignore sunk costs, which are already spent.",
+   "Keep going while $MB \\ge MC$. Compare the next unit, not totals or averages.",
+   "Best mix of two goods: spend until $\\frac{MU_x}{P_x} = \\frac{MU_y}{P_y}$. If one side is larger, buy more of that good.",
+   "Bowed-out PPC: rising opportunity cost. Straight PPC: constant cost. Points on the curve are efficient, and points inside waste resources.",
+   "Specialize where your opportunity cost is **lower**. Both sides gain when the price falls between their two costs."
+  ],
+  "example": {
+   "problem": "The last coffee gives Ravi 30 utils and costs \\$3. The last bagel gives 16 utils and costs \\$2. Is he maximizing utility? If not, what should he do?",
+   "solution": "1. Coffee: $30 \\div 3 = 10$ utils per dollar. 2. Bagel: $16 \\div 2 = 8$ utils per dollar. 3. These are not equal, so he can do better. 4. Coffee gives more per dollar, so he should buy more coffee and fewer bagels. 5. Coffee's marginal utility then falls and the bagel's rises until the ratios match."
+  },
+  "watchOut": "Compare marginal utility per dollar, not marginal utility alone. The good with more utils may also cost a lot more."
+ },
+ "micro-supply-demand": {
+  "title": "Supply and demand shifts",
+  "lessons": [
+   "micro-demand-supply-equilibrium"
+  ],
+  "points": [
+   "A change in the good's own price moves **along** the curves (quantity demanded or supplied). Anything else **shifts** a curve.",
+   "Demand shifters: income, prices of related goods, tastes, expected prices, number of buyers. Income up raises demand for normal goods and lowers it for inferior goods.",
+   "A substitute's price rising raises demand. A complement's price rising lowers it.",
+   "Supply shifters: input costs, technology, taxes and fees, number of sellers.",
+   "Price above equilibrium: surplus, price falls. Price below: shortage, price rises."
+  ],
+  "example": {
+   "problem": "The price of coffee beans rises. What happens in the market for brewed coffee and in the market for tea, a substitute?",
+   "solution": "1. Beans are an input, so the supply of brewed coffee shifts left. 2. Its price rises and its quantity falls. 3. Brewed coffee now costs more, so some people switch, and demand for tea shifts right. 4. The price and quantity of tea both rise. Handle one market at a time."
+  },
+  "watchOut": "\"Price fell, so demand rose\" is wrong. A lower price raises the quantity demanded. Save \"demand rose\" for a shift of the whole curve."
+ },
+ "micro-demand-supply-equilibrium": {
+  "title": "Equilibrium, surplus, and efficiency",
+  "lessons": [
+   "micro-demand-supply-equilibrium"
+  ],
+  "points": [
+   "**Consumer surplus** is willingness to pay minus price: the area below demand and above price. **Producer surplus** is price minus the lowest acceptable price: above supply and below price.",
+   "With straight lines, each is a triangle: $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$.",
+   "At competitive equilibrium $MB = MC$, so total surplus is largest. Producing too little or too much creates deadweight loss.",
+   "When both curves shift, one result (price or quantity) is certain and the other depends on which shift is larger."
+  ],
+  "example": {
+   "problem": "Demand meets the price axis at \\$18, supply meets it at \\$6, and they cross at a price of \\$10 and 40 units. Find consumer and producer surplus.",
+   "solution": "1. Consumer surplus: height $18 - 10 = 8$, base 40, so $\\frac{1}{2} \\times 40 \\times 8 = 160$ dollars. 2. Producer surplus: height $10 - 6 = 4$, so $\\frac{1}{2} \\times 40 \\times 4 = 80$ dollars. 3. Total surplus: $160 + 80 = 240$ dollars."
+  },
+  "watchOut": "Do not forget the one half. Also use the gap between the curves at the actual quantity for deadweight loss, not the price."
+ },
+ "micro-elasticity": {
+  "title": "Elasticity",
+  "lessons": [
+   "micro-elasticity"
+  ],
+  "points": [
+   "Price elasticity $= \\left|\\frac{\\%\\Delta Q}{\\%\\Delta P}\\right|$. Above 1 is elastic, below 1 is inelastic.",
+   "Elastic: price and revenue move in opposite directions. Inelastic: they move together. On a straight demand curve, revenue peaks at the midpoint.",
+   "More elastic: many substitutes, a big share of the budget, luxuries, more time to adjust.",
+   "**Cross-price:** positive means substitutes, negative means complements. **Income:** negative is inferior, 0 to 1 is a necessity, above 1 is a luxury.",
+   "Supply becomes more elastic with time. A vertical curve has zero elasticity."
+  ],
+  "example": {
+   "problem": "A theater raises tickets from \\$10 to \\$12, and sales drop from 300 to 270. Is demand elastic over this range?",
+   "solution": "1. Revenue before: $10 \\times 300 = 3{,}000$ dollars. 2. Revenue after: $12 \\times 270 = 3{,}240$ dollars. 3. Price rose and revenue rose, so demand is inelastic. 4. Check: price rose 20 percent and quantity fell 10 percent, so elasticity is about 0.5."
+  },
+  "watchOut": "Keep the sign for cross-price and income elasticity. The sign is the answer there. Only price elasticity of demand is given without its sign."
+ },
+ "micro-government-intervention": {
+  "title": "Price controls, taxes, and trade policy",
+  "lessons": [
+   "micro-government-intervention"
+  ],
+  "points": [
+   "A **ceiling** binds only below equilibrium (shortage). A **floor** binds only above it (surplus). The quantity traded is the smaller of the two quantities.",
+   "A per-unit tax splits the burden: the **less elastic** side pays more, no matter who hands over the money.",
+   "Tax revenue = tax $\\times$ quantity after the tax. Deadweight loss $= \\frac{1}{2} \\times \\text{tax} \\times \\text{drop in quantity}$.",
+   "A subsidy costs the government the subsidy times the new quantity.",
+   "Tariffs and quotas raise the domestic price, help domestic producers, and hurt consumers."
+  ],
+  "example": {
+   "problem": "A \\$3 tax raises the price buyers pay from \\$10 to \\$11 and cuts sales from 200 to 160. Find each side's share, the revenue, and the deadweight loss.",
+   "solution": "1. Buyers pay \\$1 more. 2. Sellers keep $11 - 3 = 8$ dollars, so they bear \\$2. 3. Revenue: $3 \\times 160 = 480$ dollars. 4. Deadweight loss: $\\frac{1}{2} \\times 3 \\times 40 = 60$ dollars. Sellers bear more, so supply is less elastic than demand here."
+  },
+  "watchOut": "Check whether a control binds before doing anything else. A ceiling above equilibrium or a floor below it changes nothing."
+ },
+ "micro-production-costs": {
+  "title": "Production and costs",
+  "lessons": [
+   "micro-production-costs"
+  ],
+  "points": [
+   "Marginal product is the extra output from one more worker. Diminishing returns begin when it first falls.",
+   "$TC = FC + VC$ and $MC = \\frac{\\Delta TC}{\\Delta Q}$. Divide by output for averages: $ATC = AFC + AVC$.",
+   "MC crosses AVC and ATC at their lowest points. If MC is above an average, that average is rising. AFC always falls as output grows.",
+   "Economic profit also subtracts implicit costs, such as a salary you gave up. Zero economic profit is normal.",
+   "Long run: every input varies. Economies of scale mean long-run average cost falls."
+  ],
+  "example": {
+   "problem": "Total cost is \\$80 at 0 units, \\$130 at 5 units, and \\$170 at 10 units. Find the AVC at 10 units and the marginal cost per unit from 5 to 10.",
+   "solution": "1. Fixed cost is the cost at zero output: \\$80. 2. Variable cost at 10 units: $170 - 80 = 90$ dollars. 3. AVC: $90 \\div 10 = 9$ dollars. 4. Marginal cost: $\\frac{170 - 130}{10 - 5} = 8$ dollars per unit. Fixed cost never affects step 4."
+  },
+  "watchOut": "Diminishing returns is short run, with one input fixed. Diseconomies of scale is long run, with every input changing."
+ },
+ "micro-perfect-competition": {
+  "title": "Perfect competition",
+  "lessons": [
+   "micro-perfect-competition",
+   "micro-production-costs"
+  ],
+  "points": [
+   "A firm is a price taker, so $P = MR$. Produce where $MR = MC$ (the last unit with $MC \\le P$).",
+   "Profit $= (P - ATC) \\times Q$.",
+   "Short run: keep operating if $P \\ge AVC$, even at a loss. If P is below minimum AVC, shut down and lose only fixed cost. Supply is MC above minimum AVC.",
+   "Long run: profit attracts entry, and losses cause exit, until $P = \\text{minimum } ATC$ and economic profit is zero.",
+   "Constant-cost industry: price returns to its old level after demand changes."
+  ],
+  "example": {
+   "problem": "The price is \\$14. At the output where $MR = MC$, a firm makes 50 units with ATC of \\$17 and AVC of \\$12. Should it operate, and what is its profit?",
+   "solution": "1. Compare P with AVC: $14 > 12$, so it operates in the short run. 2. Profit: $(14 - 17) \\times 50 = -150$ dollars. 3. If it shut down, it would lose its fixed cost: $(17 - 12) \\times 50 = 250$ dollars. 4. Losing \\$150 beats losing \\$250. In the long run, firms exit."
+  },
+  "watchOut": "Compare price with AVC for shutdown and with ATC for profit. A loss alone is not a reason to shut down in the short run."
+ },
+ "micro-monopoly": {
+  "title": "Monopoly",
+  "lessons": [
+   "micro-monopoly"
+  ],
+  "points": [
+   "To sell more, a single-price monopolist cuts the price on every unit, so $MR < P$. On a straight demand curve, MR hits zero at half the quantity intercept.",
+   "Find Q where $MR = MC$, then go **up to demand** for the price. Profit is $(P - ATC) \\times Q$.",
+   "Compared with competition: higher price, less output, $P > MC$, and deadweight loss. Barriers keep profit alive.",
+   "Natural monopoly: ATC keeps falling. Pricing at $P = MC$ is efficient but causes a loss, and $P = ATC$ breaks even.",
+   "Perfect price discrimination: efficient output, zero consumer surplus."
+  ],
+  "example": {
+   "problem": "A monopolist sells 6 units at \\$30 or 7 units at \\$28. The marginal cost of the 7th unit is \\$18. Should it sell the 7th unit?",
+   "solution": "1. Total revenue at 6 units: $6 \\times 30 = 180$ dollars. 2. At 7 units: $7 \\times 28 = 196$ dollars. 3. Marginal revenue: $196 - 180 = 16$ dollars. 4. Since $16 < 18$, the 7th unit would lower profit, so stop at 6. The \\$28 price is not the marginal revenue."
+  },
+  "watchOut": "Do not read the price where MR meets MC. That point gives only the quantity. The price comes from the demand curve above it."
+ },
+ "micro-monopolistic-oligopoly": {
+  "title": "Monopolistic competition and oligopoly",
+  "lessons": [
+   "micro-monopolistic-oligopoly"
+  ],
+  "points": [
+   "**Monopolistic competition:** many firms, different products, easy entry. In the long run $P = ATC$ (zero profit), but $P > MC$ and there is excess capacity.",
+   "Entry shifts a firm's demand left. Exit shifts it right.",
+   "**Oligopoly:** few firms that watch each other. Colluding acts like a monopoly, but each firm gains by cheating.",
+   "**Dominant strategy:** the best choice whatever the rival does. Compare your own payoffs, holding the rival's choice fixed.",
+   "**Nash equilibrium:** neither firm gains by changing its choice alone."
+  ],
+  "example": {
+   "problem": "Payoffs (A, B): both High (8, 8); A High and B Low (2, 11); A Low and B High (11, 2); both Low (5, 5). Find the Nash equilibrium.",
+   "solution": "1. If B picks High, A compares 8 with 11 and picks Low. 2. If B picks Low, A compares 2 with 5 and picks Low. 3. Low is dominant for A, and by symmetry for B. 4. The Nash equilibrium is both Low, earning 5 each, even though both High would pay 8 each."
+  },
+  "watchOut": "The Nash equilibrium is not always the best total payoff. Check whether each firm would switch, not whether the pair could do better."
+ },
+ "micro-labor-markets": {
+  "title": "Labor markets and wages",
+  "lessons": [
+   "micro-labor-markets"
+  ],
+  "points": [
+   "$MRP = MP \\times P$ for a competitive seller. Hire while $MRP \\ge$ wage.",
+   "Labor demand shifts with product price, worker productivity, and prices of related inputs. Cheaper robots that replace workers lower it.",
+   "Labor supply shifts with population, better jobs elsewhere, and licensing rules.",
+   "A competitive firm takes the market wage, so its labor supply curve is flat.",
+   "A wage floor above equilibrium cuts jobs. Unemployment is labor supplied minus labor demanded."
+  ],
+  "example": {
+   "problem": "A bakery sells loaves for \\$4. Its 1st through 4th workers add 30, 25, 18, and 12 loaves a day. The wage is \\$70. How many workers should it hire?",
+   "solution": "1. MRP is marginal product times price: \\$120, \\$100, \\$72, \\$48. 2. Compare with the \\$70 wage. 3. The 3rd worker brings in \\$72, so hire. 4. The 4th brings in only \\$48, so stop. 5. Answer: 3 workers. If bread prices rose to \\$6, the 4th would bring in \\$72 and be worth hiring."
+  },
+  "watchOut": "Separate demand from supply. New training rules for workers shift supply. A change in the product's price shifts demand."
+ },
+ "micro-factor-markets": {
+  "title": "Factor markets and monopsony",
+  "lessons": [
+   "micro-labor-markets"
+  ],
+  "points": [
+   "Factor demand is **derived** from demand for the product. Payments: rent (land), wages (labor), interest (capital), profit (entrepreneurship).",
+   "$MRP = MP \\times MR$. Hire until $MRP = MFC$. In a competitive labor market, MFC equals the wage.",
+   "**Monopsony:** one buyer of labor must raise pay for everyone to hire more, so MFC is above the wage. It hires where $MRP = MFC$ and pays the lower wage on the supply curve.",
+   "**Least-cost mix:** $\\frac{MP_L}{P_L} = \\frac{MP_K}{P_K}$. Use more of the input with more output per dollar."
+  ],
+  "example": {
+   "problem": "An employer can hire 6 workers at \\$15 an hour each or 7 workers at \\$16 each. The 7th worker's MRP is \\$20. Should it hire the 7th?",
+   "solution": "1. Cost of 6 workers: $6 \\times 15 = 90$ dollars. 2. Cost of 7 workers: $7 \\times 16 = 112$ dollars. 3. Marginal factor cost: $112 - 90 = 22$ dollars. 4. Since MRP of \\$20 is below \\$22, do not hire. The extra \\$6 comes from raising pay for the first six."
+  },
+  "watchOut": "A monopsonist does not pay the wage where MRP meets MFC. Use that point for the number of workers, then drop down to the supply curve."
+ },
+ "micro-externalities-public-goods": {
+  "title": "Externalities and public goods",
+  "lessons": [
+   "micro-externalities-public-goods"
+  ],
+  "points": [
+   "**Negative externality:** outsiders are harmed, $MSC > MPC$, and the market makes too much. Fix it with a per-unit tax equal to the external cost.",
+   "**Positive externality:** outsiders gain, $MSB > MPB$, and the market makes too little. Fix it with a subsidy equal to the external benefit.",
+   "Deadweight loss with a constant external amount: $\\frac{1}{2} \\times \\text{external amount} \\times \\text{quantity gap}$.",
+   "**Public goods** are nonrival and nonexcludable, so people free ride. Add everyone's benefits and compare with cost.",
+   "**Common resources** are rival and nonexcludable, so they are overused."
+  ],
+  "example": {
+   "problem": "A market makes 900 units. Each unit causes \\$8 of outside harm, and the efficient quantity is 700. Find the right tax and the deadweight loss without it.",
+   "solution": "1. The tax should equal the harm: \\$8 per unit. 2. Overproduction: $900 - 700 = 200$ units. 3. Deadweight loss: $\\frac{1}{2} \\times 8 \\times 200 = 800$ dollars. 4. With the tax, output falls to 700 and that loss disappears."
+  },
+  "watchOut": "Decide whether the side effect comes from making or using the good. Production effects move the cost curve. Consumption effects move the benefit curve."
+ },
+ "micro-market-failure": {
+  "title": "Market failure and income inequality",
+  "lessons": [
+   "micro-externalities-public-goods",
+   "micro-monopoly",
+   "micro-government-intervention"
+  ],
+  "points": [
+   "Markets fail through market power, externalities, and public goods. Efficient output is where $MSB = MSC$. Inequality alone is not a market failure.",
+   "Per-unit taxes and subsidies change MC, so output changes. Lump-sum ones change only fixed cost and profit.",
+   "A price ceiling where demand crosses MC can make a monopolist produce more.",
+   "**Lorenz curve:** farther from the 45-degree line means more inequality. **Gini:** 0 is equal, 1 is most unequal.",
+   "Progressive taxes and transfers reduce inequality. Regressive taxes take a larger share from low incomes."
+  ],
+  "example": {
+   "problem": "The poorest 80 percent of households in a country receive 62 percent of income, and the poorest 60 percent receive 38 percent. What share goes to the richest fifth and to the fourth fifth?",
+   "solution": "1. Lorenz data are running totals, so subtract. 2. Richest fifth: $100 - 62 = 38$ percent. 3. Fourth fifth: $62 - 38 = 24$ percent. 4. With perfect equality each fifth would get 20 percent, so income here is tilted toward the top."
+  },
+  "watchOut": "A lump-sum tax does not change a firm's price or output, because MC stays the same. Only per-unit changes do that."
+ }
+}

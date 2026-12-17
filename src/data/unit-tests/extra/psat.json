@@ -1,0 +1,1185 @@
+[
+ {
+  "question": "For decades, gardeners were told to clear away fallen leaves in autumn because the leaves were thought to smother grass. Ecologist Dana Whitlock offers a different picture. In the yards she monitored, a thin layer of leaves sheltered queen bumblebees through the winter and broke down into nutrients by May. Where the leaves lay more than ten centimeters deep, however, the grass beneath them did thin out. Whitlock now advises homeowners to spread leaves out rather than remove them.\n\nWhich choice best states the main idea of the text?",
+  "options": [
+   "Gardeners have long misunderstood where queen bumblebees shelter during the winter months.",
+   "Clearing leaves away in autumn protects the grass in a yard better than spreading them does.",
+   "Fallen leaves can help a yard if they are spread thinly, though deep piles can harm the grass.",
+   "Fallen leaves should be left exactly where they land, because they feed the soil by late spring."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The text gives both halves of the picture: thin layers shelter bees and feed the soil, while deep piles thin the grass. Only the statement with both halves covers the whole text. Saying leaves should stay exactly where they land is tempting, but Whitlock tells people to spread them because deep piles do damage.",
+  "domain": "information-ideas",
+  "topicSlug": "central-ideas-psat"
+ },
+ {
+  "question": "The following text is from an original short story. Mr. Abara repairs the clock in a town tower.\n\nIn thirty-one years no one had thanked Mr. Abara for the clock. People thanked the baker, whose loaves they could hold, and the doctor, whose visits they could count. Once, when a storm stopped the hands at ten past four, three neighbors came to his door within the hour, and he walked to the tower almost cheerfully. The clock ran again by supper. The next morning nobody mentioned it, and Mr. Abara, winding the great spring, decided that this too was a kind of praise.\n\nWhich choice best states the main idea of the text?",
+  "options": [
+   "Mr. Abara hopes that another storm will remind the town how much it needs him.",
+   "Mr. Abara resents his neighbors for valuing the baker and the doctor more than him.",
+   "Mr. Abara comes to see the town's silence as a sign that his work is going well.",
+   "Mr. Abara believes that the clock matters less to the town than it did years ago."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The last sentence is the key: when nobody mentions the repaired clock, he decides the silence is \"a kind of praise.\" People only notice the clock when it fails, so silence means it works. The text does compare him with the baker and the doctor, but nothing in it shows resentment.",
+  "domain": "information-ideas",
+  "topicSlug": "central-ideas-psat"
+ },
+ {
+  "question": "Petrels are seabirds that nest in burrows and return to them after dark. Biologist Iker Solano hypothesizes that the petrels on one island find their own burrows mainly by smell rather than by sight.\n\nWhich finding, if true, would most directly support Solano's hypothesis?",
+  "options": [
+   "Petrels nesting close to the cliff edge reached their burrows sooner than petrels nesting farther inland on the island did.",
+   "Petrels gave off a noticeably stronger odor during the nesting season than they did during the other months of the year.",
+   "Petrels reached their own burrows much more quickly on bright moonlit nights than they did on cloudy, moonless nights.",
+   "Petrels whose sense of smell was temporarily blocked often entered the wrong burrows, while untreated petrels rarely did."
+  ],
+  "correctAnswer": 3,
+  "explanation": "If smell is what guides the birds, then taking smell away should make them get lost, and that is what this finding shows. The result about stronger odor mentions smell, but it never shows that the birds use smell to find their burrows. Faster returns in moonlight would point to sight instead.",
+  "domain": "information-ideas",
+  "topicSlug": "evidence-psat"
+ },
+ {
+  "question": "A city tested three designs at intersections with similar traffic.\n\n| Design | Average wait (seconds) | Yearly crashes before | Yearly crashes after |\n|---|---|---|---|\n| Retimed signal | 31 | 14 | 12 |\n| Roundabout | 18 | 15 | 6 |\n| All-way stop | 26 | 13 | 7 |\n\nEngineer Priya Nair claims that the roundabout offered the best combination of short waits and improved safety.\n\nWhich choice most effectively uses data from the table to support Nair's claim?",
+  "options": [
+   "The roundabout had an average wait of 18 seconds, while the all-way stop had an average wait of 26 seconds.",
+   "The roundabout intersection had the most yearly crashes before the change, 15, and the all-way stop had the fewest, 13.",
+   "The roundabout had the shortest wait, 18 seconds, and the largest drop in yearly crashes, from 15 to 6.",
+   "The all-way stop cut yearly crashes from 13 to 7, while the retimed signal cut yearly crashes from 14 to 12."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nair's claim has two parts, waits and safety, so the evidence must cover both. The roundabout's wait of 18 seconds is the shortest, and its drop of 9 crashes beats drops of 6 and 2. Comparing only the waits of 18 and 26 seconds is accurate but leaves out safety.",
+  "domain": "information-ideas",
+  "topicSlug": "evidence-psat"
+ },
+ {
+  "question": "Historian Colette Marsh claims that the pottery trade in the town of Fenwick collapsed in the 1840s because a new railway brought in cheaper dishes made in factories.\n\nWhich finding, if true, would most directly weaken Marsh's claim?",
+  "options": [
+   "Newspapers show that shops in Fenwick advertised factory-made dishes soon after the railway had opened.",
+   "Letters show that several former Fenwick potters took jobs working on the railway during the 1850s.",
+   "Tax records show that most Fenwick potters had closed their workshops before the railway reached the town.",
+   "Price lists show that Fenwick potters charged more for a set of dishes than the distant factories did."
+  ],
+  "correctAnswer": 2,
+  "explanation": "A cause has to come before its effect. If most workshops were already closed when the railway arrived, the railway cannot explain the collapse. The price lists and the shop advertisements fit Marsh's story, so they would strengthen it rather than weaken it.",
+  "domain": "information-ideas",
+  "topicSlug": "evidence-psat"
+ },
+ {
+  "question": "Some plants fold their leaves when touched, a movement that costs energy. Botanist Rui Tavares tapped the same plants every few minutes with a soft brush that did no damage. After about an hour, the plants stopped folding. When he then pinched a leaf with tweezers, the plants folded at once, which suggests that ______\n\nWhich choice most logically completes the text?",
+  "options": [
+   "the plants spend far less energy on folding their leaves than botanists had assumed.",
+   "the plants had lost the ability to sense contact of any kind after an hour of tapping.",
+   "the brush had injured the leaves in a way that the tweezers then made much worse.",
+   "the plants had stopped reacting to a harmless touch, not run out of the ability to move."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The plants folded right away when pinched, so they could still sense and still move. The only thing that changed was their response to the harmless brush. The idea that they could no longer sense contact is directly contradicted by the pinch, and the text says the brush did no damage.",
+  "domain": "information-ideas",
+  "topicSlug": "inferences-psat"
+ },
+ {
+  "question": "In the 1700s, paper was costly in the port of Maravel, and merchants usually filled both sides of a sheet, margins included. The letters of one trading house, however, were written on one side only, with wide margins. Account books from the same years show that the house was deeply in debt and that its owners were asking for loans from the very people who received these letters. The layout of the letters may therefore have been intended to ______\n\nWhich choice most logically completes the text?",
+  "options": [
+   "make the trading house look wealthier than it was to people who might lend it money.",
+   "show possible lenders that the trading house kept careful records of all its trade.",
+   "help the trading house spend less on paper while its owners paid back their debts.",
+   "keep possible lenders from finding out how costly paper had become in the port."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Leaving costly paper blank was a way of looking rich, and the people seeing it were possible lenders. Put together, those clues point to an effort to seem wealthier than the house really was. Saving money on paper gets it backward, since blank space wastes paper.",
+  "domain": "information-ideas",
+  "topicSlug": "inferences-psat"
+ },
+ {
+  "question": "Tree rings tend to be wide in wet years and narrow in dry years, so scientists use them to estimate past rainfall. In a stand of cedars beside Lake Orrin, however, rings from known drought years are as wide as rings from wet years. Cedars of the same age and species on a ridge two kilometers away show the usual pattern. The ridge trees depend on rain alone, whereas the roots of the lakeside trees reach water all year. Researchers estimating the region's past rainfall should therefore ______\n\nWhich choice most logically completes the text?",
+  "options": [
+   "average the rings from the two stands so that the differences between them cancel out.",
+   "rely on rings from the ridge cedars rather than on rings from the lakeside cedars.",
+   "avoid treating tree rings of any kind as evidence of how much rain fell in the past.",
+   "conclude that droughts in the region were much milder than written records suggest."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Rings can only record rainfall if the tree's growth depends on rain. That is true on the ridge but not beside the lake, where roots always reach water. Averaging the two stands sounds fair, but it would mix a useful record with one that carries no rainfall information.",
+  "domain": "information-ideas",
+  "topicSlug": "inferences-psat"
+ },
+ {
+  "question": "The first maps of the valley showed a wide lake at its center. Surveyors who arrived a century later found only grass, and they assumed that the earlier mapmakers had made a mistake. Recent soil samples, however, contain the shells of freshwater snails. The lake was real; it had simply drained away.\n\nWhich choice best describes the function of the sentence \"Recent soil samples, however, contain the shells of freshwater snails\" in the text as a whole?",
+  "options": [
+   "It describes an error made by the earliest mapmakers.",
+   "It casts doubt on the idea that the lake once existed.",
+   "It explains how the surveyors studied the valley floor.",
+   "It presents evidence against the surveyors' assumption."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The surveyors assumed the lake had never existed. Shells of freshwater snails show that there was fresh water there, so the sentence supplies evidence that they were wrong. It does not cast doubt on the lake; the next sentence says outright that the lake was real.",
+  "domain": "craft-structure",
+  "topicSlug": "text-structure-psat"
+ },
+ {
+  "question": "Actors often say that a role is learned by repetition. Director Amina Sesay agrees, up to a point. Her casts repeat their scenes daily for three weeks, and by then the lines arrive without effort. Then she changes something: the chairs are moved, or a scene is played in whispers. The lines survive, but the habits around them break, and the actors must listen to one another again.\n\nWhich choice best describes the overall structure of the text?",
+  "options": [
+   "It describes a problem that actors face, traces the problem to its causes, and then proposes shorter rehearsals.",
+   "It introduces a director's method, lists several objections to the method, and then answers each of them.",
+   "It presents a common view, notes a director's partial agreement, and then shows how she goes beyond it.",
+   "It compares two ways of learning a role and then argues that repetition is the less useful of the two."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The text moves from the common view (repetition) to Sesay's agreement \"up to a point\" and then to what she adds, which is changing the scene to break habits. No one objects to her method, so the description with objections does not fit. She also never calls repetition less useful; she relies on it for three weeks.",
+  "domain": "craft-structure",
+  "topicSlug": "text-structure-psat"
+ },
+ {
+  "question": "When the Harlow Bridge opened, newspapers praised its designer, Edwin Coyle. They rarely mentioned Teresa Lund, who calculated the load each cable would bear and who twice persuaded Coyle to thicken the supports. Her notebooks, donated to a library last year, contain more than four hundred pages of these calculations. Engineers who have studied them say that the bridge as Coyle first drew it would not have survived its first winter.\n\nWhich choice best states the main purpose of the text?",
+  "options": [
+   "To describe how a library acquired an important set of notebooks",
+   "To show that an overlooked engineer was essential to a bridge's success",
+   "To explain how engineers calculate the load that a cable will bear",
+   "To argue that a famous designer hid the work of another engineer"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Every detail supports Lund's importance: her calculations, her advice on the supports, and the engineers' view that the bridge would have failed without her. The newspapers overlooked her, but the text never says that Coyle hid her work. The library donation is one supporting detail, not the point.",
+  "domain": "craft-structure",
+  "topicSlug": "purpose-psat"
+ },
+ {
+  "question": "The following text is from an original short story.\n\nMy aunt keeps a jar of buttons on the windowsill. She can tell you where each one came from: the brass one from my grandfather's coat, the green one from a dress she wore to a dance in the rain. She has never sewn a single one back onto anything. \"Then it would only be a button,\" she says, and she sets the jar where the afternoon light can reach it.\n\nWhich choice best states the main purpose of the text?",
+  "options": [
+   "To suggest that a character regrets never having learned how to sew well",
+   "To show that a character values certain objects for the memories they hold",
+   "To explain how a character came to own a collection of valuable old coats",
+   "To contrast a character's tidy habits with the carelessness of the narrator"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The aunt remembers the story behind each button, and she says that sewing one on would make it \"only\" a button. That tells you the memories are what matter to her. The text says she has never sewn the buttons back on, but she does this by choice, so regret is not supported.",
+  "domain": "craft-structure",
+  "topicSlug": "purpose-psat"
+ },
+ {
+  "question": "Bamboo is often advertised as the greenest flooring a buyer can choose. It does grow quickly, and it can be cut without killing the plant. Yet most bamboo boards are strips held together with glue, and many are shipped across an ocean before they are sold. A buyer who lives near a well-managed oak forest may do less harm by choosing oak.\n\nWhich choice best states the main purpose of the text?",
+  "options": [
+   "To explain how a flooring material is grown and shipped",
+   "To complicate a popular claim about a flooring material",
+   "To report a new discovery about a flooring material",
+   "To persuade stores to stop selling a flooring material"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The text starts with a popular claim, grants what is true in it, and then uses \"Yet\" to add facts that make it less simple. That is complicating a claim. It never asks anyone to stop selling bamboo, and the details about glue and shipping are there to support the larger point.",
+  "domain": "craft-structure",
+  "topicSlug": "purpose-psat"
+ },
+ {
+  "question": "Linguist Farah Daneshvar studies how children in the mountain village of Oru learn color words. Adults there use one word for both blue and green, as speakers of many languages do. Daneshvar notes that the villagers can see the difference perfectly well: in her tests, they sorted blue and green chips as quickly as anyone else. What interests her is when children begin to use the single word as adults do, which seems to happen around age five.\n\nWhat is the most likely reason the text mentions the tests with colored chips?",
+  "options": [
+   "To question the claim that adults in the village use a single word for both of the colors",
+   "To suggest that the villagers will sooner or later adopt separate words for the two colors",
+   "To head off a mistaken conclusion that readers might draw from the villagers' vocabulary",
+   "To provide evidence that children in the village learn color words at about the age of five"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A reader who learns that blue and green share one word might conclude that the villagers cannot tell the colors apart. The chip test is there to block that conclusion. Age five is mentioned in the text, but the chip test says nothing about when children learn words.",
+  "domain": "craft-structure",
+  "topicSlug": "purpose-psat"
+ },
+ {
+  "question": "Text 1\n\nCritics have long read Ines Calder's late paintings, with their blurred edges and heavy yellows, as a bold move toward abstraction. In this view Calder, at seventy, had grown tired of painting how things look and began painting how they feel.\n\nText 2\n\nMedical letters found in 2015 show that Calder developed cataracts in her late sixties. Cataracts blur outlines and add a yellowish tint to what a person sees. After Calder had an operation in 1962, the edges in her paintings sharpened and the yellows faded.\n\nBased on the texts, how would the author of Text 2 most likely respond to the view described in Text 1?",
+  "options": [
+   "By agreeing that Calder became more willing to take artistic risks as she passed the age of seventy",
+   "By suggesting that the paintings may show what Calder actually saw, not a change in her artistic goals",
+   "By arguing that the edges in Calder's late paintings are far less blurred than most critics have claimed",
+   "By claiming that Calder gave up painting for several years once her eyesight had begun to fail her"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Text 2 offers a medical reason for the blur and the yellow, and it adds that both changed after the operation. That means the look may come from her eyes rather than from a new artistic aim. Text 2 does not deny that the edges are blurred; it explains why they are.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "Text 1\n\nSchool gardens are worth their cost. At Dunmore Elementary, students who tended vegetables asked more questions in science class, and teachers reported calmer afternoons. Gains like these never show up on a test, but they matter.\n\nText 2\n\nBefore districts spend money on school gardens, they should ask for better evidence. The usual reports come from enthusiastic teachers at one or two schools. Students may well benefit in ways that tests miss, but someone needs to measure those benefits instead of taking them on faith.\n\nBased on the texts, both authors would most likely agree with which statement?",
+  "options": [
+   "School gardens deserve money only if they raise test scores.",
+   "School gardens help students earn higher grades in science.",
+   "Reports from teachers are enough to justify a school garden.",
+   "Test scores may not capture every benefit of a school garden."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Text 1 says the gains \"never show up on a test,\" and Text 2 says students may benefit \"in ways that tests miss.\" That is the shared ground. Text 2 rejects relying on teachers' reports, so only the author of Text 1 would accept that statement.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "Text 1\n\nEconomist Paul Renner argues that a four-day workweek makes workers more productive. At the twelve firms he studied, output per hour rose 8 percent within six months of the change.\n\nText 2\n\nNovelty can improve almost any workplace for a while. When managers at one factory changed the lighting, output rose, and it rose again when they changed the lighting back. Anyone studying a new schedule should follow workers for several years before giving the schedule the credit.\n\nBased on the texts, what would the author of Text 2 most likely say about Renner's findings?",
+  "options": [
+   "They would be more convincing if the twelve firms had also changed their lighting.",
+   "They may reflect a brief reaction to change instead of a lasting effect of the schedule.",
+   "They prove that a new schedule affects workers more strongly than new lighting does.",
+   "They are probably wrong, because output per hour is too difficult to measure reliably."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Text 2 warns that almost any change lifts output for a while, and Renner measured only six months. So the author would suspect a short-term reaction. The author doubts the cause of the gain, not whether output was measured correctly.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "Text 1\n\nRavens at one research site learned to pull up food that was hanging from a string. Many of them succeeded on the first try, with no practice. The researchers concluded that the birds understood how the string worked before they touched it.\n\nText 2\n\nWhen ravens could see the food move closer with each tug, they solved the string puzzle quickly. When a screen hid the food, most of them tugged once or twice and gave up. The birds seem to repeat whatever action visibly brings the reward nearer.\n\nWhich choice best describes the relationship between the two texts?",
+  "options": [
+   "Text 2 accepts the conclusion of Text 1 and extends it to ravens in the wild.",
+   "Text 2 repeats the study in Text 1 and confirms what its authors concluded.",
+   "Text 2 offers evidence for a simpler explanation of the behavior in Text 1.",
+   "Text 2 describes a different species that fails the test passed in Text 1."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Text 1 says the ravens understood the string in advance. Text 2 shows they quit when they cannot see progress, which points to something simpler: they repeat what works. Both texts are about ravens, and Text 2 challenges the conclusion instead of confirming it.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "Text 1\n\nTranslators should keep a poem's rhyme even if the literal meaning has to bend. A rhymed poem without its rhyme is a song with the tune removed: readers learn what was said but never why anyone cared to remember it.\n\nText 2\n\nWhen Olga Brandt translated a set of harvest songs, she dropped the rhymes entirely. She kept every image, tool, and crop named in the originals, because she believed that her readers could not find these details anywhere else.\n\nBased on the texts, how would the author of Text 1 most likely evaluate Brandt's approach in Text 2?",
+  "options": [
+   "It shows that a vivid image can make a song as memorable as a rhyme can.",
+   "It bends the literal meaning of the songs further than a translator should.",
+   "It suits a set of harvest songs but would not suit other kinds of poetry.",
+   "It keeps what the songs say but loses the quality that made them memorable."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The author of Text 1 says that without rhyme readers learn \"what was said\" but not why people remembered it. Brandt kept the content and dropped the rhyme, so that criticism fits her exactly. She did not bend the literal meaning; she protected it, and Text 1 thinks that is the wrong thing to protect.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "Text 1\n\nThe stone circle at Carn Ellis lines up with the midsummer sunrise, so it must have served as a calendar. Farmers would have needed to know when to plant and when to harvest, and the stones told them.\n\nText 2\n\nThe sunrise alignment at Carn Ellis is real, and it is too exact to be an accident. But farmers can read the season from buds, birds, and soil. A single sunrise in late June, weeks after planting, would have told them nothing they could use. The alignment more likely marked the day of a gathering.\n\nBased on the texts, the two authors would most likely disagree about which point?",
+  "options": [
+   "Whether the stone circle lines up with the midsummer sunrise",
+   "Whether farmers needed to plant their crops at the right time",
+   "Whether the alignment of the stone circle was useful to farmers",
+   "Whether the builders placed the stones in line on purpose"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Text 1 says the stones told farmers when to plant and harvest, while Text 2 says the sunrise \"would have told them nothing they could use.\" Both accept that the alignment exists, and Text 2 calls it too exact to be an accident, so the authors share the view that it was deliberate.",
+  "domain": "craft-structure",
+  "topicSlug": "cross-text-psat"
+ },
+ {
+  "question": "While researching a topic, a student took these notes: (1) The axolotl is a salamander native to lakes near Mexico City. (2) It can regrow a lost leg. (3) Many salamander species lose their gills and move onto land as adults. (4) The axolotl keeps its gills and stays in the water as an adult.\n\nThe student wants to emphasize a difference between the axolotl and many other salamanders. Which choice most effectively uses information from the notes to accomplish this goal?",
+  "options": [
+   "Native to lakes near Mexico City, the axolotl is a salamander that still has its gills and lives in the water when it is an adult.",
+   "Salamanders, including the axolotl, have gills at some point in their lives, and many salamander species later move onto land.",
+   "While many salamanders lose their gills and move onto land as adults, the axolotl keeps its gills and stays in the water.",
+   "The axolotl, a salamander that is native to lakes near Mexico City, has the remarkable ability to regrow a leg that it has lost."
+  ],
+  "correctAnswer": 2,
+  "explanation": "A difference needs both sides: what many salamanders do and what the axolotl does instead. The sentence starting with \"While\" states both. The sentence about the axolotl keeping its gills as an adult is true, but it never mentions other salamanders, so no difference is shown.",
+  "domain": "expression-ideas",
+  "topicSlug": "synthesis-psat"
+ },
+ {
+  "question": "While researching a topic, a student took these notes: (1) In 2019, Marguerite Osei built a solar food dryer for farmers in her district. (2) It is made of wood, glass, and a small fan. (3) Before using it, farmers lost about 40 percent of each mango harvest to rot. (4) After using it, they lost about 10 percent. (5) Osei has taught 200 farmers to build their own dryers.\n\nThe student wants to introduce the dryer to readers who have never heard of Osei and show how well it works. Which choice most effectively uses information from the notes to accomplish this goal?",
+  "options": [
+   "In 2019, Marguerite Osei built a solar food dryer for farmers in her district, using only wood, glass, and a small electric fan.",
+   "A solar food dryer that Marguerite Osei built for local farmers cut their mango losses from about 40 percent to about 10 percent.",
+   "Before Osei built the dryer in 2019, the farmers in her district were losing about 40 percent of each mango harvest to rot.",
+   "Osei's dryer has been so successful at cutting losses to rot that she has now taught 200 farmers how to build dryers of their own."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The goal has two parts: introduce the dryer and Osei, and show the result. Only the sentence with the drop from about 40 percent to about 10 percent does both. The one about teaching 200 farmers calls the dryer successful but gives no figures and refers to Osei as if readers already knew her.",
+  "domain": "expression-ideas",
+  "topicSlug": "synthesis-psat"
+ },
+ {
+  "question": "While researching a topic, a student took these notes: (1) Weavers Tomas Quill and Ana Belmonte both showed work at the 2022 Riverside festival. (2) Quill dyes his wool with walnut husks. (3) Belmonte dyes her cotton with indigo leaves. (4) Quill's patterns copy old quilts. (5) Belmonte's patterns are based on satellite photographs.\n\nThe student wants to emphasize a similarity in the materials the two weavers use. Which choice most effectively uses information from the notes to accomplish this goal?",
+  "options": [
+   "Quill and Belmonte are both weavers who showed their work at the Riverside festival in 2022.",
+   "Quill dyes his wool with walnut husks, but Belmonte uses indigo leaves to color her cotton.",
+   "Though they work with different fibers, Quill and Belmonte both use dyes that come from plants.",
+   "Quill copies his patterns from old quilts, while Belmonte bases hers on satellite photographs."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Walnut husks and indigo leaves are both plant materials, so plant dyes are the similarity the goal asks for. The sentence listing husks and leaves is about materials, but \"but\" frames them as a difference. The festival is a real similarity, yet it has nothing to do with materials.",
+  "domain": "expression-ideas",
+  "topicSlug": "synthesis-psat"
+ },
+ {
+  "question": "The skeleton of a glass sponge is made of silica, the main ingredient in window glass, and it looks as though it would shatter at a touch. ______ the skeleton's lattice design spreads out pressure so well that engineers have studied it for ideas about stronger structures.\n\nWhich choice completes the text with the most logical transition?",
+  "options": [
+   "For instance,",
+   "Likewise,",
+   "In reality,",
+   "As a result,"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The text sets how the skeleton looks (fragile) against how it behaves (strong). \"In reality\" marks that shift from appearance to fact. \"As a result\" would mean the fragile look causes the strength, which makes no sense.",
+  "domain": "expression-ideas",
+  "topicSlug": "transitions-psat"
+ },
+ {
+  "question": "Painter Elena Voss sold almost nothing during her lifetime, and she complained about it often in letters to her brother. ______ she turned down two dealers who offered to show her canvases, because both of them wanted her to paint smaller pictures.\n\nWhich choice completes the text with the most logical transition?",
+  "options": [
+   "Therefore,",
+   "Similarly,",
+   "For example,",
+   "Even so,"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Someone unhappy about poor sales would be expected to accept a dealer's offer, but Voss refused two. \"Even so\" signals that surprise. \"Therefore\" would treat the refusals as a natural result of wanting more sales, which reverses the logic.",
+  "domain": "expression-ideas",
+  "topicSlug": "transitions-psat"
+ },
+ {
+  "question": "The renovation crew expected to find nothing but dust. Behind the wooden panels of the two dressing rooms, however, ______ a stack of handwritten programs from the theater's first season.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "have been",
+   "was",
+   "are",
+   "were"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Here the subject comes after the verb. What was behind the panels? A stack, which is singular, so the verb is \"was.\" \"Panels,\" \"rooms,\" and \"programs\" are all plural and sit close to the blank, but each one is inside a prepositional phrase and cannot be the subject.",
+  "domain": "standard-conventions",
+  "topicSlug": "agreement-psat"
+ },
+ {
+  "question": "Ceramic glaze can crack if a kiln's temperature drops too fast. Hoping to prevent this damage, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "slow cooling of the bowls took the potter two days.",
+   "the bowls were cooled slowly by the potter for two days.",
+   "it took the potter two days to cool the bowls slowly.",
+   "the potter cooled the bowls slowly over two days."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The opening phrase \"Hoping to prevent this damage\" must describe the very next noun. Only a person can hope, so \"the potter\" has to come right after the comma. Starting with \"the bowls\" says that the bowls were hoping, even though the potter appears later in that version.",
+  "domain": "standard-conventions",
+  "topicSlug": "modifiers-psat"
+ },
+ {
+  "question": "The new library offers more than books. Visitors will find a quiet room for studying, a workshop for repairing bicycles, and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "a garden for growing herbs.",
+   "to grow herbs in a garden.",
+   "growing herbs in a garden.",
+   "they can grow herbs in a garden."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each item in a list should have the same form. The others are \"a quiet room for studying\" and \"a workshop for repairing bicycles,\" so the last one should also be a noun followed by a \"for\" phrase. \"Growing herbs in a garden\" keeps an -ing word but drops the place, so the pattern breaks.",
+  "domain": "standard-conventions",
+  "topicSlug": "modifiers-psat"
+ },
+ {
+  "question": "Most owls hunt in near silence because soft fringes on their feathers muffle the sound of moving air. Unlike the feathers of most owls, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "fish owls fly noisily because the edges of their feathers are stiff.",
+   "the fish owl has stiff feathers that make noise while it is flying.",
+   "noise in flight comes from the stiff edges of the fish owl's feathers.",
+   "those of the fish owl have stiff edges that make noise in flight."
+  ],
+  "correctAnswer": 3,
+  "explanation": "A comparison has to match like with like. The sentence opens with \"the feathers of most owls,\" so feathers must follow, and \"those of the fish owl\" means the feathers of the fish owl. Starting with \"the fish owl\" compares feathers with a whole bird.",
+  "domain": "standard-conventions",
+  "topicSlug": "modifiers-psat"
+ },
+ {
+  "question": "The festival banners are more than two hundred years old. Painted on thin silk and stored for decades in a damp cellar, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "flattening and drying the banners was necessary before they could be studied.",
+   "historians had to flatten and dry the banners before they could study them.",
+   "it was necessary to flatten and dry the banners before studying them.",
+   "the banners had to be flattened and dried before anyone could study them."
+  ],
+  "correctAnswer": 3,
+  "explanation": "What was painted on silk and stored in a cellar? The banners, so \"the banners\" must come right after the comma. The version that begins with \"historians\" reads smoothly because it is active, but it says the historians were painted on silk.",
+  "domain": "standard-conventions",
+  "topicSlug": "modifiers-psat"
+ },
+ {
+  "question": "In 1931, the chemist Rosa Engel began a study of river water that would last for four decades. Engel, ______ a sample from the same bend in the river every Sunday, missed only six weeks in all that time.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "collects",
+   "collected",
+   "had collected",
+   "collecting"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The main verb of the sentence is already there: Engel \"missed\" only six weeks. The part between the commas is a descriptive phrase, so it needs the -ing form. \"Collected\" fits the time period, but it would give Engel a second main verb with nothing joining it to \"missed.\"",
+  "domain": "standard-conventions",
+  "topicSlug": "verbs-psat"
+ },
+ {
+  "question": "Records from the Cape Rill lighthouse show how little its routine changed. Every morning from 1860 to 1885, the keeper ______ the lamp, oiled the gears, and wrote the date in a blue ledger.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "cleaned",
+   "has cleaned",
+   "cleans",
+   "will clean"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The dates 1860 to 1885 put the action in the finished past, and the other verbs in the list, \"oiled\" and \"wrote,\" are simple past too. \"Has cleaned\" connects an action to the present, which does not fit a job that ended in 1885.",
+  "domain": "standard-conventions",
+  "topicSlug": "verbs-psat"
+ },
+ {
+  "question": "Ice crystals usually tear living cells apart. The discovery that some frogs survive the winter with ice in their bodies ______ biologists to rethink what freezing does to an animal.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "led",
+   "to lead",
+   "having led",
+   "leading"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The subject is \"The discovery,\" and it still needs a main verb. \"Led\" supplies one. \"Survive\" may look like the main verb, but it belongs to the clause \"that some frogs survive,\" so using \"leading\" or \"having led\" would leave a fragment.",
+  "domain": "standard-conventions",
+  "topicSlug": "verbs-psat"
+ },
+ {
+  "question": "The journals that the botanist filled during her years on the island, now scanned and free to search online, ______ researchers to trace how the forest changed before the first road was built.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "allow",
+   "allows",
+   "allowing",
+   "having allowed"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Strip the sentence down to its subject: \"The journals ... ______ researchers.\" Journals is plural and the sentence needs a main verb, so \"allow\" works. \"Allows\" matches the nearby singular word \"island,\" and \"allowing\" would leave the sentence without a main verb.",
+  "domain": "standard-conventions",
+  "topicSlug": "verbs-psat"
+ },
+ {
+  "question": "The oldest clock in the museum loses two minutes every day. Because visitors often check their watches against the clock, the curators reset ______ each Monday before the doors open.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "it",
+   "these",
+   "them",
+   "one"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The curators reset the clock, which is one thing, so the pronoun is \"it.\" \"Them\" might seem to fit because \"watches\" and \"visitors\" are plural and close by, but the curators are not resetting the visitors' watches.",
+  "domain": "standard-conventions",
+  "topicSlug": "pronouns-psat"
+ },
+ {
+  "question": "The islands in the chain lie only a few kilometers apart, yet each of them has ______ own species of finch, with a beak suited to the seeds that grow there.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "there",
+   "their",
+   "its",
+   "it's"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The pronoun refers to \"each,\" which is singular, so the possessive is \"its.\" \"Their\" is tempting because \"islands\" and \"them\" are plural, but the verb \"has\" confirms that \"each\" is the subject. \"It's\" means \"it is.\"",
+  "domain": "standard-conventions",
+  "topicSlug": "pronouns-psat"
+ },
+ {
+  "question": "Coach Rivera and Principal Dunn are both women. A student reporter wants to make clear that Rivera, not Dunn, announced that the tournament would move indoors.\n\nWhich sentence does this without an unclear pronoun?",
+  "options": [
+   "Rivera talked with Dunn, and then she announced that the tournament would move indoors.",
+   "When Dunn talked with Rivera, she announced that the tournament would move indoors.",
+   "After talking with Dunn, Rivera announced that the tournament would move indoors.",
+   "After Rivera talked with Dunn, she announced that the tournament would move indoors."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Naming Rivera right before \"announced\" leaves no doubt about who spoke. In each of the other versions, \"she\" could be either woman. Putting Rivera's name earlier in the sentence does not fix that, because Dunn's name comes in between.",
+  "domain": "standard-conventions",
+  "topicSlug": "pronouns-psat"
+ },
+ {
+  "question": "The sculptor Ama Boateng, ______ largest works hang from steel cables above train stations, began her career by making silver earrings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "whose",
+   "her",
+   "who",
+   "who's"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The works belong to Boateng, so the blank needs a possessive word that can also start a descriptive clause. \"Whose\" does both jobs. \"Who's\" sounds the same but means \"who is,\" and \"her\" would put a full sentence between the commas.",
+  "domain": "standard-conventions",
+  "topicSlug": "pronouns-psat"
+ },
+ {
+  "question": "Large ears release heat into the air, which helps an animal in a hot climate stay cool. Measured against body size, the ears of the desert fox are much larger than ______ of its relatives in the far north.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "those",
+   "it",
+   "them",
+   "that"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The pronoun stands for \"the ears,\" which is plural, and \"those of its relatives\" means the ears of its relatives. \"That\" would be right for a singular noun, as in \"the ear is larger than that of.\" \"Them\" cannot be followed by \"of its relatives\" here.",
+  "domain": "standard-conventions",
+  "topicSlug": "pronouns-psat"
+ },
+ {
+  "question": "Two ospreys settled on the same stretch of shore last spring. The ______ nests were only forty meters apart, yet neither bird entered the other's territory.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "osprey's",
+   "ospreys's",
+   "ospreys",
+   "ospreys'"
+  ],
+  "correctAnswer": 3,
+  "explanation": "There are two birds, and the nests belong to both, so you need the plural possessive: write \"ospreys\" and then add an apostrophe. \"Osprey's\" would mean a single bird, but the text says there are two. Without any apostrophe the word is just a plural.",
+  "domain": "standard-conventions",
+  "topicSlug": "punctuation-psat"
+ },
+ {
+  "question": "Many writers hold other jobs before they publish anything. Norwegian ______ two years as a ship's carpenter before she wrote her first book.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "novelist, Ingrid Solheim, spent",
+   "novelist Ingrid Solheim, spent",
+   "novelist Ingrid Solheim spent",
+   "novelist, Ingrid Solheim spent"
+  ],
+  "correctAnswer": 2,
+  "explanation": "\"Norwegian novelist\" works as a title in front of the name, like \"Coach Rivera,\" so no commas are needed. Commas on both sides of the name would mean you could remove it, leaving \"Norwegian novelist spent two years,\" which is missing \"a\" or \"the.\" A comma between the name and \"spent\" splits subject from verb.",
+  "domain": "standard-conventions",
+  "topicSlug": "punctuation-psat"
+ },
+ {
+  "question": "Near the dry lake bed, the archaeologists uncovered the last thing they had expected to see in a ______ a fishing net, still folded, with clay weights tied along one edge.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "desert",
+   "desert:",
+   "desert;",
+   "desert, and"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The words before the blank form a complete sentence that promises something: \"the last thing they had expected.\" A colon introduces the answer, a fishing net. A semicolon would need a complete sentence after it, and \"a fishing net, still folded\" has no main verb.",
+  "domain": "standard-conventions",
+  "topicSlug": "punctuation-psat"
+ },
+ {
+  "question": "Marine biologist Joon Park's latest ______ a survey of kelp forests along the southern coast, took six years to complete.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+  "options": [
+   "project;",
+   "project,",
+   "project",
+   "project:"
+  ],
+  "correctAnswer": 1,
+  "explanation": "\"A survey of kelp forests along the southern coast\" is extra information about the project, and there is already a comma after \"coast.\" The extra part needs a matching comma in front of it. A colon looks reasonable before a description, but then \"took six years\" would be cut off from its subject.",
+  "domain": "standard-conventions",
+  "topicSlug": "punctuation-psat"
+ },
+ {
+  "question": "If $\\frac{2}{3}(6x - 9) + 5 = 3x + 8$, what is the value of $x$?",
+  "options": [
+   "$7$",
+   "$9$",
+   "$-3$",
+   "$12$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Multiply both terms in the parentheses by $\\frac{2}{3}$: $4x - 6 + 5 = 3x + 8$. That simplifies to $4x - 1 = 3x + 8$, so $x = 9$. Getting $12$ means the $\\frac{2}{3}$ was applied to $6x$ but not to $-9$.",
+  "domain": "algebra-psat",
+  "topicSlug": "linear-equations-psat"
+ },
+ {
+  "question": "In the equation $k(2x - 3) = 6x + 5$, $k$ is a constant. If the equation has no solution, what is the value of $k$?",
+  "options": [
+   "$-\\frac{5}{3}$",
+   "$3$",
+   "$2$",
+   "$6$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A linear equation has no solution when the $x$ terms match but the constants do not. Distribute to get $2kx - 3k = 6x + 5$, so $2k = 6$ and $k = 3$. The constants are then $-9$ and $5$, which are different, so no $x$ works. Choosing $-\\frac{5}{3}$ comes from matching the constants instead of the $x$ terms.",
+  "domain": "algebra-psat",
+  "topicSlug": "linear-equations-psat"
+ },
+ {
+  "question": "A candle is $28$ centimeters tall when it is lit. After burning for $3$ hours, it is $23.2$ centimeters tall. If the height of the candle is a linear function of time, how many hours after it is lit will the candle be $12$ centimeters tall?",
+  "options": [
+   "$17.5$",
+   "$7$",
+   "$10$",
+   "$7.5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The candle loses $28 - 23.2 = 4.8$ cm in $3$ hours, which is $1.6$ cm per hour. To reach $12$ cm it must lose $16$ cm, and $\\frac{16}{1.6} = 10$ hours. Dividing $12$ by $1.6$ gives $7.5$, but that is the time needed to burn $12$ cm, not to reach a height of $12$ cm.",
+  "domain": "algebra-psat",
+  "topicSlug": "linear-functions-psat"
+ },
+ {
+  "question": "If $4x + 3y = 31$ and $3x + 4y = 25$, what is the value of $x + y$?",
+  "options": [
+   "$8$",
+   "$6$",
+   "$56$",
+   "$7$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Add the two equations: $7x + 7y = 56$. Divide by $7$ to get $x + y = 8$, with no need to find each variable. Stopping at $7$ gives the value of $x$ alone, and subtracting the equations gives $x - y = 6$.",
+  "domain": "algebra-psat",
+  "topicSlug": "systems-psat"
+ },
+ {
+  "question": "In the system of equations $6x - 4y = 10$ and $9x + ky = 3$, $k$ is a constant. For what value of $k$ does the system have no solution?",
+  "options": [
+   "$-7$",
+   "$-4$",
+   "$6$",
+   "$-6$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Parallel lines have proportional coefficients. The $x$ coefficient goes from $6$ to $9$, a factor of $\\frac{3}{2}$, so $k = \\frac{3}{2}(-4) = -6$. The constants do not follow that factor ($\\frac{3}{2} \\cdot 10 = 15$, not $3$), so the lines never meet. Getting $-7$ comes from adding $3$ to each coefficient instead of multiplying.",
+  "domain": "algebra-psat",
+  "topicSlug": "systems-psat"
+ },
+ {
+  "question": "A climbing gym sells day passes for $\\$9$ each and monthly passes for $\\$40$ each. On Saturday, the gym sold $52$ passes for a total of $\\$1{,}181$. How many monthly passes did it sell?",
+  "options": [
+   "$29$",
+   "$24$",
+   "$23$",
+   "$26$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Let $m$ be the number of monthly passes, so $52 - m$ are day passes. Then $9(52 - m) + 40m = 1181$, which becomes $468 + 31m = 1181$, so $m = 23$. The number $29$ is the count of day passes, so check which quantity the question wants.",
+  "domain": "algebra-psat",
+  "topicSlug": "systems-psat"
+ },
+ {
+  "question": "In the system of equations $3x - 7y = 5$ and $12x + by = c$, $b$ and $c$ are constants. If the system has infinitely many solutions, what is the value of $b + c$?",
+  "options": [
+   "$-8$",
+   "$8$",
+   "$-2$",
+   "$48$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Infinitely many solutions means both equations describe the same line. Since $12x$ is $4$ times $3x$, multiply the whole first equation by $4$: $12x - 28y = 20$. So $b = -28$, $c = 20$, and $b + c = -8$. Dropping the negative sign on $b$ gives $48$.",
+  "domain": "algebra-psat",
+  "topicSlug": "systems-psat"
+ },
+ {
+  "question": "Which of the following describes all solutions to $7 - 3(x + 2) \\geq 2x - 9$?",
+  "options": [
+   "$x \\leq \\frac{18}{5}$",
+   "$x \\leq -2$",
+   "$x \\leq 2$",
+   "$x \\geq 2$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Distribute first: $7 - 3x - 6 \\geq 2x - 9$, so $1 - 3x \\geq 2x - 9$. Add $3x$ and $9$ to both sides to get $10 \\geq 5x$, which is $x \\leq 2$. The answer $x \\leq \\frac{18}{5}$ comes from turning $-3(x + 2)$ into $-3x + 2$, which leaves the $2$ undistributed.",
+  "domain": "algebra-psat",
+  "topicSlug": "inequalities-psat"
+ },
+ {
+  "question": "A freight elevator can carry at most $1{,}800$ pounds. A worker and an empty cart together weigh $265$ pounds. If each box weighs $45$ pounds, what is the greatest number of boxes the worker can take in one trip?",
+  "options": [
+   "$35$",
+   "$34$",
+   "$45$",
+   "$40$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The weight must satisfy $265 + 45b \\leq 1800$, so $45b \\leq 1535$ and $b \\leq 34.1$. The number of boxes must be whole, so round down to $34$. Rounding up to $35$ would put $1{,}840$ pounds in the elevator, and $40$ ignores the worker and the cart.",
+  "domain": "algebra-psat",
+  "topicSlug": "inequalities-psat"
+ },
+ {
+  "question": "Which point $(x, y)$ is a solution to the system $y > 2x - 1$ and $x + y \\leq 6$?",
+  "options": [
+   "$(0, -1)$",
+   "$(1, 4)$",
+   "$(3, 5)$",
+   "$(2, 5)$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Test each point in both inequalities. For $(1, 4)$, $4 > 1$ is true and $5 \\leq 6$ is true. The point $(0, -1)$ fails because $-1 > -1$ is false: it lies on the boundary, and a strict inequality leaves the boundary out. The point $(2, 5)$ passes the first inequality but has a sum of $7$.",
+  "domain": "algebra-psat",
+  "topicSlug": "inequalities-psat"
+ },
+ {
+  "question": "In one week, Devon will tutor for $t$ hours at $\\$14$ per hour and work at a café for $c$ hours at $\\$11$ per hour. He can work no more than $15$ hours in total, and he needs to earn at least $\\$180$. Which system of inequalities represents this situation?",
+  "options": [
+   "$14t + 11c \\leq 15$ and $t + c \\geq 180$",
+   "$t + c \\leq 15$ and $14t + 11c \\geq 180$",
+   "$t + c \\leq 15$ and $14t + 11c \\leq 180$",
+   "$t + c \\geq 15$ and $14t + 11c \\leq 180$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Hours add to $t + c$, and \"no more than $15$\" means $\\leq 15$. Earnings are $14t + 11c$, and \"at least $\\$180$\" means $\\geq 180$. Using $\\leq$ for both is a common slip: it would limit how much Devon may earn instead of setting a minimum.",
+  "domain": "algebra-psat",
+  "topicSlug": "inequalities-psat"
+ },
+ {
+  "question": "How many integers $x$ satisfy $-4 < 3 - 2x \\leq 9$?",
+  "options": [
+   "$5$",
+   "$7$",
+   "$8$",
+   "$6$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Subtract $3$ from every part: $-7 < -2x \\leq 6$. Divide by $-2$ and flip both signs: $3.5 > x \\geq -3$. The integers are $-3, -2, -1, 0, 1, 2, 3$, which is $7$ numbers. Leaving out $-3$ gives $6$, but the sign there is $\\leq$, so that endpoint counts.",
+  "domain": "algebra-psat",
+  "topicSlug": "inequalities-psat"
+ },
+ {
+  "question": "A ball is tossed upward from a platform. Its height in feet $t$ seconds later is $h(t) = -16t^2 + 64t + 5$. What is the maximum height, in feet, that the ball reaches?",
+  "options": [
+   "$69$",
+   "$133$",
+   "$64$",
+   "$5$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The maximum is at the vertex, where $t = -\\frac{b}{2a} = -\\frac{64}{2(-16)} = 2$. Then $h(2) = -64 + 128 + 5 = 69$. An answer of $64$ leaves out the $5$ feet of starting height.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "quadratics-psat"
+ },
+ {
+  "question": "The solutions to $3x^2 - 10x - 8 = 0$ are $p$ and $q$, where $p > q$. What is the value of $p - q$?",
+  "options": [
+   "$\\frac{14}{3}$",
+   "$\\frac{8}{3}$",
+   "$\\frac{10}{3}$",
+   "$14$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Factor: $(3x + 2)(x - 4) = 0$, so $p = 4$ and $q = -\\frac{2}{3}$. Then $p - q = 4 + \\frac{2}{3} = \\frac{14}{3}$. The value $\\frac{10}{3}$ is the sum $p + q$, which you get by losing the negative sign when you subtract.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "quadratics-psat"
+ },
+ {
+  "question": "Which expression is equivalent to $\\frac{(2x^3y)^4}{8x^5y^2}$, where $x \\neq 0$ and $y \\neq 0$?",
+  "options": [
+   "$2x^7y^3$",
+   "$2x^7y^2$",
+   "$x^7y^2$",
+   "$2x^2y^2$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Raise everything in the top to the fourth power: $(2x^3y)^4 = 16x^{12}y^4$. Then divide: $\\frac{16}{8} = 2$, $x^{12-5} = x^7$, and $y^{4-2} = y^2$. The version with $x^2$ comes from adding $3 + 4$ instead of multiplying the exponents.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "expressions-psat"
+ },
+ {
+  "question": "For all values of $x$, $(3x - 4)(2x + k) = 6x^2 + 7x - 20$, where $k$ is a constant. What is the value of $k$?",
+  "options": [
+   "$-5$",
+   "$5$",
+   "$\\frac{7}{3}$",
+   "$15$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Match the constant terms: $-4k = -20$, so $k = 5$. Check with the middle term: $3k - 8 = 15 - 8 = 7$, which agrees. Setting $3k = 7$ gives $\\frac{7}{3}$, but that ignores the $-8x$ that also goes into the middle term.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "expressions-psat"
+ },
+ {
+  "question": "The graph of $y = f(x)$ is a parabola with vertex $(3, 7)$. If $g(x) = f(x + 2) - 5$, what is the vertex of the graph of $y = g(x)$?",
+  "options": [
+   "$(1, 12)$",
+   "$(5, 12)$",
+   "$(5, 2)$",
+   "$(1, 2)$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Adding $2$ inside the parentheses moves the graph left $2$, and subtracting $5$ outside moves it down $5$. So $(3, 7)$ goes to $(1, 2)$. The point $(5, 2)$ comes from moving right because of the plus sign, but changes inside the parentheses work in the opposite direction.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "nonlinear-functions-psat"
+ },
+ {
+  "question": "For the exponential function $f(x) = a \\cdot b^x$, where $b > 0$, $f(0) = 12$ and $f(2) = 27$. What is the value of $f(4)$?",
+  "options": [
+   "$40.5$",
+   "$60.75$",
+   "$42$",
+   "$54$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "From $x = 0$ to $x = 2$, the value is multiplied by $\\frac{27}{12} = 2.25$. The next step of $2$ multiplies by $2.25$ again: $27 \\cdot 2.25 = 60.75$. Adding $15$ each time gives $42$, but that treats the function as linear.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "nonlinear-functions-psat"
+ },
+ {
+  "question": "The function $V(t) = 18{,}000(0.85)^{t/2}$ gives the value, in dollars, of a delivery van $t$ years after it was bought. Which statement is the best interpretation of $0.85$ in this context?",
+  "options": [
+   "The van loses 85% of its value every 6 months.",
+   "The van loses 15% of its value every 6 months.",
+   "The van loses 85% of its value every 2 years.",
+   "The van loses 15% of its value every 2 years."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The exponent $\\frac{t}{2}$ goes up by $1$ each time $2$ years pass, so the value is multiplied by $0.85$ once every $2$ years. Keeping 85% means losing 15%. Reading $0.85$ as an 85% loss mixes up what is kept with what is lost.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "nonlinear-functions-psat"
+ },
+ {
+  "question": "What are all solutions to the equation $\\sqrt{2x + 15} = x$?",
+  "options": [
+   "$5$ only",
+   "$-3$ only",
+   "$-3$ and $5$",
+   "$-5$ and $3$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Square both sides: $2x + 15 = x^2$, so $x^2 - 2x - 15 = 0$ and $(x - 5)(x + 3) = 0$. Check both values in the original. For $x = 5$, $\\sqrt{25} = 5$ works. For $x = -3$, $\\sqrt{9} = 3$, not $-3$, so it is an extra solution created by squaring.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "equations-psat"
+ },
+ {
+  "question": "If $\\frac{6}{x - 1} = \\frac{4}{x - 3}$, what is the value of $x$?",
+  "options": [
+   "$7$",
+   "$-2$",
+   "$11$",
+   "$14$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cross-multiply: $6(x - 3) = 4(x - 1)$, so $6x - 18 = 4x - 4$. Then $2x = 14$ and $x = 7$, which makes neither denominator zero. An answer of $14$ stops at $2x$, and $11$ comes from a sign error when moving the $4$.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "equations-psat"
+ },
+ {
+  "question": "The graphs of $y = x^2 - 2x - 3$ and $y = x + 1$ intersect at two points. One of the points is $(r, s)$, where $r > 0$. What is the value of $s$?",
+  "options": [
+   "$5$",
+   "$0$",
+   "$1$",
+   "$4$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Set the expressions equal: $x^2 - 2x - 3 = x + 1$, so $x^2 - 3x - 4 = 0$ and $(x - 4)(x + 1) = 0$. The positive solution is $r = 4$, so $s = 4 + 1 = 5$. The value $4$ is $r$, not $s$, so remember to plug back in.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "equations-psat"
+ },
+ {
+  "question": "If $4^{x + 1} = 8^{x - 1}$, what is the value of $x$?",
+  "options": [
+   "$2$",
+   "$-5$",
+   "$3$",
+   "$5$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Write both sides as powers of $2$: $2^{2(x + 1)} = 2^{3(x - 1)}$. The exponents must match, so $2x + 2 = 3x - 3$ and $x = 5$. If you multiply only the $x$ in each exponent, you get $2x + 1 = 3x - 1$ and the wrong value $2$.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "equations-psat"
+ },
+ {
+  "question": "The formula $d = \\sqrt{\\frac{3w}{k}}$ relates the positive quantities $d$, $w$, and $k$. Which equation gives $w$ in terms of $d$ and $k$?",
+  "options": [
+   "$w = \\frac{kd^2}{3}$",
+   "$w = \\frac{3d^2}{k}$",
+   "$w = \\frac{kd}{3}$",
+   "$w = 3kd^2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Undo the square root first by squaring: $d^2 = \\frac{3w}{k}$. Multiply by $k$ and divide by $3$ to get $w = \\frac{kd^2}{3}$. The version with $kd$ instead of $kd^2$ forgets to square $d$.",
+  "domain": "advanced-math-psat",
+  "topicSlug": "equations-psat"
+ },
+ {
+  "question": "A pump moves water at a rate of $12$ liters per minute. What is this rate in milliliters per second? ($1$ liter $= 1{,}000$ milliliters)",
+  "options": [
+   "$20$",
+   "$200$",
+   "$720$",
+   "$720{,}000$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Convert one unit at a time: $12$ liters is $12{,}000$ milliliters, and $1$ minute is $60$ seconds. So the rate is $\\frac{12{,}000}{60} = 200$ milliliters per second. Multiplying by $60$ instead of dividing gives $720{,}000$, which would mean the pump moves more in a second than it does in a minute.",
+  "domain": "problem-solving-data",
+  "topicSlug": "ratios-psat"
+ },
+ {
+  "question": "A shade of paint is made by mixing blue and white paint in the ratio $2:7$ by volume. Kira has $5$ liters of blue paint and $14$ liters of white paint. If she uses all of her blue paint, how many more liters of white paint does she need?",
+  "options": [
+   "$3.5$",
+   "$17.5$",
+   "$1$",
+   "$9$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each liter of blue needs $\\frac{7}{2} = 3.5$ liters of white, so $5$ liters of blue needs $17.5$ liters of white. She already has $14$, so she needs $17.5 - 14 = 3.5$ more. The number $17.5$ is the total amount of white paint, not the extra amount.",
+  "domain": "problem-solving-data",
+  "topicSlug": "ratios-psat"
+ },
+ {
+  "question": "A rectangular block of wood measures $5$ cm by $8$ cm by $20$ cm. The density of the wood is $0.6$ gram per cubic centimeter. What is the mass of the block, in kilograms? ($1$ kilogram $= 1{,}000$ grams)",
+  "options": [
+   "$0.48$",
+   "$480$",
+   "$1.33$",
+   "$4.8$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The volume is $5 \\cdot 8 \\cdot 20 = 800$ cubic centimeters. Mass is density times volume: $0.6 \\cdot 800 = 480$ grams, which is $0.48$ kilogram. The number $480$ is the mass in grams, and about $1.33$ comes from dividing by the density.",
+  "domain": "problem-solving-data",
+  "topicSlug": "ratios-psat"
+ },
+ {
+  "question": "On a map, $1$ centimeter represents $4$ kilometers. A lake covers an area of $3.5$ square centimeters on the map. What is the actual area of the lake, in square kilometers?",
+  "options": [
+   "$224$",
+   "$28$",
+   "$56$",
+   "$14$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "One square centimeter on the map is a square that is $4$ km on each side, so it stands for $4^2 = 16$ square kilometers. The lake covers $3.5 \\cdot 16 = 56$ square kilometers. Multiplying by $4$ only once gives $14$, which uses the length scale for an area.",
+  "domain": "problem-solving-data",
+  "topicSlug": "ratios-psat"
+ },
+ {
+  "question": "After a $35\\%$ discount, a coat costs $\\$91$. What was the price of the coat before the discount?",
+  "options": [
+   "$\\$260$",
+   "$\\$140$",
+   "$\\$126$",
+   "$\\$122.85$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The sale price is $65\\%$ of the original price, so $0.65p = 91$ and $p = \\frac{91}{0.65} = 140$. Adding $35\\%$ to $\\$91$ gives $\\$122.85$, but the discount was $35\\%$ of the original price, not of the sale price.",
+  "domain": "problem-solving-data",
+  "topicSlug": "percentages-psat"
+ },
+ {
+  "question": "At a school, $45\\%$ of the $120$ juniors and $20\\%$ of the $180$ seniors are in a club. What percent of all the juniors and seniors are in a club?",
+  "options": [
+   "$30\\%$",
+   "$35\\%$",
+   "$32.5\\%$",
+   "$65\\%$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Count the students: $0.45 \\cdot 120 = 54$ juniors and $0.20 \\cdot 180 = 36$ seniors, for a total of $90$. Out of $300$ students, that is $30\\%$. Averaging the two percents gives $32.5\\%$, which would be right only if the two groups were the same size.",
+  "domain": "problem-solving-data",
+  "topicSlug": "percentages-psat"
+ },
+ {
+  "question": "The number $x$ is $30\\%$ greater than $y$, and the number $z$ is $20\\%$ less than $x$. If $y$ is positive, $z$ is what percent greater than $y$?",
+  "options": [
+   "$10\\%$",
+   "$24\\%$",
+   "$50\\%$",
+   "$4\\%$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Multiply the factors: $x = 1.3y$ and $z = 0.8x = 0.8(1.3y) = 1.04y$, so $z$ is $4\\%$ greater than $y$. Subtracting $30 - 20$ gives $10$, but the two percents are taken of different amounts, so they cannot be subtracted.",
+  "domain": "problem-solving-data",
+  "topicSlug": "percentages-psat"
+ },
+ {
+  "question": "The mean of $8$ quiz scores is $74$. When the lowest score is dropped, the mean of the remaining $7$ scores is $77$. What was the lowest score?",
+  "options": [
+   "$71$",
+   "$50$",
+   "$53$",
+   "$59$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Turn each mean into a total: $8 \\cdot 74 = 592$ and $7 \\cdot 77 = 539$. The dropped score is the difference, $592 - 539 = 53$. Subtracting the change in the mean from $74$ gives $71$, but removing one score that close to the mean could not raise the mean by $3$ points.",
+  "domain": "problem-solving-data",
+  "topicSlug": "statistics-psat"
+ },
+ {
+  "question": "The table shows the language class taken by $150$ students.\n\n| | French | Spanish | Total |\n|---|---|---|---|\n| Grade 9 | 32 | 48 | 80 |\n| Grade 10 | 16 | 54 | 70 |\n| Total | 48 | 102 | 150 |\n\nIf one of the students who take French is selected at random, what is the probability that the student is in grade 10?",
+  "options": [
+   "$\\frac{8}{75}$",
+   "$\\frac{8}{35}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The selection is made only from the $48$ students who take French, and $16$ of them are in grade 10. The probability is $\\frac{16}{48} = \\frac{1}{3}$. Dividing by the $70$ students in grade 10 gives $\\frac{8}{35}$, which answers a different question: the chance that a grade 10 student takes French.",
+  "domain": "problem-solving-data",
+  "topicSlug": "probability-psat"
+ },
+ {
+  "question": "A box contains $45$ tickets, and the probability of drawing a blue ticket at random is $\\frac{2}{5}$. How many blue tickets must be added to the box so that the probability of drawing a blue ticket becomes $\\frac{1}{2}$?",
+  "options": [
+   "$18$",
+   "$27$",
+   "$5$",
+   "$9$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "There are $\\frac{2}{5} \\cdot 45 = 18$ blue tickets and $27$ others. For a probability of $\\frac{1}{2}$, the blue tickets must equal the others, so $27 - 18 = 9$ must be added. Aiming for half of $45$ leads to about $5$, but adding tickets also raises the total.",
+  "domain": "problem-solving-data",
+  "topicSlug": "probability-psat"
+ },
+ {
+  "question": "In a town, $60\\%$ of residents own a bicycle. Of the residents who own a bicycle, $25\\%$ ride it to work. If a resident of the town is selected at random, what is the probability that the resident owns a bicycle and rides it to work?",
+  "options": [
+   "$0.15$",
+   "$0.35$",
+   "$0.25$",
+   "$0.85$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "You want $25\\%$ of the $60\\%$ who own a bicycle: $0.25 \\cdot 0.60 = 0.15$. With $100$ residents, that is $60$ owners and $15$ riders. Picking $0.25$ ignores that this percent applies only to owners, not to the whole town.",
+  "domain": "problem-solving-data",
+  "topicSlug": "probability-psat"
+ },
+ {
+  "question": "A gardener planted $200$ seeds. She watered $110$ of them daily and the rest weekly. In all, $130$ of the seeds sprouted, and $88$ of those were watered daily. If one of the seeds watered weekly is selected at random, what is the probability that it sprouted?",
+  "options": [
+   "$\\frac{8}{15}$",
+   "$\\frac{21}{100}$",
+   "$\\frac{21}{65}$",
+   "$\\frac{7}{15}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Find the two numbers you need: $200 - 110 = 90$ seeds were watered weekly, and $130 - 88 = 42$ of them sprouted. The probability is $\\frac{42}{90} = \\frac{7}{15}$. Dividing $42$ by the $130$ seeds that sprouted gives $\\frac{21}{65}$, but the seed is chosen from those watered weekly.",
+  "domain": "problem-solving-data",
+  "topicSlug": "probability-psat"
+ },
+ {
+  "question": "A rectangular garden is $12$ meters by $20$ meters. A path with a uniform width of $2$ meters surrounds the garden on all four sides. What is the area of the path, in square meters?",
+  "options": [
+   "$68$",
+   "$128$",
+   "$144$",
+   "$384$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The path adds $2$ meters on each side, so the outer rectangle is $16$ by $24$, with area $384$. Subtract the garden: $384 - 240 = 144$. Adding $2$ only once to each dimension gives $14 \\cdot 22 - 240 = 68$, and $128$ leaves out the four corners.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "area-volume-psat"
+ },
+ {
+  "question": "Each edge of a cube is increased by $50\\%$. By what percent does the surface area of the cube increase?",
+  "options": [
+   "$125\\%$",
+   "$50\\%$",
+   "$100\\%$",
+   "$225\\%$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Each edge is multiplied by $1.5$, so every area is multiplied by $1.5^2 = 2.25$. Going from $100\\%$ to $225\\%$ of the original is an increase of $125\\%$. The number $225\\%$ is the new area as a percent of the old one, not the increase.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "area-volume-psat"
+ },
+ {
+  "question": "Two parallel lines are cut by a transversal. Two angles on the same side of the transversal and between the parallel lines measure $(4x + 10)^\\circ$ and $(2x + 20)^\\circ$. What is the measure of the larger angle?",
+  "options": [
+   "$110^\\circ$",
+   "$70^\\circ$",
+   "$25^\\circ$",
+   "$30^\\circ$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Same-side interior angles add to $180^\\circ$: $6x + 30 = 180$, so $x = 25$. The angles are $110^\\circ$ and $70^\\circ$, and the larger is $110^\\circ$. Setting the expressions equal gives $x = 5$ and angles of $30^\\circ$, but these angles are supplementary, not congruent.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "lines-angles-psat"
+ },
+ {
+  "question": "Segments $PS$ and $QR$ cross at point $T$, and segment $PQ$ is parallel to segment $RS$. If $PT = 6$, $TS = 15$, and $PQ = 8$, what is the length of $RS$?",
+  "options": [
+   "$28$",
+   "$17$",
+   "$20$",
+   "$\\frac{16}{5}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The vertical angles at $T$ are equal, and the parallel segments make equal alternate interior angles, so triangles $TPQ$ and $TSR$ are similar. $PT$ matches $TS$, so the scale factor is $\\frac{15}{6} = 2.5$ and $RS = 2.5 \\cdot 8 = 20$. Adding the difference $15 - 6 = 9$ to $8$ gives $17$, but similar sides grow by multiplying.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "lines-angles-psat"
+ },
+ {
+  "question": "In right triangle $ABC$, angle $C$ is the right angle and $\\sin A = \\frac{5}{13}$. If $AB = 39$, what is the length of $AC$?",
+  "options": [
+   "$12$",
+   "$15$",
+   "$24$",
+   "$36$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "$AB$ is the hypotenuse, and $39 = 3 \\cdot 13$, so the triangle is $3$ times a $5$-$12$-$13$ triangle. The side opposite $A$ is $BC = 15$, and the side next to $A$ is $AC = 3 \\cdot 12 = 36$. Answering $15$ gives the opposite side instead of the adjacent one.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "right-triangles-psat"
+ },
+ {
+  "question": "In a right triangle, the two acute angles measure $x^\\circ$ and $y^\\circ$. If $\\sin x^\\circ = 0.28$, what is the value of $\\cos y^\\circ$?",
+  "options": [
+   "$0.28$",
+   "$0.04$",
+   "$0.96$",
+   "$0.72$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The acute angles of a right triangle add to $90^\\circ$, and the sine of an angle equals the cosine of its complement. The side opposite $x^\\circ$ is the side next to $y^\\circ$, so $\\cos y^\\circ = 0.28$. The value $0.96$ is $\\cos x^\\circ$, the cosine of the other angle.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "right-triangles-psat"
+ },
+ {
+  "question": "An equilateral triangle has a height of $9$ units. What is the perimeter of the triangle, in units?",
+  "options": [
+   "$54$",
+   "$27\\sqrt{3}$",
+   "$27$",
+   "$18\\sqrt{3}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The height splits the triangle into two $30$-$60$-$90$ triangles, and it is the long leg. The short leg is $\\frac{9}{\\sqrt{3}} = 3\\sqrt{3}$, so each side is $6\\sqrt{3}$ and the perimeter is $18\\sqrt{3}$. An answer of $27$ treats the height as a side length.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "right-triangles-psat"
+ },
+ {
+  "question": "A circle in the $xy$-plane has center $(-2, 5)$ and passes through the point $(4, -3)$. Which equation represents the circle?",
+  "options": [
+   "$(x + 2)^2 + (y - 5)^2 = 10$",
+   "$(x + 2)^2 + (y - 5)^2 = 100$",
+   "$(x - 4)^2 + (y + 3)^2 = 100$",
+   "$(x - 2)^2 + (y + 5)^2 = 100$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The squared radius is the squared distance between the points: $6^2 + (-8)^2 = 100$. In $(x - h)^2 + (y - k)^2 = r^2$, the center $(-2, 5)$ gives $(x + 2)^2 + (y - 5)^2$. Writing $10$ on the right side uses $r$ where the equation needs $r^2$.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "circles-psat"
+ },
+ {
+  "question": "What is the radius of the circle with equation $x^2 + y^2 - 8x + 6y = 11$?",
+  "options": [
+   "$36$",
+   "$\\sqrt{11}$",
+   "$6$",
+   "$5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Complete the square for each variable, adding the same numbers to both sides: $(x^2 - 8x + 16) + (y^2 + 6y + 9) = 11 + 16 + 9$. This is $(x - 4)^2 + (y + 3)^2 = 36$, so the radius is $6$. Taking $\\sqrt{11}$ skips completing the square, and $36$ is the radius squared.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "circles-psat"
+ },
+ {
+  "question": "A sector of a circle has a central angle of $72^\\circ$, and the arc of the sector has length $6\\pi$. What is the area of the sector?",
+  "options": [
+   "$18\\pi$",
+   "$90\\pi$",
+   "$225\\pi$",
+   "$45\\pi$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The arc is $\\frac{72}{360} = \\frac{1}{5}$ of the circle, so the circumference is $30\\pi$ and the radius is $15$. The full area is $225\\pi$, and $\\frac{1}{5}$ of that is $45\\pi$. Stopping at $225\\pi$ gives the area of the entire circle.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "circles-psat"
+ },
+ {
+  "question": "Points $A$, $B$, and $C$ lie on a circle, and $AB$ is a diameter. If $AC = 10$ and $BC = 24$, what is the area of the circle?",
+  "options": [
+   "$676\\pi$",
+   "$120\\pi$",
+   "$26\\pi$",
+   "$169\\pi$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "An angle inscribed in a semicircle is a right angle, so angle $C$ is $90^\\circ$ and $AB = \\sqrt{10^2 + 24^2} = 26$. The radius is half of that, $13$, and the area is $169\\pi$. Using the diameter $26$ as if it were the radius gives $676\\pi$.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "circles-psat"
+ },
+ {
+  "question": "A circle has center $O$ and radius $7$. Line $PT$ is tangent to the circle at $T$, and $PT = 24$. What is the shortest distance from point $P$ to the circle?",
+  "options": [
+   "$17$",
+   "$18$",
+   "$24$",
+   "$25$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The radius $OT$ is perpendicular to the tangent, so $OP = \\sqrt{7^2 + 24^2} = 25$. The closest point of the circle lies on segment $OP$, one radius from $O$, so the distance is $25 - 7 = 18$. The distance $25$ goes all the way to the center, not to the circle.",
+  "domain": "geometry-trig-psat",
+  "topicSlug": "circles-psat"
+ }
+]

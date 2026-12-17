@@ -1,6 +1,8 @@
 import { apChemQuestionPool } from '@/data/exit-quizzes/ap-chemistry'
 import { AP_CHEMISTRY_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-chemistry-supplement'
 import { assignUnits, type CourseUnitTestConfig, type UnitAssignment, type UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-chemistry.json'
 
 /**
  * The 9 units of the AP Chemistry CED. The exit pool's `thermodynamics` domain
@@ -35,5 +37,5 @@ export const AP_CHEMISTRY_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Chemistry',
   unitTestRoute: '/ap-chem-unit-tests',
   units: AP_CHEMISTRY_UNITS,
-  pool: [...assignUnits(apChemQuestionPool, AP_CHEMISTRY_UNIT_ASSIGNMENT), ...AP_CHEMISTRY_UNIT_SUPPLEMENT],
+  pool: [...assignUnits(apChemQuestionPool, AP_CHEMISTRY_UNIT_ASSIGNMENT), ...AP_CHEMISTRY_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

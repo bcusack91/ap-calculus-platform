@@ -1,0 +1,769 @@
+[
+ {
+  "question": "Two villages are 6 centimeters apart on a 1:50,000 map. A second map shows the same region at 1:200,000. How far apart will the villages appear on the second map, and which map has the larger scale?",
+  "options": [
+   "1.5 centimeters; the 1:50,000 map has the larger scale",
+   "1.5 centimeters; the 1:200,000 map has the larger scale",
+   "24 centimeters; the 1:50,000 map has the larger scale",
+   "24 centimeters; the 1:200,000 map has the larger scale"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Six centimeters at 1:50,000 is 300,000 centimeters on the ground, and 300,000 divided by 200,000 is 1.5 centimeters. A ratio of 1:50,000 is the bigger fraction, so that map is larger in scale and shows more detail. Calling 1:200,000 the larger scale confuses a bigger number after the colon with a bigger scale.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "A map shows that U.S. counties with higher average incomes also have higher rates of bicycle ownership. A student concludes that the richest residents of each county must be the ones who own the bicycles. What is the main flaw in this conclusion?",
+  "options": [
+   "Bicycle ownership must spread outward from the richest counties first",
+   "County averages cannot show which individuals own bicycles",
+   "Income is qualitative data, so it cannot be mapped by county",
+   "The map should have used absolute location instead of county lines"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The data describe whole counties, so they cannot tell you anything about particular people inside them. The bicycle owners could be lower-income residents of high-income counties. Income is numerical, so calling it qualitative is wrong.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "A town was founded high in a dry mountain range beside a rich vein of silver, far from any river, farmland, or trade route. When the silver ran out, nearly everyone left. Which statement best explains the town's rise and decline?",
+  "options": [
+   "Its situation drew settlers, but its site gave them no reason to stay.",
+   "Its absolute location changed once the silver vein had been emptied.",
+   "Its site drew settlers, but its situation gave no reason to stay.",
+   "Its sense of place disappeared, which made the silver lose its value."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The silver was a physical feature of the spot itself, which is site. The town's position relative to farms, rivers, and trade routes, its situation, was poor, so nothing held people once the ore was gone. Swapping the two terms is the usual mistake: situation is about connections to other places.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "Two suburbs are each 15 kilometers from a city's downtown. From one, a direct train reaches downtown in 20 minutes. From the other, drivers need 55 minutes because every route crosses a single crowded bridge. Which statement about the two suburbs is accurate?",
+  "options": [
+   "Their absolute distances and their relative distances both differ.",
+   "Their absolute distances and their relative distances both match.",
+   "Their relative distances match, but their absolute distances differ.",
+   "Their absolute distances match, but their relative distances differ."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Both suburbs are 15 kilometers away, so the absolute distance is the same. Measured in travel time, one is far more remote than the other, and travel time is a measure of relative distance. Mixing up the two terms leads to the reversed answer.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "A desert city now grows lettuce in cooled greenhouses using desalinated seawater. One planner says climate no longer matters there. A second replies that the huge energy bill for cooling and desalination shows the desert still sets terms, even though people have found ways around them. The second planner's view is closest to",
+  "options": [
+   "spatial association",
+   "possibilism",
+   "environmental determinism",
+   "time-space compression"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Possibilism holds that the environment sets limits but people choose how to adjust to them, often at a cost. Environmental determinism would say the desert climate dictates what the society can do, yet the second planner agrees that people found a way to farm there.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "Hours after an earthquake, a relief agency must find out which roads are blocked across a mountainous region that its staff cannot reach. Which data source would be most useful first?",
+  "options": [
+   "New satellite images of the region",
+   "Travel writing about the region's towns",
+   "Interviews with residents of the area",
+   "The road counts in the latest census"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Remote sensing can show current conditions over a large area without anyone entering it. Interviews could add detail later, but the staff cannot reach the residents yet, and a census or travel account describes the region before the earthquake.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "A county wants to find every parcel of land that is outside the flood zone, within 2 kilometers of a highway, and already zoned for industry. Which use of geospatial technology fits this task best?",
+  "options": [
+   "Recording the coordinates of each parcel with a GPS receiver",
+   "Resizing the parcels on a cartogram according to their value",
+   "Overlaying map layers in a geographic information system",
+   "Redrawing the county map with an equal-area map projection"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A GIS stacks layers such as flood zones, roads, and zoning so you can find places that meet several conditions at once. A GPS receiver only reports where something is. It cannot compare that spot against the three conditions.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "An undersea fiber cable reaches the capital of an island country, but the outer islands still rely on slow satellite links. A firm in the capital now exchanges large files with partners in Sydney faster than with its own branch on an outer island. What does this case best show?",
+  "options": [
+   "Distance decay grows stronger between two places once they share a fiber cable connection.",
+   "Absolute distance between the capital and Sydney became shorter once the cable was finished.",
+   "Time-space compression affects every place in a country at the same rate and at the same time.",
+   "Time-space compression is uneven, so a far place can become closer than a near one."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Technology shrinks relative distance only where it is installed, so connected places draw together while unconnected ones are left behind. The kilometers to Sydney never changed. What changed was the time needed to interact.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "A coastal country sold fishing licenses to so many foreign trawlers that its revenue soared for ten years. Then the fish stocks collapsed and the industry closed. Which criticism would a geographer focused on sustainability most likely make?",
+  "options": [
+   "The country used a renewable resource faster than it could recover.",
+   "The country let its coastal environment determine how its economy developed.",
+   "The country should have treated fish as a nonrenewable resource like coal.",
+   "The country ignored the distance between its ports and its export markets."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Fish are renewable, but only when the catch stays below the rate at which stocks recover. Sustainability asks whether use today leaves enough for later. Treating fish as nonrenewable misses the point, because a smaller catch could have gone on indefinitely.",
+  "domain": "thinking-geographically",
+  "topicSlug": "hg-spatial-concepts"
+ },
+ {
+  "question": "The table shows the age structure of two countries.\n\n| Country | Under 15 | 15 to 64 | 65 and over |\n|---|---|---|---|\n| J | 45% | 52% | 3% |\n| K | 14% | 60% | 26% |\n\nWhich conclusion does the table best support?",
+  "options": [
+   "J has the higher dependency ratio, and most of its dependents are elderly.",
+   "The ratios are equal, because each country has two groups of dependents.",
+   "K has the higher dependency ratio, and most of its dependents are elderly.",
+   "J has the higher dependency ratio, and most of its dependents are children."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The dependency ratio compares people under 15 and over 64 with people 15 to 64. Country J has 48 dependents per 52 workers, about 92 per 100, while K has 40 per 60, about 67 per 100. K's large elderly share makes it look more burdened, but J's children outweigh it.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-distribution"
+ },
+ {
+  "question": "The table compares two countries.\n\n| Measure | Country E | Country F |\n|---|---|---|\n| People per square kilometer of arable land | 900 | 900 |\n| Farmers per square kilometer of arable land | 15 | 300 |\n\nWhich conclusion is best supported?",
+  "options": [
+   "Pressure on farmland is greater in F, and its farms likely use more machinery.",
+   "Pressure on farmland is greater in E, and its farms likely use more hand labor.",
+   "Pressure on farmland is equal, but E's farms likely use more machinery.",
+   "Pressure on farmland is equal, but F's farms likely use more machinery."
+  ],
+  "correctAnswer": 2,
+  "explanation": "People per unit of arable land is physiological density, and it matches, so each unit of farmland has to support the same number of people. Farmers per unit of arable land is agricultural density. Country E works the same amount of land with far fewer farmers, which usually means tractors and other machines. Many farmers on little land points to hand labor.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-distribution"
+ },
+ {
+  "question": "The population pyramid for one U.S. county shows long bars for both men and women aged 18 to 24, with much shorter bars at every other age. The state's pyramid has no such bulge. Which feature of the county best explains its pyramid?",
+  "options": [
+   "A retirement community",
+   "A large public university",
+   "A baby boom in the state 20 years ago",
+   "A training base for male recruits"
+  ],
+  "correctAnswer": 1,
+  "explanation": "A university brings in thousands of men and women in the 18 to 24 range who mostly leave after graduating. A base for male recruits would stretch only the male bars, and a statewide baby boom would show up in the state's pyramid too.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-distribution"
+ },
+ {
+  "question": "A country has a crude birth rate of 38 per 1,000 and a crude death rate of 10 per 1,000. If these rates hold and no one migrates, about how long will its population take to double?",
+  "options": [
+   "7 years",
+   "18 years",
+   "25 years",
+   "15 years"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The rate of natural increase is 38 minus 10, or 28 per 1,000, which is 2.8 percent. The rule of 70 gives 70 divided by 2.8, or 25 years. Using the birth rate alone gives about 18 years, and adding the two rates gives about 15.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-growth"
+ },
+ {
+  "question": "A country's total fertility rate fell from 5.0 to 2.1 about ten years ago and has stayed there. It has no net migration, yet its population still grows by about 1 percent a year. Which explanation is best?",
+  "options": [
+   "The death rate always jumps once fertility reaches replacement level.",
+   "A fertility rate of 2.1 means that each generation doubles in size.",
+   "Couples have fewer children, so the share of the elderly is falling.",
+   "Large groups born earlier are now reaching childbearing age."
+  ],
+  "correctAnswer": 3,
+  "explanation": "This is population momentum. Years of high fertility left a very young population, so even at about two children each, the many young parents produce far more births than the small older groups produce deaths. A rate of 2.1 is replacement level, which only holds numbers steady once the age structure evens out.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-growth"
+ },
+ {
+  "question": "The demographic transition model was based on the history of industrializing countries in Western Europe. Which case most directly challenges the idea that death rates fall because a country industrializes?",
+  "options": [
+   "Imported vaccines cut deaths sharply in a country that stayed mostly rural and agricultural.",
+   "Birth rates fell in a country as families moved to cities and more girls finished secondary school.",
+   "Population surged in a country because its death rate fell several decades before its birth rate did.",
+   "Birth and death rates were both high in a country before its first factories and railroads were built."
+  ],
+  "correctAnswer": 0,
+  "explanation": "If death rates drop because medicine arrives from abroad, industrialization at home was not the cause. The other cases all fit the model: high rates before industry, deaths falling before births, and fertility falling with urban life and schooling.",
+  "domain": "population-migration",
+  "topicSlug": "hg-population-growth"
+ },
+ {
+  "question": "A civil war displaces three people. Amal crosses the border and is granted protection by the neighboring government. Badr moves to a safer province of his own country. Celine crosses the border and is waiting for a decision on her request for protection. Which set of labels is correct?",
+  "options": [
+   "Amal is an asylum seeker, Badr is internally displaced, and Celine is a refugee.",
+   "Amal is a refugee, Badr is internally displaced, and Celine is an asylum seeker.",
+   "Amal is an asylum seeker, Badr is a refugee, and Celine is internally displaced.",
+   "Amal is a refugee, Badr is an asylum seeker, and Celine is internally displaced."
+  ],
+  "correctAnswer": 1,
+  "explanation": "A refugee has fled across an international border and has recognized protection, while an asylum seeker has asked for it and is still waiting. Someone who never leaves the country is internally displaced, no matter how dangerous the move was. Only people who cross a border can be refugees or asylum seekers.",
+  "domain": "population-migration",
+  "topicSlug": "hg-migration"
+ },
+ {
+  "question": "For twenty years, most young adults in a farming region have left to work abroad, and they send part of their pay home each month. Which pair of effects on the region is most likely?",
+  "options": [
+   "Higher birth rates and a shortage of primary schools",
+   "Higher household incomes and a shortage of farm labor",
+   "Lower average age and a shortage of elder care needs",
+   "Lower household incomes and a surplus of farm labor"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Remittances raise what families can spend, but the people who would work the fields are gone. Birth rates would likely fall, not rise, because the adults of childbearing age are the ones leaving. That also raises the region's average age.",
+  "domain": "population-migration",
+  "topicSlug": "hg-migration"
+ },
+ {
+  "question": "An international burger chain sells potato patties instead of beef in one country, adds a teriyaki sauce in another, and serves wine in a third. This practice is best described as",
+  "options": [
+   "glocalization",
+   "ethnocentrism",
+   "time-space compression",
+   "contagious diffusion"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Glocalization is adapting a global product to local tastes and beliefs: the brand spreads worldwide, but the menu bends. Time-space compression explains why a chain can reach distant places at all, not why its menu changes when it gets there.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-culture-diffusion"
+ },
+ {
+  "question": "One religious community bans televisions and smartphones, runs its own schools, and wears traditional dress. In nearby towns, people increasingly shop, dress, and speak like the rest of the country. Which terms best describe the community and the nearby towns?",
+  "options": [
+   "Cultural divergence for the community; cultural convergence for the towns",
+   "Cultural syncretism for the community; cultural relativism for the towns",
+   "Cultural assimilation for the community; cultural divergence for the towns",
+   "Cultural convergence for the community; cultural divergence for the towns"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Cutting off outside influence makes the community grow less like its surroundings, which is divergence. The towns are becoming more alike through shared media and stores, which is convergence. Assimilation would mean the community had given up its own traits, and it has done the opposite.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-culture-diffusion"
+ },
+ {
+  "question": "A style of music begins on one Caribbean island. Emigrants bring it to New York City, where record labels pick it up. It then reaches listeners in other large cities and, later, in small towns. Which sequence of diffusion types does this describe?",
+  "options": [
+   "Hierarchical, then stimulus",
+   "Relocation, then contagious",
+   "Relocation, then hierarchical",
+   "Contagious, then relocation"
+  ],
+  "correctAnswer": 2,
+  "explanation": "People moving and carrying the music with them is relocation diffusion. Spreading from major cities down to smaller places is hierarchical. Contagious diffusion would reach nearby places first regardless of their size, but this music jumped between big cities before it got to small towns.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-culture-diffusion"
+ },
+ {
+  "question": "Hinduism is an ethnic religion that does not actively seek converts, yet large Hindu communities live in Trinidad, Mauritius, and Fiji. Which process best explains these communities?",
+  "options": [
+   "Hindu missionaries set up schools and converted most of the islands' people.",
+   "The religion spread from village to village across neighboring borders.",
+   "Local rulers adopted Hinduism first and then required their subjects to follow.",
+   "Laborers from India were moved to plantations across the British Empire."
+  ],
+  "correctAnswer": 3,
+  "explanation": "In the 1800s the British shipped indentured workers from India to sugar colonies, and the workers brought their religion with them. That is relocation diffusion, the usual way an ethnic religion ends up far from its hearth. These islands are scattered across three oceans, so spread between neighboring villages cannot explain them.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-language-religion"
+ },
+ {
+  "question": "Portuguese and Romanian both developed from the Latin spoken in the Roman Empire, but speakers of one cannot easily understand the other today. Which process best explains the difference?",
+  "options": [
+   "Each language began as a pidgin that Roman soldiers used to trade with one another.",
+   "The groups were separated for centuries, and each variety changed on its own.",
+   "Each government chose a lingua franca that replaced the Latin spoken there.",
+   "The languages came from different families and only later borrowed Latin words."
+  ],
+  "correctAnswer": 1,
+  "explanation": "When speakers of one language lose regular contact, small changes pile up separately until the varieties become distinct languages. The two are still related, as members of the Romance branch of Indo-European. They did not come from different families.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-language-religion"
+ },
+ {
+  "question": "Most people in Latin America are at least nominally Catholic, while Protestant churches were long dominant in the eastern United States. Which explanation best accounts for this pattern?",
+  "options": [
+   "Protestant churches did not accept converts outside North America.",
+   "Both branches started in the Americas and then diffused to Europe.",
+   "The regions were colonized by European powers with different churches.",
+   "Catholicism spread more easily in warm climates than in colder ones."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Spain and Portugal were Catholic powers, while most settlers in the English colonies were Protestants, so each region's churches reflect who colonized it. The climate argument is environmental determinism. Protestant missions have in fact won many converts in Latin America and elsewhere.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-language-religion"
+ },
+ {
+  "question": "In one village, women spend most of the day at the well, in the fields, and at home, while men spend it at the market, the council hall, and the cafes. A geographer who maps these patterns is most directly studying",
+  "options": [
+   "how cultural expectations about gender shape the use of space",
+   "how carrying capacity limits the number of people in a village",
+   "how physical geography decides which jobs each person can do",
+   "how ethnic groups mark their territory with signs and buildings"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The map would show gendered spaces: places tied to men or women because of the roles a culture assigns them. The land does not force this division, since wells and markets could be used by anyone. Nothing in the description concerns separate ethnic groups.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-ethnicity-identity"
+ },
+ {
+  "question": "In the San Gabriel Valley east of Los Angeles, middle-class suburbs have Chinese-owned banks, supermarkets, and shopping plazas. Many residents are professionals who moved straight there from overseas. Which label and reasoning fit this area best?",
+  "options": [
+   "An edge city, because the area is made up mainly of offices with almost no housing",
+   "An ethnoburb, because the ethnic cluster formed in the suburbs and largely by choice",
+   "A ghetto, because the residents were confined there by housing laws that still apply",
+   "An inner-city enclave, because newcomers with little money filled aging downtown housing"
+  ],
+  "correctAnswer": 1,
+  "explanation": "An ethnoburb is a suburban area with a visible concentration of one ethnic group, often with its own businesses and many middle-class households. The classic inner-city enclave is tempting, but these residents have resources and settled outside the old urban core. A ghetto implies that people are forced to live there.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-ethnicity-identity"
+ },
+ {
+  "question": "To build national unity, a government makes the majority's language the only one allowed in schools and courts. Within five years, a minority region elects a party that demands independence. Which statement best describes the policy?",
+  "options": [
+   "It was meant as a centripetal force but acted as a centrifugal one.",
+   "It was meant as a centrifugal force but acted as a centripetal one.",
+   "It was neither kind of force, because language is not a political matter.",
+   "It acted as a centripetal force for both the majority and the minority."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Centripetal forces pull a state together, and that was the goal. The policy instead made the minority feel shut out and fed a separatist movement, which pulls the state apart. Judge a force by its effect, not by what the government hoped for.",
+  "domain": "cultural-patterns",
+  "topicSlug": "hg-ethnicity-identity"
+ },
+ {
+  "question": "Two island countries lie 240 nautical miles apart, with only open ocean between them. Each claims an exclusive economic zone reaching 200 nautical miles from its coast. What does this situation most likely require?",
+  "options": [
+   "Each state may keep its full 200 miles, because these zones are allowed to overlap.",
+   "The state that first drills for oil in the overlapping water gains the legal right to it.",
+   "The two states must agree on a boundary inside the area where their claims overlap.",
+   "The overlapping water must be treated as high seas that no state may use or patrol."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Two 200-mile zones cannot both fit in 240 miles of water, so the claims overlap by 160 miles and the states have to settle a line, often near the midpoint. Neither state gets to keep the full 200 miles when the other has an equal claim to the same seabed and fish.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-geography"
+ },
+ {
+  "question": "In 1818 the United States and Britain set the 49th parallel as the border across the northern Great Plains. Few Americans or British subjects lived there yet, but the line cut through the homeland of the Blackfoot people. How is this boundary best classified?",
+  "options": [
+   "Relic for later settlers and subsequent for the Blackfoot",
+   "Superimposed for later settlers and antecedent for the Blackfoot",
+   "Subsequent for later settlers and consequent for the Blackfoot",
+   "Antecedent for later settlers and superimposed for the Blackfoot"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Farmers and towns came after the line, so from their point of view it was antecedent. The Blackfoot already lived on both sides and had no say, which makes it superimposed for them. A boundary's type depends on whose settlement you compare it with.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-geography"
+ },
+ {
+  "question": "When Eritrea became independent in 1993, Ethiopia lost its entire coastline. Which consequence for Ethiopia followed most directly?",
+  "options": [
+   "Its government had to change from federal to unitary rule.",
+   "Its sea trade came to depend on ports in neighboring countries.",
+   "Its exclusive economic zone grew to cover Eritrea's waters.",
+   "Its sovereignty was no longer recognized by other countries."
+  ],
+  "correctAnswer": 1,
+  "explanation": "A landlocked state must move its goods through someone else's territory, so it depends on agreements with neighbors such as Djibouti. Losing a coast does not end sovereignty, since many sovereign states are landlocked. With no coastline, Ethiopia has no exclusive economic zone at all.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-geography"
+ },
+ {
+  "question": "A state has five districts with 20,000 voters each. The table shows the vote in an election.\n\n| District | Party A | Party B |\n|---|---|---|\n| 1 | 18,000 | 2,000 |\n| 2 | 18,000 | 2,000 |\n| 3 | 8,000 | 12,000 |\n| 4 | 8,000 | 12,000 |\n| 5 | 8,000 | 12,000 |\n\nIf Party B drew this map, what was its main strategy?",
+  "options": [
+   "Packing Party B's voters into three districts",
+   "Cracking Party A's voters evenly across all five districts",
+   "Cracking Party B's voters evenly across all five districts",
+   "Packing Party A's voters into two districts"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Party A won 60 percent of the vote statewide but only two of five seats, because 36,000 of its 60,000 voters were crowded into Districts 1 and 2. If those voters had been spread evenly, A would have had 12,000 in every district and won them all.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-power"
+ },
+ {
+  "question": "A national parliament creates an elected assembly for one of its regions by passing an ordinary law. Fifteen years later, during a political crisis, the parliament suspends the assembly and rules the region directly. What does this sequence best illustrate?",
+  "options": [
+   "In a supranational body, member states can lose control of their laws.",
+   "In a confederation, each region may leave the state whenever it likes.",
+   "In a unitary state, the center can take back powers it has devolved.",
+   "In a federal state, regional powers are protected by the constitution."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The region's powers came from an ordinary law, so the same parliament could take them away. That is the key difference between devolution in a unitary state and true federalism, where the constitution guarantees regional powers. Britain has suspended the Northern Ireland Assembly in just this way.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-power"
+ },
+ {
+  "question": "A small country joins a customs union. Its exporters gain duty-free access to millions of new customers, but its government can no longer set its own tariff on imported sugar. Which statement best describes the decision?",
+  "options": [
+   "It gave up some sovereignty in exchange for economic benefits.",
+   "It used an irredentist claim to gain access to its neighbors' markets.",
+   "It devolved its trade powers to the country's own regional governments.",
+   "It gave up its statehood in exchange for protection by larger states."
+  ],
+  "correctAnswer": 0,
+  "explanation": "This is the basic trade-off of supranationalism: members accept shared rules to get shared gains. The country is still an independent state with its own government. Devolution moves power down to regions within a state, but here power moved up to a group of states.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-power"
+ },
+ {
+  "question": "A foreign government's bank lends a poor country money to build a port. When the country cannot repay, a company from the lending country takes over the port on a 99-year lease. The poor country keeps its independence, flag, and government. Critics would most likely call this",
+  "options": [
+   "devolution",
+   "neocolonialism",
+   "colonialism",
+   "irredentism"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Neocolonialism is control through economic pressure instead of direct rule. Because the country still governs itself, it has not become a colony in the formal sense. Irredentism would be a claim to territory based on shared ethnicity, and no such claim appears here.",
+  "domain": "political-patterns",
+  "topicSlug": "hg-political-power"
+ },
+ {
+  "question": "In eighteenth-century England, Parliament passed many acts that turned shared village land into fenced private fields. Which group was hurt most directly by these enclosures?",
+  "options": [
+   "Factory owners who were looking for a supply of workers",
+   "City merchants who bought grain from the bigger estates",
+   "Poor villagers who had grazed animals on the common land",
+   "Large landowners who wanted to try new crop rotations"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Families with little land of their own relied on the commons for grazing and firewood, and enclosure took that away. Large landowners gained, because they could farm compact fields as they pleased. Factory owners benefited too, as many displaced villagers went looking for wages.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "After high-yield wheat reached one district in the 1970s, the incomes of farmers with more than 10 hectares roughly doubled, while many farmers with less than 1 hectare fell into debt and sold their land. Which explanation fits this pattern best?",
+  "options": [
+   "Large farmers stopped using machines and hired their poorer neighbors.",
+   "Small farmers refused to grow wheat because they ate only local rice.",
+   "The new seeds grew only on slopes that were owned by large farmers.",
+   "The new seeds needed costly inputs that small farmers could not afford."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Green Revolution seeds paid off only with fertilizer, pesticide, and reliable irrigation, and all of these took cash or credit. Farmers with land to borrow against could buy the whole package. Small farmers who borrowed for it could be ruined by one bad harvest.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "An excavation of an early farming village turns up charred grains of millet and rice, along with the bones of domesticated pigs. Which agricultural hearth does this evidence point to?",
+  "options": [
+   "East Asia",
+   "The Andes",
+   "Mesoamerica",
+   "Southwest Asia"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Millet in the north of China and rice along the Yangtze were among the first crops domesticated in East Asia, where pigs were raised early as well. Southwest Asia also had early pigs, but its founding crops were wheat and barley, not rice and millet.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "French settlers along the St. Lawrence River divided the land into long, narrow farms that each began at the riverbank. What was the main advantage of this layout?",
+  "options": [
+   "It placed farm families in a central village with shared fields",
+   "It let parcels be resold easily as identical square sections",
+   "It matched each parcel to natural features such as trees and ridges",
+   "It gave many farms their own frontage on the main transport route"
+  ],
+  "correctAnswer": 3,
+  "explanation": "This is the long-lot system. In a region with few roads, the river was the highway, and a narrow frontage let many families share it. Identical square parcels belong to the township and range system, and boundaries that follow natural features belong to metes and bounds.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "Farm families live in a compact village and walk out to several scattered strips of land. A land reform gives each family one large block of farmland, and the families move into new houses on their own blocks. How does the settlement pattern change?",
+  "options": [
+   "From clustered to dispersed",
+   "From dispersed to clustered",
+   "From linear to dispersed",
+   "From clustered to linear"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Homes grouped tightly in a village form a clustered pattern, and homes standing alone on separate farms form a dispersed one. A linear pattern would line the houses up along a road or river, which is not described at either stage.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "In 1960 farmers in one country planted hundreds of local rice varieties. By 1990 five high-yield varieties covered most of its rice land. Harvests were much larger, but agronomists were worried. What risk most directly concerned them?",
+  "options": [
+   "The new varieties could not respond to fertilizer.",
+   "Farmers would return to hunting and gathering.",
+   "A single plant disease could destroy much of the crop.",
+   "Yields would fall below the level reached in 1960."
+  ],
+  "correctAnswer": 2,
+  "explanation": "When nearly every field holds the same few varieties, a disease or pest that beats one can sweep the whole country. The old mix acted as insurance, because some varieties would usually survive. High-yield rice was bred to respond strongly to fertilizer, so that worry does not fit.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-origins"
+ },
+ {
+  "question": "In von Thünen's model, which change would most directly let dairy farms locate farther from the city?",
+  "options": [
+   "The price that city stores pay for milk drops by half.",
+   "Refrigerated trucks make it cheaper to move fresh milk.",
+   "City demand for grain rises while demand for milk falls.",
+   "A fuel tax makes it costlier to haul goods to market."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Dairy sits close to the city because milk spoils and is costly to move. Cut that cost and farmers can afford to use cheaper land farther out. A fuel tax works the other way, pulling high-transport-cost products in toward the market.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-practices"
+ },
+ {
+  "question": "A chicken farmer borrows money to build barns. A large company owns the chicks and the feed, sets the rules for raising the birds, and decides what it will pay per bird. Which criticism of this contract system does the description best support?",
+  "options": [
+   "The farmer carries much of the risk while the company keeps control.",
+   "The farmer is cut off from any large market and eats most of the birds.",
+   "The company carries the debt for the barns while the farmer keeps control.",
+   "The company gives up economies of scale by working with many farmers."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The farmer owes money on the barns no matter what, yet the company controls the birds, the methods, and the price. That imbalance is a common criticism of contract farming in agribusiness. The birds are raised for a mass market, so this is nothing like subsistence farming.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-practices"
+ },
+ {
+  "question": "A study finds that tomatoes grown in heated greenhouses near a northern city use more energy per kilogram than tomatoes grown in open fields and trucked in from a warm region 2,000 kilometers away. Which claim does this finding most directly weaken?",
+  "options": [
+   "Consumers can influence farming through the food they choose.",
+   "Climate affects which crops are practical to grow in a region.",
+   "Food grown closer to home is always better for the environment.",
+   "Transportation accounts for part of the energy that food uses."
+  ],
+  "correctAnswer": 2,
+  "explanation": "The finding shows that how food is grown can matter more than how far it travels, so distance alone is a poor measure of impact. It does not deny that trucking uses energy. It only shows that heating the greenhouse used even more.",
+  "domain": "agriculture",
+  "topicSlug": "hg-agricultural-practices"
+ },
+ {
+  "question": "The table lists the four largest cities in two countries, in millions of people.\n\n| Rank | Country R | Country S |\n|---|---|---|\n| 1 | 9.0 | 6.0 |\n| 2 | 1.1 | 3.0 |\n| 3 | 0.9 | 2.0 |\n| 4 | 0.7 | 1.5 |\n\nWhich statement is supported by the table?",
+  "options": [
+   "S has a primate city, and R follows the rank-size rule.",
+   "R has a primate city, and S follows the rank-size rule.",
+   "Both countries follow the rank-size rule quite closely.",
+   "Both countries have a primate city of similar dominance."
+  ],
+  "correctAnswer": 1,
+  "explanation": "In Country S the second city is half the largest, the third is a third, and the fourth is a quarter, exactly as the rank-size rule predicts. In Country R the largest city is more than eight times the size of the second, so it is a primate city.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urbanization"
+ },
+ {
+  "question": "The gravity model estimates interaction by multiplying two cities' populations and dividing by the distance between them squared. Cities P (4 million) and Q (1 million) are 200 kilometers apart. Cities T (2 million) and V (1 million) are 100 kilometers apart. Compared with T and V, how much interaction does the model predict between P and Q?",
+  "options": [
+   "The same amount",
+   "Four times as much",
+   "Twice as much",
+   "Half as much"
+  ],
+  "correctAnswer": 3,
+  "explanation": "P and Q have twice the population product, 4 compared with 2. They are also twice as far apart, and squaring the distance divides their interaction by 4. Twice as much divided by 4 is half as much. Looking only at population leads to the answer of twice as much.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urbanization"
+ },
+ {
+  "question": "How does the Griffin-Ford model of Latin American cities differ most from Burgess's concentric zone model of North American cities?",
+  "options": [
+   "The city has no central business district at any point in its growth.",
+   "The wealthiest residents live on the outer edge, not near the center.",
+   "The land is divided into equal zones that have no link to income level.",
+   "The poorest residents live mainly on the outer edge, not near the center."
+  ],
+  "correctAnswer": 3,
+  "explanation": "In Griffin-Ford, housing quality generally falls as you move outward, ending in peripheral squatter settlements, while the wealthy live along a spine from the CBD. In Burgess, incomes tend to rise with distance from the center. Both models include a strong CBD.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urbanization"
+ },
+ {
+  "question": "A map of a U.S. city in 1910 shows a star shape, with long fingers of housing reaching out from downtown. By 1960 the gaps between the fingers had filled in with houses. Which change in transportation best explains the filling in?",
+  "options": [
+   "Cars freed residents from living near streetcar lines.",
+   "Freight trains began to carry daily commuters downtown.",
+   "Streetcars replaced walking as the main way to travel.",
+   "Airports drew new suburbs to the city's outer edge."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The 1910 fingers followed streetcar lines, because people had to live within walking distance of a stop. Once families owned cars, they could live anywhere roads went, including the land between the lines. Streetcars explain the star shape itself, not the filling in.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urbanization"
+ },
+ {
+  "question": "Large houses built for wealthy families in the 1890s were divided into small apartments for low-income renters by the 1930s, as the original owners moved to newer homes farther out. Which process does this describe?",
+  "options": [
+   "Urban infill",
+   "Gentrification",
+   "Filtering",
+   "Blockbusting"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Filtering is housing passing down to lower-income residents as it ages and better-off households move on. Gentrification runs in the opposite direction, with wealthier people moving in and pushing prices up. Blockbusting would involve agents stirring up racial fear to make owners sell cheaply.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urban-challenges"
+ },
+ {
+  "question": "A city draws a growth boundary to stop sprawl, and ten years later home prices inside the boundary have risen sharply. Which policy would best ease prices while keeping the boundary in place?",
+  "options": [
+   "Limiting all new buildings in the city center to two stories",
+   "Allowing duplexes and apartments on lots zoned for one house",
+   "Doubling the minimum size of lots for new houses inside the boundary",
+   "Extending a freeway to open farmland just outside the boundary"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The boundary limits land, so the way to add homes is to fit more of them on the land already inside. Larger minimum lots and low height limits cut the number of homes and push prices higher. A freeway to farmland would work against the boundary itself.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urban-challenges"
+ },
+ {
+  "question": "A study finds that four of a city's five waste incinerators are in its lowest-income neighborhoods. Residents of wealthier areas had hired lawyers and blocked two sites proposed near them. This pattern is best described as",
+  "options": [
+   "exclusionary zoning",
+   "urban infill development",
+   "a food desert",
+   "environmental injustice"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Environmental injustice is when poor or minority communities carry an unfair share of pollution and other hazards, often because they have less political power. Exclusionary zoning is tempting because wealthier areas were protecting themselves, but that term refers to rules that keep lower-income housing out.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urban-challenges"
+ },
+ {
+  "question": "A fast-growing city can pay for either a new expressway or a network of buses running in their own lanes. Most low-income residents live on the outskirts, do not own cars, and work downtown. Which argument for the bus network is strongest?",
+  "options": [
+   "It would lower the city's rank in the urban hierarchy and slow migration",
+   "It would reduce the spatial mismatch between housing and jobs",
+   "It would shift the central business district toward the outskirts",
+   "It would encourage low-density growth along the edge of the city"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Spatial mismatch is the distance between where low-income residents live and where the jobs are. Buses with their own lanes cut travel time and cost for outlying residents who depend on transit. New expressways, not bus lanes, are what usually encourage low-density growth at the edge.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urban-challenges"
+ },
+ {
+  "question": "In the 1950s many U.S. cities used federal money to clear older neighborhoods, often home to Black residents, and replaced them with highways and civic buildings. Displaced families were often moved to large public housing projects. Which criticism of these projects is most common among urban geographers?",
+  "options": [
+   "They protected historic districts at the expense of growth.",
+   "They broke up communities and concentrated poverty.",
+   "They gave renters too much influence over city planning.",
+   "They raised density so much that highways were not needed."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Urban renewal destroyed established neighborhoods, with their businesses and social ties, and often clustered poor families in isolated towers. Residents had very little say in the plans. Far from protecting historic areas, renewal tore many of them down.",
+  "domain": "cities-urban",
+  "topicSlug": "hg-urban-challenges"
+ },
+ {
+  "question": "A smelter uses 4 tons of ore to make 1 ton of metal. Ore and metal both cost \\$1 per ton per kilometer to ship, and the mine is 100 kilometers from the market. Under Weber's least cost theory, where should the smelter locate, and what is the transport cost per ton of metal there?",
+  "options": [
+   "At the mine, for \\$400",
+   "At the market, for \\$100",
+   "At the mine, for \\$100",
+   "At the midpoint, for \\$250"
+  ],
+  "correctAnswer": 2,
+  "explanation": "At the mine, only the 1 ton of metal has to travel 100 kilometers, which costs \\$100. At the market, 4 tons of ore travel 100 kilometers, which costs \\$400. The midpoint does cost \\$250, but that is still more than locating at the mine. Because weight is lost, this is a bulk-reducing industry.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-industrialization"
+ },
+ {
+  "question": "An oil-rich state has a higher income per person than many industrialized countries, but oil makes up 85 percent of its exports and it imports most of its manufactured goods. Why does this state fit poorly into Rostow's stage of high mass consumption?",
+  "options": [
+   "Its economy depends mostly on farming for its own households.",
+   "Its income per person is too low for a consumer economy to form.",
+   "Its consumers are unable to buy any goods made in other countries.",
+   "Its high income came without a diversified industrial base."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Rostow's model assumes that a country builds wealth by passing through takeoff and the drive to maturity, which spread industry across many sectors. This state reached high incomes by selling one resource. Its consumers can afford plenty, so low income is not the issue.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-industrialization"
+ },
+ {
+  "question": "In one day, a worker in Country X can make 6 shirts or 3 radios. A worker in Country Y can make 4 shirts or 1 radio. According to comparative advantage, what should each country export to the other?",
+  "options": [
+   "Y should export both goods, and X should export neither.",
+   "X should export shirts, and Y should export radios.",
+   "X should export radios, and Y should export shirts.",
+   "X should export both goods, and Y should export neither."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Compare what each country gives up. A radio costs X 2 shirts but costs Y 4 shirts, so X has the comparative advantage in radios and Y has it in shirts. X makes more of both goods, but that is absolute advantage, and trade depends on opportunity cost.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ },
+ {
+  "question": "A phone is designed in California, uses chips made in Taiwan and South Korea, and is assembled by lower-paid workers in Vietnam. The California firm keeps most of the profit. This arrangement best illustrates",
+  "options": [
+   "a break-of-bulk point in Asia",
+   "an international division of labor",
+   "a self-sufficient national economy",
+   "import substitution by Vietnam"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Different steps are done in different countries according to skills and wages, with the highest-value work staying in the core. Import substitution would mean Vietnam was making goods for its own people to replace imports, but these phones are assembled for export.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ },
+ {
+  "question": "A government places a 60 percent tariff on imported appliances so that new domestic factories can grow. Twenty years later the factories survive, but their goods are expensive, outdated, and rarely sold abroad. Which strategy was used, and what explains the result?",
+  "options": [
+   "Import substitution; the firms were shielded from competition.",
+   "Free trade; the firms lost their customers to cheaper imported goods.",
+   "Structural adjustment; the state sold the factories to foreign firms.",
+   "Export-oriented growth; the firms had to match world prices."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Import substitution replaces foreign goods with domestic ones behind high tariffs. With little competition, firms feel less pressure to cut costs or improve. Export-oriented growth is the opposite approach, where firms have to please buyers on the world market.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ },
+ {
+  "question": "In 1960 South Korea was one of the poorer countries in the world. By the early 2000s it was a high-income exporter of cars, ships, and electronics to wealthy countries. Which claim does this history most directly challenge?",
+  "options": [
+   "Governments can play a role in a country's development.",
+   "Trade with the core keeps poorer countries from developing.",
+   "Export industries can raise incomes in developing countries.",
+   "Countries can move from farming into industry over time."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Dependency theory argues that poorer countries stay poor because of their economic ties to wealthy ones, yet South Korea grew rich largely by selling to them. The other claims all fit its history, which included rapid industrialization, export growth, and heavy government guidance.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ },
+ {
+  "question": "A fire shuts down one factory in Japan that makes a specialized computer chip. Within weeks, automobile plants in North America and Europe have to stop production. What does this case best illustrate about globalization?",
+  "options": [
+   "Countries with a comparative advantage in cars can avoid relying on imported parts",
+   "Just-in-time production protects factories by keeping large stocks of parts on hand",
+   "A spatially divided production process makes distant economies depend on one another",
+   "Break-of-bulk points are the places where a production chain is most likely to fail"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Car makers split production among many places and keep few spare parts, so a break in one link stops the rest. Just-in-time production works the opposite way from the stockpile described: it saves money by holding very little inventory, which is why the shutdown spread so fast.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ },
+ {
+  "question": "A U.S. bank moves its customer service center to Manila, in the Philippines. Which set of factors best explains this choice?",
+  "options": [
+   "Agglomeration with other U.S. banks and nearness to its customers",
+   "Tariff-free entry for its products and a location in an export processing zone",
+   "A large pool of English speakers, lower wages, and cheap digital communication",
+   "A bulk-gaining service that has to be produced close to the people who use it"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Phone and online service can be delivered from anywhere with good connections, so the bank looks for skilled, lower-cost workers who speak its customers' language. Nothing is shipped, so tariffs and bulk do not matter, and the move takes the work farther from customers, not closer.",
+  "domain": "industrialization-development",
+  "topicSlug": "hg-globalization-trade"
+ }
+]

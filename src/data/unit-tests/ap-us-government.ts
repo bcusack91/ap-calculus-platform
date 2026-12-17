@@ -1,6 +1,8 @@
 import { usGovQuestionPool } from '@/data/exit-quizzes/ap-us-government'
 import { AP_US_GOV_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-us-government-supplement'
 import type { CourseUnitTestConfig, UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-us-government.json'
 
 export const AP_US_GOV_UNITS: UnitDef[] = [
   { id: 'foundations', unitNumber: 1, name: 'Unit 1: Foundations of American Democracy', shortName: 'Foundations', description: 'Founding ideals, Constitution, federalism, and foundational documents.', topicSlugs: ['foundations'], exam_weight: '15–22%', color: 'from-blue-500 to-indigo-500', icon: '🏛️' },
@@ -16,5 +18,5 @@ export const AP_US_GOV_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP US Government',
   unitTestRoute: '/ap-us-gov-unit-tests',
   units: AP_US_GOV_UNITS,
-  pool: [...usGovQuestionPool, ...AP_US_GOV_UNIT_SUPPLEMENT],
+  pool: [...usGovQuestionPool, ...AP_US_GOV_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

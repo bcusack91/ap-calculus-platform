@@ -2798,9 +2798,9 @@ export const apStatsQuestionPool: APStatsQuestion[] = [
   },
   {
     question: 'According to the Central Limit Theorem, the sampling distribution of x̄ becomes approximately normal when:',
-    options: ['n ≥ 10', 'n ≥ 30', 'σ is known', 'The population is normal'],
+    options: ['n ≥ 10', 'n ≥ 30', 'σ is known', 'The sample is skewed'],
     correctAnswer: 1,
-    explanation: 'CLT guarantees approximate normality of x̄ when n ≥ 30 (or when the population is already normal for any n).',
+    explanation: 'The usual guideline is n ≥ 30 for any population shape. (If the population itself is normal, x̄ is normal for every n.)',
     difficulty: 'easy',
     domain: 'probability',
     topicSlug: 'sampling-distribution-sample-mean',

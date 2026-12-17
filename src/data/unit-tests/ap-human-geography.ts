@@ -1,6 +1,8 @@
 import { apHumanGeoQuestionPool } from '@/data/exit-quizzes/ap-human-geography'
 import { AP_HUMAN_GEO_UNIT_SUPPLEMENT } from '@/data/unit-tests/ap-human-geography-supplement'
 import type { CourseUnitTestConfig, UnitDef } from '@/lib/unit-tests/engine'
+import { asAdded } from '@/lib/unit-tests/extras'
+import added from '@/data/unit-tests/extra/ap-human-geography.json'
 
 export const AP_HUMAN_GEO_UNITS: UnitDef[] = [
   { id: 'thinking-geographically', unitNumber: 1, name: 'Unit 1: Thinking Geographically', shortName: 'Thinking Geographically', description: 'Maps, geographic data, scale, and spatial concepts.', topicSlugs: ['thinking-geographically'], exam_weight: '8–10%', color: 'from-blue-500 to-cyan-500', icon: '🗺️' },
@@ -18,5 +20,5 @@ export const AP_HUMAN_GEO_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseTitle: 'AP Human Geography',
   unitTestRoute: '/ap-human-geo-unit-tests',
   units: AP_HUMAN_GEO_UNITS,
-  pool: [...apHumanGeoQuestionPool, ...AP_HUMAN_GEO_UNIT_SUPPLEMENT],
+  pool: [...apHumanGeoQuestionPool, ...AP_HUMAN_GEO_UNIT_SUPPLEMENT, ...asAdded(added)],
 }

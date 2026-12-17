@@ -1,0 +1,158 @@
+[
+ {
+  "question": "The table shows how often the second member of a pair has a condition when the first member has it.\n\n| Pair | Rate |\n|---|---|\n| Identical twins raised together | 62% |\n| Identical twins raised apart | 58% |\n| Fraternal twins raised together | 21% |\n| Adoptive siblings raised together | 3% |\n\nWhich conclusion do these data best support?",
+  "options": [
+   "Growing up in the same home is the main reason siblings share the condition.",
+   "Genes fully determine whether a person develops the condition.",
+   "Shared home life adds little compared with shared genes.",
+   "Fraternal twins share fewer experiences than adoptive siblings do."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Raising identical twins apart barely lowers the rate (62% to 58%), and adoptive siblings who share a home but not genes almost never match (3%). So genes matter much more here than the shared home. The rate for identical twins is far below 100%, so genes do not fully determine the outcome.",
+  "domain": "biological-bases",
+  "topicSlug": "genetics-behavior"
+ },
+ {
+  "question": "At birth, two identical twins show almost the same pattern of gene activity. At age 50, after very different lives, one has several stress-related genes switched off that are still active in the other. Their DNA sequences still match. What does this best illustrate?",
+  "options": [
+   "Epigenetic change",
+   "Natural selection",
+   "Polygenic inheritance",
+   "A genetic mutation"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Epigenetics is about how experience changes which genes are active without changing the DNA sequence. Since the twins still have matching DNA, the difference is in gene expression. A mutation would change the sequence itself, which did not happen here.",
+  "domain": "biological-bases",
+  "topicSlug": "genetics-behavior"
+ },
+ {
+  "question": "A study of parents and their biological children finds that children in homes with many books read better. A critic says the parents may pass on both the books and genes linked to reading. Which follow-up would best address this criticism?",
+  "options": [
+   "Repeat the study with a much larger sample of biological families.",
+   "Ask the biological parents to estimate how well their children read.",
+   "Measure the reading scores of the parents as well as the children.",
+   "Test whether the number of books predicts reading in adoptive families."
+  ],
+  "correctAnswer": 3,
+  "explanation": "In adoptive families the parents provide the books but not the genes, so a link between books and reading there cannot come from shared genes. A larger sample of biological families would still mix genes and home environment. Measuring the parents adds information, but it does not separate the two influences.",
+  "domain": "biological-bases",
+  "topicSlug": "genetics-behavior"
+ },
+ {
+  "question": "A jeweler can just barely tell a 40-gram stone from a 42-gram stone by feel. According to Weber's law, which pair should she also be able to tell apart?",
+  "options": [
+   "100 grams and 102 grams",
+   "120 grams and 127 grams",
+   "200 grams and 208 grams",
+   "300 grams and 310 grams"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Her difference threshold is $\\frac{2}{40}$, or 5% of the starting weight. For 120 grams that is 6 grams, so a 7-gram difference is enough. The others fall short: 100 needs 5, 200 needs 10, and 300 needs 15. A bigger gap in grams does not help if it is a smaller proportion.",
+  "domain": "biological-bases",
+  "topicSlug": "sensation-sensory-processing"
+ },
+ {
+  "question": "After staring at a green square for a minute, Priya looks at a white wall and sees a faint red square. Why does opponent-process theory explain this better than trichromatic theory does?",
+  "options": [
+   "It says rods take over for cones once the cones are tired.",
+   "It says the retina has a separate cone type for each color.",
+   "It says red and green are paired, so tiring one lets the other rebound.",
+   "It says the brain fills in a color that it expects to see on the wall."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Opponent-process theory holds that colors are handled in opposing pairs such as red and green. Staring at green tires that response, so white light tips the balance toward red. Trichromatic theory explains how three cone types detect color, but by itself it does not say why the afterimage is the opposite color.",
+  "domain": "biological-bases",
+  "topicSlug": "sensation-sensory-processing"
+ },
+ {
+  "question": "Rosa has cared for a sick parent for three weeks. Her stress hormones are still high, and she is keeping up with work and sleep, though she has less energy to spare for new problems. According to Selye, which stage is she most likely in?",
+  "options": [
+   "Alarm",
+   "Resistance",
+   "Exhaustion",
+   "Recovery"
+  ],
+  "correctAnswer": 1,
+  "explanation": "In resistance, the body stays activated and copes with an ongoing stressor while its reserves slowly run down. Alarm is the first, short reaction when the stressor appears. Exhaustion comes later, when reserves are used up and illness becomes more likely, but Rosa is still functioning.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "In which situation would emotion-focused coping most likely be more useful than problem-focused coping?",
+  "options": [
+   "Studying for a hard exam that is two weeks away",
+   "Falling behind on bills because of overspending",
+   "Arguing with a roommate over dirty dishes",
+   "Waiting for the results of a medical test taken last week"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Emotion-focused coping helps most when you cannot change the stressor. Once the medical test is done, nothing the person does will change the result, so managing worry makes sense. The exam, the bills and the dishes can all be changed by taking action, which is problem-focused coping.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "A survey of 9,000 adults finds that those who report four or more adverse childhood experiences, such as abuse or neglect, have higher rates of heart disease. Which statement is best supported?",
+  "options": [
+   "Early adversity is associated with poorer adult health.",
+   "Early adversity directly causes heart disease in adults.",
+   "Adults with heart disease had adverse childhood experiences.",
+   "Childhood stress affects mental health but not physical health."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The survey measured two things without controlling either one, so it shows a relationship. Other factors, such as income or smoking, might explain part of it, so a claim of direct cause goes too far. A higher rate in one group also does not mean that every adult with heart disease had adverse experiences.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "Researchers randomly assign 200 adults to write each night about either things they are grateful for or neutral daily events. After ten weeks, the gratitude group reports greater well-being, and the difference is statistically significant. Which conclusion is most justified?",
+  "options": [
+   "Grateful people are born with higher levels of well-being.",
+   "The result could be due to the gratitude group being happier from the start.",
+   "Writing about gratitude raised reported well-being in this sample.",
+   "Gratitude writing will work equally well for adults in every culture."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Random assignment makes the groups similar at the start, so the writing task is the most likely reason they differ at the end. That is why a preexisting difference in happiness is not a good explanation. The study does not show that the effect holds in every culture, because only this sample was tested.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "Two years after a serious car accident, Malik still has some pain. He also says the recovery made him closer to his family, more confident in his own strength, and clearer about what matters to him. What does his experience best illustrate?",
+  "options": [
+   "Posttraumatic growth",
+   "Posttraumatic stress disorder",
+   "The alarm reaction",
+   "Tend-and-befriend response"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Posttraumatic growth is positive psychological change that comes from struggling with a very hard event, such as closer relationships and a new sense of strength. It can happen even when some suffering remains. Posttraumatic stress disorder would involve symptoms such as flashbacks, avoidance or constant alertness, which are not described.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "Before a school play, Eve and Noor have the same racing heart. Eve thinks, \"I am ready to do something exciting,\" and performs well. Noor thinks, \"I am going to embarrass myself,\" and feels sick. What best explains the difference?",
+  "options": [
+   "Eve is in the resistance stage, and Noor is in the alarm stage.",
+   "Eve has no stress response, while Noor has a strong one.",
+   "Eve uses emotion-focused coping, and Noor uses problem-focused coping.",
+   "Eve reads the arousal as eustress, and Noor reads it as distress."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Both students have the same physical arousal, so the difference is in how they interpret it. Seeing a stressor as exciting makes it eustress, which can motivate. Seeing it as a threat makes it distress. Eve does have a stress response, since her heart is racing too.",
+  "domain": "mental-physical-health",
+  "topicSlug": "emotion-stress"
+ },
+ {
+  "question": "Scores on two reading tests are normally distributed. Test A has a mean of 500 and a standard deviation of 100. Test B has a mean of 20 and a standard deviation of 4. Lila scores 640 on Test A, and Marco scores 26 on Test B. Compared with others who took the same test, who did better?",
+  "options": [
+   "Lila, because she scored 140 points above the mean",
+   "Marco, because he scored 1.5 standard deviations above the mean",
+   "Lila, because her score is a higher percentage above its mean",
+   "Neither, because scores on different tests cannot be compared"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Convert each score to standard deviations from its mean. Lila is $\\frac{640 - 500}{100} = 1.4$ above, and Marco is $\\frac{26 - 20}{4} = 1.5$ above, so Marco stands slightly higher in his group. Raw points mislead because the tests use different scales. Standard deviations are what make the two scores comparable.",
+  "domain": "science-practices",
+  "topicSlug": "history-approaches-psychology"
+ }
+]

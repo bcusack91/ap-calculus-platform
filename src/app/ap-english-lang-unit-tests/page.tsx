@@ -5,11 +5,11 @@ import { AP_ENGLISH_LANG_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-english-
 
 export const metadata: Metadata = {
   title: 'AP English Language Unit Tests | Study Mondo',
-  description: 'Take a focused unit test on any AP English Language unit. 4 variations per unit so you can retake until you master it.',
+  description: 'Take a focused unit test on any AP English Language unit. 4 versions per unit so you can retake until you master it.',
   alternates: { canonical: 'https://www.studymondo.com/ap-english-lang-unit-tests' },
   openGraph: {
     title: 'AP English Language Unit Tests',
-    description: 'Focused unit-by-unit assessments for AP English Language. 4 variations per unit.',
+    description: 'Focused unit-by-unit assessments for AP English Language. 4 versions per unit.',
     url: 'https://www.studymondo.com/ap-english-lang-unit-tests',
   },
 }

@@ -1,0 +1,275 @@
+[
+ {
+  "question": "In the early 1780s Congress proposed a small national tax on imports to pay war debts. Nearly every state agreed, but Rhode Island refused, and the plan died. Which feature of the Constitution most directly removed the obstacle that let one state block this change?",
+  "options": [
+   "Letting three-fourths of the states ratify amendments",
+   "Letting the House of Representatives impeach federal officials",
+   "Giving every state two seats and equal votes in the Senate",
+   "Creating a single President to carry out the national laws"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The tax needed an amendment to the Articles of Confederation, and amendments required every state's consent, so a single state could stop one. Article V dropped that requirement to three-fourths of the states. Equal votes in the Senate protect small states, but they do not give any one state a veto.",
+  "domain": "foundations",
+  "topicSlug": "gov-constitutional-foundations"
+ },
+ {
+  "question": "Congress passes a law giving an agency power to make certain decisions, but the law adds that either house, voting alone, may cancel any decision it dislikes. A challenge to that added provision would most likely succeed because the provision",
+  "options": [
+   "takes away the independence that Article II guarantees to every agency",
+   "changes the law without going through both houses and the President",
+   "lets Congress oversee an agency, which only the federal courts may do",
+   "gives Congress a role in lawmaking that the Constitution leaves to agencies"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Supreme Court struck down this kind of one-house veto in INS v. Chadha (1983). Canceling a legal decision has the force of law, so it must pass both chambers and go to the President. Congress is free to oversee agencies through hearings, budgets, and new statutes.",
+  "domain": "foundations",
+  "topicSlug": "gov-separation-of-powers"
+ },
+ {
+  "question": "In 2016 President Obama nominated Merrick Garland to the Supreme Court. The Senate majority declined to hold hearings or a vote, and the nomination expired. What does this episode best illustrate?",
+  "options": [
+   "The House can take over the confirmation process when the Senate is divided.",
+   "The Senate can block a nominee only when two-thirds of its members object.",
+   "The Senate can check a President's appointments by refusing to act.",
+   "The President can seat a justice without a vote after a set number of days."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Article II requires the Senate's advice and consent, but it sets no deadline and does not force a vote, so inaction can be as powerful as a rejection. Confirmation takes a simple majority, not two-thirds, and the House has no part in it.",
+  "domain": "foundations",
+  "topicSlug": "gov-separation-of-powers"
+ },
+ {
+  "question": "Students wear shirts attacking a new school policy. Over two days, the shirts set off fights in the halls, and several classes have to stop. The principal then bans the shirts. Based on Tinker v. Des Moines (1969), how would a court most likely rule?",
+  "options": [
+   "For the students, because schools may never limit any symbolic speech",
+   "For the students, because a school policy is a matter of public concern",
+   "For the school, because student opinions have no protection on campus",
+   "For the school, because the shirts led to a substantial disruption"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Tinker protects student expression unless it materially and substantially disrupts school. The armbands in that case caused no real disorder, but here there were fights and stopped classes. The ruling did not give schools a free hand, and it did not make every student protest untouchable either.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-liberties"
+ },
+ {
+  "question": "A city tows a legally parked car by mistake and sells it a week later without telling the owner or giving her any chance to object. Which constitutional claim is strongest?",
+  "options": [
+   "The city violated the Eighth Amendment because losing a car is a cruel and unusual punishment.",
+   "The city violated procedural due process by acting without notice or a hearing.",
+   "The city violated the Second Amendment because the car was seized without a proper warrant.",
+   "The city violated equal protection because it treats car owners worse than other residents."
+  ],
+  "correctAnswer": 1,
+  "explanation": "Before government takes property, procedural due process usually requires notice and a fair chance to be heard. The Eighth Amendment deals with punishment for crimes, and the owner was never charged with one. Warrants come from the Fourth Amendment, not the Second.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-liberties"
+ },
+ {
+  "question": "A state pays tuition at any private school that a family chooses, except a religious school. A family that wants to use the program at a religious school sues. Which clause would the family most likely rely on, and which clause would the state most likely cite in its defense?",
+  "options": [
+   "The family cites the Free Exercise Clause; the state cites the Establishment Clause.",
+   "The family cites the Full Faith and Credit Clause; the state cites the Commerce Clause.",
+   "The family cites the Establishment Clause; the state cites the Free Exercise Clause.",
+   "The family cites the Necessary and Proper Clause; the state cites the Supremacy Clause."
+  ],
+  "correctAnswer": 0,
+  "explanation": "The family is being denied a public benefit because its choice is religious, which is a free exercise claim. The state would say it is trying to avoid government support for religion, which is the concern of the Establishment Clause. In Carson v. Makin (2022), the Court sided with families in a case like this one.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-liberties"
+ },
+ {
+  "question": "A state agency sorts job applicants by race and says the rule makes its paperwork easier. A court reviews the rule under strict scrutiny. What must the state show for the rule to survive?",
+  "options": [
+   "A reasonable goal and a majority vote of the state legislature",
+   "A benefit to the public that is greater than the cost of the rule",
+   "A compelling interest and a rule narrowly tailored to serve it",
+   "A long tradition of using the same rule in that state's agencies"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Government classifications by race get strict scrutiny, the hardest test under the Equal Protection Clause. Easier paperwork is nowhere near a compelling interest, so the rule would fail. A merely reasonable goal is enough for ordinary laws, but not for racial classifications.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "In District A, the school board redrew attendance zones on purpose to keep Black students out of certain schools. In District B, schools are racially imbalanced because of where families live, with no proof of official action. A federal court is most likely to order a desegregation plan in",
+  "options": [
+   "neither district, because schools are controlled by the states",
+   "District B, because its segregation came from private choices",
+   "both districts, because any imbalance violates equal protection",
+   "District A, because its segregation came from official action"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Segregation caused by government action is de jure, and it violates the Equal Protection Clause even without a law that openly mentions race. Segregation that grows out of housing patterns is de facto, and courts have generally not ordered remedies unless officials helped cause it.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "In Letter from Birmingham Jail, Martin Luther King Jr. answers critics who asked why protesters had not chosen negotiation instead of sit-ins and marches. How does he explain the purpose of direct action?",
+  "options": [
+   "It creates enough tension that leaders who refused to talk must negotiate.",
+   "It lets protesters break unjust laws secretly so that they avoid punishment.",
+   "It replaces negotiation, which he says can never lead to any real change.",
+   "It gives federal judges a reason to delay the trials of jailed demonstrators."
+  ],
+  "correctAnswer": 0,
+  "explanation": "King agrees that negotiation is the goal and says nonviolent pressure is what brings a resistant community to the table. He also insists that anyone who breaks an unjust law should do it openly and accept the penalty, so secret lawbreaking is the reverse of his argument.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "When Congress banned racial discrimination in hotels and restaurants in 1964, it leaned heavily on its power to regulate interstate commerce. Why did it not rely on the Equal Protection Clause alone?",
+  "options": [
+   "That clause protects only voting rights, not access to public places.",
+   "That clause had been repealed before Congress passed the new law.",
+   "That clause applies to the national government but not to the states.",
+   "That clause limits action by the states, not by private businesses."
+  ],
+  "correctAnswer": 3,
+  "explanation": "The Fourteenth Amendment says that no state shall deny equal protection, and in 1883 the Court held that this does not reach private discrimination. The Commerce Clause let Congress regulate private businesses that serve travelers. The Court upheld that approach in Heart of Atlanta Motel v. United States (1964).",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "In Shelby County v. Holder (2013), the Supreme Court struck down the formula that decided which places needed federal approval before changing their election rules under the Voting Rights Act. What was the most direct result?",
+  "options": [
+   "The Fifteenth Amendment stopped applying to elections held by the states.",
+   "Those places could bring back literacy tests as a requirement for voting.",
+   "Those places could change voting rules without clearing them in advance.",
+   "Voters could no longer sue over racial discrimination in election rules."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Without a valid formula, no state or county was covered by the advance approval requirement known as preclearance. The ruling left the nationwide ban on discriminatory voting rules in place, so voters could still sue, but usually only after a rule was adopted. Literacy tests remained illegal.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "After Students for Fair Admissions v. Harvard (2023), a selective university wants an admissions policy that is consistent with the ruling. Which policy is most likely to be upheld?",
+  "options": [
+   "Holding a small share of seats for applicants from racial groups with low enrollment",
+   "Considering one applicant's essay about how facing discrimination built her character",
+   "Adding a fixed number of points to the score of each applicant from certain racial groups",
+   "Using race only to break ties between applicants whose records are otherwise equal"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The Court ended the use of race as a factor in admissions, but it said applicants may still write about how race affected their lives, as long as each is judged as an individual. Using race as a tiebreaker sounds modest, yet it still gives an advantage for race itself.",
+  "domain": "civil-liberties-rights",
+  "topicSlug": "gov-civil-rights"
+ },
+ {
+  "question": "Two voters both support legal same-sex marriage and oppose a ban on marijuana. Voter 1 wants a higher minimum wage and stricter rules for banks. Voter 2 wants to abolish the minimum wage and cut bank regulation. Which labels fit best?",
+  "options": [
+   "Voter 1 is libertarian, and Voter 2 is liberal.",
+   "Voter 1 is populist, and Voter 2 is conservative.",
+   "Voter 1 is liberal, and Voter 2 is libertarian.",
+   "Voter 1 is liberal, and Voter 2 is conservative."
+  ],
+  "correctAnswer": 2,
+  "explanation": "Both voters want little government control over personal choices, so their economic views separate them. Wanting government to regulate the economy is the liberal position, while wanting it out of both areas is libertarian. Voter 2 shares economic views with conservatives, but conservatives are more likely to favor laws that support traditional values.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-ideologies"
+ },
+ {
+  "question": "A study followed the same people for forty years. As they bought homes, raised children, and retired, they voted more often and cared more about property taxes. Their parents' generation had changed in the same way at the same ages. This pattern is best described as",
+  "options": [
+   "a bandwagon effect",
+   "a generational effect",
+   "a period effect",
+   "a life-cycle effect"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Life-cycle effects come from moving through stages such as homeownership and retirement, so each generation shows them at similar ages. A generational effect would set one age group apart for life because of events in its youth. Here two generations changed in the same way.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-ideologies"
+ },
+ {
+  "question": "During a period of high inflation, the Federal Reserve raises interest rates while Congress debates a bill to cut federal spending. Which statement describes both actions correctly?",
+  "options": [
+   "The Fed's action is monetary, Congress's is fiscal, and both would slow demand.",
+   "The Fed's action is fiscal, Congress's is monetary, and both would slow demand.",
+   "The Fed's action is monetary, Congress's is fiscal, and both would boost demand.",
+   "The Fed's action is fiscal, Congress's is monetary, and both would boost demand."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Monetary policy works through interest rates and the money supply, and the Federal Reserve runs it. Fiscal policy is taxing and spending by Congress and the President. Costlier borrowing and lower government spending both reduce demand, which is the usual way to bring inflation down.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-ideologies"
+ },
+ {
+  "question": "A random poll of 1,000 adults has a margin of error of plus or minus 3 points. The report says that 52 percent of the 90 respondents under age 25 support a tax plan and concludes that most young adults favor it. What is the best criticism?",
+  "options": [
+   "The poll should have let people volunteer so more young adults would answer.",
+   "The margin of error for the 90 young adults is much larger than 3 points.",
+   "The margin of error for the 90 young adults is much smaller than 3 points.",
+   "The poll of 1,000 adults is too small to say anything about the country."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The 3-point margin describes the full sample. A group of 90 has a margin of roughly 10 points, so 52 percent could easily mean less than half. A random sample of about 1,000 is standard for national polls, and letting people volunteer would make the poll worse.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ },
+ {
+  "question": "Before a vote on a controversial ballot measure, polls by live telephone callers show 41 percent support, while anonymous online polls with similar samples show 50 percent. The measure then receives 50 percent of the vote. Which explanation fits best?",
+  "options": [
+   "The telephone callers reached only voters with strong opinions.",
+   "Some people hid an unpopular opinion from a live caller.",
+   "The online polls pushed people toward the measure with loaded wording.",
+   "The two sets of polls differed by less than their margins of error."
+  ],
+  "correctAnswer": 1,
+  "explanation": "This is social desirability bias: people sometimes give an interviewer the answer they think sounds acceptable. The anonymous polls matched the real result, so there is no sign that they were slanted. A 9-point gap is larger than the usual margin of error for polls like these.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ },
+ {
+  "question": "In the last week before an election, five well-run polls put a candidate at 44, 45, 45, 46, and 53 percent. How should a careful analyst treat the 53 percent result?",
+  "options": [
+   "As proof that the candidate gained about 8 points of support in a few days",
+   "As evidence that the other four polls asked their questions in a biased way",
+   "As the most accurate number, because it differs most from the other four results",
+   "As a likely outlier that should be read alongside the average of the polls"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Random sampling means that an occasional poll will miss by a lot, so one result far from the others deserves caution. Averaging several good polls gives a steadier estimate. A sudden 8-point surge would show up in the other polls taken that week.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ },
+ {
+  "question": "A pollster surveys a state by calling only landline telephones. Which group's views will most likely be underrepresented?",
+  "options": [
+   "Adults under 35",
+   "Married couples over 60",
+   "Retired homeowners",
+   "Residents of rural towns"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Most younger adults have only a cell phone, so a landline list misses many of them. Older people and homeowners are more likely to keep a landline, so they would be overrepresented. This is a coverage problem, and calling more landlines would not fix it.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ },
+ {
+  "question": "After several polls show one candidate pulling ahead in a crowded primary, donations to her campaign jump and many undecided voters say they will back her because she looks like a winner. This is best described as",
+  "options": [
+   "a social desirability effect",
+   "a generational effect",
+   "a bandwagon effect",
+   "a house effect"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A bandwagon effect happens when people support a candidate because she appears to be winning, so polls can influence opinion as well as measure it. A house effect is a pollster's consistent lean toward one party, which is a feature of the poll and not a reaction to it.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ },
+ {
+  "question": "A poll shows a candidate ahead by 5 points among all registered voters but behind by 2 points among likely voters. Which conclusion is best supported?",
+  "options": [
+   "Her supporters are more likely to be registered than her opponent's are.",
+   "The race has shifted 7 points toward her opponent since the poll began.",
+   "The sample of likely voters must have been chosen from the wrong state.",
+   "Her supporters are less likely to turn out than her opponent's supporters."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Both numbers come from the same poll, so the gap shows who is expected to vote, not a change over time. When the group is narrowed to people likely to vote, she loses ground, which means that more of her support comes from people who may stay home.",
+  "domain": "political-ideology",
+  "topicSlug": "gov-public-opinion"
+ }
+]

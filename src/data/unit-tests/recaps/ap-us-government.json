@@ -1,0 +1,273 @@
+{
+ "gov-constitutional-foundations": {
+  "title": "The Constitution and its founding documents",
+  "lessons": [
+   "gov-constitutional-foundations",
+   "gov-federalism",
+   "gov-separation-of-powers"
+  ],
+  "points": [
+   "**Declaration:** natural rights, social contract, consent of the governed.",
+   "**Articles:** Congress could not tax or regulate trade among the states, and amendments needed every state.",
+   "**Federalist No. 10:** a large republic controls factions. **No. 51:** separated branches check each other, and dividing power between two levels adds \"double security.\" **Brutus No. 1:** a strong national government will swallow the states.",
+   "**Amendments:** two-thirds of both houses propose, and three-fourths of the states ratify. The President has no role.",
+   "Meaning also changes through court rulings. **Marbury** set up judicial review."
+  ],
+  "example": {
+   "problem": "A proposed amendment wins 70 votes in the Senate and 295 in the House, and 36 states ratify it. Does it become part of the Constitution?",
+   "solution": "Proposal needs two-thirds: 67 of 100 senators and 290 of 435 representatives. It clears both. Ratification needs three-fourths of 50 states, which is 37.5, so 38 states. Only 36 have ratified, so it is not yet part of the Constitution."
+  },
+  "watchOut": "Mixing up the two fractions. Two-thirds proposes and three-fourths ratifies."
+ },
+ "gov-federalism": {
+  "title": "Federalism and the division of powers",
+  "lessons": [
+   "gov-federalism",
+   "gov-constitutional-foundations"
+  ],
+  "points": [
+   "**Enumerated** powers are listed for Congress. **Implied** powers come from the Necessary and Proper Clause. **Reserved** powers belong to the states (10th Amendment). **Concurrent** powers are shared.",
+   "**McCulloch** expanded national power, and **Lopez** limited the Commerce Clause.",
+   "**Categorical grants** have strict rules, **block grants** give states flexibility, and **unfunded mandates** give orders without money.",
+   "**Full Faith and Credit:** states honor each other's records and judgments. **Privileges and Immunities:** states cannot discriminate unfairly against out-of-state residents. **Supremacy:** valid federal law wins."
+  ],
+  "example": {
+   "problem": "Congress replaces a grant that paid only for school computers with a lump sum that states may spend on any education need. What type of grant was it, what is it now, and who gained power?",
+   "solution": "Money limited to one purpose is a categorical grant. A lump sum for a broad area is a block grant. States now decide how to spend it, so power shifted toward them. Moving authority from the national government to the states like this is called devolution."
+  },
+  "watchOut": "Thinking Congress must use a direct order to influence states. It often attaches conditions to money instead, and the Court generally allows that."
+ },
+ "gov-separation-of-powers": {
+  "title": "Separation of powers and checks and balances",
+  "lessons": [
+   "gov-separation-of-powers",
+   "gov-constitutional-foundations",
+   "gov-congress"
+  ],
+  "points": [
+   "Congress makes law, the President carries it out, and the courts interpret it. The branches are separate but share powers.",
+   "**Vetoes:** a two-thirds vote in **each** house overrides. If Congress adjourns within ten days and the President does not sign, the bill dies by pocket veto.",
+   "**Impeachment:** the House charges by majority, and the Senate removes by two-thirds.",
+   "**War Powers Resolution:** notify Congress within 48 hours and withdraw in 60 to 90 days without approval.",
+   "**Federalist No. 51:** \"Ambition must be made to counteract ambition.\" Checks are strongest when different parties control the branches."
+  ],
+  "example": {
+   "problem": "The President vetoes a bill. The House votes 300 to 135 to override, and the Senate votes 66 to 34. Is the bill law?",
+   "solution": "The House needs two-thirds of 435, which is 290, and it has 300. The Senate needs two-thirds of 100, which is 67, and it has only 66. Both houses must reach two-thirds, so the override fails and the veto stands."
+  },
+  "watchOut": "Saying impeachment removes an official. Impeachment is only the House's charge. Removal takes a two-thirds vote to convict in the Senate."
+ },
+ "gov-congress": {
+  "title": "How Congress works",
+  "lessons": [
+   "gov-congress",
+   "gov-separation-of-powers"
+  ],
+  "points": [
+   "**House only:** starts revenue bills and impeaches. **Senate only:** confirms nominees, approves treaties, and tries impeachments.",
+   "The **House Rules Committee** sets debate terms. A **discharge petition** forces a bill out of committee. Ending a Senate filibuster takes 60 votes (**cloture**). A **conference committee** merges two versions.",
+   "A program needs both an **authorization** and an **appropriation**. Growing mandatory spending squeezes discretionary spending.",
+   "**Trustees** use their own judgment, **delegates** follow voters, and **politicos** mix the two.",
+   "**Baker v. Carr** let courts hear districting cases. **Shaw v. Reno** limited race-based districts."
+  ],
+  "example": {
+   "problem": "A House committee chair refuses to bring up a popular bill. A similar bill has passed the Senate with different wording. What two steps could lead to one final bill?",
+   "solution": "First, 218 House members can sign a discharge petition to bring the bill to the floor, and the House can then pass it. Second, because the House and Senate versions differ, a conference committee can write a single compromise text. Both chambers then vote on that text before it goes to the President."
+  },
+  "watchOut": "Putting the Rules Committee in the Senate. Only the House uses one to limit debate. The Senate's tools are holds, filibusters, and cloture."
+ },
+ "gov-presidency": {
+  "title": "Presidential powers and limits",
+  "lessons": [
+   "gov-presidency",
+   "gov-separation-of-powers",
+   "gov-bureaucracy"
+  ],
+  "points": [
+   "**Formal powers** are in Article II: commander in chief, veto, pardons, appointments, treaties with Senate approval.",
+   "**Informal powers** grew through practice: executive orders, executive agreements, signing statements, bargaining, and **going public**.",
+   "**Executive orders** have legal force, but a later President can revoke them and courts can strike them down.",
+   "**Executive agreements** avoid the Senate, unlike treaties, which need two-thirds of it.",
+   "**Federalist No. 70** defends a single, energetic executive who can be held accountable. The **22nd Amendment** sets a two-term limit."
+  ],
+  "example": {
+   "problem": "A President wants a climate deal with another country, but only 55 senators support it. What happens if she submits it as a treaty, and what could she do instead? What is the risk?",
+   "solution": "A treaty needs two-thirds of the Senate, or 67 votes if all members vote, so 55 is not enough. She could sign an executive agreement, which needs no Senate vote. The risk is that it is easier to undo, because a later President can withdraw from it without asking the Senate."
+  },
+  "watchOut": "Calling executive orders a formal power. They are widely used, but the Constitution never names them, so the exam treats them as informal."
+ },
+ "gov-judiciary": {
+  "title": "The federal courts and judicial review",
+  "lessons": [
+   "gov-judiciary",
+   "gov-separation-of-powers"
+  ],
+  "points": [
+   "**Federalist No. 78:** courts have neither force nor will, only judgment, so they are the least dangerous branch. Life tenure keeps judges independent.",
+   "**Marbury v. Madison** established judicial review.",
+   "Four justices can agree to hear a case (**rule of four**). Denying certiorari leaves the lower ruling in place but does not endorse it.",
+   "**Opinions:** majority is the ruling, concurring agrees for other reasons, dissenting disagrees.",
+   "**Stare decisis** means following precedent, though new justices may overturn it. Other checks: appointments, amendments, limits on jurisdiction, and reliance on the President for enforcement."
+  ],
+  "example": {
+   "problem": "The Court votes 5 to 4 to strike down a law. One of the five agrees with the result but not the reasoning. What will that justice likely write, and could Congress reverse the ruling with a new statute?",
+   "solution": "The justice will likely write a concurring opinion, because she agrees with the outcome for different reasons. If the ruling interprets the Constitution, an ordinary statute cannot reverse it. That would take a constitutional amendment or a later Court decision. A ruling that only interprets a statute could be changed by a new law."
+  },
+  "watchOut": "Reading a denial of certiorari as agreement with the lower court. It means only that the Court chose not to hear the case."
+ },
+ "gov-bureaucracy": {
+  "title": "The federal bureaucracy and who controls it",
+  "lessons": [
+   "gov-bureaucracy",
+   "gov-presidency",
+   "gov-congress"
+  ],
+  "points": [
+   "Agencies use **discretion** and **rulemaking** authority that Congress delegates. New rules usually need public notice and comment.",
+   "The **Pendleton Act** replaced patronage with merit hiring. The **Hatch Act** limits political activity by federal workers.",
+   "**Iron triangle:** a committee, an agency, and an interest group in a stable partnership. **Issue network:** a looser, shifting set of players.",
+   "**Checks:** Congress uses hearings and funding, the President appoints leaders and gives direction, and courts strike down rules that go beyond the law.",
+   "**Types:** Cabinet departments, independent agencies, regulatory commissions, government corporations."
+  ],
+  "example": {
+   "problem": "Congress tells an agency to set \"safe\" limits for a chemical. The agency picks a number, takes public comments, and issues the rule. A company says the law never covered this chemical. Which steps show discretion, and who can check the agency?",
+   "solution": "Choosing the exact number is discretion, because the law said only \"safe.\" Turning it into a binding rule after public comment is rulemaking. The company can sue, and a court can strike the rule down if the agency went beyond the statute. Congress can also hold hearings, cut funds, or rewrite the law."
+  },
+  "watchOut": "Thinking agencies make rules entirely on their own. Their power comes from a law Congress passed, so look for that law first."
+ },
+ "gov-civil-liberties": {
+  "title": "Civil liberties and the Bill of Rights",
+  "lessons": [
+   "gov-civil-liberties",
+   "gov-judiciary",
+   "gov-civil-rights"
+  ],
+  "points": [
+   "**Liberties** protect people from government. **Selective incorporation** applies most of the Bill of Rights to the states through the 14th Amendment's Due Process Clause.",
+   "**Religion:** Engel bars school-sponsored prayer, and Yoder exempted Amish teens from high school.",
+   "**Speech and press:** Schenck used clear and present danger, Tinker protects nondisruptive student expression, and New York Times v. United States sets a heavy burden on prior restraint.",
+   "**Other required cases:** Gideon (right to a lawyer) and McDonald (Second Amendment).",
+   "**Accused persons:** 4th searches, 5th self-incrimination and double jeopardy, 6th counsel, 8th punishment."
+  ],
+  "example": {
+   "problem": "A city orders a newspaper not to print a story about a police report because it would embarrass the mayor. Which protection applies, how did it come to limit a city, and who is likely to win?",
+   "solution": "Stopping a story before it is printed is prior restraint, which the First Amendment's press clause strongly disfavors. That clause limits cities and states through the 14th Amendment, by selective incorporation. New York Times v. United States puts a heavy burden on the government, and embarrassment does not come close, so the newspaper should win."
+  },
+  "watchOut": "Forgetting that the Bill of Rights limits government, not private companies. A social media site that deletes a post is not violating the First Amendment."
+ },
+ "gov-civil-rights": {
+  "title": "Civil rights and equal protection",
+  "lessons": [
+   "gov-civil-rights",
+   "gov-civil-liberties"
+  ],
+  "points": [
+   "**Rights** claims ask government to protect groups from unequal treatment. The base is the 14th Amendment's **Equal Protection Clause**.",
+   "**Brown** (1954) ended \"separate but equal\" in public schools. \"All deliberate speed\" allowed years of delay.",
+   "**Civil Rights Act of 1964:** bans discrimination in public accommodations and jobs. **Voting Rights Act of 1965:** targets barriers to voting. **Title IX:** bans sex discrimination in federally funded education.",
+   "**Letter from Birmingham Jail** defends nonviolent direct action and rejects waiting.",
+   "**De jure** segregation comes from law or official action, **de facto** from housing patterns and choices."
+  ],
+  "example": {
+   "problem": "A private hotel turns away guests because of their race, and a public university gives women's teams far less money. Which law most directly covers each case?",
+   "solution": "The hotel is a private business open to the public, so Title II of the Civil Rights Act of 1964 covers it. The Equal Protection Clause alone limits only government. The university gets federal funds and treats students differently by sex, so Title IX applies."
+  },
+  "watchOut": "Using the Equal Protection Clause against a private business. It limits states. Laws such as the Civil Rights Act reach private employers, hotels, and restaurants."
+ },
+ "gov-ideologies": {
+  "title": "Political ideologies and economic policy",
+  "lessons": [
+   "gov-political-ideology",
+   "gov-public-opinion"
+  ],
+  "points": [
+   "**Liberals** favor more government in the economy and less in personal choices. **Conservatives** favor free markets and traditional values. **Libertarians** want little government in either. **Populists** speak for ordinary people against elites.",
+   "**Socialization:** family is the strongest influence. A **generational** effect marks one age group for life, a **life-cycle** effect comes with aging, and a **period** effect touches everyone.",
+   "**Keynesian** policy raises spending in a recession. **Supply-side** cuts taxes to spur investment.",
+   "**Fiscal** policy is taxing and spending. **Monetary** policy is run by the Federal Reserve.",
+   "**Affective polarization** is dislike of the other party."
+  ],
+  "example": {
+   "problem": "One adviser wants to cut top tax rates so that businesses invest more. Another wants to spend more on roads during a recession so that people have money to spend. Name each theory, and say whether these are fiscal or monetary policies.",
+   "solution": "Cutting top rates to encourage investment is supply-side economics. Raising government spending in a recession to boost demand is Keynesian economics. Both use taxes or spending, which Congress and the President control, so both are fiscal policy. Monetary policy would mean the Federal Reserve changing interest rates."
+  },
+  "watchOut": "Calling anyone who wants lower taxes a conservative. Check social issues too. A voter who also wants fewer laws on personal behavior is libertarian."
+ },
+ "gov-public-opinion": {
+  "title": "Public opinion and reading polls",
+  "lessons": [
+   "gov-public-opinion",
+   "gov-political-ideology"
+  ],
+  "points": [
+   "A good poll uses **random sampling** (equal chance of selection), neutral wording, and a large enough sample, often about 1,000 people.",
+   "**Margin of error** covers random sampling error only. If two candidates are within it, the race is too close to call. Bigger samples shrink it, but they do not fix bad wording or a biased sample.",
+   "**Types:** benchmark (starting point), tracking (change over time), exit (as voters leave), push (persuasion disguised as a poll).",
+   "**Agenda setting** shapes what people think about. **Framing** shapes how they see it.",
+   "Strong opinions held by an organized minority can beat a mild majority."
+  ],
+  "example": {
+   "problem": "A poll of 1,000 randomly chosen voters shows Lopez at 49 percent and Reed at 45 percent, with a margin of error of plus or minus 3 points. Can you say that Lopez is ahead?",
+   "solution": "Apply the margin to each number. Lopez could be anywhere from 46 to 52, and Reed from 42 to 48. The ranges overlap, so Reed could be tied or slightly ahead. Lopez may well be leading, but the poll does not prove it, so call the race close."
+  },
+  "watchOut": "Believing that a huge sample must be accurate. The 1936 Literary Digest poll had over 2 million responses and still failed, because its sample was biased."
+ },
+ "gov-voting-elections": {
+  "title": "Voting, elections, and campaign finance",
+  "lessons": [
+   "gov-voting-elections",
+   "gov-parties-interest-groups"
+  ],
+  "points": [
+   "**Suffrage amendments:** 15th (race), 19th (sex), 24th (no poll tax in federal elections), 26th (age 18).",
+   "**Turnout** is higher in presidential years and among older, more educated voters. **Closed primaries** are only for registered party members.",
+   "**Retrospective** voting judges the past, **prospective** voting looks at promises.",
+   "**Electoral College:** 270 of 538 wins. Winner-take-all rules focus campaigns on competitive states.",
+   "**Money:** BCRA banned soft money to national parties. Buckley protected spending and allowed limits on contributions. Citizens United allowed unlimited independent spending by corporations and unions."
+  ],
+  "example": {
+   "problem": "A corporation wants to help a Senate candidate. Under current law, can it give money directly to her campaign, and can it pay for its own ad supporting her?",
+   "solution": "It cannot give corporate money directly to a federal candidate's campaign, because that ban still stands. It can pay for its own ad, because Citizens United protects independent spending by corporations. The key condition is independence: the corporation may not coordinate the ad with her campaign."
+  },
+  "watchOut": "Saying Citizens United allowed unlimited donations to candidates. It allowed unlimited independent spending. Limits on direct contributions are still in place."
+ },
+ "gov-parties-interest-groups": {
+  "title": "Political parties and interest groups",
+  "lessons": [
+   "gov-parties-interest-groups",
+   "gov-voting-elections",
+   "gov-congress"
+  ],
+  "points": [
+   "**Parties** nominate candidates and run government. **Interest groups** try to influence policy but do not nominate candidates.",
+   "Single-member districts won by a plurality favor **two parties**. Third parties mostly push new issues into the debate.",
+   "**Influence:** direct lobbying, grassroots pressure, lawsuits and amicus briefs, electioneering, comments on proposed rules.",
+   "**Free riders** benefit without joining, so groups offer selective benefits such as discounts.",
+   "**Pluralism:** many groups compete and balance. **Elite theory:** the wealthy dominate. **Realignment** builds a lasting new coalition. **Dealignment** means voters leave both parties."
+  ],
+  "example": {
+   "problem": "A group for cyclists wins a new bike lane that everyone can use. Few cyclists pay dues. What problem does the group face, and how could it respond?",
+   "solution": "Everyone gets the bike lane whether or not they pay, so many people have no reason to join. This is the free-rider problem. The group could offer selective benefits available only to members, such as insurance, repair discounts, or a magazine."
+  },
+  "watchOut": "Mixing up realignment and dealignment. In realignment, voters move to a different party. In dealignment, they stop identifying with any party."
+ },
+ "gov-media-technology": {
+  "title": "The media and technology in politics",
+  "lessons": [
+   "gov-media-technology",
+   "gov-public-opinion"
+  ],
+  "points": [
+   "**Roles:** a **gatekeeper** chooses which stories run, a **watchdog** exposes wrongdoing, and a **scorekeeper** tracks who is winning (horse-race coverage).",
+   "**Agenda setting** influences what people think about. **Framing** influences how they see it.",
+   "**Selective exposure** and **echo chambers:** people choose or are shown news that fits their views, which reinforces them.",
+   "Cable and the internet brought constant, often partisan coverage. Fewer owners can mean fewer viewpoints.",
+   "Television shaped campaigns from 1960 on, and the internet from 2008. Defamation is not fully protected speech, even online."
+  ],
+  "example": {
+   "problem": "One network covers a protest as a fight for free speech, and another covers the same protest as a traffic and safety problem. A third never mentions it. Name the media role or effect in each case.",
+   "solution": "The two networks picked different angles on the same event, which is framing. The third decided that the story would not air at all, which is gatekeeping. If all three had covered it every night and the public came to see it as a top issue, that would be agenda setting."
+  },
+  "watchOut": "Mixing up agenda setting and framing. Agenda setting is which topics get attention. Framing is the angle used for a topic."
+ }
+}

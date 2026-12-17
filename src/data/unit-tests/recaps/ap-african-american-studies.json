@@ -1,0 +1,271 @@
+{
+ "aas-african-kingdoms": {
+  "title": "African kingdoms and trade",
+  "lessons": [
+   "aas-african-kingdoms",
+   "aas-transatlantic-slave-trade"
+  ],
+  "points": [
+   "Ghana grew rich by taxing gold and salt crossing the Sahara. Sundiata founded Mali after the Battle of Kirina, and Mansa Musa's 1324 pilgrimage made its gold famous.",
+   "Songhai took Timbuktu under Sunni Ali, was organized by Askia Muhammad, and fell to Morocco at Tondibi in 1591.",
+   "Swahili port cities and Great Zimbabwe were tied to Indian Ocean trade.",
+   "Kush ruled Egypt in the 700s BCE. Aksum minted coins and adopted Christianity. Benin's brass plaques recorded its kings.",
+   "Kongo's King Afonso I, a Catholic, protested Portuguese slave raiding."
+  ],
+  "example": {
+   "problem": "A source describes Muslim merchants, coral-stone houses, and a Bantu language full of Arabic words. Which region is it describing, and how do you know?",
+   "solution": "Start with the language: a Bantu language with Arabic words is Swahili. Muslim merchants fit Indian Ocean trade. Coral stone points to the coast. Together they describe the **Swahili city-states of East Africa**, such as Kilwa, and not Mali, which was inland and traded across the Sahara."
+  },
+  "watchOut": "Mixing up the three Sahel empires. Remember the order Ghana, Mali, Songhai, and tie each to a name: Ghana to taxing trade, Mali to Mansa Musa, Songhai to Askia Muhammad."
+ },
+ "aas-origins-diaspora": {
+  "title": "The African diaspora and its cultures",
+  "lessons": [
+   "aas-african-kingdoms",
+   "aas-transatlantic-slave-trade",
+   "aas-resistance-abolition"
+  ],
+  "points": [
+   "The African diaspora is the spread of African-descended people across the Atlantic world and their lasting ties to Africa.",
+   "Cultural retention keeps an African practice going, such as call and response. Creolization blends traditions into something new, such as Gullah.",
+   "Maroons escaped slavery and formed free communities. Nanny led Jamaica's Windward Maroons, and Britain signed treaties with maroons in 1739.",
+   "Captives were sold in Portugal by the 1440s, long before 1619 in Virginia.",
+   "Wheatley, Equiano, and Cugoano used writing to argue against slavery and racist claims."
+  ],
+  "example": {
+   "problem": "Enslaved musicians in the Americas built banjos modeled on West African stringed instruments. Over time they combined them with European tunes. Where is the retention, and where is the creolization?",
+   "solution": "Retention is what was carried over: the instrument's West African design and playing style. Creolization is the new mixture: that instrument joined with European tunes to make a new kind of music. One object can show **both**, so name the part you mean."
+  },
+  "watchOut": "Treating 1619 as the start of the Atlantic slave trade. It marks the arrival of Africans in English Virginia. Portugal and Spain had been trading captives for well over a century by then."
+ },
+ "aas-transatlantic-slave-trade": {
+  "title": "The transatlantic slave trade",
+  "lessons": [
+   "aas-transatlantic-slave-trade",
+   "aas-african-kingdoms"
+  ],
+  "points": [
+   "About 12.5 million Africans were forced onto ships and about 10.7 million survived. Most went to the Caribbean and Brazil, and only about 388,000 to mainland North America.",
+   "Goods went to Africa, captives to the Americas, and sugar and other crops to Europe.",
+   "Some African rulers sold captives, some set limits, and some fought back, such as Queen Njinga.",
+   "The Zong case and the Brookes diagram helped abolitionists reach the British public.",
+   "Britain banned its trade in 1807 and the United States in 1808, but illegal voyages to Brazil and Cuba continued."
+  ],
+  "example": {
+   "problem": "About 388,000 captives landed in mainland North America out of 10.7 million survivors. What share is that, and what does it suggest?",
+   "solution": "Divide: $388{,}000 / 10{,}700{,}000 \\approx 0.036$, or about **3.6%**. The trade centered on the sugar colonies of the Caribbean and Brazil. The later growth of slavery in the United States came mainly from births, since laws made the children of enslaved women enslaved."
+  },
+  "watchOut": "Saying the trade ended in 1808. Only legal imports to the United States ended. Smuggling went on, and the domestic trade inside the United States grew."
+ },
+ "aas-slavery-in-america": {
+  "title": "Slavery in colonial and antebellum America",
+  "lessons": [
+   "aas-slavery-in-america",
+   "aas-resistance-abolition"
+  ],
+  "points": [
+   "Indentured servants worked for a fixed term. Chattel slavery made people property for life.",
+   "Massachusetts legalized slavery in 1641. Virginia's 1662 law made it pass from mother to child, and its 1705 codes built a full system based on race.",
+   "The cotton gin (1793) made cotton so profitable that demand for enslaved labor soared.",
+   "After the 1808 import ban, the domestic trade moved people from the Upper South to the cotton states.",
+   "Douglass, Jacobs, and Northup wrote accounts that exposed slavery to northern readers."
+  ],
+  "example": {
+   "problem": "A law from the 1700s fines anyone who teaches enslaved people to write. What can a historian learn from it besides what was banned?",
+   "solution": "Ask why the law was needed. Lawmakers rarely ban what nobody does, so some enslaved people were **learning to write**. The fine also shows that enslavers feared literacy, since a person who could write could forge a travel pass or pass along news. The law is evidence of control and of resistance."
+  },
+  "watchOut": "Thinking the cotton gin reduced slavery because it was a machine. It sped up cleaning cotton, not picking it, so planters wanted more land and more enslaved workers."
+ },
+ "aas-resistance-abolition": {
+  "title": "Resistance and abolition",
+  "lessons": [
+   "aas-resistance-abolition",
+   "aas-slavery-in-america"
+  ],
+  "points": [
+   "Everyday resistance included slowing work, breaking tools, and learning to read. Armed revolts included Stono (1739) and Nat Turner's (1831). Harsher laws followed both revolts.",
+   "The Haitian Revolution (1791 to 1804) ended slavery there and founded a free Black nation, which terrified enslavers.",
+   "Garrison relied on moral persuasion and rejected politics. Douglass came to see the Constitution as an antislavery tool.",
+   "The Fugitive Slave Act of 1850 pushed many northerners toward abolition.",
+   "The Emancipation Proclamation freed people in Confederate-held areas and opened the Union army to Black men."
+  ],
+  "example": {
+   "problem": "An abolitionist writes in 1850 that voting under the Constitution only supports slaveholders, so reformers should change hearts instead. Is the writer closer to Garrison or to Douglass after his break with Garrison?",
+   "solution": "Look for two clues. The writer rejects voting and calls the Constitution proslavery. The writer also trusts moral persuasion. Both are Garrison's positions. After his break, Douglass argued that the Constitution could be used against slavery through politics. The writer is closer to **Garrison**."
+  },
+  "watchOut": "Saying the Emancipation Proclamation ended all slavery. It did not cover loyal border states such as Kentucky. The Thirteenth Amendment ended slavery nationwide in 1865."
+ },
+ "aas-freedom-enslavement": {
+  "title": "Free Black communities and the law before 1865",
+  "lessons": [
+   "aas-resistance-abolition",
+   "aas-slavery-in-america"
+  ],
+  "points": [
+   "Manumission freed one person at a time. Gradual abolition laws, such as Pennsylvania's in 1780, freed children born later, and only after years of service.",
+   "Free Black people built their own institutions: the Free African Society (1787), the AME Church (1816), Prince Hall's lodge, and the convention movement (1830).",
+   "Most free Black leaders rejected the American Colonization Society's plan to send them to Africa. David Walker argued that Black labor had built America.",
+   "The Fugitive Slave Act (1850) put free people at risk.",
+   "Dred Scott (1857) said Black Americans could not be citizens."
+  ],
+  "example": {
+   "problem": "A law passed in 1784 says children born to enslaved mothers after March 1 will be free at age 25. A woman enslaved there is 20 when it passes, and she has a baby in June. Who becomes free, and when?",
+   "solution": "Check each birth date. The mother was born before the law, so it **does not free her** at all. Her baby was born after March 1, so the child becomes free at 25, in **1809**. Gradual abolition could leave people enslaved for decades after the law passed."
+  },
+  "watchOut": "Confusing abolition with colonization. Abolition meant ending slavery. The American Colonization Society wanted free Black people to leave the country, and many Black leaders opposed it."
+ },
+ "aas-reconstruction-jim-crow": {
+  "title": "Reconstruction and the rise of Jim Crow",
+  "lessons": [
+   "aas-reconstruction-jim-crow",
+   "aas-great-migration-harlem"
+  ],
+  "points": [
+   "The Thirteenth Amendment ended slavery, the Fourteenth defined citizenship and equal protection, and the Fifteenth barred denying the vote because of race.",
+   "The Freedmen's Bureau ran schools and oversaw labor contracts. Sherman's land grants were reversed, so many freedpeople turned to sharecropping.",
+   "Federal troops left after the Compromise of 1877. Poll taxes, literacy tests, and grandfather clauses then cut Black voting.",
+   "Plessy v. Ferguson (1896) allowed \"separate but equal\" segregation.",
+   "Washington urged economic progress first, Du Bois demanded equal rights, and Ida B. Wells exposed lynching."
+  ],
+  "example": {
+   "problem": "A southern county in 1902 charges every voter a poll tax and makes each one read a passage chosen by the clerk. The rules never mention race. Why did Black voting collapse anyway?",
+   "solution": "The Fifteenth Amendment bars denying the vote because of race, so the rules avoid the word. The effect came from how they worked: many Black families were poor, and white clerks chose hard passages for Black voters and easy ones for others. **Neutral wording hid a racial purpose.**"
+  },
+  "watchOut": "Mixing up the three amendments. Use the order free, citizens, vote: the Thirteenth, Fourteenth, and Fifteenth."
+ },
+ "aas-great-migration-harlem": {
+  "title": "The Great Migration and the Harlem Renaissance",
+  "lessons": [
+   "aas-great-migration-harlem",
+   "aas-reconstruction-jim-crow"
+  ],
+  "points": [
+   "Push factors drove people out of the South: lynching, debt from sharecropping, lost voting rights, and the boll weevil. Pull factors drew them north: wartime factory jobs and the vote.",
+   "The Chicago Defender, carried south by Pullman porters, spread the word.",
+   "White mobs attacked Black communities in East St. Louis (1917), the Red Summer (1919), and Tulsa (1921).",
+   "Garvey's UNIA promoted racial pride and Black-owned business.",
+   "Locke's \"New Negro,\" Hughes, and Hurston presented Black life on its own terms. The Depression cut off much of the support."
+  ],
+  "example": {
+   "problem": "A 1917 letter says: \"They pay well at the mill in Pittsburgh, and nobody here will let me vote.\" (This letter was written for practice.) Sort its reasons into push and pull.",
+   "solution": "Ask which place each reason describes. Good pay describes the destination, so it is a **pull** factor. Not being able to vote describes the place the writer wants to leave, so it is a **push** factor. Many migrants had both kinds of reasons."
+  },
+  "watchOut": "Calling any bad condition in the South a pull factor. Push factors describe the place people leave. Pull factors describe the place they are going."
+ },
+ "aas-wwi-wwii-era": {
+  "title": "African Americans and the two world wars",
+  "lessons": [
+   "aas-wwi-wwii-era",
+   "aas-great-migration-harlem"
+  ],
+  "points": [
+   "In World War I the Harlem Hellfighters (369th Infantry) spent 191 days in combat under French command.",
+   "A. Philip Randolph founded the Brotherhood of Sleeping Car Porters (1925). His threat of a march on Washington won Executive Order 8802 (1941), which banned bias in defense jobs.",
+   "The Double V campaign sought victory over fascism abroad and racism at home.",
+   "The Tuskegee Airmen's record disproved racist claims about Black pilots.",
+   "Smith v. Allwright (1944) struck down the white primary. Executive Order 9981 (1948) began desegregating the military."
+  ],
+  "example": {
+   "problem": "A student writes, \"Roosevelt ended segregation in the army in 1941 because of the Double V campaign.\" Fix the errors.",
+   "solution": "Check each part. Roosevelt's 1941 order was 8802, and it covered **defense jobs**, not the army. The pressure came from **Randolph's planned march**, since the Double V campaign began in 1942. Truman's Executive Order 9981 in **1948** began desegregating the armed forces."
+  },
+  "watchOut": "Swapping the two orders. 8802 came before 9981: Roosevelt and defense jobs in 1941, then Truman and the armed forces in 1948."
+ },
+ "aas-practice-freedom": {
+  "title": "Building Black institutions",
+  "lessons": [
+   "aas-reconstruction-jim-crow",
+   "aas-great-migration-harlem",
+   "aas-wwi-wwii-era"
+  ],
+  "points": [
+   "Shut out of white institutions, Black Americans built their own churches, colleges, newspapers, clubs, and businesses. These trained leaders and gave the community space for debate.",
+   "Freedom's Journal (1827) was the first Black-owned newspaper. Madam C. J. Walker's company gave thousands of women work as agents.",
+   "The NACW's motto was \"Lifting as We Climb.\" Mary McLeod Bethune later founded the National Council of Negro Women and advised Franklin Roosevelt.",
+   "Tuskegee stressed job skills. The NAACP (1909) used courts and protest. Howard's law school trained Thurgood Marshall.",
+   "Carter G. Woodson began Negro History Week in 1926."
+  ],
+  "example": {
+   "problem": "Explain how a Black church in 1920 could help produce a bus boycott in 1955.",
+   "solution": "Trace what the church provided. It was owned by its members, so white employers could not close it. It had a meeting hall, a way to collect money, and experience choosing leaders. In 1955, boycott organizers used churches for **meetings, fundraising, and leadership**. Institutions built under segregation became tools for ending it."
+  },
+  "watchOut": "Seeing Black institutions only as a reaction to being excluded. They also created wealth, leaders, and culture on their own terms. Good answers mention both sides."
+ },
+ "aas-civil-rights-movement": {
+  "title": "The Civil Rights Movement",
+  "lessons": [
+   "aas-civil-rights-movement",
+   "aas-black-power-beyond"
+  ],
+  "points": [
+   "Brown v. Board (1954) ruled that segregated public schools were unconstitutional. The NAACP's lawyers, led by Thurgood Marshall, won it.",
+   "The Montgomery boycott lasted 381 days and ended after Browder v. Gayle struck down bus segregation.",
+   "Student sit-ins (1960) led to SNCC, where Ella Baker urged local leadership instead of one famous leader.",
+   "Televised violence in Birmingham (1963) and Selma (1965) built support for new laws.",
+   "The Civil Rights Act (1964) covered public places and jobs. The Voting Rights Act (1965) covered voting."
+  ],
+  "example": {
+   "problem": "In 1965 a county registrar turns away Black applicants by asking impossible questions, and a restaurant next door refuses to serve them. Which law addresses each problem?",
+   "solution": "Sort by subject. The registrar is blocking the vote, so the **Voting Rights Act of 1965** applies. It suspended literacy tests in places with a history of discrimination. The restaurant is a public place, so the **Civil Rights Act of 1964** applies."
+  },
+  "watchOut": "Telling the story as a few famous heroes. Rosa Parks was a trained NAACP organizer, and local women, students, and churches did much of the planning."
+ },
+ "aas-black-power-beyond": {
+  "title": "Black Power and the Black Arts Movement",
+  "lessons": [
+   "aas-black-power-beyond",
+   "aas-civil-rights-movement"
+  ],
+  "points": [
+   "Stokely Carmichael made \"Black Power\" a national slogan in 1966. It stressed self-determination, racial pride, and self-defense, and it questioned integration as the main goal.",
+   "Huey Newton and Bobby Seale founded the Black Panther Party in Oakland in 1966. Its survival programs offered free breakfasts and health clinics.",
+   "Malcolm X called the struggle a human rights cause.",
+   "Institutional racism is discrimination built into ordinary systems.",
+   "The Black Arts Movement created art for Black audiences. The 1972 Gary convention turned toward winning elections."
+  ],
+  "example": {
+   "problem": "A bank never mentions race but refuses all loans in neighborhoods where home values are low because of past segregation. Is this individual or institutional racism, as Carmichael and Hamilton used the terms?",
+   "solution": "Look for one person's act or a system's routine. No single banker shows open hatred, and the rule is applied everywhere. Yet it keeps hurting Black neighborhoods because it builds on earlier discrimination. That makes it **institutional** racism."
+  },
+  "watchOut": "Reducing Black Power to violence. Its work included feeding children, running clinics, making art, and electing officials. Armed self-defense was only one part of it."
+ },
+ "aas-contemporary-issues": {
+  "title": "Contemporary African American life",
+  "lessons": [
+   "aas-contemporary-issues",
+   "aas-black-power-beyond"
+  ],
+  "points": [
+   "Two things are true at once: more political power and a larger Black middle class, and a wealth gap that has not closed.",
+   "The gap has roots in past discrimination, such as redlining, which steered home loans away from Black neighborhoods.",
+   "Firsts: Shirley Chisholm, first Black woman in Congress; Colin Powell and Condoleezza Rice, secretaries of state; Barack Obama, president.",
+   "Hip-hop began in the Bronx in the 1970s. Afrofuturism joins Black history with science fiction and technology.",
+   "Athletes such as Tommie Smith, John Carlos, and Colin Kaepernick protested racism. Recent immigration comes mainly from Africa and the Caribbean."
+  ],
+  "example": {
+   "problem": "In 1950 one family buys a house for \\$10,000 that is worth \\$200,000 in 2000. Another family, refused a loan because of redlining, rents for those 50 years. How does this explain a gap among their grandchildren?",
+   "solution": "The owners gained \\$190,000 in value, which can pay for college or a down payment. The renters paid for housing too but have nothing to pass on. Even if both sets of grandchildren **earn the same income**, one starts with far more wealth."
+  },
+  "watchOut": "Mixing up income and wealth. Income is what you earn each year. Wealth is what you own minus what you owe, and it can be passed down through generations."
+ },
+ "aas-movements-debates": {
+  "title": "Debates in Black political thought",
+  "lessons": [
+   "aas-black-power-beyond",
+   "aas-civil-rights-movement",
+   "aas-reconstruction-jim-crow"
+  ],
+  "points": [
+   "One long debate: join American institutions as equals, or build separate Black power? Douglass argued for citizenship at home, while Martin Delany supported emigration.",
+   "Booker T. Washington stressed job skills and patience. Du Bois stressed liberal education and protest.",
+   "Pan-Africanism links the struggles of African-descended people worldwide. Examples are Du Bois's congresses and ties to Ghana's Kwame Nkrumah.",
+   "Malcolm X moved from civil rights to human rights, aiming to reach the United Nations.",
+   "Black feminists in the Combahee River Collective (1977) and Kimberlé Crenshaw showed that race and sex discrimination overlap."
+  ],
+  "example": {
+   "problem": "A company hires Black men for its factory and white women for its office, but no Black women. A court finds no race bias and no sex bias. What would Crenshaw say the court missed?",
+   "solution": "The court checked race alone and saw Black men hired. It checked sex alone and saw women hired. Neither test could see the group left out of both. Crenshaw's term **intersectionality** names this: Black women can face a bias that appears only when race and sex are considered together."
+  },
+  "watchOut": "Sorting every leader into one fixed camp. Views changed over time: Malcolm X's shifted after 1964, and Du Bois lost faith in quick integration and moved to Ghana late in life."
+ }
+}

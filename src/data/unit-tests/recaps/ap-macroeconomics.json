@@ -1,0 +1,258 @@
+{
+ "macro-scarcity-opportunity-cost": {
+  "title": "Scarcity, opportunity cost, and the PPC",
+  "lessons": [
+   "macro-scarcity-opportunity-cost"
+  ],
+  "points": [
+   "Opportunity cost is the value of the **single next-best** option you give up, including lost income. It is never the sum of all the options.",
+   "Cost of one unit on a PPC: what you give up divided by what you gain.",
+   "Bowed-out curve: costs rise, because resources are not equally suited to both goods. Straight line: constant cost.",
+   "Inside the curve means idle resources. Beyond it is unattainable for now. More resources or better technology shift the curve.",
+   "In a market, a price change moves you along a curve. Other changes shift demand or supply."
+  ],
+  "example": {
+   "problem": "An economy moves from 20 trucks and 90 tons of rice to 35 trucks and 60 tons of rice along its PPC. What does each extra truck cost?",
+   "solution": "1. Given up: $90 - 60 = 30$ tons of rice. 2. Gained: $35 - 20 = 15$ trucks. 3. Divide: $30 \\div 15 = 2$ tons of rice per truck. 4. Check the units: the answer should be rice per truck, because rice is what was given up."
+  },
+  "watchOut": "Do not flip the fraction. The good you are asked about goes on the bottom, and the good you give up goes on top."
+ },
+ "macro-comparative-advantage": {
+  "title": "Comparative advantage and trade",
+  "lessons": [
+   "macro-comparative-advantage",
+   "macro-scarcity-opportunity-cost"
+  ],
+  "points": [
+   "**Absolute advantage:** makes more with the same resources. **Comparative advantage:** has the lower opportunity cost. Specialize by comparative advantage.",
+   "Output data: cost of 1 X is Y output divided by X output. Hours data: cost of 1 X is hours for X divided by hours for Y.",
+   "Terms of trade help both sides only when the price falls between the two opportunity costs.",
+   "Trade lets a country consume beyond its own PPC, even if it is better or worse at everything.",
+   "If opportunity costs are equal, there is no gain from trade."
+  ],
+  "example": {
+   "problem": "Country A needs 2 hours per shirt and 6 hours per lamp. Country B needs 3 hours per shirt and 3 hours per lamp. Who should make lamps, and what prices work?",
+   "solution": "1. These are hours, so divide the hours for a lamp by the hours for a shirt. 2. A: $6 \\div 2 = 3$ shirts per lamp. B: $3 \\div 3 = 1$ shirt per lamp. 3. B has the lower cost, so B makes lamps and A makes shirts. 4. One lamp must trade for between 1 and 3 shirts."
+  },
+  "watchOut": "Check whether the table shows output or hours first. With output, bigger is better. With hours, smaller is better, and the division flips."
+ },
+ "macro-gdp-growth": {
+  "title": "GDP and economic growth",
+  "lessons": [
+   "macro-gdp-growth"
+  ],
+  "points": [
+   "GDP counts **final** goods and services produced **inside** the country this year. $GDP = C + I + G + X_n$.",
+   "Left out: used goods, transfer payments, stocks and bonds, intermediate goods, and unpaid work at home. New houses and unsold inventory count as investment.",
+   "Real GDP $= \\frac{\\text{nominal GDP}}{\\text{deflator}} \\times 100$. Real GDP per capita is the better guide to living standards.",
+   "In the circular flow, total spending equals total income.",
+   "An expansion means real GDP is rising, even if it is still below potential."
+  ],
+  "example": {
+   "problem": "Nominal GDP rises from \\$600 billion to \\$660 billion while the deflator rises from 100 to 105. About how much did the economy really grow?",
+   "solution": "1. Year 1 real GDP is \\$600 billion, because the deflator is 100. 2. Year 2: $\\frac{660}{105} \\times 100 \\approx 628.6$ billion dollars. 3. Growth: $\\frac{628.6 - 600}{600} \\approx 4.8\\%$. 4. Check: 10% nominal growth minus 5% inflation is about 5%, so the answer makes sense."
+  },
+  "watchOut": "Social Security checks and other transfers are not part of G. Nothing is produced in exchange for them, so leave them out."
+ },
+ "macro-unemployment-inflation": {
+  "title": "Unemployment and inflation",
+  "lessons": [
+   "macro-unemployment-inflation"
+  ],
+  "points": [
+   "Labor force = employed + unemployed (no job and searching). Unemployment rate $= \\frac{\\text{unemployed}}{\\text{labor force}}$. Participation rate $= \\frac{\\text{labor force}}{\\text{adults}}$. Discouraged workers are not counted.",
+   "**Frictional:** between jobs. **Structural:** skills no longer fit. **Cyclical:** recession. Natural rate = frictional + structural.",
+   "$CPI = \\frac{\\text{basket cost now}}{\\text{basket cost in base year}} \\times 100$. Inflation is the percent change in CPI.",
+   "Real interest rate = nominal rate minus inflation. Surprise inflation helps borrowers and hurts lenders and people on fixed incomes.",
+   "Demand-pull: AD rises. Cost-push: SRAS falls."
+  ],
+  "example": {
+   "problem": "A town has 900 employed adults, 100 jobless adults who are searching, and 250 adults who are not looking. Find the unemployment and participation rates.",
+   "solution": "1. Labor force: $900 + 100 = 1{,}000$. 2. Unemployment rate: $100 \\div 1{,}000 = 10\\%$. 3. All adults: $1{,}000 + 250 = 1{,}250$. 4. Participation rate: $1{,}000 \\div 1{,}250 = 80\\%$. The 250 people who are not looking count only in step 3."
+  },
+  "watchOut": "Inflation is the percent change in the index, not the point change. From 160 to 168 is 8 points but only 5 percent."
+ },
+ "macro-ad-as": {
+  "title": "The AD-AS model",
+  "lessons": [
+   "macro-aggregate-demand-supply"
+  ],
+  "points": [
+   "AD slopes down because of the wealth, interest-rate, and net export effects. A price level change moves along AD. Changes in C, I, G, or net exports shift it.",
+   "SRAS shifts with input costs, productivity, and expected prices. LRAS is vertical at potential output and shifts with resources and technology.",
+   "Equilibrium left of LRAS: recessionary gap. Right of LRAS: inflationary gap.",
+   "With no policy, wages adjust. In a recessionary gap SRAS shifts right. In an inflationary gap it shifts left.",
+   "SRAS falling causes stagflation: higher prices, lower output."
+  ],
+  "example": {
+   "problem": "Starting at full employment, a fall in exports hits the economy. Trace the short run, then the long run with no policy response.",
+   "solution": "1. Net exports fall, so AD shifts left. 2. Short run: the price level and real output both fall, which opens a recessionary gap. 3. High unemployment pushes nominal wages down. 4. Lower costs shift SRAS right. 5. Long run: output returns to potential at an even lower price level."
+  },
+  "watchOut": "When two curves shift, one result is certain and the other is unclear. Draw each shift alone, then compare the arrows."
+ },
+ "macro-multiplier-effect": {
+  "title": "The multiplier effect",
+  "lessons": [
+   "macro-multiplier-effect"
+  ],
+  "points": [
+   "$MPC + MPS = 1$.",
+   "Spending multiplier $= \\frac{1}{1 - MPC} = \\frac{1}{MPS}$. Use it for changes in C, I, G, or net exports.",
+   "Tax multiplier $= \\frac{MPC}{MPS}$ in size, with the opposite sign. It is one smaller because households save part of a tax cut first.",
+   "It works because spending becomes someone's income, and part of that is spent again. A larger MPC means a bigger multiplier.",
+   "To close a gap, divide the gap by the multiplier. The answer is the change in spending, not the gap itself."
+  ],
+  "example": {
+   "problem": "The MPC is 0.6, and output is \\$50 billion below potential. Find the spending increase or the tax cut that would close the gap.",
+   "solution": "1. Spending multiplier: $\\frac{1}{1 - 0.6} = 2.5$. 2. Spending increase: $50 \\div 2.5 = 20$ billion dollars. 3. Tax multiplier size: $\\frac{0.6}{0.4} = 1.5$. 4. Tax cut: $50 \\div 1.5 \\approx 33.3$ billion dollars. The tax cut must be larger because part of it is saved."
+  },
+  "watchOut": "Do not use the spending multiplier for tax changes. Find the tax multiplier first: it is the spending multiplier minus 1."
+ },
+ "macro-fiscal-policy": {
+  "title": "Fiscal policy, deficits, and debt",
+  "lessons": [
+   "macro-fiscal-policy-tools",
+   "macro-multiplier-effect"
+  ],
+  "points": [
+   "Recessionary gap: raise spending or cut taxes. Inflationary gap: do the opposite. Congress and the President decide, so there are time lags.",
+   "**Automatic stabilizers** (progressive income taxes, unemployment benefits) work without new laws. They make deficits grow in recessions.",
+   "A **deficit** is one year's shortfall, including interest. The **debt** is the total still owed. Any deficit adds to it, even a shrinking one.",
+   "**Crowding out:** government borrowing raises real interest rates, so private investment falls. That can slow long-run growth. It is largest near full employment."
+  ],
+  "example": {
+   "problem": "A government with \\$2 trillion in debt runs a \\$0.3 trillion deficit, then a \\$0.2 trillion deficit, then a \\$0.1 trillion surplus. Find its debt each year.",
+   "solution": "1. A deficit adds to the debt: $2.0 + 0.3 = 2.3$ trillion dollars. 2. A smaller deficit still adds: $2.3 + 0.2 = 2.5$. 3. A surplus pays some back: $2.5 - 0.1 = 2.4$. 4. Debt fell only in the year with a surplus, even though the deficit was already shrinking in year 2."
+  },
+  "watchOut": "Spending and transfers are not equal in effect. Purchases enter AD in full, while people save part of a transfer or tax cut."
+ },
+ "macro-fiscal-policy-tools": {
+  "title": "Fiscal policy tools and long-run growth",
+  "lessons": [
+   "macro-fiscal-policy-tools",
+   "macro-multiplier-effect"
+  ],
+  "points": [
+   "An equal rise in spending and taxes raises GDP by that same amount, because the spending multiplier is one larger than the tax multiplier.",
+   "Progressive taxes take a larger share from high incomes. Regressive taxes take a larger share from low incomes.",
+   "**Supply-side policy** (investment tax credits, training, infrastructure, fewer costly rules) raises productivity and can shift LRAS right.",
+   "Growth comes from physical capital, human capital, and technology. It moves the PPC outward too.",
+   "Borrowing shifts loanable funds demand right and crowds out investment. Judge debt by its size relative to GDP."
+  ],
+  "example": {
+   "problem": "The government raises spending by \\$50 billion and taxes by \\$50 billion. The MPC is 0.8. What happens to real GDP?",
+   "solution": "1. Spending effect: multiplier $\\frac{1}{0.2} = 5$, so $+250$ billion dollars. 2. Tax effect: multiplier $\\frac{0.8}{0.2} = 4$, so $-200$ billion. 3. Add them: $+50$ billion. 4. Shortcut: an equal change in both moves GDP by exactly that amount."
+  },
+  "watchOut": "Judge a tax by the percent of income paid, not the dollars. Someone rich can pay more dollars under a regressive tax."
+ },
+ "macro-aggregate-demand-supply": {
+  "title": "Aggregate demand and aggregate supply",
+  "lessons": [
+   "macro-aggregate-demand-supply",
+   "macro-multiplier-effect"
+  ],
+  "points": [
+   "The AD-AS graph has the price level on the vertical axis and real GDP on the horizontal axis.",
+   "A price level change moves along AD. A change in spending, taxes, or income abroad shifts AD.",
+   "Sticky wages make SRAS slope up. If wages adjusted fully, it would be vertical like LRAS. Short-lived shocks (drought, oil) shift only SRAS. More capital shifts both.",
+   "Output gap = actual minus potential. Negative is recessionary, positive is inflationary.",
+   "A spending change shifts AD by up to that change times $\\frac{1}{1 - MPC}$."
+  ],
+  "example": {
+   "problem": "Real GDP is \\$9.7 trillion and potential GDP is \\$10 trillion. The MPC is 0.9. How much extra government spending would close the gap?",
+   "solution": "1. Gap: $9.7 - 10 = -0.3$ trillion, a recessionary gap of \\$300 billion. 2. Multiplier: $\\frac{1}{1 - 0.9} = 10$. 3. Spending: $300 \\div 10 = 30$ billion dollars. 4. Check the direction: output is too low, so AD must shift right, and spending should rise."
+  },
+  "watchOut": "Use two clues to find the curve. Price level and output moving the same way means AD shifted. Opposite ways means SRAS shifted."
+ },
+ "macro-money-banking": {
+  "title": "Money and banking",
+  "lessons": [
+   "macro-money-banking"
+  ],
+  "points": [
+   "Money is a medium of exchange, unit of account, and store of value. **M1:** cash, checking, and savings deposits. **M2:** M1 plus small time deposits and retail money market funds.",
+   "Excess reserves = reserves minus required reserves. One bank can lend only its excess. The whole system can create up to excess $\\times \\frac{1}{\\text{reserve requirement}}$.",
+   "A cash deposit adds only new loans to the money supply. A Fed bond purchase can add its full amount times the multiplier.",
+   "Bond prices fall when interest rates rise.",
+   "Nominal rate = real rate + expected inflation."
+  ],
+  "example": {
+   "problem": "The reserve requirement is 20 percent. A customer deposits \\$500 in cash. How much can this bank lend, and how much can the money supply grow?",
+   "solution": "1. Required reserves: $0.20 \\times 500 = 100$ dollars. 2. This bank can lend $500 - 100 = 400$ dollars. 3. Multiplier: $\\frac{1}{0.20} = 5$. 4. Money created by the system: $400 \\times 5 = 2{,}000$ dollars. The original \\$500 was already money as cash, so it is not new."
+  },
+  "watchOut": "Credit cards are not money. They are short-term loans. Stocks, bonds, and houses are assets, but they are not money either."
+ },
+ "macro-monetary-policy": {
+  "title": "The Fed and monetary policy",
+  "lessons": [
+   "macro-monetary-policy",
+   "macro-money-banking"
+  ],
+  "points": [
+   "Recession: buy bonds, lower rates. Investment and AD rise. Inflation: do the reverse.",
+   "Money market: nominal rate on the vertical axis. Higher prices or GDP shift money demand right. The Fed shifts supply. Bond prices move opposite to rates.",
+   "**Limited reserves:** bond purchases move the federal funds rate. **Ample reserves:** the Fed changes the rate it pays on reserves (a floor), with the discount rate as a ceiling.",
+   "**Long run:** $MV = PY$. With steady velocity, inflation $\\approx$ money growth $-$ output growth. More money raises prices, not output."
+  ],
+  "example": {
+   "problem": "The money supply grows 8 percent a year, velocity is constant, and real output grows 3 percent. The real interest rate is 2 percent. Find inflation and the long-run nominal interest rate.",
+   "solution": "1. Inflation: money growth minus output growth, $8 - 3 = 5$ percent. 2. Nominal rate: real rate plus inflation, $2 + 5 = 7$ percent. 3. Meaning: faster money growth raises nominal interest rates in the long run, even though a bond purchase lowers them in the short run."
+  },
+  "watchOut": "Buying bonds means the Fed pays money out, so the money supply grows. Think \"buy means bigger\" and \"sell means smaller.\""
+ },
+ "macro-phillips-curve": {
+  "title": "Phillips curve and long-run adjustment",
+  "lessons": [
+   "macro-phillips-curve"
+  ],
+  "points": [
+   "The short-run curve (SRPC) slopes down: lower unemployment comes with higher inflation. The long-run curve (LRPC) is vertical at the natural rate.",
+   "An AD change moves along the SRPC. AD up: up and left. AD down: down and right.",
+   "SRAS falling or expected inflation rising shifts the SRPC right, as in stagflation.",
+   "Left of the LRPC is an inflationary gap. Right of it is a recessionary gap.",
+   "Once expectations adjust, there is no lasting trade-off. In the long run inflation $\\approx$ money growth + velocity growth $-$ output growth."
+  ],
+  "example": {
+   "problem": "The natural rate is 4 percent. An economy goes from 4 percent unemployment and 3 percent inflation to 6 percent and 1 percent, then to 4 percent and 1 percent. What happened?",
+   "solution": "1. First move: unemployment rose and inflation fell, so the economy slid down the SRPC. AD fell, perhaps from tight monetary policy. 2. Second move: unemployment returned to the natural rate while inflation stayed at 1 percent. 3. Expected inflation fell, so the SRPC shifted left. 4. Result: lower inflation, same long-run unemployment."
+  },
+  "watchOut": "Ask if inflation and unemployment moved in opposite directions (along the curve) or both rose (the curve shifted right)."
+ },
+ "macro-open-economy": {
+  "title": "Loanable funds and the open economy",
+  "lessons": [
+   "macro-international-trade-finance",
+   "macro-fiscal-policy-tools",
+   "macro-monetary-policy"
+  ],
+  "points": [
+   "**Loanable funds:** savers (including foreigners) supply, borrowers demand. The price is the **real** interest rate. A bigger deficit shifts demand right and raises it.",
+   "Capital flows toward higher real rates. Investors need that currency, so it appreciates and net exports fall.",
+   "Tight money and deficits both raise rates and strengthen the currency. Easy money weakens it, which raises net exports.",
+   "So net exports reinforce monetary policy but partly offset fiscal policy.",
+   "A current account deficit is matched by a capital inflow."
+  ],
+  "example": {
+   "problem": "A country cuts its budget deficit. Trace the effect through loanable funds and the exchange rate to net exports.",
+   "solution": "1. Less government borrowing shifts demand for loanable funds left. 2. The real interest rate falls. 3. Foreign investors want fewer of the country's assets, so demand for its currency falls. 4. The currency depreciates. 5. Exports become cheaper for foreigners and imports cost more, so net exports rise."
+  },
+  "watchOut": "Go one link at a time: interest rate, capital flow, currency, net exports. Skipping to net exports is where most sign errors happen."
+ },
+ "macro-international-trade-finance": {
+  "title": "Exchange rates and the balance of payments",
+  "lessons": [
+   "macro-international-trade-finance"
+  ],
+  "points": [
+   "Demand for a currency comes from foreigners buying that country's goods and assets. Supply comes from its own people buying abroad.",
+   "If \\$1 buys more of another currency, the dollar appreciated. U.S. goods cost foreigners more, and net exports fall.",
+   "Higher real interest rates make a currency appreciate. Higher inflation makes it depreciate.",
+   "**Current account:** goods, services, income, transfers. **Financial account:** buying and selling assets. They sum to zero, so a deficit in one means a surplus in the other."
+  ],
+  "example": {
+   "problem": "The exchange rate goes from \\$1 = 8 krone to \\$1 = 10 krone. What happens to the price in krone of a \\$50 U.S. shirt, and to U.S. exports?",
+   "solution": "1. Before: $50 \\times 8 = 400$ krone. 2. After: $50 \\times 10 = 500$ krone. 3. One dollar buys more krone, so the dollar appreciated and the krone depreciated. 4. The shirt now costs foreign buyers more, so U.S. exports fall."
+  },
+  "watchOut": "If \\$1 = 100 yen becomes \\$1 = 120 yen, the dollar is stronger, not weaker. Ask which currency buys more than before."
+ }
+}

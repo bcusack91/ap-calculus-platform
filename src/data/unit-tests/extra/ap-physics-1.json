@@ -1,0 +1,496 @@
+[
+ {
+  "question": "A $2.0\\text{ kg}$ cart is moving at $-4.0\\text{ m/s}$ at $t = 0$. The graph of net force on the cart versus time is a horizontal line at $+10\\text{ N}$ from $t = 0$ to $t = 2.0\\text{ s}$, then a straight line that falls from $+10\\text{ N}$ at $2.0\\text{ s}$ to $-10\\text{ N}$ at $6.0\\text{ s}$. What is the cart's velocity at $t = 6.0\\text{ s}$?",
+  "options": [
+   "$+16\\text{ m/s}$",
+   "$+10\\text{ m/s}$",
+   "$+6.0\\text{ m/s}$",
+   "$+14\\text{ m/s}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Impulse is the signed area under the graph. The rectangle gives $+20\\text{ N·s}$, and the sloped part has equal areas above and below the axis, so it adds zero. The velocity changes by $\\frac{20}{2.0} = +10\\text{ m/s}$, from $-4.0$ to $+6.0\\text{ m/s}$. Getting $+10\\text{ m/s}$ means you found the change but left out the initial velocity.",
+  "domain": "momentum",
+  "topicSlug": "momentum-and-impulse"
+ },
+ {
+  "question": "A ball of mass $m$ strikes a smooth wall at speed $v$. Its velocity makes an angle $\\theta$ with a line drawn perpendicular to the wall. It rebounds at the same speed and at the same angle on the other side of that perpendicular line. What is the magnitude of the impulse the wall gives the ball?",
+  "options": [
+   "$2mv$",
+   "$2mv\\cos\\theta$",
+   "$2mv\\sin\\theta$",
+   "$mv\\cos\\theta$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Only the velocity component perpendicular to the wall changes. It goes from $v\\cos\\theta$ toward the wall to $v\\cos\\theta$ away from it, a change of $2v\\cos\\theta$. The parallel component $v\\sin\\theta$ is the same before and after, so it contributes nothing. $2mv$ would be right only for a head-on hit, where $\\theta = 0$.",
+  "domain": "momentum",
+  "topicSlug": "momentum-and-impulse"
+ },
+ {
+  "question": "A cart rolls toward a fixed force sensor that has a spring bumper, hits it, and rolls back. For many trials, students record the speed $v_i$ just before contact, the speed $v_f$ just after contact, and the area $J$ under the force-time graph. They plot $J$ on the vertical axis and want the slope of the best-fit line to equal the cart's mass. What should they plot on the horizontal axis?",
+  "options": [
+   "$v_i - v_f$",
+   "$v_f^2 - v_i^2$",
+   "$\\frac{1}{2}(v_i + v_f)$",
+   "$v_i + v_f$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Impulse equals $m\\Delta v$, so the horizontal axis must be the size of the velocity change. The cart reverses direction, so the change runs from $-v_i$ to $+v_f$, which is $v_i + v_f$ in terms of speeds. Subtracting the speeds would be right only if the cart kept going the same way.",
+  "domain": "momentum",
+  "topicSlug": "momentum-and-impulse"
+ },
+ {
+  "question": "Carts A (mass $m$) and B (mass $3m$) are locked together with a compressed spring of negligible mass between them, and they coast along a level frictionless track at speed $v$. The spring is released and pushes the carts apart. Cart A, at the rear, ends up at rest. How much energy did the spring release to the carts?",
+  "options": [
+   "$\\frac{2}{3}mv^2$",
+   "$\\frac{8}{3}mv^2$",
+   "$2mv^2$",
+   "$\\frac{1}{6}mv^2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Momentum gives $4mv = 3mv_B$, so $v_B = \\frac{4}{3}v$. The final kinetic energy is $\\frac{1}{2}(3m)\\frac{16}{9}v^2 = \\frac{8}{3}mv^2$, and the initial kinetic energy was $\\frac{1}{2}(4m)v^2 = 2mv^2$. The difference is $\\frac{2}{3}mv^2$. Stopping at $\\frac{8}{3}mv^2$ forgets that the carts were already moving.",
+  "domain": "momentum",
+  "topicSlug": "conservation-of-momentum"
+ },
+ {
+  "question": "An open cart and the sand in it have a total mass of $40\\text{ kg}$ and coast at $3.0\\text{ m/s}$ on a level frictionless track. In trial 1, $10\\text{ kg}$ of sand leaks out through a hole in the cart's floor. In trial 2, no sand leaks, but $10\\text{ kg}$ of extra sand is dropped straight down into the cart from a fixed hopper. What is the cart's final speed in each trial?",
+  "options": [
+   "$4.0\\text{ m/s}$ in trial 1 and $2.4\\text{ m/s}$ in trial 2",
+   "$4.0\\text{ m/s}$ in trial 1 and $3.0\\text{ m/s}$ in trial 2",
+   "$3.0\\text{ m/s}$ in trial 1 and $3.0\\text{ m/s}$ in trial 2",
+   "$3.0\\text{ m/s}$ in trial 1 and $2.4\\text{ m/s}$ in trial 2"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Leaking sand leaves with the same forward velocity as the cart, so it takes its own share of momentum and nothing pushes on the cart: the speed stays $3.0\\text{ m/s}$. Sand dropped from a fixed hopper has no horizontal momentum, so $40(3.0) = 50v$ gives $2.4\\text{ m/s}$. The answer $4.0\\text{ m/s}$ comes from wrongly leaving the escaped sand out of the momentum total.",
+  "domain": "momentum",
+  "topicSlug": "conservation-of-momentum"
+ },
+ {
+  "question": "A block of mass $m$ sliding at speed $v$ on a frictionless surface hits a block of mass $2m$ that is at rest. The lighter block bounces straight back at speed $\\frac{v}{5}$. What fraction of the initial kinetic energy is lost in the collision?",
+  "options": [
+   "$\\frac{6}{25}$",
+   "$\\frac{19}{25}$",
+   "$\\frac{16}{25}$",
+   "$\\frac{24}{25}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Momentum gives $mv = -\\frac{1}{5}mv + 2mu$, so $u = \\frac{3}{5}v$. In units of $\\frac{1}{2}mv^2$, the final kinetic energy is $\\frac{1}{25} + 2\\left(\\frac{9}{25}\\right) = \\frac{19}{25}$, so $\\frac{6}{25}$ is lost. Dropping the minus sign on the rebound gives $u = \\frac{2}{5}v$ and the wrong loss of $\\frac{16}{25}$, while $\\frac{19}{25}$ is the fraction kept.",
+  "domain": "momentum",
+  "topicSlug": "collisions"
+ },
+ {
+  "question": "Position-time graphs are made for carts X and Y on a level frictionless track. Cart X's line rises from $0\\text{ m}$ at $t=0$ to $4.0\\text{ m}$ at $t=2.0\\text{ s}$, then falls to $3.0\\text{ m}$ at $t=4.0\\text{ s}$. Cart Y's line is flat at $4.0\\text{ m}$ until $t=2.0\\text{ s}$, then rises to $7.0\\text{ m}$ at $t=4.0\\text{ s}$. What is the mass ratio $\\frac{m_Y}{m_X}$, and what type of collision occurs at $t=2.0\\text{ s}$?",
+  "options": [
+   "$1$; the collision is elastic",
+   "$\\frac{5}{3}$; the collision is elastic",
+   "$\\frac{5}{3}$; the collision is inelastic",
+   "$1$; the collision is inelastic"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The slopes give X a velocity of $+2.0$ and then $-0.50\\text{ m/s}$, and Y a velocity of $0$ and then $+1.5\\text{ m/s}$. Momentum: $2.0m_X = -0.50m_X + 1.5m_Y$, so $\\frac{m_Y}{m_X} = \\frac{5}{3}$. The carts approach at $2.0\\text{ m/s}$ and separate at $2.0\\text{ m/s}$, which is the mark of an elastic collision. A ratio of $1$ comes from reading X's final slope as positive.",
+  "domain": "momentum",
+  "topicSlug": "collisions"
+ },
+ {
+  "question": "A compound pulley is made of a small hub of radius $R$ fixed to a larger disk of radius $2R$, so they turn together about a frictionless axle. The total rotational inertia is $I$. A string pulls tangentially on the larger disk with force $F$, tending to turn it counterclockwise. A second string pulls tangentially on the hub with force $3F$, tending to turn it clockwise. What is the angular acceleration?",
+  "options": [
+   "$\\frac{2FR}{I}$, clockwise",
+   "$\\frac{FR}{I}$, counterclockwise",
+   "$\\frac{FR}{I}$, clockwise",
+   "$\\frac{5FR}{I}$, clockwise"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The torques are $F(2R) = 2FR$ counterclockwise and $3F(R) = 3FR$ clockwise. The net torque is $FR$ clockwise, so $\\alpha = \\frac{FR}{I}$ clockwise. Subtracting the forces first ($3F - F$) ignores the different lever arms and gives a wrong factor of 2, and adding the torques ignores that they oppose each other.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "Students pull a string wrapped around a wheel and measure the wheel's angular acceleration $\\alpha$ for several applied torques $\\tau$. They plot $\\tau$ (vertical) against $\\alpha$ (horizontal). The best-fit line has slope $0.050\\text{ kg·m}^2$ and a vertical intercept of $0.30\\text{ N·m}$. What does the graph show about the wheel?",
+  "options": [
+   "Its rotational inertia is $0.050\\text{ kg·m}^2$, and friction exerts a torque of about $0.30\\text{ N·m}$.",
+   "Its rotational inertia is $0.050\\text{ kg·m}^2$, and its starting angular speed was about $0.30\\text{ rad/s}$.",
+   "Its rotational inertia is $0.30\\text{ kg·m}^2$, and friction exerts a torque of about $0.050\\text{ N·m}$.",
+   "Its rotational inertia is $20\\text{ kg·m}^2$, and friction exerts a torque of about $0.30\\text{ N·m}$."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Newton's second law for rotation is $\\tau - \\tau_f = I\\alpha$, or $\\tau = I\\alpha + \\tau_f$. The slope is therefore $I = 0.050\\text{ kg·m}^2$ and the intercept is the friction torque, the push needed before the wheel accelerates at all. The intercept has units of torque, so it cannot be an angular speed, and $20$ comes from inverting the slope.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "Block A (mass $2m$) and block B (mass $m$) hang from opposite ends of a light string that passes over a pulley with significant mass. The string does not slip and the axle is frictionless. After the blocks are released, let $T_A$ and $T_B$ be the string tensions at blocks A and B. Which ranking is correct?",
+  "options": [
+   "$mg < T_A = T_B < 2mg$",
+   "$T_B = mg$ and $T_A = 2mg$",
+   "$mg < T_A < T_B < 2mg$",
+   "$mg < T_B < T_A < 2mg$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Block A accelerates down, so $T_A < 2mg$. Block B accelerates up, so $T_B > mg$. The pulley gains angular speed toward A's side, which takes a net torque $(T_A - T_B)R$, so $T_A$ must be larger than $T_B$. The tensions are equal only when the pulley's rotational inertia can be ignored.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A uniform rod of mass $M$ and length $L$ ($I = \\frac{1}{3}ML^2$ about its end) is attached to a frictionless pivot at its lower end. It is held at an angle $\\theta$ above the horizontal and released from rest. What is the magnitude of its angular acceleration just after release?",
+  "options": [
+   "$\\frac{3g}{2L}$",
+   "$\\frac{3g\\cos\\theta}{2L}$",
+   "$\\frac{3g\\cos\\theta}{L}$",
+   "$\\frac{3g\\sin\\theta}{2L}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The weight acts at the center, and its lever arm is the horizontal distance $\\frac{L}{2}\\cos\\theta$. So $\\alpha = \\frac{Mg\\frac{L}{2}\\cos\\theta}{\\frac{1}{3}ML^2} = \\frac{3g\\cos\\theta}{2L}$. Check the limits: a vertical rod ($\\theta = 90^\\circ$) has no torque, which rules out $\\sin\\theta$. Using the full length $L$ as the lever arm doubles the answer.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "Three small spheres, each of mass $m$, sit at the corners of an equilateral triangle with sides of length $s$, joined by rods of negligible mass. Axis 1 passes through one sphere, perpendicular to the plane of the triangle. Axis 2 lies along one side of the triangle. What is $\\frac{I_1}{I_2}$, the ratio of the rotational inertias about these axes?",
+  "options": [
+   "$8$",
+   "$2$",
+   "$\\frac{8}{3}$",
+   "$\\frac{4}{3}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "About axis 1, two spheres are a distance $s$ away, so $I_1 = 2ms^2$. About axis 2, two spheres lie on the axis and the third is at perpendicular distance $\\frac{\\sqrt{3}}{2}s$, so $I_2 = \\frac{3}{4}ms^2$. The ratio is $\\frac{8}{3}$. Using the side length $s$ instead of the perpendicular distance for axis 2 gives the wrong ratio of $2$.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A motor exerts a constant $9.0\\text{ N·m}$ torque on a wheel that also feels a constant friction torque. The wheel's angular speed rises steadily from $0$ to $12\\text{ rad/s}$ in $3.0\\text{ s}$. The motor is then switched off, and the angular speed falls steadily to zero in the next $6.0\\text{ s}$. What is the rotational inertia of the wheel?",
+  "options": [
+   "$4.5\\text{ kg·m}^2$",
+   "$1.5\\text{ kg·m}^2$",
+   "$0.75\\text{ kg·m}^2$",
+   "$2.3\\text{ kg·m}^2$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "While coasting, friction alone gives $\\alpha = -2.0\\text{ rad/s}^2$, so $\\tau_f = 2.0I$. While the motor runs, $9.0 - \\tau_f = I(4.0)$. Combining, $9.0 = 6.0I$ and $I = 1.5\\text{ kg·m}^2$. The value $2.3\\text{ kg·m}^2$ comes from $\\frac{9.0}{4.0}$, which ignores friction during the speed-up.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "Two uniform doors are made of the same material with the same height and thickness, but door 2 is twice as wide as door 1. Each is hinged along one vertical edge ($I = \\frac{1}{3}Mw^2$, where $w$ is the width). The same force is applied perpendicular to each door at its outer edge. What is $\\frac{\\alpha_2}{\\alpha_1}$, the ratio of their angular accelerations?",
+  "options": [
+   "$\\frac{1}{2}$",
+   "$2$",
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{8}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Door 2 has twice the mass as well as twice the width, so its rotational inertia is $2 \\times 2^2 = 8$ times as large. Its torque is twice as large because the lever arm doubles. So $\\alpha$ changes by $\\frac{2}{8} = \\frac{1}{4}$. The answer $\\frac{1}{2}$ forgets that the wider door is heavier, and $\\frac{1}{8}$ forgets the longer lever arm.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A light string is wrapped around a uniform solid disk of mass $2m$ ($I = \\frac{1}{2}MR^2$) on a frictionless axle. In trial 1, a student pulls the string with a constant force equal to $mg$. In trial 2, a block of mass $m$ hangs from the string and is released. What is the ratio of the disk's angular acceleration in trial 1 to that in trial 2?",
+  "options": [
+   "$2$",
+   "$\\frac{1}{2}$",
+   "$\\frac{3}{2}$",
+   "$1$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The disk has $I = \\frac{1}{2}(2m)R^2 = mR^2$. Trial 1: $\\alpha = \\frac{mgR}{mR^2} = \\frac{g}{R}$. Trial 2: the block accelerates, so the tension is less than $mg$. Using $mg - T = ma$ and $TR = mR^2\\frac{a}{R}$ gives $a = \\frac{g}{2}$ and $\\alpha = \\frac{g}{2R}$. The ratio is $2$. A ratio of $1$ assumes the tension equals the block's weight.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "The net torque on a wheel with $I = 4.0\\text{ kg·m}^2$ rises linearly from $0$ to $8.0\\text{ N·m}$ between $t = 0$ and $t = 2.0\\text{ s}$, then stays at $8.0\\text{ N·m}$ until $t = 5.0\\text{ s}$. At $t = 0$ the wheel's angular velocity is $-2.0\\text{ rad/s}$. What is its angular velocity at $t = 5.0\\text{ s}$?",
+  "options": [
+   "$+10\\text{ rad/s}$",
+   "$+4.0\\text{ rad/s}$",
+   "$+8.0\\text{ rad/s}$",
+   "$+6.0\\text{ rad/s}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The area under the torque-time graph is the change in angular momentum: $\\frac{1}{2}(2.0)(8.0) + (3.0)(8.0) = 32\\text{ N·m·s}$. Then $\\Delta\\omega = \\frac{32}{4.0} = 8.0\\text{ rad/s}$, and $-2.0 + 8.0 = +6.0\\text{ rad/s}$. The value $+8.0\\text{ rad/s}$ is only the change, not the final angular velocity.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A block hangs from a string wrapped around a thin vertical spindle. The spindle turns a horizontal light rod that carries two equal small masses, each a distance $r$ from the spindle. The rod, spindle, and string have negligible mass, and the block falls so slowly that the string tension is essentially its weight. Released from rest, the block falls a distance $h$ in time $t_0$. Both masses are then moved out to $2r$. How long does the block now take to fall $h$?",
+  "options": [
+   "$\\sqrt{2}\\,t_0$",
+   "$\\frac{1}{2}t_0$",
+   "$4t_0$",
+   "$2t_0$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Moving the masses from $r$ to $2r$ makes $I = 2mr^2$ four times as large. The torque is unchanged, so the angular acceleration and the block's acceleration are one fourth as large. From rest, $h = \\frac{1}{2}at^2$ means $t \\propto \\frac{1}{\\sqrt{a}}$, so the time doubles. The answer $4t_0$ treats time as proportional to $I$ and skips the square root.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A uniform beam of mass $M$ and length $L$ ($I = \\frac{1}{3}ML^2$ about its end) is held horizontal by a frictionless hinge at its left end and a vertical cable at its right end. The cable suddenly snaps. What upward force does the hinge exert on the beam immediately afterward?",
+  "options": [
+   "$\\frac{1}{4}Mg$",
+   "$\\frac{3}{4}Mg$",
+   "$Mg$",
+   "$\\frac{1}{2}Mg$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "About the hinge, $\\alpha = \\frac{Mg(L/2)}{\\frac{1}{3}ML^2} = \\frac{3g}{2L}$. The center of mass then accelerates down at $\\alpha\\frac{L}{2} = \\frac{3}{4}g$. Newton's second law for the beam gives $Mg - F = \\frac{3}{4}Mg$, so $F = \\frac{1}{4}Mg$. The value $\\frac{1}{2}Mg$ was correct only while the beam was in equilibrium.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "Take counterclockwise as positive. A wheel is spinning clockwise, and a brake is slowing it down. What are the signs of the wheel's angular velocity, its angular acceleration, and the net torque on it?",
+  "options": [
+   "Angular velocity negative, angular acceleration negative, net torque negative",
+   "Angular velocity positive, angular acceleration negative, net torque negative",
+   "Angular velocity negative, angular acceleration positive, net torque positive",
+   "Angular velocity negative, angular acceleration negative, net torque positive"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Clockwise spin means $\\omega < 0$. The wheel is slowing, so $\\alpha$ has the opposite sign from $\\omega$, which makes it positive. Because $\\tau_{net} = I\\alpha$ and $I$ is always positive, the net torque has the same sign as $\\alpha$. Assuming that slowing down always means negative $\\alpha$ is the trap here.",
+  "domain": "torque-rotation",
+  "topicSlug": "angular-momentum"
+ },
+ {
+  "question": "A satellite of negligible mass moves in an elliptical orbit around a planet of mass $M$. Its closest distance from the planet's center is $r$, and its farthest distance is $3r$. What is its speed at the closest point?",
+  "options": [
+   "$\\sqrt{\\frac{2GM}{r}}$",
+   "$\\sqrt{\\frac{3GM}{2r}}$",
+   "$\\sqrt{\\frac{GM}{2r}}$",
+   "$\\sqrt{\\frac{GM}{r}}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Angular momentum conservation makes the far speed $\\frac{v}{3}$. Energy conservation gives $\\frac{1}{2}v^2 - \\frac{GM}{r} = \\frac{1}{2}\\frac{v^2}{9} - \\frac{GM}{3r}$, so $\\frac{4}{9}v^2 = \\frac{2}{3}\\frac{GM}{r}$ and $v^2 = \\frac{3GM}{2r}$. The circular-orbit speed $\\sqrt{\\frac{GM}{r}}$ is too slow to carry the satellite out to $3r$, and $\\sqrt{\\frac{2GM}{r}}$ would let it escape.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "Astronomers graph $T^2$ (vertical) against $r^3$ (horizontal) for the moons of planet X and for the moons of planet Y, where $T$ is orbital period and $r$ is orbital radius. Both graphs are straight lines through the origin, and planet Y's line is 4 times as steep as planet X's. What is $\\frac{M_Y}{M_X}$, the ratio of the planets' masses?",
+  "options": [
+   "$\\frac{1}{4}$",
+   "$\\frac{1}{2}$",
+   "$4$",
+   "$2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Setting gravity equal to the centripetal force gives $T^2 = \\frac{4\\pi^2}{GM}r^3$, so the slope is $\\frac{4\\pi^2}{GM}$. Slope is inversely proportional to the planet's mass, so a line 4 times as steep means one fourth of the mass. Choosing $4$ assumes a heavier planet makes longer periods, but a stronger pull makes moons orbit faster.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "A satellite is moved from one circular orbit to a higher circular orbit around the same planet. Its kinetic energy decreases by $2.0\\times10^9\\text{ J}$. Taking potential energy as zero at infinity, how do the satellite-planet system's gravitational potential energy and total mechanical energy change?",
+  "options": [
+   "Potential energy falls by $4.0\\times10^9\\text{ J}$; total energy falls by $6.0\\times10^9\\text{ J}$.",
+   "Potential energy rises by $1.0\\times10^9\\text{ J}$; total energy falls by $1.0\\times10^9\\text{ J}$.",
+   "Potential energy rises by $4.0\\times10^9\\text{ J}$; total energy rises by $2.0\\times10^9\\text{ J}$.",
+   "Potential energy rises by $2.0\\times10^9\\text{ J}$; total energy does not change."
+  ],
+  "correctAnswer": 2,
+  "explanation": "For any circular orbit, $U = -2K$ and $E = -K$. If $K$ drops by $2.0\\times10^9\\text{ J}$, then $U$ rises by twice that and $E$ rises by the same amount as $K$ fell. Keeping the total energy constant would be right for one elliptical orbit, but moving between circular orbits takes work from the engines.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "A projectile is launched straight up from the surface of an airless planet of radius $R$ at half the planet's escape speed. What maximum height above the surface does it reach?",
+  "options": [
+   "$R$",
+   "$\\frac{1}{3}R$",
+   "$\\frac{4}{3}R$",
+   "$\\frac{1}{4}R$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "At escape speed, $\\frac{1}{2}v_e^2 = \\frac{GM}{R}$. Half that speed gives one fourth of the kinetic energy per kilogram, $\\frac{GM}{4R}$. Then $\\frac{GM}{4R} - \\frac{GM}{R} = -\\frac{GM}{r}$ gives $r = \\frac{4}{3}R$, which is a height of $\\frac{1}{3}R$. The value $\\frac{4}{3}R$ is the distance from the planet's center, and $\\frac{1}{4}R$ comes from using $mgh$ with constant $g$.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "Satellite A has mass $m$ and moves in a circular orbit of radius $r$ around a planet of mass $M$. Satellite B has mass $2m$ and moves in a circular orbit of radius $2r$ around a planet of mass $2M$. How do their speeds and periods compare?",
+  "options": [
+   "$v_B = \\frac{1}{2}v_A$ and $T_B = 4T_A$",
+   "$v_B = 2v_A$ and $T_B = T_A$",
+   "$v_B = v_A$ and $T_B = T_A$",
+   "$v_B = v_A$ and $T_B = 2T_A$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Orbital speed is $\\sqrt{\\frac{GM}{r}}$. Doubling both $M$ and $r$ leaves it unchanged, and the satellite's own mass cancels. The period is $\\frac{2\\pi r}{v}$, so twice the circumference at the same speed takes twice the time. Equal speeds do not mean equal periods, because the paths have different lengths.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "A satellite in a low circular orbit slowly loses mechanical energy to a very thin atmosphere. It spirals inward, and its path stays nearly circular the whole time. How do its kinetic energy and the gravitational potential energy of the satellite-planet system change?",
+  "options": [
+   "Kinetic energy increases, and potential energy decreases by the same amount.",
+   "Kinetic energy decreases, and potential energy decreases by the same amount.",
+   "Kinetic energy increases, and potential energy decreases by twice as much.",
+   "Kinetic energy decreases, and potential energy increases by twice as much."
+  ],
+  "correctAnswer": 2,
+  "explanation": "A circular orbit at radius $r$ has $K = \\frac{GMm}{2r}$ and $U = -\\frac{GMm}{r}$. As $r$ shrinks, $K$ grows while $U$ falls by twice as much, so the total $-\\frac{GMm}{2r}$ drops. Drag really does leave the satellite moving faster. If the two changes were equal in size, the total energy would not change, which contradicts the loss to the atmosphere.",
+  "domain": "rotating-systems",
+  "topicSlug": "universal-gravitation"
+ },
+ {
+  "question": "A uniform solid disk ($I = \\frac{1}{2}mR^2$) rolls without slipping along a level floor at speed $v$ and then rolls up a ramp, still without slipping. What vertical height does its center rise before it stops?",
+  "options": [
+   "$\\frac{v^2}{4g}$",
+   "$\\frac{3v^2}{4g}$",
+   "$\\frac{v^2}{g}$",
+   "$\\frac{v^2}{2g}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The disk starts with $\\frac{1}{2}mv^2 + \\frac{1}{2}\\left(\\frac{1}{2}mR^2\\right)\\frac{v^2}{R^2} = \\frac{3}{4}mv^2$. All of it becomes $mgh$, so $h = \\frac{3v^2}{4g}$. The value $\\frac{v^2}{2g}$ leaves out the rotational energy, and $\\frac{v^2}{g}$ is the result for a hoop.",
+  "domain": "rotating-systems",
+  "topicSlug": "rotational-kinematics"
+ },
+ {
+  "question": "A uniform solid sphere ($I = \\frac{2}{5}mr^2$) starts from rest at height $H$ and rolls without slipping down a rough ramp. At the bottom it moves smoothly onto a second ramp that is perfectly frictionless. What is the greatest height it reaches on the second ramp?",
+  "options": [
+   "$\\frac{5}{7}H$",
+   "$\\frac{1}{2}H$",
+   "$\\frac{2}{7}H$",
+   "$H$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "At the bottom, $\\frac{5}{7}$ of the energy $mgH$ is translational and $\\frac{2}{7}$ is rotational. The frictionless ramp cannot exert a torque, so the sphere keeps spinning at the same rate all the way up and that energy never becomes height. Only the translational part lifts it, to $\\frac{5}{7}H$. Reaching $H$ would require friction to stop the spin.",
+  "domain": "rotating-systems",
+  "topicSlug": "rotational-kinematics"
+ },
+ {
+  "question": "A wheel with $I = 3.0\\text{ kg·m}^2$ starts from rest. The graph of net torque versus angular position is a straight line that falls from $6.0\\text{ N·m}$ at $\\theta = 0$ to zero at $\\theta = 8.0\\text{ rad}$. What is the wheel's angular speed at $\\theta = 8.0\\text{ rad}$?",
+  "options": [
+   "$2.8\\text{ rad/s}$",
+   "$5.7\\text{ rad/s}$",
+   "$16\\text{ rad/s}$",
+   "$4.0\\text{ rad/s}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The area under a torque-angle graph is work: $\\frac{1}{2}(6.0)(8.0) = 24\\text{ J}$. Setting this equal to $\\frac{1}{2}I\\omega^2 = 1.5\\omega^2$ gives $\\omega^2 = 16$ and $\\omega = 4.0\\text{ rad/s}$. The value $5.7\\text{ rad/s}$ comes from using the full rectangle $48\\text{ J}$ instead of the triangle, and $16$ is $\\omega^2$ before taking the root.",
+  "domain": "rotating-systems",
+  "topicSlug": "rotational-kinematics"
+ },
+ {
+  "question": "A block of mass $m$ hangs from a light string wrapped around a pulley that is a uniform solid disk of mass $4m$ ($I = \\frac{1}{2}MR^2$) on a frictionless axle. The block is released from rest and the string does not slip. At any later moment, what fraction of the gravitational potential energy lost by the block-Earth system has become rotational kinetic energy of the pulley?",
+  "options": [
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{4}{5}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "When the block has speed $v$, its kinetic energy is $\\frac{1}{2}mv^2$. The pulley has $\\frac{1}{2}\\left(\\frac{1}{2}\\cdot4mR^2\\right)\\frac{v^2}{R^2} = mv^2$. The pulley's share is $\\frac{mv^2}{\\frac{3}{2}mv^2} = \\frac{2}{3}$. The value $\\frac{4}{5}$ comes from dividing the energy by mass alone, as if the pulley were a hoop.",
+  "domain": "rotating-systems",
+  "topicSlug": "rotational-kinematics"
+ },
+ {
+  "question": "Pulleys 1 and 2 have the same radius, but pulley 2 has 4 times the rotational inertia of pulley 1. Both start at rest on frictionless axles. A string wrapped around each is pulled with the same constant force until the same length of string has unwound. How do the pulleys' final kinetic energies and angular speeds compare?",
+  "options": [
+   "$K_2 = \\frac{1}{4}K_1$ and $\\omega_2 = \\frac{1}{4}\\omega_1$",
+   "$K_2 = K_1$ and $\\omega_2 = \\frac{1}{4}\\omega_1$",
+   "$K_2 = K_1$ and $\\omega_2 = \\frac{1}{2}\\omega_1$",
+   "$K_2 = 4K_1$ and $\\omega_2 = \\omega_1$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The same force acting through the same length of string does the same work, so the kinetic energies are equal. Since $K = \\frac{1}{2}I\\omega^2$, 4 times the inertia means $\\omega^2$ is one fourth as large and $\\omega$ is half as large. The pair $\\frac{1}{4}K_1$ and $\\frac{1}{4}\\omega_1$ would be correct if the forces acted for the same **time** instead of the same distance.",
+  "domain": "rotating-systems",
+  "topicSlug": "rotational-kinematics"
+ },
+ {
+  "question": "Students hang different masses $m$ from a spring and measure the period $T$ of small vertical oscillations. A graph of $T^2$ (vertical) against $m$ (horizontal) is a straight line with slope $0.40\\text{ s}^2\\text{/kg}$ and a small positive vertical intercept. What is the spring constant, and what best explains the intercept?",
+  "options": [
+   "$16\\text{ N/m}$; gravity stretches the spring before it oscillates",
+   "$99\\text{ N/m}$; gravity stretches the spring before it oscillates",
+   "$16\\text{ N/m}$; the spring itself has mass that also oscillates",
+   "$99\\text{ N/m}$; the spring itself has mass that also oscillates"
+  ],
+  "correctAnswer": 3,
+  "explanation": "From $T^2 = \\frac{4\\pi^2}{k}m$, the slope is $\\frac{4\\pi^2}{k}$, so $k = \\frac{39.5}{0.40} \\approx 99\\text{ N/m}$. A positive intercept means there is a period even with no hanging mass, so some extra mass is moving: part of the spring. Gravity only shifts the equilibrium position and does not change the period.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "introduction-to-shm"
+ },
+ {
+  "question": "A simple pendulum of length $L$ has period $T$ for small swings. A peg is placed directly below the pivot so that whenever the bob swings to the right of vertical, the string catches on the peg and only the lowest $\\frac{L}{4}$ of it keeps swinging. What is the period of this interrupted motion?",
+  "options": [
+   "$\\frac{3}{4}T$",
+   "$\\frac{1}{2}T$",
+   "$\\frac{1}{4}T$",
+   "$\\frac{5}{8}T$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The bob spends half of a normal period on the left with length $L$, which takes $\\frac{1}{2}T$. On the right the length is $\\frac{L}{4}$, and that pendulum's period is $\\frac{1}{2}T$, so its half swing takes $\\frac{1}{4}T$. The total is $\\frac{3}{4}T$. The value $\\frac{5}{8}T$ comes from treating period as proportional to length instead of to its square root.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "introduction-to-shm"
+ },
+ {
+  "question": "A block oscillates on a horizontal spring with amplitude $A$ on a frictionless surface. At the instant the block passes through equilibrium, a lump of clay with the same mass as the block is dropped straight down and sticks to it. What is the new amplitude?",
+  "options": [
+   "$\\frac{A}{\\sqrt{2}}$",
+   "$\\frac{A}{2}$",
+   "$A$",
+   "$\\frac{A}{4}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Horizontal momentum is conserved when the clay sticks, so the speed is cut in half while the mass doubles. The kinetic energy $\\frac{1}{2}(2m)\\left(\\frac{v}{2}\\right)^2$ is half of what it was. Since $E = \\frac{1}{2}kA^2$, half the energy means the amplitude is $\\frac{A}{\\sqrt{2}}$. It would stay $A$ only if the clay landed at a turning point, where the block is at rest.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ },
+ {
+  "question": "The graph of potential energy versus position for a block on a horizontal spring is a parabola with its minimum of $0$ at $x = 0$. It passes through $0.80\\text{ J}$ at $x = \\pm0.20\\text{ m}$. The block oscillates with a total mechanical energy of $0.45\\text{ J}$. What is the amplitude?",
+  "options": [
+   "$0.11\\text{ m}$",
+   "$0.27\\text{ m}$",
+   "$0.15\\text{ m}$",
+   "$0.20\\text{ m}$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The block turns around where all of its energy is potential. Since $U \\propto x^2$, $\\frac{A^2}{0.20^2} = \\frac{0.45}{0.80}$, which gives $A = 0.20(0.75) = 0.15\\text{ m}$. Scaling in direct proportion to the energy gives $0.11\\text{ m}$, but that would require the graph to be a straight line.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ },
+ {
+  "question": "A graph of kinetic energy versus time for a $0.20\\text{ kg}$ block oscillating on a horizontal spring shows peaks every $0.40\\text{ s}$. What is the spring constant?",
+  "options": [
+   "$1.6\\text{ N/m}$",
+   "$12\\text{ N/m}$",
+   "$3.1\\text{ N/m}$",
+   "$49\\text{ N/m}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Kinetic energy peaks each time the block passes equilibrium, which happens twice per cycle, so the period is $0.80\\text{ s}$. Then $k = \\frac{4\\pi^2m}{T^2} = \\frac{39.5(0.20)}{0.64} \\approx 12\\text{ N/m}$. Using $0.40\\text{ s}$ as the period gives $49\\text{ N/m}$, which is 4 times too large.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ },
+ {
+  "question": "A block of mass $m$ is attached to the end of a light vertical spring of constant $k$ that is hanging at its natural length. The block is released from rest. What is the block's greatest speed as it falls and oscillates?",
+  "options": [
+   "$g\\sqrt{\\frac{m}{2k}}$",
+   "$g\\sqrt{\\frac{2m}{k}}$",
+   "$2g\\sqrt{\\frac{m}{k}}$",
+   "$g\\sqrt{\\frac{m}{k}}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The speed is greatest at equilibrium, a distance $d = \\frac{mg}{k}$ below the release point. Energy there: $mgd = \\frac{1}{2}kd^2 + \\frac{1}{2}mv^2$, which gives $v^2 = \\frac{mg^2}{k}$. This matches $v = A\\omega$ with $A = \\frac{mg}{k}$. Leaving out the energy already stored in the spring gives the answer with the extra factor of $\\sqrt{2}$.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ },
+ {
+  "question": "Blocks of mass $m$ and $4m$ oscillate on identical horizontal springs with the same amplitude $A$ on a frictionless surface. Compare the two blocks at the moments when each is at $x = \\frac{A}{2}$.",
+  "options": [
+   "The heavier block has 4 times the kinetic energy, and the two move equally fast.",
+   "They have equal kinetic energies, and the lighter block moves twice as fast.",
+   "The lighter block has 4 times the kinetic energy, and it moves twice as fast.",
+   "They have equal kinetic energies, and the two blocks move equally fast."
+  ],
+  "correctAnswer": 1,
+  "explanation": "The total energy $\\frac{1}{2}kA^2$ and the potential energy $\\frac{1}{2}kx^2$ do not depend on mass, so both blocks have $K = \\frac{3}{8}kA^2$ at $x = \\frac{A}{2}$. With equal $K$, speed goes as $\\frac{1}{\\sqrt{m}}$, so the block with one fourth of the mass is twice as fast. Equal speeds would need kinetic energies in a 1 to 4 ratio.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ },
+ {
+  "question": "A block oscillates on a horizontal spring on a frictionless surface. Its speed is $3.0\\text{ m/s}$ when it is $0.040\\text{ m}$ from equilibrium and $4.0\\text{ m/s}$ when it is $0.030\\text{ m}$ from equilibrium. What is the amplitude?",
+  "options": [
+   "$0.057\\text{ m}$",
+   "$0.035\\text{ m}$",
+   "$0.070\\text{ m}$",
+   "$0.050\\text{ m}$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Energy conservation gives $v^2 + \\omega^2x^2 = \\omega^2A^2$ at both points. So $9 + \\omega^2(0.0016) = 16 + \\omega^2(0.0009)$, and $\\omega^2 = \\frac{7}{0.0007} = 1.0\\times10^4$. Then $A^2 = 0.0016 + \\frac{9}{1.0\\times10^4} = 0.0025$, so $A = 0.050\\text{ m}$. An amplitude of $0.035\\text{ m}$ is impossible, because the block was seen $0.040\\text{ m}$ out.",
+  "domain": "simple-harmonic-motion",
+  "topicSlug": "energy-in-shm"
+ }
+]

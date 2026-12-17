@@ -1,0 +1,743 @@
+[
+ {
+  "question": "In nitromethane, CH$_3$NO$_2$, nitrogen has no lone pairs. It is bonded to carbon, double bonded to one oxygen, and single bonded to the other oxygen, which has three lone pairs. What are the formal charges on nitrogen and the singly bonded oxygen?",
+  "options": [
+   "$0$ on nitrogen and $0$ on oxygen",
+   "$-1$ on nitrogen and $+1$ on oxygen",
+   "$+1$ on nitrogen and $-1$ on oxygen",
+   "$+1$ on nitrogen and $-2$ on oxygen"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Nitrogen: $5 - 0 - 4 = +1$. Oxygen: $6 - 6 - 1 = -1$. The charges cancel, so the molecule is neutral overall, but that does not mean each atom is zero.",
+  "domain": "structure-bonding",
+  "topicSlug": "resonance-formal-charge"
+ },
+ {
+  "question": "In acetic acid the two carbon-oxygen bonds have different lengths. In the acetate ion, measurements show two carbon-oxygen bonds of the same length, in between the two values for the acid. What is the best explanation?",
+  "options": [
+   "Acetate is one hybrid in which each carbon-oxygen bond is about one and a half bonds",
+   "Acetate flips quickly between two structures, and the instrument averages the two",
+   "Losing the proton turns both of the carbon-oxygen bonds into full double bonds",
+   "Losing the proton turns both of the carbon-oxygen bonds into full single bonds"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The two resonance structures of acetate are equivalent, so the real ion is an equal blend with the pi bond shared over both oxygens. The tempting idea of rapid flipping is wrong because resonance structures are drawings of a single species, not separate molecules that interconvert.",
+  "domain": "structure-bonding",
+  "topicSlug": "resonance-formal-charge"
+ },
+ {
+  "question": "Acetamide, CH$_3$C(=O)NH$_2$, is treated with a strong acid. Which atom is protonated to the greater extent, and why?",
+  "options": [
+   "The nitrogen, because it is less electronegative and so holds its lone pair loosely",
+   "The oxygen, because the cation formed is stabilized by resonance with nitrogen",
+   "The nitrogen, because the cation formed is stabilized by resonance with oxygen",
+   "The carbonyl carbon, because it already carries a large partial positive charge"
+  ],
+  "correctAnswer": 1,
+  "explanation": "After protonation on oxygen, the nitrogen lone pair can still delocalize, so the positive charge is shared. Protonating nitrogen would tie up that lone pair and destroy the amide resonance. Amines are protonated on nitrogen, but an amide nitrogen is not a normal amine nitrogen.",
+  "domain": "structure-bonding",
+  "topicSlug": "resonance-formal-charge"
+ },
+ {
+  "question": "Which carbocation is the most stable?",
+  "options": [
+   "CH$_3$CH$_2$CH$_2^+$",
+   "(CH$_3$)$_2$CH$^+$",
+   "CH$_3$OCH$_2$CH$_2^+$",
+   "CH$_3$OCH$_2^+$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The oxygen next to the positive carbon shares a lone pair, giving a contributor CH$_3$O$^+$=CH$_2$ in which every atom has a full octet. That beats the hyperconjugation in the secondary cation. In CH$_3$OCH$_2$CH$_2^+$ the oxygen is one carbon too far away to share its lone pair this way and only pulls electron density away.",
+  "domain": "structure-bonding",
+  "topicSlug": "resonance-formal-charge"
+ },
+ {
+  "question": "Phenol has $pK_a = 10.0$ and carbonic acid has $pK_a = 6.4$. What is the equilibrium constant for phenol + HCO$_3^-$ $\\rightleftharpoons$ phenoxide + H$_2$CO$_3$?",
+  "options": [
+   "About $2.5 \\times 10^{-4}$",
+   "About $4.0 \\times 10^{3}$",
+   "About $1.0 \\times 10^{-10}$",
+   "About $4.0 \\times 10^{-17}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "$K = 10^{pK_a(\\text{acid formed}) - pK_a(\\text{acid used})} = 10^{6.4-10.0} = 10^{-3.6} \\approx 2.5 \\times 10^{-4}$. Flipping the subtraction gives $4.0 \\times 10^{3}$, which would mean the weaker acid turns into the stronger one. That is why bicarbonate barely deprotonates phenol.",
+  "domain": "structure-bonding",
+  "topicSlug": "acids-bases-ochem"
+ },
+ {
+  "question": "Which base converts 1-propanol ($pK_a \\approx 16$) essentially completely to its alkoxide?",
+  "options": [
+   "NaOH, whose conjugate acid H$_2$O has $pK_a \\approx 15.7$",
+   "NaHCO$_3$, whose conjugate acid H$_2$CO$_3$ has $pK_a \\approx 6.4$",
+   "CH$_3$CO$_2$Na, whose conjugate acid has $pK_a \\approx 4.8$",
+   "NaH, whose conjugate acid H$_2$ has $pK_a \\approx 35$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A base removes a proton completely only when its conjugate acid is much weaker (much higher $pK_a$) than the acid being deprotonated. NaH fits, and the H$_2$ gas also escapes. NaOH is tempting because it is called a strong base, but with $pK_a$ values of 15.7 and 16 it gives only a partial equilibrium mixture.",
+  "domain": "structure-bonding",
+  "topicSlug": "acids-bases-ochem"
+ },
+ {
+  "question": "Rank these from most acidic to least acidic: phenol, cyclohexanol, 4-nitrophenol, 3-nitrophenol.",
+  "options": [
+   "3-nitrophenol > 4-nitrophenol > phenol > cyclohexanol",
+   "cyclohexanol > phenol > 3-nitrophenol > 4-nitrophenol",
+   "4-nitrophenol > 3-nitrophenol > phenol > cyclohexanol",
+   "phenol > 4-nitrophenol > 3-nitrophenol > cyclohexanol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Phenols beat cyclohexanol because phenoxide spreads its charge into the ring. A nitro group withdraws electrons and helps further. At the 4 position it can take the negative charge onto its own oxygens by resonance, while at the 3 position it helps only by induction, so 4-nitrophenol is strongest.",
+  "domain": "structure-bonding",
+  "topicSlug": "acids-bases-ochem"
+ },
+ {
+  "question": "When BF$_3$ gas is bubbled into diethyl ether, a stable 1:1 compound forms. Which statement describes it correctly?",
+  "options": [
+   "Boron donates a lone pair into an empty orbital of oxygen, leaving boron with a $+1$ formal charge",
+   "Oxygen donates a lone pair into the empty p orbital of boron, leaving boron with a $-1$ formal charge",
+   "A fluoride ion leaves boron and attacks a carbon of the ether, releasing an ethoxide ion as the base",
+   "The ether acts as a Brønsted acid and gives a proton to boron, leaving oxygen with a $-1$ formal charge"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Boron in BF$_3$ has only six electrons, so it is the Lewis acid, and the ether oxygen is the Lewis base. With four bonds and no lone pairs, boron is $3 - 0 - 4 = -1$ and oxygen is $+1$. Boron has no lone pair to donate, so the reverse picture cannot happen.",
+  "domain": "structure-bonding",
+  "topicSlug": "acids-bases-ochem"
+ },
+ {
+  "question": "How many degrees of unsaturation does $C_6H_8BrNO$ have?",
+  "options": [
+   "$2$",
+   "$4$",
+   "$3$",
+   "$5$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "$\\frac{2(6) + 2 + 1 - 8 - 1}{2} = \\frac{6}{2} = 3$. Add one for nitrogen, subtract one for bromine because it replaces an H, and ignore oxygen. Subtracting the nitrogen instead of adding it gives the common wrong value of 2.",
+  "domain": "structure-bonding",
+  "topicSlug": "functional-groups-ochem"
+ },
+ {
+  "question": "Which functional groups are present in CH$_3$CO$_2$CH$_2$CH$_2$CONHCH$_3$?",
+  "options": [
+   "An ester and an amine",
+   "A ketone, an ether and an amine",
+   "A carboxylic acid and an amide",
+   "An ester and an amide"
+  ],
+  "correctAnswer": 3,
+  "explanation": "$\\text{CO}_2$ between two carbons is C(=O)-O-C, an ester. CONH is a nitrogen bonded directly to a C=O, which makes it an amide. Calling it an amine is the usual slip: an amine nitrogen has no C=O next to it.",
+  "domain": "structure-bonding",
+  "topicSlug": "functional-groups-ochem"
+ },
+ {
+  "question": "How many constitutionally isomeric alcohols with the formula $C_5H_{12}O$ are primary alcohols?",
+  "options": [
+   "$4$",
+   "$3$",
+   "$5$",
+   "$8$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "A primary alcohol is a C$_4$H$_9$ group attached to CH$_2$OH, and there are four C$_4$H$_9$ groups: butyl, sec-butyl, isobutyl and tert-butyl. They give 1-pentanol, 2-methyl-1-butanol, 3-methyl-1-butanol and 2,2-dimethyl-1-propanol. Eight is the count of all the alcohols, including three secondary and one tertiary.",
+  "domain": "structure-bonding",
+  "topicSlug": "functional-groups-ochem"
+ },
+ {
+  "question": "How are (CH$_3$)$_3$COH and (CH$_3$)$_3$CNH$_2$ classified?",
+  "options": [
+   "A tertiary alcohol and a tertiary amine",
+   "A tertiary alcohol and a primary amine",
+   "A primary alcohol and a primary amine",
+   "A primary alcohol and a tertiary amine"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Alcohols are classified by the carbon that holds the OH, and that carbon has three other carbons: tertiary. Amines are classified by how many carbons are bonded to nitrogen, and this nitrogen has one: primary. Using the alcohol rule for both is what makes \"tertiary amine\" look right.",
+  "domain": "structure-bonding",
+  "topicSlug": "functional-groups-ochem"
+ },
+ {
+  "question": "How many stereoisomers of 2,4-dibromopentane exist?",
+  "options": [
+   "$4$",
+   "$3$",
+   "$2$",
+   "$1$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "C2 and C4 are stereocenters, and the two halves of the molecule match. The (R,R) and (S,S) forms are a pair of enantiomers, while (R,S) and (S,R) are the same meso compound, so there are three. Using $2^n = 4$ counts the meso form twice.",
+  "domain": "stereochemistry",
+  "topicSlug": "chirality-basics"
+ },
+ {
+  "question": "Rank these groups from highest to lowest CIP priority: -CH$_2$CH$_2$CH$_3$, -C≡CH, -CH$_2$Cl, -CH(CH$_3$)$_2$.",
+  "options": [
+   "-CH$_2$Cl > -C≡CH > -CH(CH$_3$)$_2$ > -CH$_2$CH$_2$CH$_3$",
+   "-C≡CH > -CH$_2$Cl > -CH(CH$_3$)$_2$ > -CH$_2$CH$_2$CH$_3$",
+   "-CH$_2$Cl > -CH(CH$_3$)$_2$ > -C≡CH > -CH$_2$CH$_2$CH$_3$",
+   "-CH$_2$Cl > -CH$_2$CH$_2$CH$_3$ > -CH(CH$_3$)$_2$ > -C≡CH"
+  ],
+  "correctAnswer": 0,
+  "explanation": "All four attach through carbon, so compare the sets on that carbon: (Cl,H,H), then (C,C,C) for the alkyne because the triple bond is counted three times, then (C,C,H), then (C,H,H). One Cl wins at the first comparison, even against three carbons. Chain length does not matter once an earlier difference is found.",
+  "domain": "stereochemistry",
+  "topicSlug": "rs-configuration"
+ },
+ {
+  "question": "In an alkene, one carbon holds -CH$_3$ and -CH$_2$CH$_3$. The other holds -F and -CH$_2$Br. The ethyl group is on the same side as -CH$_2$Br. What is the configuration?",
+  "options": [
+   "Z, because -CH$_2$Br outranks F and lies on the same side as the ethyl group",
+   "E, because the methyl group outranks ethyl and lies opposite -CH$_2$Br",
+   "E, because F outranks -CH$_2$Br and lies opposite the ethyl group",
+   "Z, because the two carbon groups with the most atoms are on the same side"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Compare the atoms attached directly to the alkene carbon: F (9) beats C (6), so F wins before bromine is ever looked at. On the other carbon, ethyl beats methyl. Ethyl and F are on opposite sides, so the alkene is E. Picking -CH$_2$Br because Br is heavy skips the first point of difference.",
+  "domain": "stereochemistry",
+  "topicSlug": "rs-configuration"
+ },
+ {
+  "question": "(R)-2-Bromo-1-methoxypropane, CH$_3$CHBrCH$_2$OCH$_3$, reacts with NaCN in DMSO by SN2. What is the configuration of the product, CH$_3$CH(CN)CH$_2$OCH$_3$?",
+  "options": [
+   "S, because an SN2 reaction always changes an R center into an S center",
+   "R, because cyanide attacks from the same side that bromide leaves from",
+   "Both R and S in equal amounts, because the center becomes planar first",
+   "R, because the center inverts and the top two priorities also trade places"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Backside attack inverts the geometry, which alone would give S. But the rankings change too: Br outranked CH$_2$OCH$_3$, while CN (N,N,N) ranks below CH$_2$OCH$_3$ (O,H,H). Those two changes cancel, so the label stays R. Inversion is about shape, and the letter must be worked out again for the product.",
+  "domain": "stereochemistry",
+  "topicSlug": "rs-configuration"
+ },
+ {
+  "question": "A solution has $1.50\\ \\text{g}$ of a pure compound in $10.0\\ \\text{mL}$. In a $2.00\\ \\text{dm}$ tube its observed rotation is $+4.20^\\circ$. What is its specific rotation?",
+  "options": [
+   "$+1.40^\\circ$",
+   "$+28.0^\\circ$",
+   "$+1.26^\\circ$",
+   "$+14.0^\\circ$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The concentration is $1.50/10.0 = 0.150\\ \\text{g/mL}$, so $[\\alpha] = \\frac{4.20}{(2.00)(0.150)} = +14.0^\\circ$. Leaving out the tube length gives $28.0^\\circ$, and using 1.50 as the concentration gives $1.40^\\circ$.",
+  "domain": "stereochemistry",
+  "topicSlug": "optical-activity"
+ },
+ {
+  "question": "Pure (S)-X has a specific rotation of $-40.0^\\circ$. A sample made only of (S)-X and (R)-X has a specific rotation of $-28.0^\\circ$. What percent of the sample is the S enantiomer?",
+  "options": [
+   "$70\\%$",
+   "$85\\%$",
+   "$30\\%$",
+   "$15\\%$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "$ee = 28.0/40.0 = 70\\%$. The remaining 30% is racemic, half S and half R, so S is $70 + 15 = 85\\%$. Stopping at 70% confuses the enantiomeric excess with the amount of the major enantiomer.",
+  "domain": "stereochemistry",
+  "topicSlug": "optical-activity"
+ },
+ {
+  "question": "A chemist mixes $6.0\\ \\text{g}$ of a pure R compound ($[\\alpha] = +24.0^\\circ$) with $2.0\\ \\text{g}$ of its pure enantiomer. What is the specific rotation of the mixture?",
+  "options": [
+   "$+12.0^\\circ$",
+   "$+18.0^\\circ$",
+   "$+24.0^\\circ$",
+   "$-12.0^\\circ$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The mixture is 75% R and 25% S, so $ee = 50\\%$ and the rotation is $0.50(+24.0^\\circ) = +12.0^\\circ$. Multiplying by 75% gives $+18.0^\\circ$, which forgets that the S molecules cancel an equal amount of R.",
+  "domain": "stereochemistry",
+  "topicSlug": "optical-activity"
+ },
+ {
+  "question": "An R alcohol has a specific rotation of $+12^\\circ$. It is converted to an ester without breaking any bond to the stereocenter, and the ester has a specific rotation of $-8^\\circ$. What can you conclude?",
+  "options": [
+   "The stereocenter was inverted during the reaction, which is why the sign has changed",
+   "The ester must be a mixture that contains more of the S form than of the R form",
+   "The groups around the stereocenter kept the same arrangement even though the sign changed",
+   "The ester must have the S label, since a negative rotation is what defines S compounds"
+  ],
+  "correctAnswer": 2,
+  "explanation": "If no bond to the stereocenter breaks, its arrangement in space cannot change. The sign of rotation depends on the whole molecule, so a new compound can rotate light the other way with the same arrangement. Signs and R/S labels have no fixed link, so $-8^\\circ$ tells you nothing about inversion.",
+  "domain": "stereochemistry",
+  "topicSlug": "optical-activity"
+ },
+ {
+  "question": "Pure (R)-2-butanol is warmed in aqueous sulfuric acid. Its optical rotation slowly falls to zero, but most of the material is still 2-butanol. What is the best explanation?",
+  "options": [
+   "The acid removes the proton on oxygen, and the alkoxide formed is achiral",
+   "Water leaves to give a planar cation, and water then adds back to either face",
+   "The alcohol is slowly converted to a meso compound that cannot rotate light",
+   "The acid reverses the sign for half of the molecules without breaking bonds"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Protonated OH leaves as water and forms a flat secondary carbocation. Water can attack either face, so over time the sample becomes racemic 2-butanol and the rotation cancels. Removing the O-H proton would not touch the stereocenter, and 2-butanol has only one stereocenter, so it has no meso form.",
+  "domain": "stereochemistry",
+  "topicSlug": "optical-activity"
+ },
+ {
+  "question": "Which chair is the most stable one for trans-1-tert-butyl-3-methylcyclohexane?",
+  "options": [
+   "Tert-butyl equatorial and methyl axial",
+   "Tert-butyl equatorial and methyl equatorial",
+   "Tert-butyl axial and methyl equatorial",
+   "Tert-butyl axial and methyl axial"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In a trans-1,3 ring one group must be axial and the other equatorial, in both chairs. The bulkier tert-butyl group takes the equatorial position, which leaves methyl axial. Having both equatorial sounds best, but that is the cis-1,3 isomer, a different compound.",
+  "domain": "stereochemistry",
+  "topicSlug": "conformations"
+ },
+ {
+  "question": "Look down the C2-C3 bond of 2-methylbutane. In its most stable staggered conformation, how many methyl-methyl gauche interactions are there?",
+  "options": [
+   "$0$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "correctAnswer": 3,
+  "explanation": "C2 carries two methyl groups and one H, and C3 carries one methyl and two H. The C3 methyl can be anti to one C2 methyl, but then it sits gauche to the other, so the minimum is one. Zero would work for butane, which has just one methyl on each carbon, and two is the least stable staggered form.",
+  "domain": "stereochemistry",
+  "topicSlug": "conformations"
+ },
+ {
+  "question": "For a substituted cyclohexane, the equatorial chair is $5.4\\ \\text{kJ/mol}$ lower in free energy than the axial chair. About what percent of the molecules are equatorial at $298\\ \\text{K}$? Use $R = 8.314\\ \\text{J/(mol K)}$.",
+  "options": [
+   "$99.9\\%$",
+   "$69\\%$",
+   "$90\\%$",
+   "$50\\%$"
+  ],
+  "correctAnswer": 2,
+  "explanation": "$K = e^{\\Delta G/RT} = e^{5400/(8.314 \\times 298)} = e^{2.18} \\approx 8.8$, so the equatorial share is $8.8/9.8 \\approx 90\\%$. Even a small energy gap gives a strong preference, but the axial chair does not disappear.",
+  "domain": "stereochemistry",
+  "topicSlug": "conformations"
+ },
+ {
+  "question": "For an E2 reaction, the concentration of the alkyl halide is doubled and the concentration of base is tripled. By what factor does the rate change?",
+  "options": [
+   "$6$",
+   "$5$",
+   "$3$",
+   "$2$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "E2 is second order: rate $= k[\\text{RX}][\\text{base}]$, so the factor is $2 \\times 3 = 6$. A factor of 2 would fit E1, where the base does not appear in the rate law.",
+  "domain": "substitution-elimination",
+  "topicSlug": "e1-e2"
+ },
+ {
+  "question": "What is the major alkene when trans-1-bromo-2-methylcyclohexane is heated with sodium ethoxide in ethanol?",
+  "options": [
+   "1-Methylcyclohexene",
+   "4-Methylcyclohexene",
+   "3-Methylcyclohexene",
+   "Methylenecyclohexane"
+  ],
+  "correctAnswer": 2,
+  "explanation": "For E2 the Br must be axial with an axial H on the next carbon. In the trans isomer, when Br is axial the methyl on C2 is also axial, so the H on C2 is equatorial and can't react. Only C6 offers an axial H, which gives 3-methylcyclohexene. Zaitsev's rule points to 1-methylcyclohexene, but that H is not anti-periplanar.",
+  "domain": "substitution-elimination",
+  "topicSlug": "e1-e2"
+ },
+ {
+  "question": "An alkyl bromide eliminates HBr with sodium ethoxide. When the beta hydrogens are replaced by deuterium, the reaction runs about 6 times slower. What does this show?",
+  "options": [
+   "The carbon-bromine bond breaks alone in the slow step, as expected for E1",
+   "The base attacks the carbon that holds bromine in the slow step, as in SN2",
+   "The slow step is a hydride shift that makes a more stable carbocation",
+   "The bond from carbon to the beta hydrogen breaks in the slow step, as expected for E2"
+  ],
+  "correctAnswer": 3,
+  "explanation": "A C-D bond is harder to break than a C-H bond, so a rate drop this large means that bond is breaking in the rate-determining step. That fits E2. In E1 the slow step is loss of bromide alone, and the C-H bond breaks later, so deuterium there would change the rate only slightly.",
+  "domain": "substitution-elimination",
+  "topicSlug": "e1-e2"
+ },
+ {
+  "question": "What is the major alkene when 2-bromo-2,3-dimethylbutane is treated with potassium tert-butoxide in tert-butyl alcohol?",
+  "options": [
+   "2,3-Dimethyl-2-butene",
+   "2,3-Dimethyl-1-butene",
+   "3,3-Dimethyl-1-butene",
+   "2-Methyl-2-pentene"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The bulky base has trouble reaching the one H on C3, which is crowded by two methyl groups. It takes an exposed H from a CH$_3$ on the C-Br carbon, so the less substituted 2,3-dimethyl-1-butene is major. Sodium ethoxide would favor 2,3-dimethyl-2-butene. The carbon skeleton can't rearrange because E2 has no carbocation.",
+  "domain": "substitution-elimination",
+  "topicSlug": "e1-e2"
+ },
+ {
+  "question": "Conjugate acids of four possible leaving groups have these $pK_a$ values: CH$_3$SO$_3$H $-2$, CH$_3$CO$_2$H $4.8$, phenol $10$, and CH$_3$OH $15.5$. Which group leaves most easily from the same alkyl chain?",
+  "options": [
+   "CH$_3$CO$_2^-$",
+   "CH$_3$SO$_3^-$",
+   "C$_6$H$_5$O$^-$",
+   "CH$_3$O$^-$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The best leaving group is the weakest base, which is the conjugate base of the strongest acid. CH$_3$SO$_3$H has the lowest $pK_a$, so mesylate leaves best. Methoxide comes from the weakest acid here, so it is the strongest base and the worst leaving group.",
+  "domain": "substitution-elimination",
+  "topicSlug": "nucleophiles-leaving-groups"
+ },
+ {
+  "question": "Sodium azide reacts with 1-bromobutane more than a thousand times faster in DMSO than in methanol. What is the main reason?",
+  "options": [
+   "Methanol is far less polar than DMSO, so sodium azide can't separate into ions",
+   "DMSO stabilizes the butyl cation better, so bromide is able to leave sooner",
+   "Methanol hydrogen bonds to azide, which must lose that shell before attacking",
+   "DMSO hydrogen bonds to azide, which makes the ion a much stronger base"
+  ],
+  "correctAnswer": 2,
+  "explanation": "This is SN2 on a primary halide, so what matters is how free the nucleophile is. Methanol's O-H groups hold azide tightly, while DMSO has no O-H and leaves the anion exposed. No butyl cation forms, so cation stability is not the reason.",
+  "domain": "substitution-elimination",
+  "topicSlug": "nucleophiles-leaving-groups"
+ },
+ {
+  "question": "Which nucleophile reacts fastest with iodomethane in methanol?",
+  "options": [
+   "CH$_3$S$^-$",
+   "CH$_3$O$^-$",
+   "CH$_3$CO$_2^-$",
+   "F$^-$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "In a protic solvent the larger, more polarizable atom is less tightly solvated, so thiolate wins even though methoxide is a much stronger base. Picking methoxide uses basicity, which is a better guide only when the attacking atoms are the same or the solvent is aprotic.",
+  "domain": "substitution-elimination",
+  "topicSlug": "nucleophiles-leaving-groups"
+ },
+ {
+  "question": "1-Bromo-3-chloropropane is treated with one equivalent of NaCN in DMSO. What is the major product?",
+  "options": [
+   "4-Bromobutanenitrile",
+   "3-Chloropropanenitrile",
+   "Pentanedinitrile",
+   "4-Chlorobutanenitrile"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Both ends are primary, so the better leaving group decides: bromide leaves faster than chloride. Cyanide replaces Br and adds a carbon, giving NC-CH$_2$CH$_2$CH$_2$Cl, which is 4-chlorobutanenitrile. Naming it 3-chloropropanenitrile forgets to count the nitrile carbon, and the dinitrile needs two equivalents.",
+  "domain": "substitution-elimination",
+  "topicSlug": "nucleophiles-leaving-groups"
+ },
+ {
+  "question": "(S)-2-Hexanol is treated with tosyl chloride and pyridine, and the product then reacts with NaN$_3$ in DMF. What is the final product?",
+  "options": [
+   "(S)-2-Azidohexane, because each of the two steps inverts the stereocenter",
+   "(S)-2-Azidohexane, because neither of the two steps breaks a carbon-oxygen bond",
+   "Racemic 2-azidohexane, because tosylate leaves first to form a planar cation",
+   "(R)-2-Azidohexane, because only the azide step inverts the stereocenter"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Making the tosylate breaks the O-H bond, not the C-O bond, so the center is still S. Azide then displaces tosylate by SN2 with one inversion. N takes O's place as top priority and the rest of the order is unchanged, so the product is R. Counting two inversions is the usual error.",
+  "domain": "substitution-elimination",
+  "topicSlug": "nucleophiles-leaving-groups"
+ },
+ {
+  "question": "3-Methyl-1-butene, 2-methyl-1-butene and 2-methyl-2-butene all give 2-methylbutane on hydrogenation. They release about 127, 119 and 113 kJ/mol, but not necessarily in that order. Which value belongs to 2-methyl-2-butene?",
+  "options": [
+   "113 kJ/mol, because it is trisubstituted and starts lowest in energy",
+   "127 kJ/mol, because it is trisubstituted and has the strongest pi bond",
+   "119 kJ/mol, because its double bond is in the middle of the chain",
+   "127 kJ/mol, because the most stable alkene releases the most heat"
+  ],
+  "correctAnswer": 0,
+  "explanation": "All three end at the same alkane, so the alkene that releases the least heat began at the lowest energy. 2-Methyl-2-butene has three alkyl groups on the C=C and is the most stable, so it releases 113. Matching \"most stable\" with \"most heat\" reverses the relationship.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "Rank these from most stable to least stable: 1-hexene, cis-3-hexene, trans-3-hexene, 2-methyl-2-pentene.",
+  "options": [
+   "trans-3-hexene > 2-methyl-2-pentene > cis-3-hexene > 1-hexene",
+   "2-methyl-2-pentene > cis-3-hexene > trans-3-hexene > 1-hexene",
+   "2-methyl-2-pentene > trans-3-hexene > cis-3-hexene > 1-hexene",
+   "1-hexene > trans-3-hexene > cis-3-hexene > 2-methyl-2-pentene"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Count alkyl groups on the C=C first: trisubstituted, then disubstituted, then monosubstituted. Then break the tie between the two disubstituted alkenes: trans keeps the ethyl groups apart, so it beats cis. Substitution matters more than trans geometry here, so trans-3-hexene does not come out on top.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "Hydrogenating 1,4-pentadiene to pentane releases $254\\ \\text{kJ/mol}$. Hydrogenating trans-1,3-pentadiene to pentane releases $226\\ \\text{kJ/mol}$. How much more stable is the 1,3-diene?",
+  "options": [
+   "$14\\ \\text{kJ/mol}$",
+   "$28\\ \\text{kJ/mol}$",
+   "$113\\ \\text{kJ/mol}$",
+   "$480\\ \\text{kJ/mol}$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Both dienes end as pentane, so the difference in heat equals the difference in starting energy: $254 - 226 = 28\\ \\text{kJ/mol}$. The 1,3-diene is lower because it is conjugated and one of its double bonds is more substituted. There is no reason to divide by two, since the question compares whole molecules.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "A compound $C_9H_{14}$ takes up exactly 2 moles of H$_2$ per mole over a palladium catalyst to give $C_9H_{18}$. The compound has no triple bonds. What does its structure contain?",
+  "options": [
+   "Two C=C bonds and one ring",
+   "Three C=C bonds and no rings",
+   "One C=C bond and two rings",
+   "Two C=C bonds and two rings"
+  ],
+  "correctAnswer": 0,
+  "explanation": "$C_9H_{14}$ has $\\frac{2(9)+2-14}{2} = 3$ degrees of unsaturation. Each mole of H$_2$ removes one pi bond, so two are C=C and the one that remains is a ring. The product $C_9H_{18}$ still has one degree of unsaturation, which confirms the ring.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "Methylenecyclohexane is stirred with a catalytic amount of strong acid until equilibrium is reached. What is the main alkene at the end?",
+  "options": [
+   "Methylenecyclohexane",
+   "3-Methylcyclohexene",
+   "1-Methylcyclohexene",
+   "4-Methylcyclohexene"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Protonating the CH$_2$ gives a tertiary cation on the ring. It can lose a ring H to form 1-methylcyclohexene, which is trisubstituted, so it is favored over the disubstituted starting alkene. The 3- and 4-methyl isomers have only two carbon groups on the C=C, so they are less stable.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "Trans alkenes are usually more stable than cis alkenes, but trans-cyclooctene is less stable than cis-cyclooctene. Why?",
+  "options": [
+   "The hydrogens in the trans isomer crowd each other more than in the cis isomer",
+   "The trans isomer is fully conjugated around the ring, making it antiaromatic",
+   "The trans isomer has a less substituted double bond than the cis isomer does",
+   "An eight-membered ring can only span trans positions by twisting the pi bond"
+  ],
+  "correctAnswer": 3,
+  "explanation": "In a trans ring alkene the chain has to reach from one side of the C=C to the other. Six carbons are barely enough, so the p orbitals twist out of line and the ring is strained. Both isomers are disubstituted, so substitution can't explain the difference, and there is only one pi bond, so there is no conjugation.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkene-stability"
+ },
+ {
+  "question": "Which sequence turns acetylene into cis-3-hexene?",
+  "options": [
+   "NaNH$_2$, then bromoethane, then NaNH$_2$ and bromoethane again, then Na in liquid NH$_3$",
+   "NaNH$_2$, then bromoethane, then NaNH$_2$ and bromoethane again, then H$_2$ with Lindlar catalyst",
+   "NaNH$_2$, then bromoethane, then NaNH$_2$ and bromoethane again, then H$_2$ over Pd/C",
+   "NaNH$_2$, then 1-bromobutane, and after that step H$_2$ with Lindlar catalyst, quinoline added"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Each round of NaNH$_2$ and bromoethane adds an ethyl group to one end of acetylene, giving 3-hexyne. Lindlar then adds H$_2$ syn to give the cis alkene. Sodium in ammonia gives trans-3-hexene, Pd/C goes all the way to hexane, and one alkylation with 1-bromobutane leads to 1-hexene.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkyne-chemistry"
+ },
+ {
+  "question": "What happens when 1-butyne is added to CH$_3$MgBr in dry ether?",
+  "options": [
+   "The methyl group adds to the triple bond and forms an alkene",
+   "The methyl group replaces the terminal H, giving 2-pentyne",
+   "Methane forms along with CH$_3$CH$_2$C≡CMgBr",
+   "Nothing happens, because alkynes are not acidic enough to react"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The terminal alkyne has $pK_a \\approx 25$ and methane has $pK_a \\approx 50$, so the Grignard acts as a base and takes the alkyne H. The products are methane and a new alkynyl Grignard. Getting 2-pentyne would need an alkyl halide such as iodomethane, because CH$_3$MgBr delivers a nucleophilic methyl, not an electrophilic one.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "alkyne-chemistry"
+ },
+ {
+  "question": "2,3-Dimethylbutane is chlorinated under light to give monochlorides. If each tertiary H is $5.0$ times as reactive as each primary H, what percent of the product is the tertiary chloride?",
+  "options": [
+   "$14\\%$",
+   "$45\\%$",
+   "$55\\%$",
+   "$83\\%$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "There are 12 primary H and 2 tertiary H. The weights are $12 \\times 1.0 = 12$ and $2 \\times 5.0 = 10$, so the tertiary share is $10/22 \\approx 45\\%$. Using only the reactivity ratio gives $5/6 = 83\\%$, and using only the number of H gives $2/14 = 14\\%$.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "radicals-ochem"
+ },
+ {
+  "question": "A bromine atom removes a tertiary hydrogen from an alkane. The C-H bond energy is $400\\ \\text{kJ/mol}$ and the H-Br bond energy is $366\\ \\text{kJ/mol}$. What is $\\Delta H$ for this step?",
+  "options": [
+   "$+34\\ \\text{kJ/mol}$",
+   "$-34\\ \\text{kJ/mol}$",
+   "$+766\\ \\text{kJ/mol}$",
+   "$-766\\ \\text{kJ/mol}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "$\\Delta H = \\text{bonds broken} - \\text{bonds formed} = 400 - 366 = +34\\ \\text{kJ/mol}$. The step is endothermic, so its transition state comes late and looks like the radical, which is why bromine is so selective. Subtracting in the other order gives the wrong sign.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "radicals-ochem"
+ },
+ {
+  "question": "1-Butene is treated with NBS and light in CCl$_4$. Which monobromides form in significant amounts?",
+  "options": [
+   "4-Bromo-1-butene and 1-bromo-2-butene",
+   "1-Bromo-1-butene and 2-bromo-1-butene",
+   "1-Bromobutane and 2-bromobutane",
+   "3-Bromo-1-butene and 1-bromo-2-butene"
+  ],
+  "correctAnswer": 3,
+  "explanation": "The bromine radical takes the weak allylic H at C3. The radical that forms is shared between C3 and C1, so Br can end up on either one, giving 3-bromo-1-butene and 1-bromo-2-butene. C4 is not allylic, and H atoms on the C=C itself have strong bonds that don't break here.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "radicals-ochem"
+ },
+ {
+  "question": "Optically pure (R)-3-methylhexane reacts with Br$_2$ and light to give mainly 3-bromo-3-methylhexane. What is the optical activity of this product?",
+  "options": [
+   "It is racemic, because the tertiary radical can pick up Br from either face",
+   "It is purely R, because the C-H bond is simply replaced by a C-Br bond",
+   "It is purely S, because bromine attacks from the side opposite the hydrogen",
+   "It is meso, because the new compound has an internal plane of symmetry"
+  ],
+  "correctAnswer": 0,
+  "explanation": "Removing the tertiary H leaves a nearly planar radical at the old stereocenter. Br$_2$ can react at either face equally, so both enantiomers form in equal amounts. Pure inversion belongs to SN2, which is not what happens here, and the product has no mirror plane, so it isn't meso.",
+  "domain": "alkenes-alkynes",
+  "topicSlug": "radicals-ochem"
+ },
+ {
+  "question": "Which pair of reagents gives the best yield of cyclohexyl methyl ether?",
+  "options": [
+   "Sodium methoxide and bromocyclohexane",
+   "Sodium methoxide and cyclohexanol",
+   "Sodium cyclohexoxide and iodomethane",
+   "Methanol and bromocyclohexane with no base"
+  ],
+  "correctAnswer": 2,
+  "explanation": "Williamson synthesis is SN2, so the halide should be the less hindered partner. Iodomethane is ideal and has no beta H to eliminate. Methoxide with bromocyclohexane looks equivalent, but a strong base and a secondary ring halide give mostly cyclohexene by E2.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ethers-epoxides"
+ },
+ {
+  "question": "2,2-Dimethyloxirane is treated with sodium methoxide in methanol. What is the product?",
+  "options": [
+   "2-Methoxy-2-methyl-1-propanol",
+   "1-Methoxy-2-methyl-2-propanol",
+   "2-Methyl-1,2-propanediol",
+   "1,2-Dimethoxy-2-methylpropane"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Under basic conditions methoxide attacks by SN2 at the less crowded CH$_2$, so the OH ends up on the tertiary carbon. 2-Methoxy-2-methyl-1-propanol is what acid and methanol would give, because then the attack goes to the more substituted carbon.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ethers-epoxides"
+ },
+ {
+  "question": "Anisole, C$_6$H$_5$OCH$_3$, is heated with excess concentrated HI. What are the products?",
+  "options": [
+   "Iodobenzene and methanol",
+   "Iodobenzene and iodomethane",
+   "Phenol and methanol",
+   "Phenol and iodomethane"
+  ],
+  "correctAnswer": 3,
+  "explanation": "HI protonates the oxygen, then iodide attacks the CH$_3$ by SN2 and phenol leaves. The bond from oxygen to the ring stays, because an $sp^2$ ring carbon can't undergo SN2 or form a stable cation. That is why no iodobenzene appears even with excess HI.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ethers-epoxides"
+ },
+ {
+  "question": "Cyclohexene oxide reacts with CH$_3$SNa in methanol, followed by dilute acid workup. What is the product?",
+  "options": [
+   "Racemic cis-2-(methylthio)cyclohexanol",
+   "Racemic trans-2-(methylthio)cyclohexanol",
+   "A single enantiomer of trans-2-(methylthio)cyclohexanol",
+   "1-(Methylthio)cyclohexanol, with both groups on one carbon"
+  ],
+  "correctAnswer": 1,
+  "explanation": "The thiolate attacks a ring carbon from the side opposite the C-O bond, so the S and OH groups end up trans. The two epoxide carbons are mirror images and are attacked equally, so both trans enantiomers form. An achiral starting material and achiral reagents can't give just one enantiomer.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ethers-epoxides"
+ },
+ {
+  "question": "A student oxidizes cyclohexanol to cyclohexanone and checks the product by IR. Which change shows the reaction is complete?",
+  "options": [
+   "The broad band near $3350\\ \\text{cm}^{-1}$ is gone and a strong one is at $1715\\ \\text{cm}^{-1}$",
+   "The strong band near $1715\\ \\text{cm}^{-1}$ is gone and a broad one is at $3350\\ \\text{cm}^{-1}$",
+   "A new pair of weak bands is at $2720$ and $2820\\ \\text{cm}^{-1}$, and nothing else changes",
+   "The bands just below $3000\\ \\text{cm}^{-1}$ are gone and a sharp one is at $2250\\ \\text{cm}^{-1}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The alcohol has an O-H (broad, near 3350) and no C=O. The ketone has a C=O (strong, 1715) and no O-H, so one band must vanish as the other grows. The pair at 2720 and 2820 would mean an aldehyde, which a secondary alcohol can't give.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "A liquid with formula $C_4H_8O$ has a strong IR band at $1715\\ \\text{cm}^{-1}$. It has no broad band near 3300 and nothing near 2720 or 2820. Which compound is it?",
+  "options": [
+   "Butanal",
+   "Cyclobutanol",
+   "2-Butanone",
+   "Tetrahydrofuran"
+  ],
+  "correctAnswer": 2,
+  "explanation": "The strong 1715 band means a C=O, which rules out cyclobutanol and tetrahydrofuran. That leaves the aldehyde and the ketone. An aldehyde would show weak C-H bands near 2720 and 2820, and they are missing, so it is 2-butanone.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "A compound $C_3H_6O_2$ has strong IR bands at $1740\\ \\text{cm}^{-1}$ and $1240\\ \\text{cm}^{-1}$ and no absorption above $3000\\ \\text{cm}^{-1}$ beyond the usual C-H region. Which compound is it?",
+  "options": [
+   "Propanoic acid",
+   "1-Hydroxy-2-propanone",
+   "1,3-Dioxolane",
+   "Methyl acetate"
+  ],
+  "correctAnswer": 3,
+  "explanation": "1740 is a C=O and 1240 is a strong C-O stretch, the pattern for an ester. Propanoic acid and 1-hydroxy-2-propanone would both show a broad O-H band. 1,3-Dioxolane has C-O bonds but no C=O, so it has nothing near 1740.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "Two sharp features stand out in the IR spectrum of a compound: a strong band at $3300\\ \\text{cm}^{-1}$ and a weak one at $2120\\ \\text{cm}^{-1}$. Which compound fits best?",
+  "options": [
+   "3-Hexyne",
+   "Pentanenitrile",
+   "1-Hexyne",
+   "1-Hexanol"
+  ],
+  "correctAnswer": 2,
+  "explanation": "A terminal alkyne shows its $\\equiv$C-H stretch as a sharp band near 3300 and its C≡C stretch near 2120. 3-Hexyne has no $\\equiv$C-H, and its symmetric triple bond hardly absorbs. A nitrile absorbs near 2250 with nothing at 3300, and an alcohol band would be broad.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "The C-H stretch of an alkane appears near $2900\\ \\text{cm}^{-1}$. If that H is replaced by deuterium, about where does the C-D stretch appear?",
+  "options": [
+   "$2100\\ \\text{cm}^{-1}$",
+   "$2900\\ \\text{cm}^{-1}$",
+   "$4000\\ \\text{cm}^{-1}$",
+   "$1450\\ \\text{cm}^{-1}$"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The bond strength is nearly the same, but the frequency falls as the reduced mass rises: $\\sqrt{\\frac{\\mu_{CH}}{\\mu_{CD}}} = \\sqrt{\\frac{0.923}{1.714}} \\approx 0.73$, and $0.73 \\times 2900 \\approx 2100$. Dividing by 2 forgets the square root, and 4000 goes the wrong way because heavier atoms vibrate more slowly.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "An unknown ketone has its C=O stretch at about $1780\\ \\text{cm}^{-1}$ instead of the usual 1715. Which ketone is it most likely to be?",
+  "options": [
+   "Cyclohexanone",
+   "Acetophenone",
+   "3-Pentanone",
+   "Cyclobutanone"
+  ],
+  "correctAnswer": 3,
+  "explanation": "Squeezing the C-C-C angle in a small ring puts more s character into the C=O sigma bond, which strengthens it and raises the frequency. Cyclohexanone and 3-pentanone have nearly normal angles and sit near 1715. Acetophenone is conjugated with the ring, so it absorbs lower, near 1685.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "ir-spectroscopy"
+ },
+ {
+  "question": "A mass spectrum shows two peaks of almost equal height at $m/z = 122$ and $124$, and a strong fragment at $m/z = 43$. Which formula fits?",
+  "options": [
+   "$C_4H_7ClO_2$",
+   "$C_3H_7Br$",
+   "$C_7H_6O_2$",
+   "$C_8H_{10}O$"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Equal M and M+2 peaks mean one bromine. Losing Br ($122 - 79 = 43$) leaves $C_3H_7^+$, so the compound is $C_3H_7Br$. All four formulas have a mass of 122, but the chlorine compound would give an M+2 peak only about a third as tall, and the other two would have almost none.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "mass-spec-nmr-intro"
+ },
+ {
+  "question": "A compound $C_5H_{10}O_2$ has this $^1$H NMR spectrum: $1.2$ ppm (doublet, 6H), $2.5$ ppm (septet, 1H), $3.7$ ppm (singlet, 3H). What is it?",
+  "options": [
+   "Methyl 2-methylpropanoate",
+   "Isopropyl acetate",
+   "Ethyl propanoate",
+   "3-Methylbutanoic acid"
+  ],
+  "correctAnswer": 0,
+  "explanation": "The 6H doublet and 1H septet are an isopropyl group, and the 3H singlet at 3.7 is an OCH$_3$. The CH at only 2.5 ppm sits next to the C=O, not next to oxygen. Isopropyl acetate has the same splitting, but its CH would be near 5.0 and its CH$_3$ singlet near 2.0.",
+  "domain": "alcohols-spectroscopy",
+  "topicSlug": "mass-spec-nmr-intro"
+ }
+]

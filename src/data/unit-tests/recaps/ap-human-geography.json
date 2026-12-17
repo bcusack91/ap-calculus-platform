@@ -1,0 +1,306 @@
+{
+ "hg-intro-geography": {
+  "title": "Maps, regions, scale, and diffusion basics",
+  "lessons": [
+   "hg-intro-geography",
+   "hg-spatial-concepts",
+   "hg-culture-diffusion"
+  ],
+  "points": [
+   "**Maps:** choropleth shades areas by rate, cartograms resize areas by a value, isolines connect equal values. Mercator keeps shape and direction but inflates area near the poles. Equal-area maps keep size.",
+   "**Regions:** formal shares a measurable trait, functional is tied to a center, perceptual exists in people's minds.",
+   "**Distance decay:** interaction drops as distance grows. **Time-space convergence:** travel time between places shrinks.",
+   "**Density:** physiological is people divided by arable land, agricultural is farmers divided by arable land.",
+   "Patterns can change with the **scale of analysis**: global, national, county, or neighborhood."
+  ],
+  "example": {
+   "problem": "A country has 12 million people, 300,000 square kilometers of land, and 24,000 square kilometers of arable land. Find its arithmetic and physiological densities. What does the gap tell you?",
+   "solution": "Arithmetic density: 12,000,000 divided by 300,000 is 40 people per square kilometer. Physiological density: 12,000,000 divided by 24,000 is 500 people per square kilometer of arable land. The big gap means that only a small share of the land can be farmed, so each piece of farmland has to support many people."
+  },
+  "watchOut": "Mapping totals when you need rates. The most populous places always look worst on a map of raw counts, so divide by population before comparing."
+ },
+ "hg-spatial-concepts": {
+  "title": "Location, site, situation, and geographic data",
+  "lessons": [
+   "hg-spatial-concepts",
+   "hg-intro-geography"
+  ],
+  "points": [
+   "**Site** is the physical ground a place sits on. **Situation** is its position relative to other places and routes.",
+   "**Absolute** location or distance uses coordinates or kilometers. **Relative** uses landmarks, time, or cost.",
+   "**Environmental determinism** says nature controls societies. **Possibilism** says nature sets limits and people adapt.",
+   "A **large-scale** map (1:5,000) shows a small area in detail. A small-scale map (1:1,000,000) shows a large area.",
+   "**GPS** finds a position, **GIS** layers and analyzes data, **remote sensing** collects images from above. Interviews and photographs are **qualitative**."
+  ],
+  "example": {
+   "problem": "A port sits on a deep natural harbor. A new railroad makes it the main outlet for an inland farming region. Which part is site, which is situation, and which one changed?",
+   "solution": "The deep harbor is a feature of the ground and water at that spot, so it is site. The rail link to inland farms is a connection to other places, so it is situation. The harbor stayed the same, so only the situation changed."
+  },
+  "watchOut": "Thinking 1:1,000,000 is the larger scale because the number is bigger. Read the ratio as a fraction: 1/5,000 is larger than 1/1,000,000."
+ },
+ "hg-population-distribution": {
+  "title": "Where people live, density, and population pyramids",
+  "lessons": [
+   "hg-population-distribution",
+   "hg-population-growth"
+  ],
+  "points": [
+   "People cluster where there is water, flat fertile land, mild climate, and jobs. The largest clusters are East Asia, South Asia, and Europe.",
+   "Arithmetic density uses all land. **Physiological density** uses only arable land, so it shows pressure on farmland.",
+   "**Pyramids:** a wide base means high births, a narrow base with a wide top means aging, and a bulge of working-age men suggests labor migration.",
+   "**Dependency ratio** = (under 15 plus over 64) divided by people 15 to 64, times 100.",
+   "**Carrying capacity** is how many people the resources of a place can support."
+  ],
+  "example": {
+   "problem": "A town has 9,000 people under 15, 6,000 people over 64, and 25,000 people aged 15 to 64. What is its dependency ratio, and what does the number mean?",
+   "solution": "Add the dependents: 9,000 plus 6,000 is 15,000. Divide by the working-age group: 15,000 divided by 25,000 is 0.6. Multiply by 100 to get 60. For every 100 people of working age, there are 60 people who are likely to depend on them."
+  },
+  "watchOut": "Dividing dependents by the total population. The bottom of the ratio is only the working-age group, people 15 to 64."
+ },
+ "hg-population-growth": {
+  "title": "Population growth and the demographic transition",
+  "lessons": [
+   "hg-population-growth",
+   "hg-population-distribution"
+  ],
+  "points": [
+   "**Rate of natural increase** = (births minus deaths per 1,000) divided by 10, as a percent. It leaves out migration.",
+   "**Doubling time** is about 70 divided by the percent growth rate.",
+   "**Demographic transition:** Stage 2, deaths fall and births stay high. Stage 3, births fall. Stage 4, both are low. Stage 5, deaths exceed births.",
+   "**Malthus** expected population to outrun food. Critics point to farmers getting more food from the same land.",
+   "**Pronatalist** policies encourage births, **antinatalist** ones discourage them. Educating girls is the strongest noncoercive way to lower fertility."
+  ],
+  "example": {
+   "problem": "A country has 31 births and 10 deaths per 1,000 people each year. Find its rate of natural increase, its doubling time, and its likely stage in the demographic transition.",
+   "solution": "Subtract: 31 minus 10 is 21 per 1,000, which is 2.1 percent. Doubling time is 70 divided by 2.1, or about 33 years. Deaths are already low, and births are above replacement but below the 40s typical of Stage 2, so the country is probably in early Stage 3."
+  },
+  "watchOut": "Forgetting to change per 1,000 into percent. A difference of 21 per 1,000 is 2.1 percent, not 21 percent."
+ },
+ "hg-migration": {
+  "title": "Migration types, causes, and effects",
+  "lessons": [
+   "hg-migration",
+   "hg-population-growth"
+  ],
+  "points": [
+   "**Push** factors drive people out, **pull** factors draw them in. Each can be economic, political, social, or environmental.",
+   "**Refugees** have crossed a border to escape danger, **asylum seekers** are waiting for a decision, and **internally displaced persons** never left their country.",
+   "**Step** migration moves in stages. **Chain** migration follows family and friends. An **intervening opportunity** stops a migrant early, and an **intervening obstacle** blocks the way.",
+   "**Ravenstein:** most moves are short, long moves go to big cities, and each stream has a counterstream.",
+   "Origin countries may gain **remittances** and lose skilled workers (**brain drain**)."
+  ],
+  "example": {
+   "problem": "Rosa leaves her farm because of drought. She plans to go to the capital for its higher wages but takes a good job in a town on the way and stays. Identify the push factor, the pull factor, and the reason she stopped.",
+   "solution": "The drought drove her away, so it is an environmental push factor. Higher wages attracted her to the capital, so they are an economic pull factor. The job in the town is an intervening opportunity, because something good along the route replaced the original destination."
+  },
+  "watchOut": "Calling everyone who flees a refugee. Ask whether the person crossed an international border. If not, the person is internally displaced."
+ },
+ "hg-culture-diffusion": {
+  "title": "Culture and how it spreads",
+  "lessons": [
+   "hg-culture-diffusion",
+   "hg-language-religion"
+  ],
+  "points": [
+   "**Relocation** diffusion travels with migrants. **Hierarchical** goes from major cities or leaders down to smaller places. **Contagious** spreads to neighbors like a ripple. **Stimulus** spreads an idea that gets changed.",
+   "**Acculturation** adopts new traits but keeps old ones. **Assimilation** loses the original culture. **Syncretism** blends traditions into something new.",
+   "**Folk** culture is local and traditional. **Popular** culture is widespread and changes fast.",
+   "**Cultural relativism** judges a culture by its own standards, **ethnocentrism** by one's own.",
+   "**Sequent occupance** is the layers that successive groups leave on a landscape."
+  ],
+  "example": {
+   "problem": "A noodle dish arrives in Peru with Chinese immigrants. Cooks there begin making it with local peppers and beef, and the new version becomes a national favorite. Name the type of diffusion and the cultural process.",
+   "solution": "People carried the dish with them when they moved, so it arrived by relocation diffusion. Cooks then combined Chinese methods with Peruvian ingredients to create something new, which is syncretism. It is not assimilation, because the Chinese element did not disappear."
+  },
+  "watchOut": "Mixing up contagious and hierarchical diffusion. If it jumps between big cities before reaching nearby small towns, it is hierarchical."
+ },
+ "hg-language-religion": {
+  "title": "Language families and world religions",
+  "lessons": [
+   "hg-language-religion",
+   "hg-culture-diffusion"
+  ],
+  "points": [
+   "Languages group into **families** (Indo-European includes Hindi and English), then branches, then **dialects**. An **isogloss** marks where a word or usage changes.",
+   "A **lingua franca** is a shared language for people with different native tongues. A **pidgin** is simplified and has no native speakers. A **creole** is a pidgin that children learned as a first language.",
+   "**Universalizing** religions seek converts: Christianity, Islam, Buddhism, Sikhism. **Ethnic** religions, such as Hinduism and Judaism, are tied to a people and place.",
+   "Shared language or religion can unite a state (centripetal) or divide it (centrifugal)."
+  ],
+  "example": {
+   "problem": "Traders from three islands create a simple mixed speech with a small vocabulary. Two generations later, children grow up speaking it at home, and it has full grammar. What was it at first, and what is it now?",
+   "solution": "At first it was a pidgin, because it was simplified and nobody's native language. Now it is a creole, because children learned it as a first language and it developed a full grammar. If people with other native languages also use it to communicate, it can serve as a lingua franca too."
+  },
+  "watchOut": "Assuming a religion is strongest where it began. Buddhism started in South Asia but has most of its followers in East and Southeast Asia."
+ },
+ "hg-ethnicity-identity": {
+  "title": "Ethnicity, nationality, and group identity",
+  "lessons": [
+   "hg-ethnicity-identity",
+   "hg-political-geography"
+  ],
+  "points": [
+   "**Ethnicity** is shared ancestry and culture. **Race** is a social category whose definition changes by time and place. **Nationality** is legal membership in a country.",
+   "A **stateless nation** has no country of its own (Basques). A **nation-state** matches one nation to one state (Iceland). A **multinational state** holds several nations (the United Kingdom).",
+   "**Centripetal** forces unite a state, and **centrifugal** forces divide it.",
+   "**Irredentism** claims land where one's ethnic kin live. **Balkanization** is a breakup into hostile small states. **Ethnic cleansing** drives a group out by force.",
+   "**Redlining** denied home loans to minority neighborhoods."
+  ],
+  "example": {
+   "problem": "A woman is born in France to parents from Algeria. She is a French citizen and celebrates Algerian holidays with her family. What are her nationality and her ethnicity?",
+   "solution": "Nationality comes from legal membership, and she is a French citizen, so her nationality is French. Ethnicity comes from ancestry and culture, so her ethnicity is Algerian. The two can differ, and one does not cancel the other."
+  },
+  "watchOut": "Using nation and state as if they mean the same thing. A nation is a people, and a state is a country with a government and territory."
+ },
+ "hg-political-geography": {
+  "title": "States, nations, and boundaries",
+  "lessons": [
+   "hg-political-geography",
+   "hg-political-power",
+   "hg-ethnicity-identity"
+  ],
+  "points": [
+   "A **state** has territory, a permanent population, a government, and sovereignty. A **nation** is a people with a shared identity.",
+   "**Boundaries:** antecedent came before settlement, subsequent developed along with it, consequent separates cultural groups, superimposed was forced on people by outsiders, relic no longer functions.",
+   "**Disputes:** definitional (treaty wording), locational (where the line lies), operational (how the border is run), allocational (resources).",
+   "**Law of the sea:** full sovereignty to 12 nautical miles, economic rights to 200.",
+   "The Berlin Conference and later colonial rule left many superimposed borders in Africa."
+  ],
+  "example": {
+   "problem": "Two countries agree on where their border lies. One complains that the other is pumping too much water from an aquifer under both. What type of boundary dispute is this?",
+   "solution": "They do not disagree about the treaty's wording, so it is not definitional. They agree on the line's position, so it is not locational. They are not arguing about how crossings are run, so it is not operational. The fight is over a shared resource, so it is allocational."
+  },
+  "watchOut": "Labeling a border from its shape. A straight line may be geometric, but it is superimposed only if outsiders ignored the people already living there."
+ },
+ "hg-political-power": {
+  "title": "Federalism, devolution, and gerrymandering",
+  "lessons": [
+   "hg-political-power",
+   "hg-political-geography"
+  ],
+  "points": [
+   "In a **unitary** state the center holds power and can take back what it gives. In a **federal** state the constitution guarantees regional powers.",
+   "**Devolution** moves power down to regions. Distance, ethnic differences, and unequal wealth push for it. **Supranationalism** moves some power up to a group such as the European Union.",
+   "**Reapportionment** divides seats among states. **Redistricting** redraws lines. **Gerrymandering** does it for advantage: **packing** crowds opponents into a few districts, **cracking** spreads them thin.",
+   "**Neocolonialism** is economic control without direct rule. **Choke points** give power over trade."
+  ],
+  "example": {
+   "problem": "A party's voters are 45 percent of a state with ten districts. The other party draws lines so that these voters are about 45 percent of every district. How many seats are they likely to win, and which technique is this?",
+   "solution": "With 45 percent in each district, the party falls short of a majority everywhere, so it is likely to win no seats at all. Its voters were spread out so that they are never a majority, which is cracking. Packing would give the party one or two districts with huge majorities."
+  },
+  "watchOut": "Confusing reapportionment with redistricting. Reapportionment changes how many seats a state gets. Redistricting changes where the lines inside the state go."
+ },
+ "hg-agricultural-origins": {
+  "title": "Agricultural hearths, revolutions, and land surveys",
+  "lessons": [
+   "hg-agricultural-origins",
+   "hg-agricultural-practices"
+  ],
+  "points": [
+   "**First Agricultural Revolution:** about 10,000 years ago. People domesticated plants and animals in several separate hearths, settled down, and built surpluses.",
+   "**Hearths:** Fertile Crescent (wheat, barley, sheep, goats), Mesoamerica (maize, beans, squash), Andes (potatoes, quinoa, llamas).",
+   "**Second:** 1700s Britain, with enclosure, crop rotation, and the seed drill. It freed labor for factories.",
+   "**Green Revolution:** high-yield seeds, fertilizer, and irrigation from the mid-1900s, strongest in Asia.",
+   "**Surveys:** metes and bounds uses landmarks, long lots run back from a river, township and range is a square grid."
+  ],
+  "example": {
+   "problem": "A region switches to laboratory-bred rice, applies synthetic fertilizer, and drills wells. Harvests triple, but the water table drops. Which revolution is this, and what caused the new problem?",
+   "solution": "Laboratory-bred high-yield seeds and synthetic fertilizer are the signature of the Green Revolution. The new varieties need a lot of water, so farmers pump groundwater faster than rain replaces it, and the water table falls. The second revolution relied on tools, rotation, and enclosure instead."
+  },
+  "watchOut": "Placing chemical fertilizer and hybrid seeds in the second revolution. Those belong to the Green Revolution in the 1900s."
+ },
+ "hg-agricultural-practices": {
+  "title": "Farming types, von Thünen, and food systems",
+  "lessons": [
+   "hg-agricultural-practices",
+   "hg-agricultural-origins"
+  ],
+  "points": [
+   "**Subsistence** farming feeds the household, **commercial** farming is for sale. **Intensive** uses much labor or money per hectare, **extensive** uses little on a lot of land.",
+   "**Von Thünen's rings** outward from the market: dairy and vegetables, forest, grain, ranching. Perishable and heavy goods stay close because land near the market is costly and transport adds up.",
+   "Better transport and refrigeration loosen the rings.",
+   "**Vertical integration:** one firm owns several steps from farm to store.",
+   "**Environmental costs:** salinization from irrigation, desertification from overgrazing, dead zones from fertilizer runoff."
+  ],
+  "example": {
+   "problem": "Vegetables earn \\$700 per hectare at the market and lose \\$40 per kilometer of transport. Wheat earns \\$400 and loses \\$10 per kilometer. Where does wheat become the better choice?",
+   "solution": "Set the two profits equal, with $d$ as the distance in kilometers: $700 - 40d = 400 - 10d$. Then $300 = 30d$, so $d = 10$. Inside 10 kilometers vegetables earn more. Beyond 10 kilometers wheat earns more, because its profit drops more slowly with distance."
+  },
+  "watchOut": "Calling all rice farming extensive because it covers a large region. Intensity is about labor and money per hectare, and paddy rice uses a lot of labor."
+ },
+ "hg-urbanization": {
+  "title": "City models, city sizes, and urban growth",
+  "lessons": [
+   "hg-urbanization",
+   "hg-urban-challenges"
+  ],
+  "points": [
+   "**Burgess:** rings around the CBD. **Hoyt:** wedges along transport lines. **Multiple nuclei:** several centers. **Galactic:** suburbs and edge cities along beltways.",
+   "**Latin American** model: a wealthy spine out from the CBD and squatter settlements at the edge. **African:** three CBDs. **Southeast Asian:** the old port zone is the focus.",
+   "**Rank-size rule:** the nth city is 1/n the size of the largest. A **primate city** is more than twice the size of the second.",
+   "**Central place theory:** threshold is the minimum number of customers, and range is how far they will travel.",
+   "**Gravity model:** bigger and closer cities interact more."
+  ],
+  "example": {
+   "problem": "A country's largest city has 10 million people, and its second-largest has 2.5 million. What would the rank-size rule predict for the second city, and what does the real number show?",
+   "solution": "The rule predicts 10 million divided by 2, or 5 million. The real second city has only 2.5 million, so the largest city is four times its size. Since the largest city is more than twice the size of the second, this country has a primate city and does not follow the rank-size rule."
+  },
+  "watchOut": "Confusing how urban a country is with how fast it is urbanizing. A country that is 85 percent urban may be growing its cities very slowly."
+ },
+ "hg-urban-challenges": {
+  "title": "Sprawl, gentrification, and sustainable cities",
+  "lessons": [
+   "hg-urban-challenges",
+   "hg-urbanization"
+  ],
+  "points": [
+   "**Sprawl** means low density, long commutes, and car dependence. Responses include **smart growth**, **greenbelts**, **mixed-use zoning**, **New Urbanism**, and **transit-oriented development**.",
+   "**Gentrification** brings investment and tax revenue but displaces poorer residents. Requiring affordable units can soften this.",
+   "**Redlining** denied loans to areas marked as risky. **Blockbusting** scared owners into selling cheaply. Large minimum lot sizes also keep out poorer families.",
+   "**Squatter settlements** and the **informal sector** grow when migrants arrive faster than housing and jobs.",
+   "**Brownfields** are polluted former industrial sites. Trees and green roofs reduce urban heat."
+  ],
+  "example": {
+   "problem": "In one neighborhood, rents double in eight years, new cafes open, and many longtime renters leave. What process is this, who gains, and who loses?",
+   "solution": "Rising rents, newer businesses, and departing renters all point to gentrification. Property owners gain from higher values, and the city gains tax revenue. Longtime renters lose because they can no longer afford to stay. Filtering would be the opposite, with housing passing down to people with lower incomes."
+  },
+  "watchOut": "Mixing up redlining and blockbusting. Redlining is lenders refusing loans. Blockbusting is agents using fear to make owners sell."
+ },
+ "hg-industrialization": {
+  "title": "Industry, economic sectors, and measuring development",
+  "lessons": [
+   "hg-industrialization-development",
+   "hg-globalization-trade"
+  ],
+  "points": [
+   "**Sectors:** primary extracts, secondary makes, tertiary serves, quaternary handles information and research. Development shifts jobs toward services.",
+   "**Weber:** weight-losing industries locate near raw materials, weight-gaining ones near the market. Labor costs and clustering (**agglomeration**) also matter.",
+   "**Rostow:** traditional, preconditions, takeoff, drive to maturity, high mass consumption. Critics say it ignores colonialism.",
+   "**Measures:** GNI adds income from abroad to GDP. HDI combines income, health, and education. A high Gender Inequality Index or Gini value means more inequality.",
+   "**Post-Fordist** production is flexible and just-in-time."
+  ],
+  "example": {
+   "problem": "A bakery supply plant turns light flour mix into bulky boxed cakes that take up far more truck space than the mix. Should it locate near the mix supplier or near its customers? Use Weber's theory.",
+   "solution": "Compare what is harder to ship. The mix is light and compact, and the finished cakes are bulky, so this is a bulk-gaining industry. Shipping the mix a long way is cheap, while shipping boxed cakes is expensive. The plant should locate near its customers."
+  },
+  "watchOut": "Reading a high Gender Inequality Index as good. On HDI higher is better, but on inequality indexes such as GII and Gini, higher is worse."
+ },
+ "hg-globalization-trade": {
+  "title": "World-systems, trade, and global production",
+  "lessons": [
+   "hg-globalization-trade",
+   "hg-industrialization-development"
+  ],
+  "points": [
+   "**World-systems theory:** the core has high wages and advanced work, the periphery exports raw materials, and the semi-periphery has some of both. **Dependency theory** says these ties keep poor countries poor.",
+   "**Comparative advantage:** make the good with the lower opportunity cost, then trade.",
+   "**Offshoring** moves work abroad. **Outsourcing** hires another firm. **Special economic zones** and **maquiladoras** attract foreign factories with tax and tariff breaks.",
+   "**Deindustrialization** is the loss of factory jobs.",
+   "**USMCA** is a trade bloc, the **WTO** lowers barriers, and **structural adjustment** loans require budget cuts and privatization."
+  ],
+  "example": {
+   "problem": "A clothing brand closes its factory in Texas and pays an independent company in Vietnam to sew its shirts. Is this offshoring, outsourcing, or both?",
+   "solution": "The work moved to another country, so it is offshoring. The brand also hired an outside company instead of running its own factory, so it is outsourcing. It is both. If the brand had opened its own factory in Vietnam, it would be offshoring only."
+  },
+  "watchOut": "Treating absolute advantage as comparative advantage. A country can be better at making everything and still gain by specializing in what costs it least to give up."
+ }
+}

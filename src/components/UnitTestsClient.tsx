@@ -5,36 +5,37 @@ import { trackUnitTestComplete } from '@/lib/analytics'
 import DesmosCalculatorLink from '@/components/DesmosCalculatorLink'
 import { isSatMathDomain } from '@/lib/sat-math-topics'
 import Link from 'next/link'
+import { RefreshCw } from 'lucide-react'
 import {
   generateShownUnitTest,
   scoreUnitTest,
   variantCountFor,
-  getQuestionsPerVariant,
-  getUnitPoolSize,
+  CURRENT_LAYOUT,
+  reviewTopic,
   type CourseUnitTestConfig,
   type UnitDef,
   type UnitTestData,
   type UnitTestResults,
 } from '@/lib/unit-tests/engine'
 import { diagnosticItemKey } from '@/lib/ap-topic-canonical'
-import { renderRichText } from '@/lib/render-rich-text'
-import { preloadKatex } from '@/lib/katex-lazy'
+import {
+  nextVersion,
+  planReview,
+  missedByTopic,
+  seenQuestions,
+  topicLabel,
+  versionStatuses,
+  type VersionStatus,
+} from '@/lib/unit-tests/review'
+import { useUnitTestHistory } from '@/components/unit-tests/useUnitTestHistory'
+import FixWhatYouMissed, { LearnMore, type LoadedRecap, type NextStep, type PracticeAnswer } from '@/components/unit-tests/FixWhatYouMissed'
+import { RichText } from '@/components/unit-tests/RichText'
+import { qbankHref, toolCourseSlug, TOOL_COURSES } from '@/lib/question-tool-courses'
 import { InArticleAd } from '@/components/ad-banner'
 import { ToolPageSeoBody } from '@/components/ToolPageSeoBody'
 import QuestionFigure from '@/components/QuestionFigure'
 
-type Phase = 'menu' | 'testing' | 'results'
-
-// Render rich-text (LaTeX with $...$ delimiters, markdown tables, etc.) safely.
-// Question/option/explanation strings are author-controlled content from src/data — not user input.
-function RichText({ text, className }: { text: string; className?: string }) {
-  return (
-    <span
-      className={className}
-      dangerouslySetInnerHTML={{ __html: renderRichText(text || '') }}
-    />
-  )
-}
+type Phase = 'menu' | 'testing' | 'results' | 'review'
 
 function formatTime(seconds: number): string {
   const mins = Math.floor(seconds / 60)
@@ -81,7 +82,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
   const variantCount = variantCountFor(config)
   // ?unit=<id> deep link — a UNIT_TEST assignment targeting a specific unit
   // lands here. Highlight and scroll to that unit rather than auto-starting:
-  // the student should still choose their variation (and their moment).
+  // the student should still choose their version (and their moment).
   // Read from window.location instead of useSearchParams: these pages are
   // statically prerendered, and useSearchParams would demand a Suspense
   // boundary in every one of the 35 course pages.
@@ -89,6 +90,8 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
   const assignedRef = useRef<HTMLDivElement | null>(null)
   useEffect(() => {
     const id = new URLSearchParams(window.location.search).get('unit')
+    // The URL is only known in the browser, after the prerendered page has loaded.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (id && config.units.some(u => u.id === id)) setAssignedUnitId(id)
   }, [config.units])
   useEffect(() => {
@@ -101,6 +104,14 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
   const [activeVariant, setActiveVariant] = useState<number>(1)
   const [testData, setTestData] = useState<UnitTestData | null>(null)
   const [results, setResults] = useState<UnitTestResults | null>(null)
+  // Versions taken and review questions answered before now, for "new" and "repeat".
+  const { taken, practiced, addTaken, addPracticed } = useUnitTestHistory(config.courseSlug)
+  const seen = useMemo(() => seenQuestions(config, taken, practiced), [config, taken, practiced])
+  // How many of this test's questions the student had met before taking it.
+  const [repeatsBefore, setRepeatsBefore] = useState(0)
+  const [recaps, setRecaps] = useState<Record<string, LoadedRecap> | null>(null)
+  const [reviewed, setReviewed] = useState<ReadonlySet<string>>(new Set())
+  const [plan, setPlan] = useState<ReturnType<typeof planReview> | null>(null)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<(number | null)[]>([])
   const [timeRemaining, setTimeRemaining] = useState(0)
@@ -109,9 +120,8 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
   // One recorded attempt per test run — the countdown expiring and the student
   // pressing Finish can both call handleFinish.
   const submittedRef = useRef(false)
-
-  // Pre-load KaTeX so the first math-bearing question doesn't render briefly as raw $...$.
-  useEffect(() => { void preloadKatex() }, [])
+  // The test on screen, so a slow recap load can't land on the next one.
+  const currentTest = useRef<UnitTestData | null>(null)
 
   useEffect(() => {
     if (phase !== 'testing') {
@@ -122,19 +132,11 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
       return
     }
     timerRef.current = setInterval(() => {
-      setTimeRemaining(prev => {
-        if (prev <= 1) {
-          if (timerRef.current) clearInterval(timerRef.current)
-          handleFinish()
-          return 0
-        }
-        return prev - 1
-      })
+      setTimeRemaining(prev => Math.max(0, prev - 1))
     }, 1000)
     return () => {
       if (timerRef.current) clearInterval(timerRef.current)
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase])
 
   const startTest = useCallback(
@@ -150,8 +152,19 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
       setAnswers(new Array(data.questions.length).fill(null))
       setTimeRemaining(data.timeLimitMinutes * 60)
       setReviewing(false)
+      setRecaps(null)
+      setReviewed(new Set())
+      setPlan(null)
       submittedRef.current = false
       setPhase('testing')
+      // The recaps are ready by the time the test is done. A failed load leaves
+      // the review without them, not stuck.
+      currentTest.current = data
+      const topics = [...new Set(data.questions.map(q => reviewTopic(config, q.topicSlug)))]
+      fetch(`/api/unit-tests/recaps?courseSlug=${encodeURIComponent(config.courseSlug)}&topics=${encodeURIComponent(topics.join(','))}`)
+        .then(res => (res.ok ? res.json() : null))
+        .catch(() => null)
+        .then(body => { if (currentTest.current === data) setRecaps(body?.recaps ?? {}) })
       if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' })
     },
     [config],
@@ -174,6 +187,9 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
     // or a network blip must never cost the student their results screen.
     if (!submittedRef.current) {
       submittedRef.current = true
+      const stems = testData.questions.map(q => diagnosticItemKey(q.question))
+      setRepeatsBefore(stems.filter(s => seen.has(s)).length)
+      addTaken({ unitId: testData.unitId, variant: testData.variant, layout: CURRENT_LAYOUT, stems, percentage: r.percentage, completedAt: new Date().toISOString() })
       const spent = Math.max(0, testData.timeLimitMinutes * 60 - timeRemaining)
       void fetch('/api/unit-tests/attempt', {
         method: 'POST',
@@ -183,6 +199,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
           unitId: activeUnit?.id ?? '',
           unitTitle: activeUnit?.name ?? '',
           variant: activeVariant,
+          layout: CURRENT_LAYOUT,
           correct: r.totalCorrect,
           total: r.totalQuestions,
           timeSpent: spent,
@@ -190,7 +207,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
           // order, and a fingerprint of each stem so the server can check it
           // is grading the questions this page showed.
           answers,
-          stems: testData.questions.map(q => diagnosticItemKey(q.question)),
+          stems,
         }),
       })
         .then(async (res) => {
@@ -207,7 +224,14 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
     }
 
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' })
-  }, [testData, answers, config, activeUnit, activeVariant, timeRemaining])
+  }, [testData, answers, config, activeUnit, activeVariant, timeRemaining, addTaken, seen])
+  // Time is up. Not from inside the countdown, which only knows the render that
+  // started it: that scored every timed-out test as if nothing was answered.
+  useEffect(() => {
+    if (phase !== 'testing' || timeRemaining > 0) return
+    const t = setTimeout(handleFinish, 0)
+    return () => clearTimeout(t)
+  }, [phase, timeRemaining, handleFinish])
 
   const goToMenu = useCallback(() => {
     setPhase('menu')
@@ -217,15 +241,25 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
     setReviewing(false)
   }, [])
 
-  const reviewHrefForTopic = useCallback(
-    (topicSlug: string) =>
-      config.reviewHrefForTopic
-        ? config.reviewHrefForTopic(topicSlug)
-        : config.reviewHrefBase
-          ? config.reviewHrefBase
-          : `/courses/${config.courseSlug}/${topicSlug}`,
-    [config],
-  )
+  const nameOf = useCallback((topic: string) => recaps?.[topic]?.title ?? topicLabel(config, topic), [config, recaps])
+
+  const startReview = useCallback(() => {
+    if (!testData) return
+    setPlan(planReview(config, testData, answers, seen, reviewed))
+    setPhase('review')
+  }, [config, testData, answers, seen, reviewed])
+
+  const finishTopic = useCallback((topic: string, given: PracticeAnswer[]) => {
+    setReviewed(prev => new Set([...prev, topic]))
+    if (!given.length) return
+    addPracticed(given.map(a => a.stem))
+    // Best effort, like recording the test itself. Signed out it is refused and nothing is lost.
+    void fetch('/api/unit-tests/review', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ courseSlug: config.courseSlug, answers: given }),
+    }).catch(() => {})
+  }, [config.courseSlug, addPracticed])
 
   const bgGradient =
     theme?.bgGradient ??
@@ -258,9 +292,9 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
             <p className="mx-auto max-w-2xl text-base text-gray-600 sm:text-lg dark:text-gray-400">
               Pick a {naming.unit} to drill it head-on. Each {naming.unit} has{' '}
               <span className="font-semibold text-gray-800 dark:text-gray-200">
-                {variantCount} different test variations
-              </span>{' '}
-              so you can keep retaking until you master it.
+                {variantCount} versions with different questions
+              </span>
+              , and a short review of what you missed after each one.
             </p>
           </div>
         </section>
@@ -278,9 +312,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
                 )}
                 <UnitCard
                   unit={unit}
-                  variantCount={variantCount}
-                  qPerVariant={getQuestionsPerVariant(config, unit.id)}
-                  poolSize={getUnitPoolSize(config, unit.id)}
+                  statuses={versionStatuses(config, unit.id, taken, seen)}
                   onStart={v => startTest(unit, v)}
                 />
               </div>
@@ -291,9 +323,9 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
             <p className="font-semibold">How {naming.singular}s work</p>
             <ul className="mt-2 list-inside list-disc space-y-1">
               <li>Focused on a single {naming.exam} {naming.unit}, between a single-topic quiz and the full diagnostic.</li>
-              <li>{variantCount} variations per {naming.unit} — pick a fresh variation any time you retake.</li>
-              <li>Roughly 90 seconds per question — the same pacing as the {naming.exam} exam.</li>
-              <li>You&apos;ll get a {naming.unit}-level score, recommended topics to review, and a question-by-question explanation.</li>
+              <li>{variantCount} versions per {naming.unit}, and no question is in two of them.</li>
+              <li>Roughly 90 seconds per question.</li>
+              <li>Afterward you get your score, every question explained, and a short review of the topics you missed with new questions to try.</li>
             </ul>
           </div>
         </section>
@@ -328,7 +360,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
 
             <div className="mb-2 flex items-center justify-between text-xs font-medium text-gray-600 dark:text-gray-400">
               <span className="flex items-center gap-2">
-                <span>{activeUnit.icon} {activeUnit.shortName} · Variation {activeVariant}</span>
+                <span>{activeUnit.icon} {activeUnit.shortName} · Version {activeVariant}</span>
                 {/* Digital SAT supplies Desmos on Math domains only. */}
                 {config.courseSlug === 'sat-prep' && isSatMathDomain(activeUnit.id) && (
                   <DesmosCalculatorLink label="Calculator" />
@@ -441,10 +473,44 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
     )
   }
 
+  const statuses = activeUnit ? versionStatuses(config, activeUnit.id, taken, seen) : []
+  const next = nextVersion(statuses)
+  const nextIsNew = !!next && next.repeats === 0
+
+  /* ----------------------- FIX WHAT YOU MISSED ----------------------- */
+  if (phase === 'review' && plan && testData && activeUnit) {
+    const tool = TOOL_COURSES.find(c => toolCourseSlug(c) === config.courseSlug)
+    const left = missedByTopic(config, testData, answers).filter(t => !reviewed.has(t.topic)).length
+    const steps: NextStep[] = [
+      ...(left > 0 ? [{ label: `Review ${left} more ${left === 1 ? 'topic' : 'topics'} you missed`, onClick: startReview, primary: true }] : []),
+      ...(next ? [{ label: `Take version ${next.variant}`, note: versionNote(next), onClick: () => startTest(activeUnit, next.variant), primary: left === 0 && nextIsNew }] : []),
+      ...(tool ? [{ label: 'More practice questions', note: 'Pick the topics yourself in the question bank', href: qbankHref(tool) }] : []),
+      { label: `Pick another ${naming.unit}`, onClick: goToMenu },
+      { label: 'Go back to my results', onClick: () => setPhase('results') },
+    ]
+    return (
+      <div className={`min-h-screen ${bgGradient}`}>
+        <section className="container py-12">
+          <FixWhatYouMissed
+            key={plan.topics.map(t => t.topic).join()}
+            topics={plan.topics}
+            minutes={plan.minutes}
+            recaps={recaps}
+            nameOf={nameOf}
+            nextSteps={steps}
+            onTopicDone={finishTopic}
+            onBack={() => setPhase('results')}
+          />
+        </section>
+      </div>
+    )
+  }
+
   /* ----------------------------- RESULTS ---------------------------- */
   if (phase === 'results' && results && testData && activeUnit) {
     const styles = levelStyles(results.level)
-    const nextVariant = (activeVariant % variantCount) + 1
+    const missedTopics = missedByTopic(config, testData, answers).map(t => t.topic)
+    const toReview = planReview(config, testData, answers, seen, reviewed)
 
     return (
       <div className={`min-h-screen ${bgGradient}`}>
@@ -452,64 +518,73 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
           <div className="mx-auto max-w-3xl">
             <div className="rounded-3xl border border-gray-200 bg-white p-5 sm:p-8 shadow-sm dark:border-gray-700 dark:bg-gray-800">
               <div className="mb-1 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
-                {activeUnit.icon} {activeUnit.name} · Variation {activeVariant}
+                {activeUnit.icon} {activeUnit.name} · Version {activeVariant}
               </div>
               <h1 className="mb-4 text-3xl font-black text-gray-900 sm:text-4xl dark:text-white">
-                {results.percentage}% — {results.totalCorrect} of {results.totalQuestions} correct
+                {results.percentage}%: {results.totalCorrect} of {results.totalQuestions} correct
               </h1>
               <span
                 className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-semibold ring-1 ${styles.bg} ${styles.color} ${styles.ring}`}
               >
                 {styles.label}
               </span>
+              {repeatsBefore > 0 && (
+                <p className="mt-4 flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
+                  <RefreshCw className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <span>
+                    <span className="font-semibold">Repeat score.</span>{' '}
+                    {repeatsBefore >= results.totalQuestions
+                      ? 'You had seen all of these questions before'
+                      : `You had seen ${repeatsBefore} of these ${results.totalQuestions} questions before`}
+                    , so it may be higher than a new version would give.
+                  </span>
+                </p>
+              )}
 
-              {results.recommendedTopics.length > 0 && (
-                <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-5 dark:border-amber-800 dark:bg-amber-900/20">
-                  <p className="mb-2 font-semibold text-amber-900 dark:text-amber-200">
-                    Topics to review
+              {toReview.topics.length > 0 ? (
+                <div className="mt-6 rounded-2xl border border-gray-200 bg-gray-50 p-5 dark:border-gray-700 dark:bg-gray-900/40">
+                  <h2 className="text-lg font-bold text-gray-900 dark:text-white">Fix what you missed</h2>
+                  <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+                    About {toReview.minutes} minutes: the key ideas, the questions you got wrong, then a few to try.
                   </p>
-                  <ul className="space-y-1.5 text-sm">
-                    {results.recommendedTopics.map(t => (
-                      <li key={t.slug}>
-                        <Link
-                          href={reviewHrefForTopic(t.slug)}
-                          className="text-amber-900 underline-offset-2 hover:underline dark:text-amber-100"
-                        >
-                          → {t.name}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
+                  <p className="mt-2 text-sm font-medium text-gray-900 dark:text-white">
+                    {recaps && toReview.topics.map(t => nameOf(t.topic)).join(' · ')}
+                    {toReview.remaining > 0 && ` · and ${toReview.remaining} more after that`}
+                  </p>
+                  <button
+                    onClick={startReview}
+                    className="mt-4 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-white shadow transition hover:bg-accent-hover"
+                  >
+                    Start the review
+                  </button>
                 </div>
+              ) : (
+                <p className="mt-6 text-gray-700 dark:text-gray-300">
+                  {missedTopics.length ? 'You have reviewed every topic you missed.' : 'You got every question right. Nothing to fix here.'}
+                </p>
               )}
 
               <div className="mt-6 flex flex-wrap gap-3">
-                <button
-                  onClick={() => setReviewing(r => !r)}
-                  className="rounded-xl border-2 border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
-                >
-                  {reviewing ? 'Hide' : 'Review'} questions
+                {next && next.variant !== activeVariant && (
+                  <button onClick={() => startTest(activeUnit, next.variant)} className={resultsBtn}>
+                    Take version {next.variant}
+                    <span className="block text-xs font-normal text-gray-600 dark:text-gray-400">{versionNote(next)}</span>
+                  </button>
+                )}
+                <button onClick={() => setReviewing(r => !r)} className={resultsBtn}>
+                  {reviewing ? 'Hide the questions' : 'See every question'}
                 </button>
-                <button
-                  onClick={() => startTest(activeUnit, nextVariant)}
-                  className={`rounded-xl bg-gradient-to-r ${activeUnit.color} px-5 py-2.5 text-sm font-semibold text-white shadow transition hover:shadow-lg`}
-                >
-                  Try Variation {nextVariant} →
+                <button onClick={goToMenu} className={resultsBtn}>
+                  Pick another {naming.unit}
                 </button>
-                <button
-                  onClick={() => startTest(activeUnit, activeVariant)}
-                  className="rounded-xl border-2 border-blue-300 bg-white px-5 py-2.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-50 dark:border-blue-700 dark:bg-gray-800 dark:text-blue-300 dark:hover:bg-blue-900/20"
-                >
-                  Retake same variation
-                </button>
-                <button
-                  onClick={goToMenu}
-                  className="rounded-xl border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-700 transition hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
-                >
-                  Pick another unit
+                <button onClick={() => startTest(activeUnit, activeVariant)} className={resultsBtn}>
+                  Retake version {activeVariant}
+                  <span className="block text-xs font-normal text-gray-600 dark:text-gray-400">Same questions</span>
                 </button>
               </div>
             </div>
+
+            <LearnMore topics={missedTopics} recaps={recaps} nameOf={nameOf} />
 
             {/* Ad — on the results screen, after the score breakdown */}
             <InArticleAd />
@@ -579,21 +654,18 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
   return null
 }
 
-function UnitCard({
-  unit,
-  variantCount,
-  qPerVariant,
-  poolSize,
-  onStart,
-}: {
-  unit: UnitDef
-  variantCount: number
-  qPerVariant: number
-  poolSize: number
-  onStart: (variant: number) => void
-}) {
-  const variants = useMemo(() => Array.from({ length: variantCount }, (_, i) => i + 1), [variantCount])
-  const lowPool = poolSize > 0 && poolSize < qPerVariant * 2
+const resultsBtn =
+  'rounded-xl border border-gray-300 bg-white px-5 py-2.5 text-left text-sm font-semibold text-gray-800 transition hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700'
+
+/** "All new questions", or how much of a version is a repeat. */
+function versionNote(s: VersionStatus): string {
+  if (s.repeats === 0) return 'All new questions'
+  return s.repeats >= s.total ? 'Repeat: you have seen these questions' : `${s.total - s.repeats} of ${s.total} questions are new`
+}
+
+function UnitCard({ unit, statuses, onStart }: { unit: UnitDef; statuses: VersionStatus[]; onStart: (variant: number) => void }) {
+  const next = nextVersion(statuses)
+  const size = statuses[0]?.total ?? 0
   return (
     <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-md dark:border-gray-700 dark:bg-gray-800">
       <div className="mb-3 flex items-start justify-between gap-3">
@@ -609,27 +681,32 @@ function UnitCard({
       </div>
       <h3 className="mb-1 text-lg font-bold text-gray-900 dark:text-white">{unit.name}</h3>
       <p className="mb-3 text-sm text-gray-600 dark:text-gray-400">{unit.description}</p>
-      <p className="mb-4 text-xs font-medium text-gray-500 dark:text-gray-400">
-        {qPerVariant} questions · ~{Math.max(5, Math.round(qPerVariant * 1.5))} min
-        {lowPool && (
-          <span className="ml-2 rounded bg-amber-50 px-1.5 py-0.5 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
-            small bank — variations may overlap
-          </span>
-        )}
+      <p className="mb-4 text-xs font-medium text-gray-600 dark:text-gray-400">
+        {size} questions · ~{Math.max(5, Math.round(size * 1.5))} min
       </p>
 
-      <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
-        Pick a variation
-      </div>
-      <div className="grid grid-cols-4 gap-2">
-        {variants.map(v => (
+      {next && (
+        <button
+          onClick={() => onStart(next.variant)}
+          className="w-full rounded-xl bg-accent px-4 py-3 text-sm font-semibold text-white shadow transition hover:bg-accent-hover"
+          aria-label={`Start version ${next.variant}, ${versionNote(next)}, ${unit.shortName}`}
+        >
+          Start version {next.variant}
+          <span className="block text-xs font-normal text-white">{versionNote(next)}</span>
+        </button>
+      )}
+      <div className="mt-3 grid grid-cols-4 gap-2">
+        {statuses.map(s => (
           <button
-            key={v}
-            onClick={() => onStart(v)}
-            className={`rounded-lg bg-gradient-to-r ${unit.color} px-3 py-2 text-sm font-bold text-white shadow-sm transition hover:shadow active:scale-95`}
-            aria-label={`Start ${unit.shortName} variation ${v}`}
+            key={s.variant}
+            onClick={() => onStart(s.variant)}
+            className="rounded-lg border border-gray-300 px-2 py-1.5 text-sm font-semibold text-gray-800 transition hover:bg-gray-50 dark:border-gray-600 dark:text-gray-100 dark:hover:bg-gray-700"
+            aria-label={`${s.variant}: ${s.lastScore !== null ? `last score ${s.lastScore}%, ` : ''}${versionNote(s)}, ${unit.shortName}`}
           >
-            {v}
+            {s.variant}
+            <span className="block text-[11px] font-normal text-gray-600 dark:text-gray-400">
+              {s.lastScore !== null ? `${s.lastScore}%` : s.repeats === 0 ? 'New' : `${s.total - s.repeats} new`}
+            </span>
           </button>
         ))}
       </div>

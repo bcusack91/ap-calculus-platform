@@ -1,0 +1,41 @@
+[
+ {
+  "question": "Researchers followed 1,200 people and recorded the percentage who developed major depression by age 30, grouped by a serotonin-transporter gene variant and by childhood maltreatment.\n\n| | No variant | Variant |\n|---|---|---|\n| No maltreatment | 10% | 11% |\n| Maltreatment | 15% | 38% |\n\nWhich conclusion do these data best support?",
+  "options": [
+   "The variant raises the risk of depression mainly in people who were maltreated.",
+   "The variant raises the risk of depression by a similar amount in both groups.",
+   "Maltreatment raises the risk of depression only in people without the variant.",
+   "The variant makes maltreatment more likely, which then leads to depression."
+  ],
+  "correctAnswer": 0,
+  "explanation": "Without maltreatment, the variant barely matters (10% versus 11%). With maltreatment, it more than doubles the risk (15% versus 38%). That is a gene-by-environment interaction, as the diathesis-stress model predicts: a vulnerability shows itself under stress. A similar effect in both groups would need about the same gap in each row, and the table says nothing about the variant causing maltreatment.",
+  "domain": "mcat-area-psychology-sociology",
+  "topicSlug": "mcat-psychology-behavior-disorders-mcat"
+ },
+ {
+  "question": "A 68-year-old patient with Parkinson's disease has his dose of L-DOPA, a dopamine precursor, increased. His movement improves, but within days he begins to see people who are not there. Which explanation best accounts for the new symptom?",
+  "options": [
+   "The drug lowered dopamine activity in the nigrostriatal pathway.",
+   "The drug blocked dopamine receptors in the mesocortical pathway.",
+   "The drug raised dopamine activity in the mesolimbic pathway.",
+   "The drug raised dopamine activity in the tuberoinfundibular pathway."
+  ],
+  "correctAnswer": 2,
+  "explanation": "L-DOPA becomes dopamine throughout the brain, not only where it is needed. In the nigrostriatal pathway the extra dopamine helps movement, but in the mesolimbic pathway excess dopamine is linked to hallucinations and delusions. Lower nigrostriatal activity would have made his movement worse, not better, and the tuberoinfundibular pathway controls prolactin release.",
+  "domain": "mcat-area-psychology-sociology",
+  "topicSlug": "mcat-psychology-behavior-disorders-mcat"
+ },
+ {
+  "question": "A patient with damage limited to both hippocampi hears a list of 15 unrelated words and is asked to recall them in any order immediately after the final word. Compared with healthy adults, the patient will most likely show:",
+  "options": [
+   "poor recall of words from the end of the list but normal recall of words from the beginning.",
+   "poor recall of words from every part of the list, with the largest loss at the end.",
+   "normal recall of words from every part of the list, with losses only after a long delay.",
+   "poor recall of words from the beginning of the list but normal recall of words from the end."
+  ],
+  "correctAnswer": 3,
+  "explanation": "Early words are remembered because rehearsal moves them into long-term memory, and forming new long-term declarative memories depends on the hippocampus, so the primacy effect shrinks. The final words are still in working memory, which does not depend on the hippocampus, so recency is spared. Normal recall across the whole list is tempting because the test is immediate, but 15 words exceed working memory, so the early ones already rely on long-term storage.",
+  "domain": "mcat-area-psychology-sociology",
+  "topicSlug": "mcat-psychology-behavior-learning-memory-mcat"
+ }
+]
