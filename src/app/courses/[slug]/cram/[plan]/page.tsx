@@ -17,6 +17,10 @@ import { getCourseMetadata } from '@/data/course-metadata'
 import { breadcrumbJsonLd } from '@/lib/jsonld'
 import { cramComponents, planSteps } from '@/components/cram/cram-mdx'
 import { CramProgress } from '@/components/cram/CramChecklist'
+import CramDayTasks from '@/components/cram/CramDayTasks'
+import { cramDayTasks, CRAM_PASS_PERCENT } from '@/data/cram-plan-tasks'
+import { courseUnitTestsMap } from '@/data/course-feature-config'
+import { unitTestUnitNames } from '@/lib/cram-unit-names'
 import 'katex/dist/katex.min.css'
 
 const planDir = path.join(process.cwd(), 'content/cram-plans')
@@ -130,7 +134,7 @@ export default async function CramPlanPage(props: PageProps) {
     file.data.description ?? planConfig.descriptionFragment.replace('the AP exam', courseName)
   const slugUrl = `https://www.studymondo.com/courses/${slug}/cram/${plan}`
 
-  let MdxContent: React.ComponentType<{ components?: typeof cramComponents }>
+  let MdxContent: React.ComponentType<{ components?: Record<string, unknown> }>
   try {
     const mod = await import(`@/../content/cram-plans/${slug}/${plan}.mdx`)
     MdxContent = mod.default
@@ -140,6 +144,28 @@ export default async function CramPlanPage(props: PageProps) {
 
   const otherPlans = CRAM_PLANS.filter((p) => p.slug !== plan)
   const steps = planSteps(file.content)
+
+  // `<CramTasks day="1" />` in a plan file: that day's linked, self-ticking
+  // unit tests (src/data/cram-plan-tasks.ts). Renders nothing for a day with
+  // no tasks, so the tag is safe in any plan.
+  const unitTestsHref = courseUnitTestsMap[slug]?.href
+  const unitNames = unitTestUnitNames(slug)
+  const CramTasks = ({ day }: { day?: string }) => {
+    const spec = day ? cramDayTasks(slug, plan, day) : null
+    if (!spec || !unitTestsHref) return null
+    return (
+      <CramDayTasks
+        courseSlug={slug}
+        passPercent={CRAM_PASS_PERCENT}
+        tasks={spec.unitTests.map((unitId) => ({
+          unitId,
+          label: `${(unitNames[unitId] ?? unitId).replace(/^(Unit \d+):/, '$1 test:')}`,
+          href: `${unitTestsHref}?unit=${unitId}`,
+        }))}
+        lessons={spec.lessons.map((l) => ({ href: `/topics/${l.slug}`, label: l.label }))}
+      />
+    )
+  }
 
   return (
     <div className="container py-10">
@@ -221,7 +247,7 @@ export default async function CramPlanPage(props: PageProps) {
         <CramProgress />
 
         <article className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 prose-p:leading-relaxed prose-strong:text-gray-900 dark:prose-strong:text-white prose-a:font-medium prose-a:text-accent dark:prose-a:text-accent-muted prose-a:no-underline hover:prose-a:underline prose-code:rounded-md prose-code:border prose-code:border-gray-200 prose-code:bg-gray-50 prose-code:px-1.5 prose-code:py-0.5 prose-code:text-[0.85em] prose-code:font-semibold prose-code:text-gray-900 prose-code:before:content-none prose-code:after:content-none dark:prose-code:border-gray-700 dark:prose-code:bg-gray-800 dark:prose-code:text-gray-100 prose-ol:pl-5 prose-li:my-1">
-          <MdxContent components={cramComponents} />
+          <MdxContent components={{ ...cramComponents, CramTasks }} />
         </article>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
