@@ -100,6 +100,12 @@ export async function POST(
       return { error: 'Match is not in progress', status: 400 };
     }
 
+    // Passage mode: a student hands in the whole answer sheet once
+    // (match/[id]/submit-passage). Only the practice bot answers one at a time.
+    if (passageIdOf(matchGameData.questions) !== null && actualPlayerId === session.user.id) {
+      return { error: 'In passage mode, hand in all your answers together.', status: 400 };
+    }
+
     // Parse current game data (already validated above as matchGameData)
     const gameData = matchGameData;
     const questions = gameData?.questions || [];

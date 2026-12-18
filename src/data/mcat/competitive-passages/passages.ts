@@ -422,6 +422,416 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     ]
   },
   {
+    "id": "comp-cp-06",
+    "section": "chem-phys",
+    "discipline": "physics",
+    "title": "Charging an Artificial Lipid Bilayer",
+    "passageText": "A cell membrane separates two conducting salt solutions with a thin insulating layer of lipid, so it stores charge in much the same way as a parallel-plate capacitor. To study this property without the complications of a living cell, a student formed artificial lipid bilayers across a circular aperture in a thin plastic partition that divided a chamber into two compartments. Both compartments held the same salt solution, and each contained a silver chloride electrode connected to a voltage source and a sensitive current amplifier. The aperture could be exchanged for one of a different area.\n\nThe student modeled the bilayer as a capacitor of capacitance $C$ in parallel with a very large leak resistance $R_m$. A resistor $R_s = 10\\ \\text{M}\\Omega$ was wired in series with the chamber, and the resistance of the electrodes and solutions was negligible by comparison. At time zero a constant 50 mV was applied across the whole series combination. The current began at its largest value and then decayed exponentially, with time constant $\\tau = R_s C$, toward a small steady value $I_{ss}$. Because $R_m$ was at least 100 times $R_s$ in every trial, essentially all of the 50 mV appeared across the bilayer once the current was steady.\n\nBilayers were formed from one of two phospholipids. Lipid A has two 16-carbon chains, and lipid B has two chains that are longer. The capacitance of a parallel-plate capacitor is $C = \\dfrac{\\kappa \\varepsilon_0 A}{d}$, where $A$ is the plate area, $d$ is the thickness of the insulating layer, and $\\kappa$ is its dielectric constant. The student assumed that $\\kappa$ was the same for both lipids, since the interior of each bilayer consists of hydrocarbon chains, and that each bilayer covered the whole aperture.\n\nIn Trial 4, a bilayer of lipid A was formed and a small amount of peptide P was then added to one compartment. Before any bilayer was formed, the student had also applied the 50 mV step across the open aperture, and the current reached its steady value in less than 0.1 ms. Each time constant in Table 1 is the mean of five steps, and repeated values agreed within 3%.",
+    "figure": "**Table 1.** Response to a 50 mV step with a 10 MΩ series resistor\n\n| Trial | Lipid | Aperture area (mm²) | Time constant (ms) | Steady current (pA) |\n|---|---|---|---|---|\n| 1 | A | 0.10 | 8.0 | 0.50 |\n| 2 | A | 0.20 | 16 | 1.0 |\n| 3 | B | 0.20 | 12 | 0.50 |\n| 4 | A, with peptide P | 0.20 | 16 | 50 |",
+    "questions": [
+      {
+        "question": "The capacitance of the bilayer in Trial 1 is closest to:",
+        "options": [
+          "0.08 nF",
+          "0.8 nF",
+          "8 nF",
+          "80 nF"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The passage gives $\\tau = R_s C$, so $C = \\dfrac{8.0 \\times 10^{-3}\\ \\text{s}}{1.0 \\times 10^{7}\\ \\Omega} = 8 \\times 10^{-10}\\ \\text{F}$, or 0.8 nF. The value 80 nF comes from multiplying the time constant in milliseconds by the resistance in megohms instead of dividing in SI units.",
+        "skill": "RC circuits: time constant"
+      },
+      {
+        "question": "Under the student's assumptions, the ratio of the thickness of the lipid B bilayer to the thickness of the lipid A bilayer is closest to:",
+        "options": [
+          "0.56",
+          "0.75",
+          "1.33",
+          "1.78"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Trials 2 and 3 use the same aperture area and the same series resistor, so capacitance is proportional to the time constant and $C_B/C_A = 12/16 = 0.75$. Since $C$ is inversely proportional to $d$ at fixed area and $\\kappa$, the thickness ratio is the inverse, about 1.33. The value 0.75 is the capacitance ratio, not the thickness ratio.",
+        "skill": "capacitance: parallel-plate geometry"
+      },
+      {
+        "question": "Comparing Trial 4 with Trial 2, which conclusion about peptide P is best supported?",
+        "options": [
+          "It thins the bilayer, because the steady current is 50 times larger",
+          "It enlarges the bilayer area, because the steady current is 50 times larger",
+          "It lowers the dielectric constant, because the time constant is unchanged",
+          "It adds conducting paths but leaves the bilayer geometry unchanged"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The time constant is 16 ms in both trials, so the capacitance, and with it the area, thickness and dielectric constant, is unchanged. Only the steady current rises, from 1.0 pA to 50 pA, which means the leak resistance fell 50-fold. Thinning the bilayer is tempting but would have raised the capacitance and lengthened the time constant.",
+        "skill": "capacitors and resistors in a membrane model"
+      },
+      {
+        "question": "If the step in Trial 2 were 100 mV instead of 50 mV, how would the time constant and the energy stored in the bilayer at steady state compare with their values at 50 mV?",
+        "options": [
+          "The time constant is unchanged and the energy is four times as large",
+          "The time constant is unchanged and the energy is twice as large",
+          "The time constant doubles and the energy is twice as large",
+          "The time constant doubles and the energy is four times as large"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The time constant $R_s C$ depends only on the resistor and the capacitance, not on the applied voltage. The passage says essentially all of the applied voltage ends up across the bilayer, and stored energy is $\\dfrac{1}{2}CV^2$, so doubling the voltage quadruples the energy. Doubling is what happens to the stored charge, not the energy.",
+        "skill": "capacitor energy"
+      },
+      {
+        "question": "Applying the step across the open aperture, before a bilayer was formed, was most useful for ruling out which possibility?",
+        "options": [
+          "That peptide P carries current only when a bilayer is present",
+          "That the leak resistance of a bilayer depends on its area",
+          "That lipid B forms a thicker bilayer than lipid A does",
+          "That the decay times in Table 1 reflect the apparatus alone"
+        ],
+        "correctAnswer": 3,
+        "explanation": "With no bilayer the current settled in under 0.1 ms, far shorter than the 8 to 16 ms decays in Table 1. The slow decays therefore arise from charging the bilayer and not from the electrodes, solutions or recording equipment. The open-aperture test involves no lipid or peptide, so it cannot address the other possibilities.",
+        "skill": "experimental controls"
+      },
+      {
+        "question": "If Trial 1 were repeated with a 20 MΩ series resistor in place of the 10 MΩ resistor, the time constant and steady current would be closest to:",
+        "options": [
+          "4.0 ms and 0.50 pA",
+          "16 ms and 0.50 pA",
+          "16 ms and 0.25 pA",
+          "8.0 ms and 0.25 pA"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The time constant $R_s C$ doubles to 16 ms when $R_s$ doubles. The steady current is set by the total resistance, which is dominated by a leak resistance of $\\dfrac{50\\ \\text{mV}}{0.50\\ \\text{pA}} = 100\\ \\text{G}\\Omega$; adding another 10 MΩ changes it by about 0.01%, so the current stays near 0.50 pA. Halving the current would be correct only if the series resistor limited the steady current.",
+        "skill": "RC circuits: series resistance"
+      }
+    ]
+  },
+  {
+    "id": "comp-cp-07",
+    "section": "chem-phys",
+    "discipline": "general chemistry",
+    "title": "Two Osmometers and an Unexplained Serum Reading",
+    "passageText": "Clinical laboratories report the osmolality of serum, the total moles of dissolved particles per kilogram of water, as a check on a patient's fluid and electrolyte status. Most instruments obtain it from the freezing-point depression, $\\Delta T_f = K_f\\, i\\, m$, where $m$ is the molality of the solute, $i$ is the number of independent particles produced per formula unit, and $K_f = 1.86\\ ^\\circ\\text{C}\\cdot\\text{kg/mol}$ for water. The instrument cools the sample, records its freezing point, and displays the product $i\\,m$ in milliosmoles per kilogram (mOsm/kg), so that a reading of 1000 mOsm/kg corresponds to a freezing point of −1.86 °C.\n\nA technician checked a freezing-point osmometer with four solutions, each prepared with 0.100 mol of solute per kilogram of water. All four solutions were clear, with no undissolved solid, and each was measured three times with readings that agreed within 1 mOsm/kg. The readings are shown in Table 1.\n\nThe technician then analyzed serum from a patient who had arrived confused and breathing rapidly. The hospital estimates serum osmolality from three routinely measured solutes as 2[Na⁺] + [glucose] + [urea], with each concentration in mmol/kg. For this patient the estimate was 290 mOsm/kg, but the freezing-point reading was 340 mOsm/kg, and a repeat measurement on a fresh portion of the sample gave the same value.\n\nThe same serum was run on a second instrument, a vapor-pressure osmometer. This device seals the sample in a small chamber and determines how far the dissolved particles have lowered the vapor pressure of water above it. Its calibration assumes that the solutes themselves do not evaporate. A solute that is about as volatile as water adds its own vapor to the chamber and goes largely undetected. The vapor-pressure reading for the patient's serum was 291 mOsm/kg. On each of the four solutions in Table 1, the two instruments had agreed within 2 mOsm/kg.\n\nThe technician proposed two explanations for the gap between the estimate and the freezing-point reading. Under Hypothesis 1, the serum contained an unmeasured nonvolatile solute, such as a sugar alcohol given intravenously. Under Hypothesis 2, it contained an unmeasured volatile solute, such as a small alcohol that the patient had swallowed.",
+    "figure": "**Table 1.** Freezing-point osmometer readings for solutions containing 0.100 mol of solute per kg of water\n\n| Solute | Reading (mOsm/kg) |\n|---|---|\n| Glucose | 100 |\n| NaCl | 186 |\n| MgSO₄ | 130 |\n| CaCl₂ | 260 |",
+    "questions": [
+      {
+        "question": "Based on Table 1, the value of $i$ for CaCl₂ at this concentration is closest to:",
+        "options": [
+          "1.3",
+          "2.0",
+          "2.6",
+          "3.0"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The instrument displays $i\\,m$, and $m$ is 100 mmol/kg, so $i = 260/100 = 2.6$. The value 3.0 is the ideal number of ions per formula unit, which the measured reading falls short of.",
+        "skill": "colligative properties: van't Hoff factor"
+      },
+      {
+        "question": "Which statement best accounts for the MgSO₄ reading being lower than the NaCl reading?",
+        "options": [
+          "MgSO₄ has the larger molar mass, so 0.100 mol of it supplies fewer particles",
+          "Mg²⁺ and SO₄²⁻ attract each other more strongly, so more of them stay paired",
+          "MgSO₄ is less soluble, so part of the 0.100 mol never entered the solution",
+          "Mg²⁺ and SO₄²⁻ are heavier ions, so each one lowers the freezing point less"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Both salts give two ions per formula unit, yet MgSO₄ reads 130 against 186 for NaCl, so fewer independent particles are present. Doubly charged ions attract each other about four times as strongly as singly charged ions and spend more time as pairs that count as one particle. Incomplete dissolving is ruled out by the statement that every solution was clear, and a colligative property does not depend on the mass of the particles.",
+        "skill": "solutions: ion pairing"
+      },
+      {
+        "question": "A solution contains 0.100 mol of glucose and 0.100 mol of NaCl in the same kilogram of water. If each solute behaves as it does in Table 1, the freezing-point reading would be closest to:",
+        "options": [
+          "186 mOsm/kg",
+          "200 mOsm/kg",
+          "286 mOsm/kg",
+          "300 mOsm/kg"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Particle contributions add, so the reading is 100 + 186 = 286 mOsm/kg. The value 300 assumes NaCl contributes exactly two particles per formula unit, which Table 1 shows it does not at this concentration.",
+        "skill": "colligative properties: additivity"
+      },
+      {
+        "question": "Which hypothesis do the results for the patient's serum support, and why?",
+        "options": [
+          "Hypothesis 1, because the freezing-point reading is above the estimate",
+          "Hypothesis 1, because the two instruments agree on the Table 1 solutions",
+          "Hypothesis 2, because the freezing-point reading is above the estimate",
+          "Hypothesis 2, because the vapor-pressure reading matches the estimate"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A nonvolatile extra solute would raise both readings to about 340, but the vapor-pressure instrument read 291, essentially the estimate of 290. The passage says a volatile solute goes largely undetected by that instrument while still lowering the freezing point, which is the pattern seen. The freezing-point reading being above the estimate shows only that some unmeasured solute is present and fits either hypothesis.",
+        "skill": "hypothesis testing with colligative data"
+      },
+      {
+        "question": "Suppose the unmeasured solute is a single nonelectrolyte with a molar mass of 46 g/mol. The mass of this solute per kilogram of serum water is closest to:",
+        "options": [
+          "0.23 g",
+          "2.3 g",
+          "4.6 g",
+          "16 g"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The unmeasured solute accounts for 340 − 290 = 50 mOsm/kg, and a nonelectrolyte has $i = 1$, so its molality is 0.050 mol/kg. Then $0.050\\ \\text{mol} \\times 46\\ \\text{g/mol} = 2.3\\ \\text{g}$. The value 16 g comes from using the whole 340 mOsm/kg reading rather than the 50 mOsm/kg gap.",
+        "skill": "molality and molar mass"
+      },
+      {
+        "question": "Assuming each solute keeps the value of $i$ implied by Table 1, which solution has the lowest freezing point?",
+        "options": [
+          "0.20 mol/kg glucose",
+          "0.10 mol/kg NaCl",
+          "0.15 mol/kg MgSO₄",
+          "0.07 mol/kg CaCl₂"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The lowest freezing point belongs to the largest $i\\,m$: glucose gives $1.0 \\times 200 = 200$, NaCl gives 186, MgSO₄ gives $1.3 \\times 150 = 195$, and CaCl₂ gives $2.6 \\times 70 = 182$ mOsm/kg. Glucose wins despite producing the fewest particles per formula unit. Choosing CaCl₂ because it has the largest $i$ ignores its low molality.",
+        "skill": "colligative properties: freezing-point depression"
+      }
+    ]
+  },
+  {
+    "id": "comp-cp-08",
+    "section": "chem-phys",
+    "discipline": "biochemistry",
+    "title": "Characterizing Four Proteins by Charge and Size",
+    "passageText": "A research group purified four proteins, W, X, Y and Z, from a bacterial extract and characterized them with three separation methods in order to learn the charge, size and subunit makeup of each. The isoelectric point (pI) of each protein had been determined beforehand.\n\nExperiment 1. A mixture of the four proteins was loaded at pH 6.0, in a buffer of low salt concentration, onto a column of resin beads carrying covalently attached sulfonate (–SO₃⁻) groups. After unbound material had washed through, the NaCl concentration of the buffer was raised steadily from 0 to 500 mM while the pH was held at 6.0, and the NaCl concentration at which each protein left the column was recorded.\n\nExperiment 2. Each protein was passed separately, in its native state, through a gel-filtration column packed with porous beads. Proteins too large to enter the pores travel around the beads and leave the column early, and smaller proteins leave later. Four globular standards of 120, 60, 30 and 15 kDa left this column at 9, 12, 15 and 18 mL, respectively.\n\nExperiment 3. Each protein was heated in the detergent sodium dodecyl sulfate (SDS) and run on a polyacrylamide gel. SDS unfolds proteins and disrupts noncovalent contacts between polypeptide chains, but it leaves covalent bonds intact. One set of samples was prepared without a reducing agent. A second set was prepared with β-mercaptoethanol, which reduces disulfide bonds. Band masses were read from marker proteins run on the same gel, and each protein gave a single band under each condition.\n\nA separate sample of the mixture that had been kept at pH 6.0 in the loading buffer for 24 hours gave the same results in Experiments 2 and 3 as freshly prepared protein. Results of the three experiments are shown in Table 1.\n\nThe group planned to follow these measurements with isoelectric focusing, in which proteins migrate in an electric field through a gel containing a stable pH gradient and stop where they carry no net charge. In the apparatus available, the gradient ran from pH 3 at the anode (the positive electrode) to pH 10 at the cathode.",
+    "figure": "**Table 1.** Results of Experiments 1 to 3\n\n| Protein | pI | NaCl at elution, Experiment 1 (mM) | Elution volume, Experiment 2 (mL) | SDS gel band, no reducing agent (kDa) | SDS gel band, with reducing agent (kDa) |\n|---|---|---|---|---|---|\n| W | 4.5 | did not bind | 12 | 60 | 60 |\n| X | 7.0 | 150 | 12 | 30 | 30 |\n| Y | 9.5 | 400 | 15 | 30 | 15 |\n| Z | 8.0 | 250 | 18 | 15 | 15 |",
+    "questions": [
+      {
+        "question": "Which protein carried a net negative charge under the loading conditions of Experiment 1?",
+        "options": [
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A protein is net negative when the pH is above its pI, and only W, with a pI of 4.5, has a pI below the loading pH of 6.0. This is why W alone failed to bind the negatively charged sulfonate resin. X, Y and Z have pI values above 6.0 and were net positive.",
+        "skill": "isoelectric point and net charge"
+      },
+      {
+        "question": "The results for protein X are most consistent with which native structure?",
+        "options": [
+          "A single 30 kDa polypeptide chain",
+          "Two 30 kDa chains held together noncovalently",
+          "Two 30 kDa chains joined by a disulfide bond",
+          "Four 15 kDa chains held together noncovalently"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Native X leaves the gel-filtration column at 12 mL, the volume of the 60 kDa standard, yet SDS alone breaks it into 30 kDa chains. Because SDS disrupts only noncovalent contacts, the two chains are not covalently linked. A disulfide-linked dimer would have stayed at 60 kDa until the reducing agent was added, which is not what the gel shows.",
+        "skill": "protein quaternary structure"
+      },
+      {
+        "question": "If Experiment 1 were repeated with loading and elution carried out at pH 7.5, which proteins would be expected to bind to the resin?",
+        "options": [
+          "W and X only",
+          "X, Y and Z",
+          "Y and Z only",
+          "Y only"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The sulfonate resin binds proteins that are net positive, which requires a pI above the buffer pH. At pH 7.5 that is true for Y (9.5) and Z (8.0) but no longer for X, whose pI of 7.0 is now below the pH. Including X repeats the pH 6.0 result without accounting for the change in its charge.",
+        "skill": "ion-exchange chromatography"
+      },
+      {
+        "question": "In the planned isoelectric focusing experiment, the mixture is applied to the gel at the position where the pH is 8.0. Which proteins will initially migrate toward the anode?",
+        "options": [
+          "Y only",
+          "Y and Z only",
+          "W only",
+          "W and X only"
+        ],
+        "correctAnswer": 3,
+        "explanation": "At pH 8.0, W (pI 4.5) and X (pI 7.0) are above their pI values and net negative, so they move toward the positive electrode, the anode, which is also the low-pH end where their pI values lie. Z is at its pI and does not move, and Y is net positive and moves toward the cathode. Choosing W alone overlooks that X is also above its pI.",
+        "skill": "isoelectric focusing"
+      },
+      {
+        "question": "A variant of one of the four proteins, in which a single cysteine is replaced by serine, leaves the gel-filtration column at 18 mL instead of at its original volume. The variant is most likely derived from:",
+        "options": [
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Y is the only protein whose SDS band changes when a reducing agent is added, from 30 to 15 kDa, so its two 15 kDa chains are joined by a disulfide bond. Removing a cysteine that forms this bond would leave separate 15 kDa chains, which elute at 18 mL like the 15 kDa standard. Z already elutes at 18 mL, and the 30 kDa chains of X could not elute later than 15 mL.",
+        "skill": "disulfide bonds and gel filtration"
+      },
+      {
+        "question": "Which explanation is most consistent with protein Y requiring a higher NaCl concentration than protein Z to leave the column in Experiment 1?",
+        "options": [
+          "At pH 6.0, Y carries more net positive charge and binds the resin more tightly",
+          "At pH 6.0, Y carries more net negative charge and binds the resin more tightly",
+          "Y has the larger native mass, so it enters fewer of the pores in the resin",
+          "Y contains a disulfide bond, which links it covalently to the sulfonate groups"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The pI of Y (9.5) lies farther above the column pH of 6.0 than the pI of Z (8.0), so Y is expected to carry more net positive charge and to need more competing Na⁺ to displace it from the sulfonate groups. Mass does not explain the order, since X is the largest bound protein and elutes first, at 150 mM.",
+        "skill": "ion-exchange chromatography: salt elution"
+      }
+    ]
+  },
+  {
+    "id": "comp-cp-09",
+    "section": "chem-phys",
+    "discipline": "physics",
+    "title": "A Bench Model of Refractive Errors",
+    "passageText": "Students built a bench model of the human eye to study how refractive errors arise and how they are corrected. The model consisted of an adjustable converging lens, which stood in for the combined cornea and lens of the eye, and a flat screen, which stood in for the retina. The lens was a transparent flexible shell filled with fluid. Pumping fluid in made its surfaces more strongly curved and raised its power, and pumping fluid out did the reverse. Its power could be set anywhere from 10.0 D to 14.0 D, but no lower and no higher. Power in diopters (D) is the reciprocal of the focal length in meters, and the lens obeys the thin-lens equation $\\dfrac{1}{f} = \\dfrac{1}{d_o} + \\dfrac{1}{d_i}$, where $d_o$ and $d_i$ are the object and image distances. When a second thin lens is placed in contact with the first, the power of the pair is the sum of the two powers.\n\nThree versions of the model differed only in the distance from the lens to the screen. In model E this distance was 10.0 cm. In model M the screen was farther from the lens, and in model H it was closer. For each model, the students placed an illuminated object at a chosen distance and adjusted the lens until the image on the screen was as sharp as possible, then recorded the lens power (Table 1). The \"very distant\" object was a lamp on the far side of a large hall, whose light reached the lens as essentially parallel rays.\n\nTwo further observations were made. First, an adjustable circular opening was mounted just in front of the lens. With model M viewing the very distant lamp, the image was blurred at every lens setting, but it became noticeably sharper, and dimmer, when the opening was narrowed. Second, all of the measurements in Table 1 were made with a yellow filter over the lamp. The fluid in the lens has a slightly higher index of refraction for blue light than for yellow light, and a slightly lower index for red light. The corrective lenses available to the students were thin glass lenses with powers between −5.0 D and +5.0 D.",
+    "figure": "**Table 1.** Lens power that gave the sharpest image on the screen\n\n| Model | Lens-to-screen distance (cm) | Object distance | Lens power (D) |\n|---|---|---|---|\n| E | 10.0 | very distant | 10.0 |\n| E | 10.0 | 25 cm | 14.0 |\n| M | 12.5 | very distant | no sharp image |\n| M | 12.5 | 50 cm | 10.0 |\n| H | 8.0 | very distant | 12.5 |\n| H | 8.0 | 100 cm | 13.5 |",
+    "questions": [
+      {
+        "question": "A thin corrective lens is placed in contact with the lens of model H so that the very distant lamp is in sharp focus with the adjustable lens set to 10.0 D. The power of the corrective lens is:",
+        "options": [
+          "−2.5 D",
+          "−2.0 D",
+          "+2.0 D",
+          "+2.5 D"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Table 1 shows that model H needs a total of 12.5 D to focus the distant lamp on its screen. Powers of lenses in contact add, so the corrective lens must supply 12.5 − 10.0 = +2.5 D. A negative lens would move the image even farther behind a screen that is already too close.",
+        "skill": "lenses in contact: corrective lenses"
+      },
+      {
+        "question": "With no corrective lens, the nearest object that model M can bring into sharp focus is at a distance closest to:",
+        "options": [
+          "17 cm",
+          "20 cm",
+          "25 cm",
+          "50 cm"
+        ],
+        "correctAnswer": 0,
+        "explanation": "With the screen at 12.5 cm, the image term $\\dfrac{1}{d_i}$ is 8.0 D, as the 50 cm row confirms (2.0 + 8.0 = 10.0 D). At the maximum setting of 14.0 D, $\\dfrac{1}{d_o} = 14.0 - 8.0 = 6.0\\ \\text{D}$, so $d_o$ is about 0.17 m. The value 25 cm is the nearest distance for model E, and 50 cm is the farthest, not the nearest, distance that M can focus.",
+        "skill": "thin-lens equation: near point"
+      },
+      {
+        "question": "Model M is fitted with a corrective lens in contact with its lens so that the very distant lamp is in sharp focus with the adjustable lens set to 10.0 D. Compared with the sharp image of the same lamp on the screen of model E, the image on the screen of model M is:",
+        "options": [
+          "0.64 times as tall",
+          "0.80 times as tall",
+          "1.25 times as tall",
+          "1.56 times as tall"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A ray through the center of a thin lens is undeviated, so for an object of fixed angular size the image height is proportional to the lens-to-screen distance. The ratio is 12.5 cm to 10.0 cm, or 1.25. The value 0.80 inverts the ratio, and 1.56 would be the ratio of image areas.",
+        "skill": "image formation: magnification"
+      },
+      {
+        "question": "Narrowing the opening sharpened the image in model M because the smaller opening:",
+        "options": [
+          "raised the power of the lens, moving the focal point back to the screen",
+          "narrowed the cone of rays, so they covered a smaller spot on the screen",
+          "removed blue and red light, which focus at other distances than yellow",
+          "increased diffraction at its edge, bending the rays toward the screen"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The lens still focuses the lamp's light 10 cm or less behind it, in front of the screen at 12.5 cm, so each point of the lamp spreads into a blur spot on the screen. A smaller opening admits a narrower cone of rays, which makes that spot smaller and, with less light admitted, dimmer. The opening does not change the lens power, and the filter had already limited the light to yellow.",
+        "skill": "geometrical optics: aperture and blur"
+      },
+      {
+        "question": "Model E is set so that the very distant lamp, seen through the yellow filter, is in sharp focus. The yellow filter is then replaced by a blue filter without any change to the lens setting, and the image becomes slightly blurred. Which change would restore a sharp image?",
+        "options": [
+          "Adding a weak converging lens in contact with the lens",
+          "Moving the screen slightly farther from the lens",
+          "Pumping a small amount of fluid into the lens",
+          "Adding a weak diverging lens in contact with the lens"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The fluid has a higher index for blue light, so the lens bends blue light more and focuses it in front of the screen, as in model M. A weak diverging lens lowers the total power and moves the image back to the screen. The lens is already at its 10.0 D minimum for this object, and pumping fluid in, adding a converging lens, or moving the screen away would each make the mismatch worse.",
+        "skill": "dispersion and chromatic focus"
+      },
+      {
+        "question": "For the second row of Table 1 (model E, object at 25 cm), the image on the screen is:",
+        "options": [
+          "real, upright, and 0.40 times the height of the object",
+          "real, inverted, and 0.40 times the height of the object",
+          "real, inverted, and 2.5 times the height of the object",
+          "virtual, upright, and 2.5 times the height of the object"
+        ],
+        "correctAnswer": 1,
+        "explanation": "An image that forms on a screen is real, and a real image made by a single converging lens is inverted. The magnification is $-\\dfrac{d_i}{d_o} = -\\dfrac{10}{25} = -0.40$. The value 2.5 inverts the ratio of image distance to object distance.",
+        "skill": "thin lenses: image properties"
+      }
+    ]
+  },
+  {
+    "id": "comp-cp-10",
+    "section": "chem-phys",
+    "discipline": "general chemistry",
+    "title": "Iodide and the Decomposition of Hydrogen Peroxide",
+    "passageText": "Hydrogen peroxide decomposes slowly in water according to 2H₂O₂(aq) → 2H₂O(l) + O₂(g). The reaction is much faster when potassium iodide is dissolved in the solution. A student studied the iodide-assisted reaction in two ways, first measuring how fast it proceeds under different conditions and then measuring how much heat it releases.\n\nExperiment 1 (initial rates). Solutions of H₂O₂ and KI were mixed in a sealed flask held in a water bath, and the O₂ released was collected in a gas syringe. From the volume collected over the first minute, during which less than 2% of the H₂O₂ had reacted, the student calculated the initial rate of O₂ formation, expressed as moles of O₂ produced per liter of solution per second. Trial 5 contained no KI. The concentrations listed in Table 1 are those in the flask immediately after mixing. At the end of Trial 3 the reaction was allowed to run to completion, and a titration showed that the iodide concentration was still 0.030 M.\n\nExperiment 2 (calorimetry). In an insulated cup, 50.0 mL of 1.00 M H₂O₂ was mixed with 50.0 mL of 0.40 M KI, with both solutions initially at 22.0 °C. The temperature rose smoothly and reached a maximum of 34.0 °C after about 25 minutes, by which time bubbling had stopped. A second run with fresh solutions gave the same temperature rise. The student took the mass of the mixture to be 100 g and its specific heat to be 4.0 J/(g·°C), and assumed that the cup itself absorbed no heat and that none escaped to the surroundings.\n\nThe student noted one limitation in relating the two experiments. The rates in Experiment 1 were measured at fixed temperatures, whereas in Experiment 2 the mixture warmed as it reacted, so no rate constant was extracted from the calorimetry trace. The student also noted that the solution in every trial of Experiment 1 remained colorless, whereas dissolved I₂ would have turned it yellow-brown. In a check of the gas syringe, a flask of pure water held in the 35 °C bath for 10 minutes delivered no measurable volume of gas.",
+    "figure": "**Table 1.** Initial rates of O₂ formation in Experiment 1\n\n| Trial | [H₂O₂] (M) | [I⁻] (M) | Temperature (°C) | Initial rate (10⁻⁶ M/s) |\n|---|---|---|---|---|\n| 1 | 0.10 | 0.010 | 25 | 5.0 |\n| 2 | 0.20 | 0.010 | 25 | 10 |\n| 3 | 0.20 | 0.030 | 25 | 30 |\n| 4 | 0.10 | 0.010 | 35 | 10 |\n| 5 | 0.10 | 0 | 25 | less than 0.05 |",
+    "questions": [
+      {
+        "question": "Based on Table 1, the initial rate of O₂ formation at 25 °C in a mixture containing 0.30 M H₂O₂ and 0.020 M I⁻ would be closest to:",
+        "options": [
+          "10 × 10⁻⁶ M/s",
+          "15 × 10⁻⁶ M/s",
+          "30 × 10⁻⁶ M/s",
+          "60 × 10⁻⁶ M/s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Trials 1 and 2 show the rate doubling when [H₂O₂] doubles, and Trials 2 and 3 show it tripling when [I⁻] triples, so the reaction is first order in each. Relative to Trial 1, [H₂O₂] is three times and [I⁻] is two times as large, giving 5.0 × 3 × 2 = 30 × 10⁻⁶ M/s. The value 60 treats the reaction as second order in iodide.",
+        "skill": "kinetics: rate laws from initial rates"
+      },
+      {
+        "question": "In Trial 2, the initial rate at which H₂O₂ was consumed was:",
+        "options": [
+          "2.5 × 10⁻⁶ M/s",
+          "5.0 × 10⁻⁶ M/s",
+          "10 × 10⁻⁶ M/s",
+          "20 × 10⁻⁶ M/s"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Table 1 reports the rate of O₂ formation, which is 10 × 10⁻⁶ M/s in Trial 2. The balanced equation consumes two H₂O₂ for each O₂ formed, so H₂O₂ disappears twice as fast, at 20 × 10⁻⁶ M/s. Leaving the value at 10 ignores the stoichiometric ratio.",
+        "skill": "kinetics: rate and stoichiometry"
+      },
+      {
+        "question": "Using the student's assumptions, the enthalpy change per mole of H₂O₂ decomposed in Experiment 2 is closest to:",
+        "options": [
+          "−192 kJ",
+          "−96 kJ",
+          "−48 kJ",
+          "−4.8 kJ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The heat released is $100\\ \\text{g} \\times 4.0\\ \\text{J/(g}\\cdot{}^\\circ\\text{C)} \\times 12.0\\ ^\\circ\\text{C} = 4800\\ \\text{J}$. Only the 50.0 mL of 1.00 M solution contained H₂O₂, which is 0.0500 mol, so the change is −4.8 kJ ÷ 0.0500 mol = −96 kJ/mol. The value −48 kJ comes from applying 1.00 M to the full 100 mL.",
+        "skill": "calorimetry"
+      },
+      {
+        "question": "Experiment 2 is repeated with 50.0 mL of 0.80 M KI in place of the 0.40 M KI. Under the student's assumptions, how do the maximum temperature and the time needed to reach it compare with the original run?",
+        "options": [
+          "The same maximum temperature is reached in less time",
+          "A higher maximum temperature is reached in less time",
+          "A higher maximum temperature is reached in the same time",
+          "The same maximum temperature is reached in the same time"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The titration after Trial 3 shows that iodide is not consumed, so it acts as a catalyst and does not change the heat released by 0.0500 mol of H₂O₂; with the same mass and specific heat, the temperature rise is the same. Table 1 shows the rate rising in proportion to [I⁻], so the reaction finishes sooner. A higher maximum temperature would require more H₂O₂, not more catalyst.",
+        "skill": "catalysis: kinetics versus thermodynamics"
+      },
+      {
+        "question": "Which proposed mechanism is consistent with all of the observations in Experiment 1?",
+        "options": [
+          "H₂O₂ + I⁻ ⇌ H₂O + IO⁻ (fast), then H₂O₂ + IO⁻ → H₂O + O₂ + I⁻ (slow)",
+          "H₂O₂ → H₂O + O (slow), then H₂O₂ + O → H₂O + O₂ (fast)",
+          "H₂O₂ + I⁻ → H₂O + IO⁻ (slow), then IO⁻ + I⁻ + H₂O → I₂ + 2OH⁻ (fast)",
+          "H₂O₂ + I⁻ → H₂O + IO⁻ (slow), then H₂O₂ + IO⁻ → H₂O + O₂ + I⁻ (fast)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The rate is first order in H₂O₂ and first order in I⁻, which matches a slow first step involving one of each, and iodide must be regenerated because its concentration was unchanged after Trial 3 and no I₂ color appeared. A fast equilibrium followed by a slow step that uses a second H₂O₂ would make the rate second order in H₂O₂. The mechanism ending in I₂ has the right rate law but consumes iodide and releases no O₂.",
+        "skill": "kinetics: reaction mechanisms"
+      },
+      {
+        "question": "Trial 5 was included in order to show that:",
+        "options": [
+          "the reaction without iodide adds almost nothing to the other measured rates",
+          "the reaction is exactly first order in iodide at a temperature of 25 °C",
+          "the iodide is fully regenerated by the time the reaction is complete",
+          "the rate roughly doubles when the temperature is raised by 10 °C"
+        ],
+        "correctAnswer": 0,
+        "explanation": "With no iodide the rate was below 0.05 × 10⁻⁶ M/s, less than 1% of the 5.0 × 10⁻⁶ M/s measured in Trial 1 at the same [H₂O₂] and temperature. The rates in Trials 1 to 4 can therefore be assigned to the iodide pathway alone. The order in iodide comes from comparing Trials 2 and 3, and regeneration of iodide comes from the titration.",
+        "skill": "experimental controls"
+      }
+    ]
+  },
+  {
     "id": "comp-cars-01",
     "section": "cars",
     "discipline": "ethics",
@@ -827,6 +1237,411 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     ]
   },
   {
+    "id": "comp-cars-06",
+    "section": "cars",
+    "discipline": "philosophy of science",
+    "title": "The Simpler Hypothesis",
+    "passageText": "Asked why they favor one of two hypotheses that fit the evidence equally well, scientists often reply that it is the simpler, and they give the reply as though it closed the matter. Two accounts of why it should close the matter are on offer. I think both are wrong, though not equally.\n\nThe first holds that simplicity is a mark of truth because the world is, at bottom, simple. This is a claim about the world and should be treated as one. Nothing in the idea of a physical process requires that it have few parts. The believer points to the celebrated cases in which a spare equation displaced a cluttered one, but the list is drawn up by the winners. Before electronic computation, the tide tables that sailors trusted were built by summing dozens of periodic terms fitted harbor by harbor, and they outperformed every elegant derivation from the motions of the moon and sun alone. No one concluded that the sea had refuted a principle of nature. They concluded that coastlines are complicated.\n\nThe second account, the deflationary one, says that the preference is convenience or taste: simple hypotheses are easier to calculate with and pleasanter to contemplate, and that is all. The deflationist is right about what cannot be had. There is no assurance, available before inquiry begins, that the simpler of two hypotheses is the likelier. But from the absence of a general warrant it does not follow that there is never a local one.\n\nIn some fields a long record shows that hypotheses with fewer adjustable quantities have survived later testing more often than their rivals. There the record is evidence, and a researcher who leans toward the sparer hypothesis reasons as anyone does who expects a punctual train to be on time. In other fields the record runs the other way, or does not exist. The tides belong among these, and what they teach is not that simplicity is worthless but that its credit must be earned one domain at a time.\n\nThere is a further consideration, independent of any record. A hypothesis with few adjustable quantities forbids more. It says in advance what must not be observed, and so it can be caught out quickly, whereas a hypothesis with many can bend to accommodate nearly any result. This is a reason to test the simple hypothesis first, since we learn more, and sooner, whether it stands or falls. It is not a reason to think it true. To say that a hypothesis deserves the next experiment is one thing; to say that it deserves our confidence is another; and the habit of calling both 'preferring' it has hidden the difference from the people who do the preferring.\n\nThe difference shows at the moment of giving a preference up. A researcher who knows which kind she is exercising knows what would oblige her to abandon it: in the one case a run of failures among hypotheses of that sort, and in the other nothing more dramatic than a rival that can be tested more cheaply.",
+    "questions": [
+      {
+        "question": "Which statement best expresses the author's central claim?",
+        "options": [
+          "Simplicity is an unreliable guide, as the success of the complicated tide tables shows.",
+          "Simplicity is a convenience, since nothing guarantees that simple hypotheses are true.",
+          "Simplicity supports belief only given a favorable record, but can still direct testing.",
+          "Simplicity makes a hypothesis more probable, because simple hypotheses fail quickly."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The author allows a 'local' warrant for belief where 'the record is evidence' and adds a reason 'independent of any record' to test the simple hypothesis first, which 'is not a reason to think it true.' The convenience answer is the deflationary view, which the author accepts only as far as the lack of a general guarantee. The tide answer overstates: the tides teach 'not that simplicity is worthless.'",
+        "skill": "foundations"
+      },
+      {
+        "question": "As used in the third paragraph, a 'local' warrant is best understood as a justification that:",
+        "options": [
+          "holds within a given field because of that field's history.",
+          "rests on an individual researcher's experience of success.",
+          "applies to choosing experiments but not to forming beliefs.",
+          "can be established before any inquiry in a field begins."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The next paragraph cashes out the phrase: 'In some fields a long record shows' that sparer hypotheses survive, and 'there the record is evidence,' earned 'one domain at a time.' The option about choosing experiments describes the separate consideration of the fifth paragraph, which the author says is 'independent of any record' and so is not what 'local' refers to.",
+        "skill": "foundations"
+      },
+      {
+        "question": "The author describes the tide tables in the second paragraph chiefly in order to suggest that:",
+        "options": [
+          "simplicity gives researchers no real guidance in choosing a hypothesis.",
+          "hypotheses with many adjustable terms can accommodate any result.",
+          "elegant derivations are valued for convenience and not for accuracy.",
+          "whether simple accounts succeed depends on the subject being studied."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The example ends with 'They concluded that coastlines are complicated,' and the fourth paragraph draws the lesson that simplicity's credit 'must be earned one domain at a time.' The option about adjustable terms repeats a sentence from the fifth paragraph accurately, but that sentence concerns testability, not what the tides show. The author expressly denies that the tides make simplicity 'worthless.'",
+        "skill": "within"
+      },
+      {
+        "question": "In the second paragraph the author faults the believer's list of celebrated cases. The appeal to a field's record in the fourth paragraph escapes the same objection only if that record:",
+        "options": [
+          "counts the simple hypotheses that failed along with those that survived.",
+          "covers more fields of inquiry than the believer's celebrated cases did.",
+          "was gathered over more years than the believer's celebrated cases.",
+          "includes only hypotheses that were tested before any complex rival."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The objection to the believer's list is that it 'is drawn up by the winners,' that is, it leaves out the cases where the simple account lost. A record can show that sparer hypotheses 'survived later testing more often than their rivals' only if losers are counted too. Disinterested compilers are tempting, but the flaw named is which cases are included, not who listed them, and breadth across fields is beside the point for an author who wants credit earned 'one domain at a time.'",
+        "skill": "within"
+      },
+      {
+        "question": "A new field has no history of tested hypotheses. Two hypotheses fit its first data equally well, one with two adjustable quantities and one with nine. Which response best fits the author's position?",
+        "options": [
+          "Hold no preference between them until the field has built up a record.",
+          "Test the first one sooner, without counting it the more probable.",
+          "Count the first as more probable, since it rules out more outcomes.",
+          "Lean toward the second, since new fields resemble the case of the tides."
+        ],
+        "correctAnswer": 1,
+        "explanation": "With no record there is no local warrant for belief, but the reason to 'test the simple hypothesis first' is 'independent of any record,' and it 'is not a reason to think it true.' Holding no preference at all is right about confidence and wrong about scope, because it ignores the preference of pursuit. Counting the first as more probable runs together the two things the author separates.",
+        "skill": "beyond"
+      },
+      {
+        "question": "Which finding, if true, would most weaken the reasoning of the fifth paragraph?",
+        "options": [
+          "In one well-studied field, simple hypotheses have usually failed their later tests.",
+          "Researchers seldom distinguish testing a hypothesis first from believing it.",
+          "When simple hypotheses fail a test, the failure is usually explained away.",
+          "Most simple hypotheses that are tested first turn out in the end to be false."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The fifth paragraph rests on the claim that a simple hypothesis 'can be caught out quickly,' so that we learn 'whether it stands or falls.' If failures are routinely explained away, simple hypotheses bend as complex ones do and the reason to test them first disappears. That they often prove false does not touch the argument, which values learning either way, and a field with a bad record is something the author already grants.",
+        "skill": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "comp-cars-07",
+    "section": "cars",
+    "discipline": "dance criticism",
+    "title": "Two Revivals",
+    "passageText": "Last season I watched two companies revive dances whose makers are no longer alive to supervise them. The first worked from a notated score, in which a trained notator had set down every count and angle during the original rehearsals. The second had no score and relied on a woman who danced the piece forty years ago and has taught it ever since. The first production was praised as authentic and the second as merely affectionate. I thought the praise had the matter nearly backward, though not entirely.\n\nThe case for the score is that it is fixed. Memory flatters its owner; paper does not. Those who make the case go further and say that the score simply is the dance, as a printed text is a poem, and that performers are its readers. But a dance score records where the limbs are and when. It does not record how weight is given to the floor, whether an arm arrives or is flung, or what the dancer appears to want. The scored revival was correct in the way a sentence read out syllable by syllable from a phrase book is correct. Every position was reached, and nothing happened between them.\n\nThe remembered revival had what the other lacked. Its dancers had been shown, by touch and example, where the effort lay in each phrase, and the piece moved as a single thought. I would gladly stop there, but the coach's own history forbids it. Set beside a silent film fragment of the first cast, her staging shows that a turn once taken off balance, with the dancer visibly rescuing herself, is now taken squarely over the supporting leg. No one decided on the change. Each generation found it a little easier to do the step a little more securely, and each taught what it did. Drift of this kind runs in one direction, toward what bodies find secure, and it cannot be seen from inside the line of teaching, where every version has always felt like the original.\n\nSo the score has a use, though not the one its champions claim for it. It is a witness from outside the lineage. Where it disagrees with what the coach remembers, the disagreement should open an inquiry and not close one, for scores have accidents of their own. A notator writes down what was danced in the weeks she attended, and I know of one score that faithfully preserves a lowered leg which the original dancer adopted only while nursing an injured hip. A staging built on that page would be loyal to a bad month.\n\nI do not conclude that the two sources are equals to be averaged. A dance can be learned from a person and corrected from a page; I doubt that it can be learned from a page and corrected by anything. What a score lacks is not a detail that a diligent stager could add at the end but the thing to which the details belong. That is why I would sooner see a drifted dance than an embalmed one, and why I nonetheless want every coach made to face the score, however she resents it.",
+    "questions": [
+      {
+        "question": "Which statement best captures the author's position on reviving a dance?",
+        "options": [
+          "Score and memory are each unreliable, so a revival should weigh them equally.",
+          "A revival should be learned from dancers, with the score used to test them.",
+          "A revival should trust dancers' memory, since scores omit how steps are done.",
+          "A score is the dance itself, though performers may read it badly or well."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The last paragraph says a dance 'can be learned from a person and corrected from a page' and that every coach should be 'made to face the score.' Trusting memory alone is right about the author's preference and wrong about its scope, since it drops the check that the drifted turn shows to be necessary. Equal weighting is rejected outright: the sources are not 'equals to be averaged.'",
+        "skill": "foundations"
+      },
+      {
+        "question": "As used in the final paragraph, an 'embalmed' dance is one that:",
+        "options": [
+          "has been altered so gradually that no one marked the change.",
+          "preserves an accident of the weeks in which it was notated.",
+          "keeps its positions exact while losing what joins them.",
+          "is left unperformed out of deference to its dead maker."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Embalmed' is set against 'drifted,' so it names the scored revival, in which 'every position was reached, and nothing happened between them.' Gradual, unnoticed change describes the drifted dance, the other term of the contrast. The notated accident is a real fault of scores in the passage, but it is not what the author means by a staging preserved without life.",
+        "skill": "foundations"
+      },
+      {
+        "question": "The author mentions the score that preserves a lowered leg in order to show that:",
+        "options": [
+          "a score's conflict with memory does not prove that memory has drifted.",
+          "a score cannot record the quality with which a movement is performed.",
+          "notators, like coaches, drift toward what dancers' bodies find secure.",
+          "a stager who relies on a score will reproduce positions without life."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The example supports the sentence before it: a disagreement 'should open an inquiry and not close one, for scores have accidents of their own.' That scores omit quality is the author's view, but it is argued in the second paragraph and is not what the injured hip illustrates. The lowered leg was not drift, since it was a single dancer's temporary accommodation that the notator recorded accurately.",
+        "skill": "within"
+      },
+      {
+        "question": "In the author's argument, the silent film fragment plays a role most like that of:",
+        "options": [
+          "the phrase book, which yields speech that is correct but lifeless.",
+          "the coach's touch, which shows dancers where the effort lies.",
+          "the injured hip, which introduced an accident into the record.",
+          "the score, which can expose changes invisible to those who teach."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The film is what reveals that the turn has changed, a change that 'cannot be seen from inside the line of teaching.' That is the use the author then assigns to the score, 'a witness from outside the lineage.' The injured hip is tempting because it also concerns the record, but it is a source of error in a record, whereas the film is a means of detecting error.",
+        "skill": "within"
+      },
+      {
+        "question": "In another revival, the score calls for a plain walking exit, while the coach teaches a difficult backward fall that she remembers the first cast performing. The author would most likely:",
+        "options": [
+          "side with the score, since memory flatters the one who remembers.",
+          "side with the coach, since a dance is properly learned from a person.",
+          "investigate, noting that drift toward security cannot explain hers.",
+          "investigate, expecting to find that her version arose from gradual drift."
+        ],
+        "correctAnswer": 2,
+        "explanation": "A disagreement 'should open an inquiry,' so neither source wins automatically. But drift 'runs in one direction, toward what bodies find secure,' and here the remembered version is the harder and riskier one, so drift is a poor explanation of it. Siding with the coach applies the author's general preference where the author asks for a question to be asked first.",
+        "skill": "beyond"
+      },
+      {
+        "question": "Which finding would most weaken the author's doubt that a dance can be 'learned from a page and corrected by anything'?",
+        "options": [
+          "Scores are found to contain more accidental features than had been supposed.",
+          "Coached stagings are found to drift faster than the author's example suggests.",
+          "Critics are found to prefer scored revivals to remembered ones on the whole.",
+          "The first cast cannot tell casts taught from the score from other casts."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The doubt is that what a score lacks cannot be 'added at the end.' If casts taught from a score and coached afterward are indistinguishable, to those who danced the original, from casts taught by a coach, then the missing thing can be supplied afterward. Faster drift weakens trust in coaches but says nothing about whether a page-first staging can be corrected, and critics' preferences are the very praise the author disputes.",
+        "skill": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "comp-cars-08",
+    "section": "cars",
+    "discipline": "sociology of everyday life",
+    "title": "Standing in Line",
+    "passageText": "Anyone who has waited for a bus in a crowded city has taken part in an institution with no written rule, no officer, and remarkably few violations. The queue is usually explained in one of two ways. Economists tend to see a crude substitute for price: goods are scarce, something must ration them, and where money is not allowed to, time does, at the cost of hours that benefit no one. A warmer tradition sees a small democracy, in which the banker and the janitor stand in order of arrival and rank is left at the curb.\n\nI spent a season watching lines at a ticket window, a clinic, and a bakery that sells out by nine, and neither account predicts what the people in them tolerate and what they resent. At the bakery, five friends who had stood together drew no notice. One who had stood alone and was joined at the door by four others drew open anger. The order in which the party had arrived was the same in both cases, and so was the delay to everyone behind. What differed was that four people were about to be served who had not stood. The line, it seems, treats waiting as a payment, and what it polices is whether each person who collects has paid.\n\nThe economists are right that the payment is burned: the baker gains nothing from his customers' hour. But a cost that no one receives is a cost that no one profits by raising, and one that can be checked at a glance by everyone behind. Money would ration the bread more efficiently. It would also hand it to the people who already win wherever money decides. I suspect that queues persist in those corners of life where people would like, for once, a different result.\n\nThis is less than the warmer tradition claims. The queue counts each person's hour as equal to any other's, which is not the same as treating persons equally, because hours are not equally easy to spare. At the clinic the line that formed at seven was heavy with the retired and with workers coming off the night shift. Those who would have lost a morning's wages were not in it, and the line took no account of them, having no means of seeing anyone who is not standing there. An arrangement can be scrupulous among its participants and silent about who could afford to take part. No one at the clinic remarked on this, and I doubt that anyone standing there had reason to.\n\nOne observation I cannot fit comfortably. At the ticket window, a few people each week were plainly being paid to stand for someone else, and handed over their places when the window opened. The regulars disliked them and said so to one another. Yet no one challenged them, as the four at the bakery were challenged. Someone had stood the whole time, in full view. I am not sure what the regulars would have said the offense was, and I am not sure that my account can say it either.",
+    "questions": [
+      {
+        "question": "Which statement best summarizes the author's view of the queue?",
+        "options": [
+          "It wastes time but is fairer than price, since it treats rich and poor alike.",
+          "It follows no single principle, as the puzzle of the paid standers shows.",
+          "It is a crude form of rationing that survives where prices are forbidden.",
+          "It exacts a payment in waiting, and is fair only among those able to make it."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The second paragraph says the line 'treats waiting as a payment,' and the fourth limits its fairness: it is 'scrupulous among its participants and silent about who could afford to take part.' The first option is right that the author prefers the queue's result to money's in some settings but wrong about scope, because the author denies that counting hours equally is 'treating persons equally.' The paid standers trouble the account without leading the author to abandon it.",
+        "skill": "foundations"
+      },
+      {
+        "question": "In saying that the payment is 'burned' (third paragraph), the author means that the time spent waiting:",
+        "options": [
+          "is more unpleasant than paying the same cost in money.",
+          "is given up by those in line and gained by no one else.",
+          "is a heavier loss for wage earners than for the retired.",
+          "is spent on goods that may sell out before one is served."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The phrase is glossed at once: 'the baker gains nothing from his customers' hour,' and the cost is one 'that no one receives.' The heavier loss to wage earners is a point the author does make, but in the next paragraph and about a different limitation of the queue.",
+        "skill": "foundations"
+      },
+      {
+        "question": "The author's suggestion that queues persist where people 'would like, for once, a different result' depends on the assumption that:",
+        "options": [
+          "people with the most money are not also those with the most time to spare.",
+          "people who stand in lines know that their waiting benefits no one else.",
+          "sellers would raise their prices if lines were to be done away with.",
+          "people resent the wealthy more than they resent those who cut in."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Rationing by waiting yields 'a different result' from money only if the people who can pay in hours are not the same people who 'already win wherever money decides.' If the rich also had the most spare time, the queue would hand the bread to the same winners. Whether sellers would raise prices is not needed, because the author already grants that money 'would ration the bread more efficiently.'",
+        "skill": "within"
+      },
+      {
+        "question": "The paid standers of the final paragraph create the most direct difficulty for the author's claim that:",
+        "options": [
+          "the seller gains nothing from the hours his customers wait.",
+          "the line checks whether each person who collects has paid.",
+          "the line counts one person's hour as equal to another's.",
+          "the line cannot see those who are unable to stand in it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The author claimed that what the line polices is 'whether each person who collects has paid,' yet the standers' clients collect without having stood, and 'no one challenged them, as the four at the bakery were challenged.' The seller still gains nothing from the wait, so that claim is untouched. The contrast the author draws is with the bakery episode, which is the evidence for the policing claim.",
+        "skill": "within"
+      },
+      {
+        "question": "A clinic replaces its morning line with numbered tickets: patients collect a number at seven, leave for work or home, and return when called. Given the author's account, the change would most likely:",
+        "options": [
+          "admit some who could not spare the wait, while shrinking the payment the line exacted.",
+          "leave the line's character intact, since patients are still served in order of arrival.",
+          "confirm the economists' view, since time would now ration care without any waste.",
+          "provoke the anger shown at the bakery, since no one would be seen to have stood."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The clinic line excluded 'those who would have lost a morning's wages,' and tickets remove that cost, but for the author the line's substance is that it 'treats waiting as a payment,' which tickets abolish. Keeping the order of arrival does not preserve the line's character, since the bakery episode showed that order is not what the line polices. The bakery anger was aimed at people served without paying what others had paid, and here no one pays.",
+        "skill": "beyond"
+      },
+      {
+        "question": "Which finding would most strengthen the author's interpretation of the bakery episode?",
+        "options": [
+          "People object more to a latecomer when the line behind them is a long one.",
+          "Children form lines in order of arrival without being told to do so.",
+          "People mind a slow customer ahead less than a latecomer who delays them less.",
+          "People waiting in clinic lines are less wealthy than the clinic's other patients."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The author reads the anger as aimed at people 'served who had not stood,' not at delay. If a slow customer who has waited causes more delay and less objection than a latecomer, delay is not what is being policed. Objections that grow with the length of the line would instead support a delay account, and children's lines would support the arrival account the author sets aside.",
+        "skill": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "comp-cars-09",
+    "section": "cars",
+    "discipline": "economic history",
+    "title": "Cartel or Warranty",
+    "passageText": "For a long time the craft guilds of European towns had a settled reputation among economic historians: they were cartels. They limited who might practice a trade, fixed how many could enter it, and kept prices above what open competition would have allowed. A later school replied that this judged the guilds by a market that did not yet exist. A buyer could not tell by looking how much lead was in a pewter plate or whether a dye would survive washing; the guild's inspection and its mark told him. On this view the guild was less a conspiracy than a warranty.\n\nIt is tempting to split the difference and say that the guilds were both. That is true and useless as stated, because the same rule can be described either way. A required masterpiece keeps out the incompetent and also the competitor. What is needed is some way of telling when a rule was doing which work, and I think a rough one is available: ask who bore the rule's cost.\n\nA rule that protected buyers should have been one that masters enforced on themselves, at their own expense. In many towns they did. Wardens entered members' own shops, and substandard goods were destroyed and their makers fined. The masters paid the wardens and bore the losses. No cartel needs to burn its members' stock. Conversely, a rule whose weight fell wholly on outsiders deserves the older suspicion, and the clearest case is the common exemption of masters' sons from fees or even from the masterpiece itself. Whatever the masterpiece certified, it was not something inherited. Here the later school, which has much to say about inspections, tends to fall quiet.\n\nThe test must be used with care, however, since a cost is not always where it first appears. Apprenticeships often ran years beyond the time needed to learn the craft, and the older school read the surplus years as cheap labor extracted from the young. But an apprentice commonly arrived unable to pay for his teaching and, for his first years, spoiled more material than he earned. The later years were how he paid, there being no other security a boy could offer. The older school was not foolish to be suspicious, for masters surely did well out of those years. But length alone convicts no one. What would tell is a term that grew while the craft grew no harder to learn.\n\nNor does the test classify everything. Some rules laid costs on members and on outsiders at once, and for these it returns no verdict; I would rather it said nothing than said too much. Still, a method that settles some cases is better than two confident stories, each of which settles all of them in advance. What I resist is the inference that each school draws from its best examples to the institution as a whole. A guild was not one policy with one purpose but an accumulation of rules adopted at different times under different pressures, and there is no reason why the accumulation should have a character that every rule in it shares.",
+    "questions": [
+      {
+        "question": "Which statement best expresses the main point of the passage?",
+        "options": [
+          "Guild rules should be judged singly, and who bore a rule's cost is a partial guide.",
+          "Guilds were both cartels and warranties, so the historians' dispute is an empty one.",
+          "Guilds mainly protected buyers, since masters enforced costly rules on themselves.",
+          "Guild rules resist classification, since any rule can be described in either way."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The author proposes to 'ask who bore the rule's cost,' admits the test 'returns no verdict' for some rules, and resists judging 'the institution as a whole.' The 'both' answer is called 'true and useless as stated,' and the author goes on to settle particular cases, so the dispute is not treated as empty. That any rule can be described either way is the problem the test is meant to solve, not the conclusion.",
+        "skill": "foundations"
+      },
+      {
+        "question": "By remarking that the later school 'tends to fall quiet,' the author implies that this school:",
+        "options": [
+          "denies that masters' sons were in fact exempted from the rules.",
+          "has conceded that the guilds were cartels in most respects.",
+          "regards such exemptions as too rare to affect its conclusions.",
+          "lacks an account of the exemption in terms of buyers' interests."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The school 'has much to say about inspections,' which fit its warranty view, and is silent on a rule the author says cannot be about quality, since what the masterpiece certified 'was not something inherited.' Silence is not a concession that guilds were cartels 'in most respects,' which goes well beyond one rule. Nothing suggests the school denies the exemptions or calls them rare; the author calls them 'common.'",
+        "skill": "foundations"
+      },
+      {
+        "question": "The discussion of apprenticeship in the fourth paragraph serves mainly to:",
+        "options": [
+          "show that the older school was wrong to regard the guilds as cartels.",
+          "show that finding who bore a cost requires looking past appearances.",
+          "offer a further case of a rule whose burden fell on outsiders alone.",
+          "show that the cost test fails and that another must take its place."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The paragraph opens by saying the test 'must be used with care, however, since a cost is not always where it first appears,' and the surplus years, which look like a cost to the apprentice, turn out to be payment for teaching. The author corrects the older school on this one rule only and has just agreed with it about masters' sons. The limits of the test are the subject of the next paragraph, and even there it is kept.",
+        "skill": "within"
+      },
+      {
+        "question": "The author's judgment of the exemption for masters' sons assumes that:",
+        "options": [
+          "masters' sons were on the whole less skilled than other candidates.",
+          "the masterpiece was an accurate measure of a candidate's skill.",
+          "growing up in a master's shop did not itself ensure the tested skill.",
+          "fees charged to outsiders exceeded the cost of examining them."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The author reasons that 'whatever the masterpiece certified, it was not something inherited.' That holds only if being a master's son did not reliably supply the competence in question; if a childhood in the shop guaranteed it, the exemption could be defended as harmless to buyers. The argument does not need sons to be worse than other candidates, and 'whatever the masterpiece certified' deliberately avoids assuming the test was accurate.",
+        "skill": "within"
+      },
+      {
+        "question": "Many guilds forbade a master to keep more than two apprentices at a time, which cost masters labor they could have used and kept many would-be entrants out of the trade. Applying the author's test, this rule is best described as:",
+        "options": [
+          "a protection for buyers, since masters gave up labor they could have used.",
+          "a protection for members, since it held down the number of future rivals.",
+          "a case the test leaves undecided, since masters and entrants both bore costs.",
+          "a case like long apprenticeships, in which the cost was repaid over the term."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The limit cost masters labor and also closed places to boys who wanted to enter, so it 'laid costs on members and on outsiders at once,' and for such rules the test 'returns no verdict.' Each of the first two options reads only one of the two costs. The author says he would rather the test 'said nothing than said too much.'",
+        "skill": "beyond"
+      },
+      {
+        "question": "Which finding would most weaken the author's account of the surplus years of apprenticeship?",
+        "options": [
+          "Apprentices whose families paid in advance for teaching served equal terms.",
+          "Apprentices in their first years produced little that their masters could sell.",
+          "Apprentices in their final years did work equal to that of a paid journeyman.",
+          "Apprentices who were masters' sons often served no formal term at all."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The author holds that 'the later years were how he paid' for teaching he could not otherwise afford. If boys whose teaching was already paid for served just as long, the surplus years were not repayment. Skilled work in the final years is what the account expects, since that work is the payment, and unproductive early years are one of its premises.",
+        "skill": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "comp-cars-10",
+    "section": "cars",
+    "discipline": "study of language",
+    "title": "The Next Word",
+    "passageText": "The names of things people would rather not mention have short lives. The room with the toilet has been, within a few generations of English, a privy, a water closet, a lavatory, a bathroom, and a restroom, each adopted as cleaner than the last and each in turn acquiring the odor it was meant to escape. The same succession overtakes words for poverty, for old age, and for conditions of body and mind, and there the stakes are higher, because the people so named have often asked for the change.\n\nTwo conclusions are commonly drawn. The skeptic observes that the new word soon means what the old one meant and is soon spoken in the same tone, and concludes that renaming is wasted motion: what offends is the attitude, the attitude survives, and it simply moves into the new premises. The reformer replies that words shape what their users think, so that a kinder word, used long enough, makes for kinder thought.\n\nOn the mechanism the skeptic has the better of it. If new words reformed attitudes, the succession would stop; a term that had done its work would need no successor. That replacement recurs, and recurs even for the toilet, on whose behalf no one has ever campaigned, suggests that a word takes its color from what speakers feel about the thing, and not the reverse. I grant, too, that reformers have sometimes promised more than a vocabulary can deliver.\n\nBut the skeptic's conclusion does not follow from his mechanism, for he has taken it that the only good a new word could do is to change what people think. Consider the years in which the old term and the new are both in circulation. In that interval a speaker has to choose, and the choice is observed. To take up the term a group has asked for is to do something at their request, at some small cost in habit and awkwardness, and those who hear it understand it so. The courtesy lies in the taking up, not in the syllables. That is why it does not matter to this good that the syllables will sour, any more than it matters to a handshake that one hand is much like another.\n\nThis defense has an awkward consequence that its friends seldom notice. If the worth of the new term lies in its being chosen, it has that worth only while it is a choice. Once the new word is simply the word, learned by children as the name of the thing, using it expresses nothing. Meanwhile the old word, now available only to someone who reaches for it on purpose, wounds more than it did when everyone used it without thinking. The interval of courtesy ends by manufacturing an insult. I do not think this cancels the gain, but it is a cost the reformer's account cannot even describe, since on that account the old word was always the injury.\n\nWhether the gain outweighs the cost seems to me to vary from case to case, and to depend chiefly on whether the request came from those who bear the name.",
+    "questions": [
+      {
+        "question": "Which statement best expresses the author's overall position?",
+        "options": [
+          "Renaming is wasted motion, because the old attitude soon occupies the new word.",
+          "Renaming does not reform attitudes, yet adopting a requested term has real worth.",
+          "Renaming improves attitudes slowly, provided the kinder word is used long enough.",
+          "Renaming does more harm than good, because it turns the old word into an insult."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The author sides with the skeptic 'on the mechanism' but says his 'conclusion does not follow,' because taking up a requested term is a courtesy in itself. The first option is the skeptic's full view, which accepts the mechanism and the conclusion together. The last is too strong: of the cost the author says, 'I do not think this cancels the gain.'",
+        "skill": "foundations"
+      },
+      {
+        "question": "In saying that on the reformer's account 'the old word was always the injury,' the author means that the reformer:",
+        "options": [
+          "places the harm in the word itself, and so cannot say that replacing it worsened it.",
+          "believes that the old word was used innocently until a new one had been proposed.",
+          "agrees with the skeptic that it is an attitude, and not a word, that does the wounding.",
+          "expects the injury to come to an end as soon as the old word has been abandoned."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The clause explains why the cost is one the reformer 'cannot even describe': the cost is that the old word 'wounds more than it did,' and an account on which the word was harmful from the start has no room for its becoming more harmful through replacement. Innocent earlier use is the author's own observation, not the reformer's. Locating the wound in the attitude is the skeptic's position.",
+        "skill": "foundations"
+      },
+      {
+        "question": "The author returns to the example of the toilet in the third paragraph in order to show that:",
+        "options": [
+          "the stakes of renaming are often too slight to justify the effort it takes.",
+          "reformers have promised more than a change of vocabulary could deliver.",
+          "speakers must choose between two terms while both remain in circulation.",
+          "the cycle runs on feeling about the thing, even where no reform is sought."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The toilet is a case 'on whose behalf no one has ever campaigned,' yet its names are replaced all the same, which 'suggests that a word takes its color from what speakers feel about the thing.' The remark about reformers' promises follows in the same paragraph, but it is a separate concession and not what the example establishes. The first paragraph contrasts the toilet's low stakes with higher ones, but it never says renaming is not worth the effort.",
+        "skill": "within"
+      },
+      {
+        "question": "How does the fifth paragraph bear on the defense of renaming offered in the fourth?",
+        "options": [
+          "It withdraws the defense by showing that renaming creates insults.",
+          "It adds a second benefit that does not depend on the first one.",
+          "It derives a limit and a cost from the premise the defense relied on.",
+          "It restates the skeptic's point that attitudes survive a new word."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The fifth paragraph starts from the defense's own premise, 'if the worth of the new term lies in its being chosen,' and concludes that the worth lasts 'only while it is a choice' and that the old word becomes more wounding. The defense is not withdrawn, since the cost does not 'cancel the gain.' The skeptic's point about attitudes was granted earlier and is not what this paragraph adds.",
+        "skill": "within"
+      },
+      {
+        "question": "During the years when two terms are both current, an employee uses the requested one solely because his employer penalizes the other, and his listeners know this. On the author's account, his usage:",
+        "options": [
+          "carries the full courtesy, since the requested term is in fact being used.",
+          "carries little of the courtesy, since hearers cannot take it as chosen.",
+          "will soften his attitude over time, since he hears himself use the term.",
+          "will keep the older term from hardening into a deliberate insult."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The courtesy 'lies in the taking up, not in the syllables': it requires that the speaker choose and that 'those who hear it understand it so.' A term used under penalty, and known to be, is the syllables without the taking up, even though the group's request and the interval are both present. That use will soften his attitude is the reformer's claim, which the author rejects in the third paragraph.",
+        "skill": "beyond"
+      },
+      {
+        "question": "Which finding would most weaken the author's concession to the skeptic in the third paragraph?",
+        "options": [
+          "New terms sour fastest for the conditions that carry the heaviest stigma.",
+          "Speakers who adopt a new term say they do so mainly out of politeness.",
+          "Replaced terms are rated more offensive now than when they were current.",
+          "Of towns alike in attitude, those adopting a new term first later grew kinder."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The concession is that a word 'takes its color from what speakers feel about the thing, and not the reverse.' Towns that began with the same attitudes and grew warmer after adopting a term would be evidence for the reverse direction, from word to attitude. Faster souring under heavier stigma supports the skeptic's mechanism, and the rising offensiveness of replaced terms supports the author's own fifth paragraph.",
+        "skill": "beyond"
+      }
+    ]
+  },
+  {
     "id": "comp-bb-01",
     "section": "bio-biochem",
     "discipline": "biochemistry",
@@ -1115,6 +1930,486 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
         "correctAnswer": 3,
         "explanation": "Streptomycin is what removes strain D, which is ampicillin resistant and present at $10^8$ cells per mL, far more than the 2000 strain R cells that gained resistance. Unaltered strain R cells are still killed by ampicillin, so they would not be the source of the problem.",
         "skill": "selective media and experimental design"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-03",
+    "section": "bio-biochem",
+    "discipline": "physiology",
+    "title": "Three Diuretic Compounds in Water-Deprived Rats",
+    "passageText": "Mammals conserve water by producing urine that is more concentrated than plasma. Transport of NaCl out of the thick ascending limb of the loop of Henle, a segment that is impermeable to water, builds a hyperosmotic interstitium in the renal medulla. Antidiuretic hormone (ADH) binds V2 receptors on collecting duct cells and causes aquaporin channels to be inserted into the luminal membrane, so that water leaves the duct until the tubular fluid approaches the osmolality of the surrounding interstitium. The fluid that enters the collecting duct from the distal tubule is hypotonic to plasma, about 100 mOsm/kg, whether or not ADH is present.\n\nResearchers compared three diuretic compounds in rats that had been deprived of water for 24 hours, a condition in which plasma ADH is high. Plasma osmolality in these rats averaged 300 mOsm/kg. Compound X competes with ADH for the V2 receptor. Compound Z is a small sugar alcohol that is freely filtered at the glomerulus and is neither reabsorbed nor secreted. The target of compound Y was unknown. Four groups of six male rats of similar body weight were used. Each rat received a continuous intravenous infusion of one compound, or of vehicle alone, delivered in the same small volume of isotonic saline. After 1 hour of infusion, urine was collected for 1 hour through a bladder catheter, during which the rats still had no access to water. The kidneys were then removed, and the osmolality of the interstitial fluid at the tip of the papilla, the deepest part of the medulla, was measured.\n\nResults are shown in Table 1. Total solute excretion was calculated as urine flow multiplied by urine osmolality. In the rats given compound Z, chemical analysis showed that Z itself was excreted at 600 µosmol/h; Z was not detected in the urine of any other group. Glomerular filtration rate did not differ significantly among the four groups.\n\nIn a separate experiment, the researchers perfused isolated thick ascending limbs and isolated collecting ducts taken from untreated rats. Compound Z, added to the luminal fluid at the concentration it reached in vivo, changed neither Na⁺ transport nor water permeability in either segment.",
+    "figure": "**Table 1.** Urine and papillary measurements during the 1-hour collection (group means)\n\n| Infusion | Urine flow (mL/h) | Urine osmolality (mOsm/kg) | Total solute excretion (µosmol/h) | Na⁺ excretion (µmol/h) | Papillary interstitial osmolality (mOsm/kg) |\n|---|---|---|---|---|---|\n| Vehicle | 0.4 | 2000 | 800 | 60 | 2100 |\n| Compound X | 6.0 | 150 | 900 | 65 | 1400 |\n| Compound Y | 5.0 | 320 | 1600 | 360 | 340 |\n| Compound Z | 3.0 | 500 | 1500 | 90 | 560 |",
+    "questions": [
+      {
+        "question": "In the rats given compound Z, the excretion of solutes other than Z was closest to:",
+        "options": [
+          "600 µosmol/h.",
+          "900 µosmol/h.",
+          "1100 µosmol/h.",
+          "1500 µosmol/h."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Total solute excretion with compound Z was 3.0 mL/h × 500 mOsm/kg = 1500 µosmol/h, and the passage states that Z itself accounted for 600 µosmol/h, leaving 900 µosmol/h, close to the vehicle value of 800. The value 1500 µosmol/h is the total and ignores the contribution of Z.",
+        "skill": "renal solute excretion"
+      },
+      {
+        "question": "Which result best indicates that compound X made the collecting duct less permeable to water, rather than simply eliminating the medullary gradient?",
+        "options": [
+          "Urine osmolality was far below papillary interstitial osmolality.",
+          "Urine flow was greater than in any of the other three groups.",
+          "Total solute excretion was close to the value in vehicle rats.",
+          "Papillary interstitial osmolality was lower than in vehicle rats."
+        ],
+        "correctAnswer": 0,
+        "explanation": "With compound X the papilla was still at 1400 mOsm/kg, yet the urine was only 150 mOsm/kg, so the tubular fluid did not equilibrate with the interstitium, which is what a loss of water permeability predicts. A high urine flow alone does not separate the two explanations, since compound Y also gave a high flow by removing the gradient (urine 320, papilla 340).",
+        "skill": "ADH and the collecting duct"
+      },
+      {
+        "question": "The data in Table 1 are most consistent with compound Y acting at which site?",
+        "options": [
+          "The glomerulus, where it raises the rate of filtration",
+          "The collecting duct, where it blocks the water channels",
+          "The collecting duct, where it blocks the Na⁺ channels",
+          "The thick ascending limb, where it blocks NaCl transport"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Compound Y collapsed the papillary osmolality from 2100 to 340 mOsm/kg and raised Na⁺ excretion sixfold, and the passage identifies NaCl transport in the thick ascending limb as the process that builds the medullary gradient. Blocking water channels in the collecting duct would give dilute urine with the gradient largely preserved, the pattern seen with compound X, not urine that matches a nearly isotonic papilla.",
+        "skill": "loop of Henle and countercurrent multiplication"
+      },
+      {
+        "question": "The experiment is repeated in rats of a strain that cannot synthesize ADH. Which compound would be expected to have the smallest effect on urine flow in these rats, and why?",
+        "options": [
+          "Compound Y, because the filtered Na⁺ is already fully excreted",
+          "Compound Z, because it is not reabsorbed along the nephron",
+          "Compound X, because the V2 receptors are already unstimulated",
+          "Compound Y, because Na⁺ excretion cannot rise without ADH"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Compound X works only by competing with ADH at the V2 receptor, so with no ADH to displace it has nothing to block. Compounds Y and Z act independently of ADH, on NaCl transport and as an unreabsorbed solute, so they would still increase flow.",
+        "skill": "hormonal control of water balance"
+      },
+      {
+        "question": "Compared with the rats given compound Y, the rats given compound X would be expected to show which changes over the collection hour?",
+        "options": [
+          "A larger rise in plasma osmolality and a smaller loss of body solute",
+          "A larger rise in plasma osmolality and a larger loss of body solute",
+          "A smaller rise in plasma osmolality and a smaller loss of body solute",
+          "A smaller rise in plasma osmolality and a larger loss of body solute"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Rats given X lost 6.0 mL/h of urine at 150 mOsm/kg, half the plasma value of 300, so they lost water in excess of solute and their plasma became more concentrated, while losing only 900 µosmol/h. Rats given Y lost urine at 320 mOsm/kg, nearly isotonic to plasma, which changes plasma osmolality little but removes 1600 µosmol/h of solute.",
+        "skill": "body fluid osmolality"
+      },
+      {
+        "question": "Na⁺ excretion rose by half in the rats given compound Z, although Z did not alter Na⁺ transport in isolated tubule segments. The most likely explanation is that compound Z:",
+        "options": [
+          "lowers the filtered load of Na⁺ by reducing glomerular filtration.",
+          "competes with Na⁺ for the transporter in the thick ascending limb.",
+          "holds water in the tubule, diluting Na⁺ and slowing its reabsorption.",
+          "blocks the V2 receptor, which also controls Na⁺ channel insertion."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Z is filtered but not reabsorbed, so it retains water in the lumen; the larger, faster-moving volume lowers the luminal Na⁺ concentration and reduces net Na⁺ reabsorption, and the papillary gradient is washed down to 560 mOsm/kg. Direct competition for a transporter is ruled out by the isolated-segment experiment, in which Z changed neither Na⁺ transport nor water permeability.",
+        "skill": "osmotic diuresis"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-06",
+    "section": "bio-biochem",
+    "discipline": "physiology",
+    "title": "Three Snail Toxins at the Neuromuscular Junction",
+    "passageText": "At the neuromuscular junction, an action potential in the motor nerve terminal opens voltage-gated Ca²⁺ channels, and the Ca²⁺ that enters triggers the fusion of synaptic vesicles with the terminal membrane. Each vesicle releases one packet, or quantum, of acetylcholine (ACh). ACh opens ligand-gated cation channels in the muscle end plate and is rapidly hydrolyzed by acetylcholinesterase in the synaptic cleft. The depolarization produced by a nerve impulse is the end-plate potential (EPP). Even without stimulation, single vesicles fuse at random and produce miniature end-plate potentials (mEPPs), each of which is the postsynaptic response to one quantum.\n\nResearchers studied three toxins (A, B and C) purified from the venom of a marine snail, using an isolated frog nerve-muscle preparation. A microelectrode placed in a muscle fiber near the end plate recorded the membrane potential. To keep contraction from dislodging the electrode, all recordings in Table 1 were made in the presence of a blocker specific to the voltage-gated Na⁺ channels of muscle; this blocker has no effect on the Na⁺ channels of nerve. Under these conditions the resting potential of the fibers was −90 mV with or without toxin. For each condition, the researchers recorded the EPP evoked by a single nerve stimulus, the mean mEPP, the time for the EPP to decay to half its peak, and the depolarization produced when a fixed small dose of ACh was applied directly to the end plate from a micropipette. Quantal content, the number of vesicles released per nerve impulse, was estimated as EPP amplitude divided by mEPP amplitude. The bath contained 2 mM Ca²⁺.\n\nWhen bath Ca²⁺ was raised from 2 mM to 6 mM, the EPP in the presence of toxin A rose to 30 mV, while the EPP in the presence of toxin B remained at 8 mV. Raising Ca²⁺ did not change mEPP amplitude in any condition.\n\nIn fibers that were not exposed to the Na⁺ channel blocker, an action potential and a twitch occurred whenever the end plate was depolarized from rest to −70 mV or beyond, whether by an EPP or by current injected through a second electrode.",
+    "figure": "**Table 1.** End-plate recordings in 2 mM Ca²⁺ (mean values)\n\n| Condition | EPP amplitude (mV) | mEPP amplitude (mV) | EPP half-decay time (ms) | Response to applied ACh (mV) |\n|---|---|---|---|---|\n| No toxin | 40 | 0.50 | 2 | 20 |\n| Toxin A | 8 | 0.50 | 2 | 20 |\n| Toxin B | 8 | 0.10 | 2 | 4 |\n| Toxin C | 60 | 0.75 | 8 | 30 |",
+    "questions": [
+      {
+        "question": "Based on Table 1, the quantal content in the presence of toxin A was closest to:",
+        "options": [
+          "8 vesicles.",
+          "16 vesicles.",
+          "40 vesicles.",
+          "80 vesicles."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quantal content is EPP amplitude divided by mEPP amplitude, which for toxin A is 8 mV ÷ 0.50 mV = 16. The value 80 is the quantal content without toxin (40 ÷ 0.50) and also with toxin B (8 ÷ 0.10).",
+        "skill": "synaptic transmission"
+      },
+      {
+        "question": "Which mechanism best accounts for the effects of toxin B?",
+        "options": [
+          "It lowers the amount of ACh packaged in each vesicle.",
+          "It blocks Ca²⁺ channels in the motor nerve terminal.",
+          "It blocks ACh receptors in the muscle end plate.",
+          "It blocks K⁺ channels in the motor nerve terminal."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Toxin B cut the mEPP to one-fifth while quantal content stayed at 80, so each quantum has a smaller postsynaptic effect, and it also cut the response to ACh applied from a pipette from 20 to 4 mV. Less ACh per vesicle would shrink the mEPP too, but it could not reduce the response to a fixed dose of applied ACh.",
+        "skill": "neuromuscular junction pharmacology"
+      },
+      {
+        "question": "The effect of raising the bath Ca²⁺ concentration is most consistent with toxin A acting by:",
+        "options": [
+          "reducing Ca²⁺ entry into the nerve terminal.",
+          "reducing the ACh content of each vesicle.",
+          "blocking conduction of the nerve impulse.",
+          "blocking ACh receptors at the end plate."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Toxin A lowered quantal content from 80 to 16 without changing the mEPP or the response to applied ACh, and tripling external Ca²⁺ restored most of the EPP (to 30 mV), as expected if more Ca²⁺ enters through the channels that remain open. Receptor block fails because the response to applied ACh stayed at 20 mV, and it is toxin B whose effect was not relieved by Ca²⁺.",
+        "skill": "presynaptic calcium and vesicle release"
+      },
+      {
+        "question": "The researchers proposed that toxin C inhibits acetylcholinesterase rather than increasing the current through each open receptor channel. Which additional result would best support this proposal?",
+        "options": [
+          "Toxin C does not alter how often mEPPs occur in an unstimulated muscle fiber.",
+          "Toxin C does not alter the quantal content measured in a bath of 6 mM Ca²⁺.",
+          "Toxin C does not alter the resting potential that is recorded at the end plate.",
+          "Toxin C does not alter the response to an agonist the enzyme cannot hydrolyze."
+        ],
+        "correctAnswer": 3,
+        "explanation": "If toxin C acts only by protecting ACh from hydrolysis, an agonist that the enzyme cannot break down should give the same response with or without the toxin, whereas a larger current per channel would enlarge that response as well. An unchanged mEPP frequency or quantal content is expected under both proposals, because both place the action after release.",
+        "skill": "acetylcholinesterase and experimental design"
+      },
+      {
+        "question": "In fibers not exposed to the Na⁺ channel blocker, which condition would abolish the twitch evoked by nerve stimulation while leaving the twitch evoked by injected current intact?",
+        "options": [
+          "Toxin A with 2 mM Ca²⁺ in the bath",
+          "Toxin A with 6 mM Ca²⁺ in the bath",
+          "Toxin C with 2 mM Ca²⁺ in the bath",
+          "No toxin with 2 mM Ca²⁺ in the bath"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A twitch requires depolarization from −90 mV to −70 mV, that is, an EPP of at least 20 mV. With toxin A in 2 mM Ca²⁺ the EPP is only 8 mV, so nerve stimulation fails, but the muscle membrane itself is unaffected and injected current still triggers a twitch. In 6 mM Ca²⁺ the EPP with toxin A is 30 mV, which exceeds the 20 mV needed.",
+        "skill": "action potential threshold in muscle"
+      },
+      {
+        "question": "If the Na⁺ channel blocker used in the recordings had also blocked the Na⁺ channels of the nerve, recordings made without toxin would most likely have shown:",
+        "options": [
+          "EPPs of normal amplitude but no mEPPs.",
+          "mEPPs of normal amplitude but no EPPs.",
+          "neither EPPs nor mEPPs at the end plate.",
+          "EPPs and mEPPs both reduced by one-half."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Without nerve Na⁺ channels no action potential reaches the terminal, so no EPP is evoked, but the passage states that mEPPs arise from random fusion of single vesicles without stimulation, and the end-plate receptors are untouched. Losing both signals would require a block of vesicle fusion or of the ACh receptors, not of the nerve impulse.",
+        "skill": "action potential propagation"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-07",
+    "section": "bio-biochem",
+    "discipline": "genetics",
+    "title": "Inheritance of Three Traits in a Laboratory Fly",
+    "passageText": "Researchers studied the inheritance of three traits in a laboratory species of fly in which females have two X chromosomes and males have one X and one Y. Body color is dark or pale, wings are long or short, and eyes are red or white. Each trait is controlled by a single gene with two alleles, and all parental stocks were true-breeding.\n\nIn Cross 1, dark, long-winged females were mated with pale, short-winged males. All F1 offspring of both sexes were dark with long wings. F1 flies were then testcrossed to flies from the pale, short-winged stock. In Cross 2, F1 females were mated with pale, short-winged males. In Cross 3, F1 males were mated with pale, short-winged females. Each testcross produced 1000 offspring (Table 1), and in both testcrosses every phenotypic class contained approximately equal numbers of males and females. The percentage of testcross offspring that are recombinant gives the distance between two genes in map units. No difference in survival to adulthood was found among the four phenotypic classes, and repeating each testcross with a second set of F1 parents gave the same proportions.\n\nEye color was examined separately. In Cross 4, white-eyed females were mated with red-eyed males: all of the daughters had red eyes and all of the sons had white eyes. In Cross 5, the reciprocal mating, red-eyed females were mated with white-eyed males, and all offspring of both sexes had red eyes. Body color and wing length gave the same F1 results whichever parent carried the dark and long alleles.\n\nFinally, the researchers sampled a large wild population of the same species. They assumed that mating in this population is random with respect to eye color, that the eye color gene is not under selection, and that allele frequencies are the same in the two sexes. Among 5000 wild males examined, 200 had white eyes; the eye colors of wild females were not recorded. Wild flies with white eyes were crossed to the laboratory white-eyed stock, and all of the offspring had white eyes, which indicated that the same gene was responsible in both.",
+    "figure": "**Table 1.** Offspring of the two testcrosses (number of flies)\n\n| Offspring phenotype | Cross 2: F1 female × pale, short male | Cross 3: F1 male × pale, short female |\n|---|---|---|\n| Dark, long | 420 | 500 |\n| Pale, short | 420 | 500 |\n| Dark, short | 80 | 0 |\n| Pale, long | 80 | 0 |\n| Total | 1000 | 1000 |",
+    "questions": [
+      {
+        "question": "Based on Cross 2, the distance between the body color gene and the wing length gene is:",
+        "options": [
+          "8 map units.",
+          "16 map units.",
+          "32 map units.",
+          "42 map units."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The recombinant classes in Cross 2 are dark, short and pale, long, 80 + 80 = 160 of 1000 offspring, or 16%. The value 8 counts only one of the two recombinant classes.",
+        "skill": "genetic linkage and mapping"
+      },
+      {
+        "question": "Which explanation best accounts for the difference between the results of Cross 2 and Cross 3?",
+        "options": [
+          "Both genes lie on the X chromosome, so F1 males carry one copy of each.",
+          "The two genes assort independently in females but are linked in males.",
+          "The dark and long alleles are dominant in males but recessive in females.",
+          "Crossing over between these genes does not occur in meiosis in males."
+        ],
+        "correctAnswer": 3,
+        "explanation": "F1 males transmitted only the two parental allele combinations, 500 and 500 with no recombinants, while F1 females produced 16% recombinants, so the chromosomes of males passed through meiosis without exchange between these genes. X-linkage would also give two classes in Cross 3, but then every dark, long fly would be a daughter and every pale, short fly a son, and the passage states that each class had equal numbers of both sexes.",
+        "skill": "meiosis and recombination"
+      },
+      {
+        "question": "If F1 females and F1 males from Cross 1 are mated with each other, what percentage of the offspring is expected to be pale with short wings?",
+        "options": [
+          "6%",
+          "18%",
+          "21%",
+          "25%"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A pale, short fly needs a gamete carrying both recessive alleles from each parent. Cross 2 shows that F1 females make such gametes 42% of the time, and Cross 3 shows that F1 males make them 50% of the time, so the expected fraction is 0.42 × 0.50 = 0.21. The value 18% wrongly uses 0.42 for both parents, and 6% assumes independent assortment.",
+        "skill": "linkage and probability"
+      },
+      {
+        "question": "F1 daughters from Cross 4 are mated with white-eyed males. What fraction of their offspring is expected to have white eyes?",
+        "options": [
+          "One-fourth",
+          "One-half",
+          "Three-fourths",
+          "All of them"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Crosses 4 and 5 show that white is recessive and X-linked: white-eyed mothers gave white-eyed sons and red-eyed daughters, so those daughters are heterozygous. A heterozygous female mated with a white-eyed male passes the white allele to half of her sons and half of her daughters, and the daughters receive a second white allele from their father. One-fourth would apply only if the father were red-eyed.",
+        "skill": "sex-linked inheritance"
+      },
+      {
+        "question": "Under the researchers' assumptions, what percentage of females in the wild population is expected to have white eyes?",
+        "options": [
+          "0.16%",
+          "2%",
+          "4%",
+          "20%"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Males have one X, so the fraction of white-eyed males, 200 of 5000 or 4%, equals the frequency of the white allele, q = 0.04. Females need two copies of this recessive allele, so the expected fraction is q² = 0.0016, or 0.16%. The value 4% would be right only if females, like males, expressed a single copy.",
+        "skill": "Hardy-Weinberg equilibrium"
+      },
+      {
+        "question": "A female fly received the dark and short alleles from her mother and the pale and long alleles from her father. If she is mated with a pale, short-winged male, what percentage of the offspring is expected to be dark with short wings?",
+        "options": [
+          "8%",
+          "16%",
+          "21%",
+          "42%"
+        ],
+        "correctAnswer": 3,
+        "explanation": "In this female the dark and short alleles lie on the same chromosome, so dark, short and pale, long are now the parental classes. With 16% recombination, parental types total 84%, or 42% each. The value 8% is the expected frequency of each class in Cross 2, where dark, short was a recombinant class.",
+        "skill": "linkage phase"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-08",
+    "section": "bio-biochem",
+    "discipline": "immunology",
+    "title": "Antibody Responses to a Capsular Polysaccharide Vaccine",
+    "passageText": "Many bacterial pathogens are surrounded by a polysaccharide capsule that hinders phagocytosis unless the capsule is coated with antibody. Researchers tested vaccines against one such bacterium in mice. The immunogens were purified capsular polysaccharide (PS), a carrier protein (CP) unrelated to the bacterium, and a conjugate in which PS was covalently bonded to CP.\n\nGroups of 10 mice were injected on day 0 and again, with the same preparation, on day 28. Groups 1 to 4 were wild-type mice. Group 5 consisted of athymic mice, which are born without a thymus. Group 4 received PS and CP that were mixed in the same amounts present in the conjugate but were not bonded to each other. Every dose of PS, free or conjugated, contained 2 µg of polysaccharide, and no adjuvant was added to any injection.\n\nSerum was collected on day 14 and on day 42. Antibodies of the IgM and IgG classes that bound PS were measured as titers, a titer being the greatest dilution of serum that still gave a signal in the assay. The assay plates were coated with native PS that had never been exposed to the conjugation chemistry. On day 56, every mouse was injected with a dose of live encapsulated bacteria that is lethal to untreated mice, and survival was recorded for the next 10 days. Titers and survival are shown in Table 1.\n\nTwo further observations were made. First, serum from Group 4 mice on day 42 contained a high titer of IgG that bound CP, similar to the anti-CP titer found in Group 3. Second, in a transfer experiment, untreated wild-type mice received either serum or purified T cells taken from Group 3 donors on day 42 and were challenged with the live bacteria one day later. Of the mice that received serum, 9 of 10 survived. Of the mice that received T cells, none survived. When T cells from Group 3 mice were placed in culture with antigen-presenting cells, they divided in response to CP but not in response to PS.\n\nThe researchers also confirmed by culture that each PS preparation was free of live bacteria and that the challenge dose was the same for every group.",
+    "figure": "**Table 1.** Serum titers of antibody to PS and survival after challenge\n\n| Group | Mice | Injection | IgM, day 14 | IgG, day 14 | IgM, day 42 | IgG, day 42 | Survivors |\n|---|---|---|---|---|---|---|---|\n| 1 | Wild-type | Saline | <10 | <10 | <10 | <10 | 0 of 10 |\n| 2 | Wild-type | PS | 80 | <10 | 80 | <10 | 4 of 10 |\n| 3 | Wild-type | PS bonded to CP (conjugate) | 80 | 160 | 80 | 2560 | 10 of 10 |\n| 4 | Wild-type | PS mixed with free CP | 80 | <10 | 80 | <10 | 4 of 10 |\n| 5 | Athymic | PS bonded to CP (conjugate) | 80 | <10 | 80 | <10 | 4 of 10 |",
+    "questions": [
+      {
+        "question": "The different outcomes in Group 3 and Group 4 are best explained by which statement?",
+        "options": [
+          "Free CP is not immunogenic unless it is covalently bonded to PS.",
+          "Free CP in the mixture keeps PS from binding to B cell receptors.",
+          "B cells that bind PS must take up CP with it to obtain T cell help.",
+          "T cells that recognize PS respond to it only in the conjugated form."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Group 4 received the same PS and CP but unlinked and made no anti-PS IgG, so help for PS-specific B cells requires that CP be attached to the PS they capture, letting those B cells present CP peptides to helper T cells. Free CP was clearly immunogenic, because Group 4 made as much anti-CP IgG as Group 3, and it did not block PS binding, because the IgM titer was still 80.",
+        "skill": "B cell and T cell cooperation"
+      },
+      {
+        "question": "A researcher suggests that the Group 5 mice made no IgG because their B cells are intrinsically unable to switch antibody class. Which experiment would best test this suggestion?",
+        "options": [
+          "Give athymic mice T cells from wild-type mice, then inject the conjugate.",
+          "Give athymic mice a third injection of the same conjugate on day 56.",
+          "Give wild-type mice B cells from athymic mice, then inject PS alone.",
+          "Give athymic mice serum from Group 3 mice, then inject the conjugate."
+        ],
+        "correctAnswer": 0,
+        "explanation": "If athymic B cells can switch class once help is available, supplying wild-type T cells should restore an IgG response to the conjugate; if the B cells are defective, it should not. Injecting PS alone is uninformative because Table 1 shows that PS alone yields no IgG even in wild-type mice (Group 2).",
+        "skill": "experimental design in immunology"
+      },
+      {
+        "question": "Which comparison isolates the contribution of thymus-derived cells to the response to the conjugate?",
+        "options": [
+          "Group 1 with Group 3",
+          "Group 2 with Group 3",
+          "Group 2 with Group 5",
+          "Group 3 with Group 5"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Groups 3 and 5 received the identical conjugate and differ only in whether the mice have a thymus, and only Group 3 made IgG (160, then 2560). Groups 2 and 5 differ in both the injection and the mice, so that comparison cannot isolate the thymus.",
+        "skill": "controls and variables"
+      },
+      {
+        "question": "The transfer experiment most strongly supports the conclusion that protection in Group 3 depends on:",
+        "options": [
+          "cytotoxic T cells that kill the bacteria directly.",
+          "antibodies that coat the capsule of the bacteria.",
+          "helper T cells that activate the macrophages.",
+          "memory B cells that persist within the spleen."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cell-free serum from Group 3 donors protected 9 of 10 recipients, while their T cells protected none, so the protective agent is a soluble serum component, antibody, which the passage says is needed for phagocytosis of the encapsulated bacteria. Memory B cells cannot be the agent transferred, because serum contains no cells.",
+        "skill": "humoral immunity"
+      },
+      {
+        "question": "Coating the assay plates with native PS allowed the researchers to exclude the possibility that the IgG measured in Group 3:",
+        "options": [
+          "was made by B cells that had received no T cell help.",
+          "was secreted by memory cells formed after day 0.",
+          "was lower in affinity than the IgM in the same mice.",
+          "bound only to CP or to structures made by conjugation."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Because the plates carried PS that had never been conjugated, any IgG detected must recognize the native capsule itself, not the carrier protein or a new structure created where PS and CP are joined. The plate coating says nothing about which cells secreted the antibody or about its affinity.",
+        "skill": "antibody specificity"
+      },
+      {
+        "question": "Which conclusion about protection is best supported by the survival data in Table 1?",
+        "options": [
+          "Survival requires IgG, since only Group 3 was fully protected.",
+          "Survival requires T cells, since athymic mice did poorly.",
+          "IgM against PS alone confers partial protection from challenge.",
+          "Immunity to CP confers partial protection from challenge."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Groups 2, 4 and 5 had anti-PS IgM (titer 80) and no detectable IgG, and 4 of 10 survived in each, compared with 0 of 10 in the saline group. That same result shows survival does not strictly require IgG or T cells, and Group 4, which also had anti-CP IgG, did no better than Group 2, so immunity to CP added nothing.",
+        "skill": "interpreting survival data"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-09",
+    "section": "bio-biochem",
+    "discipline": "biochemistry",
+    "title": "Respiratory Control in Isolated Liver Mitochondria",
+    "passageText": "In mitochondria, electrons from NADH enter the electron transport chain at Complex I, and electrons from succinate enter at Complex II. Both routes pass electrons through Complexes III and IV to oxygen, and Complexes I, III and IV pump protons out of the matrix. Protons return through ATP synthase, driving the phosphorylation of ADP. ADP reaches the matrix, and ATP leaves it, through the adenine nucleotide translocase of the inner membrane.\n\nResearchers isolated intact mitochondria from rat liver and measured oxygen consumption with an oxygen electrode in a sealed, stirred chamber containing phosphate buffer. Two substrates were used: malate plus glutamate, which generate NADH in the matrix, and succinate. Rates were recorded with substrate alone and after various additions (Table 1). Oligomycin binds ATP synthase and blocks its proton channel. Compound U is a lipid-soluble weak acid that carries protons across the inner membrane. Compounds X and Y were inhibitors of unknown mechanism. Both substrates were supplied at 5 mM, a concentration that saturated their uptake and oxidation. The buffer initially held about 250 nmol of O₂ per mL, and no rate was recorded after the concentration fell below 50 nmol per mL, which is still far above the level at which oxygen supply limits Complex IV. None of the added compounds caused measurable oxygen consumption when substrate was omitted.\n\nIn a second experiment, a limited amount of ADP, 300 nmol, was added to mitochondria respiring on succinate. Oxygen consumption rose until the ADP had been converted to ATP and then returned to the rate seen with substrate alone. The extra oxygen consumed during this burst was 120 nmol of O₂. The researchers expressed the result as a P/O ratio, the number of ATP molecules formed per oxygen atom reduced.\n\nIn a third experiment, the researchers prepared submitochondrial particles. These are sealed vesicles of inner membrane that have been turned inside out, so that the catalytic portion of ATP synthase faces the surrounding medium and ADP in the medium can reach it directly. When the particles were supplied with NADH, ADP and phosphate, they consumed oxygen and synthesized ATP. Oligomycin abolished this ATP synthesis, but compound Y had no effect on it.",
+    "figure": "**Table 1.** Oxygen consumption by intact mitochondria (nmol O₂ per min per mg protein)\n\n| Additions to substrate | Malate + glutamate | Succinate |\n|---|---|---|\n| None | 10 | 15 |\n| ADP | 60 | 90 |\n| ADP + oligomycin | 10 | 15 |\n| ADP + oligomycin + U | 80 | 120 |\n| ADP + X | 2 | 90 |\n| ADP + Y | 10 | 15 |\n| ADP + Y + U | 80 | 120 |",
+    "questions": [
+      {
+        "question": "Based on the data from the second experiment, what P/O ratio did the researchers obtain for succinate?",
+        "options": [
+          "1.25",
+          "1.5",
+          "2.5",
+          "3.0"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The 120 nmol of O₂ consumed contains 240 nmol of oxygen atoms, and 300 nmol of ADP was phosphorylated, so the ratio is 300 ÷ 240 = 1.25. The value 2.5 comes from dividing by nmol of O₂ instead of oxygen atoms, which the definition in the passage rules out.",
+        "skill": "oxidative phosphorylation stoichiometry"
+      },
+      {
+        "question": "The data in Table 1 indicate that compound X most likely inhibits:",
+        "options": [
+          "Complex I.",
+          "Complex II.",
+          "Complex III.",
+          "Complex IV."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Compound X nearly abolished respiration on malate plus glutamate (60 to 2) but left respiration on succinate unchanged at 90. Only Complex I is used by NADH-derived electrons and bypassed by succinate; an inhibitor of Complex III or IV would have blocked both substrates.",
+        "skill": "electron transport chain"
+      },
+      {
+        "question": "The rates measured after compound U was added to oligomycin-treated mitochondria indicate that oligomycin slows oxygen consumption by:",
+        "options": [
+          "binding to Complex IV and directly blocking the reduction of oxygen.",
+          "keeping the added ADP from crossing the inner membrane to the matrix.",
+          "letting the proton gradient build until it opposes further pumping.",
+          "depleting the matrix of the reduced carriers made from substrate."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Oligomycin blocks proton return through ATP synthase, and respiration fell to the substrate-alone rate; giving protons another route back with compound U raised respiration to 80 and 120 with oligomycin still present. That recovery shows the chain itself was intact and was being held back by the gradient, which a direct block of Complex IV would not allow.",
+        "skill": "chemiosmotic coupling"
+      },
+      {
+        "question": "Taken together with Table 1, the results of the third experiment suggest that compound Y inhibits:",
+        "options": [
+          "the proton channel of ATP synthase.",
+          "the adenine nucleotide translocase.",
+          "the pumping of protons by Complex III.",
+          "the uptake of succinate by the matrix."
+        ],
+        "correctAnswer": 1,
+        "explanation": "In intact mitochondria compound Y mimicked oligomycin (10 and 15, relieved by U), so it blocks ADP-driven proton return, yet in inside-out particles, where ADP reaches ATP synthase without crossing the membrane, Y did not affect ATP synthesis while oligomycin did. Y must therefore block delivery of ADP to the matrix, not the synthase itself. A block of the chain or of substrate uptake is excluded because U restored full respiration with Y present.",
+        "skill": "mitochondrial transport"
+      },
+      {
+        "question": "Mitochondria respiring on succinate are given ADP, compound X, oligomycin and compound U together. The rate of oxygen consumption, in the units of Table 1, would most likely be closest to:",
+        "options": [
+          "2",
+          "15",
+          "90",
+          "120"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Compound X does not affect succinate oxidation (90 with or without it), and Table 1 shows that U overrides the oligomycin block, giving 120 with succinate. The value 15 would apply if U were absent, and 2 applies only to the NADH-linked substrates.",
+        "skill": "inhibitors and uncouplers"
+      },
+      {
+        "question": "With either substrate, the rate with compound U exceeded the rate with ADP alone. This difference indicates that, in mitochondria supplied with ADP, oxygen consumption is limited by:",
+        "options": [
+          "the capacity of the electron transport chain itself.",
+          "the rate at which protons return during ATP synthesis.",
+          "the supply of electrons from the oxidizable substrate.",
+          "the amount of oxygen dissolved in the chamber buffer."
+        ],
+        "correctAnswer": 1,
+        "explanation": "With U, protons bypass the ATP-synthesizing machinery and the chain runs faster (80 versus 60, 120 versus 90) on the same substrate and oxygen supply, so the chain had spare capacity when ADP was present. The limit in the ADP condition must therefore be proton return through ATP synthesis, not the chain, the substrate or the oxygen.",
+        "skill": "respiratory control"
+      }
+    ]
+  },
+  {
+    "id": "comp-bb-10",
+    "section": "bio-biochem",
+    "discipline": "physiology",
+    "title": "Gonadotropin Control in Male Rats",
+    "passageText": "In male mammals, gonadotropin-releasing hormone (GnRH) from the hypothalamus stimulates the anterior pituitary to secrete luteinizing hormone (LH) and follicle-stimulating hormone (FSH). LH stimulates Leydig cells to produce testosterone, and FSH acts on Sertoli cells, which support developing sperm. Because Leydig cells lie beside the seminiferous tubules, the testosterone concentration inside the testis is normally about 50 times that in serum, and sperm production requires this high local concentration. In intact animals GnRH is released in brief pulses roughly once an hour, and between pulses its concentration in the blood reaching the pituitary falls nearly to zero.\n\nTwo hypotheses have been proposed for how the testes influence FSH secretion. Under the first, testosterone is the only testicular signal that acts on the hypothalamus and pituitary, and it controls LH and FSH to the same degree. Under the second, the testes also release another product that acts specifically on FSH secretion.\n\nResearchers assigned adult male rats to five groups of eight. Group 1 underwent a sham operation. Groups 2 and 3 were castrated, and Group 3 also received a subcutaneous implant that released testosterone at a constant rate. Group 4 rats were left intact and received a continuous infusion of a synthetic GnRH receptor agonist that is not degraded in plasma. Group 5 rats were left intact and received an implant that released three times as much testosterone as the implant used in Group 3. After 10 weeks, serum hormones were measured in all groups, and sperm in the epididymis were counted in the groups that retained their testes (Table 1).\n\nTwo additional measurements were made. In Group 4, serum LH on day 2 of the infusion was 6.0 ng/mL. In Group 5, the testosterone concentration in testis tissue at 10 weeks was 5% of the Group 1 value. Neither the implants nor the agonist affected body weight or food intake. The Group 3 implant had been chosen in a pilot study because it reproduced the serum testosterone concentration of intact rats, and all blood samples were drawn at the same time of day to avoid daily variation in hormone levels.",
+    "figure": "**Table 1.** Serum hormones and sperm counts after 10 weeks (group means)\n\n| Group | Treatment | LH (ng/mL) | FSH (ng/mL) | Serum testosterone (ng/mL) | Sperm count (% of Group 1) |\n|---|---|---|---|---|---|\n| 1 | Sham operation | 1.0 | 5 | 4.0 | 100 |\n| 2 | Castration | 8.0 | 20 | <0.1 | not measured |\n| 3 | Castration + testosterone implant | 1.0 | 12 | 4.0 | not measured |\n| 4 | Continuous GnRH agonist | 0.2 | 1 | 0.4 | 15 |\n| 5 | High-dose testosterone implant | 0.1 | 2 | 12.0 | 20 |",
+    "questions": [
+      {
+        "question": "The comparison of Group 2 with Group 1 indicates that the testes normally:",
+        "options": [
+          "stimulate the secretion of both LH and FSH.",
+          "stimulate LH secretion but restrain FSH secretion.",
+          "have no influence on the secretion of LH or FSH.",
+          "restrain the secretion of both LH and FSH."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Removing the testes raised LH from 1.0 to 8.0 ng/mL and FSH from 5 to 20 ng/mL, so a product of the testes normally holds both hormones down. Stimulation would have produced a fall, not a rise, after castration.",
+        "skill": "negative feedback"
+      },
+      {
+        "question": "Which result most directly supports the second hypothesis?",
+        "options": [
+          "LH in Group 3 was equal to LH in Group 1.",
+          "FSH in Group 3 remained above FSH in Group 1.",
+          "FSH in Group 2 was four times FSH in Group 1.",
+          "FSH in Group 5 was lower than FSH in Group 1."
+        ],
+        "correctAnswer": 1,
+        "explanation": "In Group 3 the implant restored serum testosterone to 4.0 ng/mL and returned LH fully to 1.0 ng/mL, yet FSH fell only from 20 to 12 and stayed well above the sham value of 5, so something other than testosterone from the testes is needed to restrain FSH fully. The fourfold rise in FSH after castration is predicted by both hypotheses and cannot separate them.",
+        "skill": "hypothesis testing in endocrinology"
+      },
+      {
+        "question": "The researchers concluded that the low serum testosterone in Group 4 resulted from reduced pituitary LH output and not from a direct action of the agonist on Leydig cells. Which additional result would best support this conclusion?",
+        "options": [
+          "Injecting LH into Group 4 rats restores serum testosterone.",
+          "The agonist binds its receptor more tightly than GnRH does.",
+          "Serum LH in Group 4 exceeded the Group 1 value on day 2.",
+          "The agonist is cleared within 2 days after infusion stops."
+        ],
+        "correctAnswer": 0,
+        "explanation": "If Leydig cells in agonist-treated rats make testosterone normally once LH is supplied, the cells are not impaired and the deficit lies in LH secretion (0.2 ng/mL at 10 weeks). The high LH on day 2 shows that the agonist first stimulated the pituitary but says nothing about whether Leydig cells were later damaged.",
+        "skill": "hypothalamic-pituitary-gonadal axis"
+      },
+      {
+        "question": "Which statement best explains why sperm counts fell in Group 5 even though serum testosterone was three times normal?",
+        "options": [
+          "High serum testosterone directly destroys the Sertoli cells.",
+          "Implanted testosterone cannot bind receptors in the testis.",
+          "Suppressed LH ended the Leydig cell output the testis needs.",
+          "Suppressed FSH kept Leydig cells from making testosterone."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The implant drove LH down to 0.1 ng/mL, and without LH the Leydig cells stopped supplying the local testosterone that normally reaches 50 times the serum level; testis testosterone fell to 5% of normal, too low for sperm production even with serum at 12.0 ng/mL. FSH does not act on Leydig cells; the passage states that it acts on Sertoli cells.",
+        "skill": "spermatogenesis and testosterone"
+      },
+      {
+        "question": "If castrated rats were given the continuous agonist infusion for 10 weeks, their serum LH at 10 weeks would most likely be:",
+        "options": [
+          "higher than in Group 2, because the agonist adds to the animal's own GnRH.",
+          "the same as in Group 2, because no testosterone is present for feedback.",
+          "lower than in Group 2, because the pituitary stops responding to GnRH.",
+          "lower than in Group 2, because the agonist acts on the testosterone receptor."
+        ],
+        "correctAnswer": 2,
+        "explanation": "In Group 4, LH was high on day 2 (6.0 ng/mL) but fell to 0.2 ng/mL by week 4 even though serum testosterone, and therefore feedback, was very low, so constant stimulation in place of hourly pulses makes the pituitary unresponsive whatever the feedback. The absence of testosterone therefore would not keep LH at the castrate level of 8.0 ng/mL.",
+        "skill": "receptor desensitization"
       }
     ]
   },
@@ -1500,6 +2795,416 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
         "correctAnswer": 3,
         "explanation": "If social anxiety drives both heavier use and greater loneliness, Team A would observe a correlation of 0.30 even though changing use, as Team B did, would leave loneliness unchanged. A replication of the survey only confirms that the correlation exists and does nothing to explain why the experiment found no effect.",
         "skill": "research design: third variables"
+      }
+    ]
+  },
+  {
+    "id": "comp-ps-06",
+    "section": "psych-soc",
+    "discipline": "psychology",
+    "title": "Detecting a Faint Tone Under Different Payoffs",
+    "passageText": "Researchers studying auditory detection asked 40 young adults with normal hearing to listen through headphones to 200 one-second bursts of white noise in each block of trials. In half of the bursts, selected at random, a faint 1,000 Hz tone was embedded. The remaining bursts contained noise alone. After each burst, participants pressed one key to report \"tone\" and another to report \"no tone.\" The tone's intensity was the same for every participant and was never changed during the experiment.\n\nEach participant completed four blocks in the same order. In the Neutral block, every correct response earned 5 cents and every error cost 5 cents. In the Lenient block, a correctly reported tone earned 10 cents and a \"tone\" report on a noise-alone burst cost 1 cent. In the Strict block these two values were reversed: a correctly reported tone earned 1 cent and a \"tone\" report on a noise-alone burst cost 10 cents. In the Dual-task block the Neutral payoffs were restored, but participants also watched a stream of digits on a screen and pressed a foot pedal whenever two odd digits appeared in a row. Accuracy on the digit task was 96% in the Dual-task block and 97% when the digit task had been practiced alone before the experiment.\n\nThe researchers analyzed the data with signal detection theory, which separates two influences on a \"tone\" report. Sensitivity is the observer's ability to tell tone-plus-noise from noise alone. It is summarized by the index $d'$, which is computed from the hit rate and the false alarm rate together. The criterion is the amount of evidence an observer requires before reporting a tone. A change in the criterion alone moves the hit rate and the false alarm rate in the same direction and leaves $d'$ unchanged. Table 1 shows the mean results for each block.\n\nA separate group of 40 adults aged 65 to 75, all of whom passed the same hearing screening as the young adults, completed only the Neutral block at the same tone intensity. Their mean hit rate was 70% and their mean false alarm rate was 6%.",
+    "figure": "**Table 1.** Mean response rates of the young adults in each block (100 tone bursts and 100 noise-alone bursts per block)\n\n| Block | Hit rate (%) | False alarm rate (%) | $d'$ |\n|---|---|---|---|\n| Neutral | 84 | 16 | 2.0 |\n| Lenient | 93 | 31 | 2.0 |\n| Strict | 69 | 7 | 2.0 |\n| Dual-task | 69 | 31 | 1.0 |",
+    "questions": [
+      {
+        "question": "In the Strict block, on how many of the 200 bursts did the average participant respond correctly?",
+        "options": [
+          "76",
+          "138",
+          "162",
+          "186"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Correct responses are hits plus correct rejections. The 69% hit rate gives 69 of the 100 tone bursts, and the 7% false alarm rate means 93 of the 100 noise-alone bursts were correctly called \"no tone,\" for 162. The value 76 is the number of \"tone\" reports (69 hits plus 7 false alarms), not the number of correct responses.",
+        "skill": "sensation: signal detection outcomes"
+      },
+      {
+        "question": "The hit rate was 69% in both the Strict block and the Dual-task block. Compared with the Neutral block, the two blocks differ in that:",
+        "options": [
+          "both lowered sensitivity, as shown by equal drops in the hit rate.",
+          "Strict raised the criterion, whereas Dual-task lowered sensitivity.",
+          "both raised the criterion, as shown by fewer tone reports overall.",
+          "Strict lowered sensitivity, whereas Dual-task lowered the criterion."
+        ],
+        "correctAnswer": 1,
+        "explanation": "In the Strict block the hit rate and the false alarm rate both fell (84 to 69 and 16 to 7) while $d'$ stayed at 2.0, the signature of a higher criterion. In the Dual-task block the hit rate fell while the false alarm rate rose (16 to 31), and $d'$ dropped to 1.0. The claim that both raised the criterion fails because Dual-task participants still said \"tone\" on 100 of 200 bursts, the same as in the Neutral block.",
+        "skill": "sensation: sensitivity versus response bias"
+      },
+      {
+        "question": "A researcher concludes from the older group's 70% hit rate that older adults are less able than young adults to distinguish the tone from noise. Which response is best supported by Table 1?",
+        "options": [
+          "The older group's rates resemble the Strict block, so a stricter criterion with similar sensitivity could explain them.",
+          "The older group's rates resemble the Dual-task block, so divided attention with a similar criterion could explain them.",
+          "The older group's false alarm rate is lower, so their sensitivity must be greater than the young adults' sensitivity.",
+          "The older group completed only one block, so less fatigue with a more lenient criterion could explain them."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The older group's 70% hits and 6% false alarms nearly match the Strict block (69% and 7%), in which young adults had the same $d'$ of 2.0 as in the Neutral block. Fewer hits together with fewer false alarms points to a more cautious criterion, not poorer discrimination. The Dual-task comparison fails because that block paired the low hit rate with a high false alarm rate of 31%.",
+        "skill": "sensation: applying signal detection theory to group differences"
+      },
+      {
+        "question": "The researchers attribute the lower $d'$ in the Dual-task block to the digit task. Which change to the procedure would best rule out the alternative that $d'$ fell because participants had been listening for a long time?",
+        "options": [
+          "Using Lenient payoffs in place of Neutral payoffs during the Dual-task block",
+          "Removing the noise-alone bursts from the Dual-task block only",
+          "Raising the tone's intensity during the Dual-task block only",
+          "Having half of the participants complete the Dual-task block first"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Every participant completed the blocks in the same order, with the Dual-task block last, so the digit task is confounded with time on task. Varying the order across participants lets the Dual-task block be compared with the others at the same point in the session. Raising the tone's intensity would change $d'$ for a reason unrelated to either explanation.",
+        "skill": "research design: order effects and counterbalancing"
+      },
+      {
+        "question": "In a follow-up block with Neutral payoffs, participants are told truthfully that the tone will be present in 80% of bursts. Compared with the Neutral block in Table 1, signal detection theory predicts:",
+        "options": [
+          "higher hit and false alarm rates, with $d'$ near 2.0.",
+          "a higher hit rate and a lower false alarm rate, with $d'$ above 2.0.",
+          "lower hit and false alarm rates, with $d'$ near 2.0.",
+          "an unchanged hit rate and a higher false alarm rate, with $d'$ below 2.0."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Expecting the tone on most bursts lowers the evidence a participant requires before saying \"tone,\" just as the Lenient payoffs did, so hits and false alarms rise together. The tone and the listeners' hearing are unchanged, so $d'$ should stay near 2.0. A higher hit rate with a lower false alarm rate would require better sensitivity, which nothing in the new block provides.",
+        "skill": "sensation: expectation and the decision criterion"
+      },
+      {
+        "question": "The digit task accuracy figures (96% and 97%) most directly support which account of the Dual-task block?",
+        "options": [
+          "Participants ignored the digits, so the lower $d'$ reflects sensory adaptation to the tone.",
+          "Participants split attention at no cost, because the two tasks used different senses.",
+          "Participants protected the digit task, so limited attentional capacity cost them tone sensitivity.",
+          "Participants let both tasks slip equally, so the criterion for reporting a tone rose."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Digit accuracy was essentially the same with and without the tone task (96% versus 97%), while $d'$ for the tone fell from 2.0 to 1.0, so the cost of doing two things at once fell on tone detection. That is the pattern expected when attention is a limited resource and one task is given priority. The no-cost account fails because $d'$ was halved even though one task was visual and the other auditory.",
+        "skill": "attention: divided attention and limited capacity"
+      }
+    ]
+  },
+  {
+    "id": "comp-ps-07",
+    "section": "psych-soc",
+    "discipline": "psychology",
+    "title": "Age, Birth Cohort and Views of Gender Roles",
+    "passageText": "Whether adults grow more traditional in their views as they age is a long-standing question in the study of socialization. The aging hypothesis holds that growing older itself moves people toward traditional views. The cohort hypothesis holds that views are shaped mainly by the social climate in which a person comes of age and change little afterward, so that people born in different decades differ from one another at every age.\n\nTo compare these accounts, researchers used a panel study that surveyed the same adults in 2000 and again in 2020. Participants came from three birth cohorts: people born in 1940, in 1960 and in 1980. Each cohort was recruited in 2000 as a random sample of 1,200 adults drawn from national population registers, and the 2020 survey was sent to every original participant who could be located. The questionnaire was completed on paper, in private, at both waves. At each wave they rated their agreement with the same 10 statements about the proper division of paid work and housework between women and men. Ratings were combined into a traditionalism score from 0 to 100, with higher scores indicating more traditional views. Table 1 reports mean scores for participants who completed both waves.\n\nNot everyone completed both waves. Retention was 90% in the 1980 cohort, 85% in the 1960 cohort and 55% in the 1940 cohort, in which most losses were due to death or serious illness. In the 1940 cohort, the participants who were later lost had a mean score of 70 in 2000.\n\nThe researchers also examined a life event within the youngest cohort. Of the 1980-cohort participants included in Table 1, 40% became parents between the two waves. Their mean score rose from 34 in 2000 to 38 in 2020. The mean score of the 60% who did not become parents fell from 34 to 28 over the same period. Retention in this cohort did not differ between those who became parents and those who did not.\n\nThe researchers noted that the two waves were separated by two decades in which women's participation in the paid labor force rose in the country where the study was conducted, and that public discussion of the division of housework became more common during those years.",
+    "figure": "**Table 1.** Mean traditionalism score (0 to 100) of participants who completed both waves\n\n| Birth cohort | Age in 2000 | Score in 2000 | Age in 2020 | Score in 2020 |\n|---|---|---|---|---|\n| 1940 | 60 | 62 | 80 | 60 |\n| 1960 | 40 | 48 | 60 | 46 |\n| 1980 | 20 | 34 | 40 | 32 |",
+    "questions": [
+      {
+        "question": "Taken alone, the 2000 scores in Table 1:",
+        "options": [
+          "favor the aging hypothesis, because scores rise by 14 points with every 20 years of age.",
+          "fit both hypotheses, because in a single wave the older participants are also the earlier-born.",
+          "favor the cohort hypothesis, because all three cohorts were surveyed in the same year.",
+          "fit neither hypothesis, because no participant was measured at more than one age."
+        ],
+        "correctAnswer": 1,
+        "explanation": "In one wave, age and birth year are perfectly tied: the 60-year-olds are the 1940 cohort and the 20-year-olds are the 1980 cohort. The rise from 34 to 48 to 62 is what aging would produce and also what lasting cohort differences would produce. The 14-point steps are real, but they cannot be credited to aging until the same people are followed over time.",
+        "skill": "research design: cross-sectional comparisons and cohort effects"
+      },
+      {
+        "question": "Which comparison from Table 1 shows a difference between birth cohorts while holding age constant?",
+        "options": [
+          "The 1940 cohort in 2000 with the 1940 cohort in 2020",
+          "The 1960 cohort in 2000 with the 1980 cohort in 2000",
+          "The 1960 cohort in 2000 with the 1980 cohort in 2020",
+          "The 1940 cohort in 2020 with the 1980 cohort in 2000"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The 1960 cohort in 2000 and the 1980 cohort in 2020 were both 40 years old, and their scores were 48 and 32, a 16-point difference at the same age. Comparing the 1960 and 1980 cohorts within the 2000 wave does compare cohorts, but those groups were 40 and 20 years old, so age is not held constant.",
+        "skill": "research design: separating age and cohort"
+      },
+      {
+        "question": "The researchers plan a third wave in 2040. Which mean score for the 1980 cohort at age 60 would most favor the aging hypothesis over the cohort hypothesis?",
+        "options": [
+          "18",
+          "30",
+          "32",
+          "46"
+        ],
+        "correctAnswer": 3,
+        "explanation": "If aging drives traditionalism, people who reach 60 should come to resemble earlier 60-year-olds, and the 1960 cohort scored 46 at age 60. The cohort hypothesis predicts that the 1980 cohort stays near its own earlier level of 32. A score of 30 would continue the 2-point drift seen in every cohort and would favor the cohort hypothesis.",
+        "skill": "development: predictions of aging and cohort accounts"
+      },
+      {
+        "question": "Every cohort's mean fell by 2 points between the waves. The design of the study cannot determine whether this decline reflects:",
+        "options": [
+          "growing 20 years older or events between 2000 and 2020 that reached every cohort.",
+          "being born in an earlier decade or being born in a later decade of the century.",
+          "a change in the participants or a change in the 10 statements they were rating.",
+          "participants who completed both waves or participants who were lost after 2000."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Within a cohort, everyone aged 20 years and everyone lived through the same two decades, so age and historical period changed together and cannot be pulled apart. The passage notes rising labor force participation by women in those years, which could have moved every cohort. The statements were the same at both waves and Table 1 includes only people who completed both, so those two alternatives are settled by the design.",
+        "skill": "research design: age and period effects in longitudinal data"
+      },
+      {
+        "question": "Suppose the 1940 cohort's 2000 mean had been computed from everyone surveyed that year, and its 2020 mean from those still participating. The change within that cohort would then have appeared as:",
+        "options": [
+          "an increase, because survivors tend to be those with more traditional views.",
+          "no change, because losses due to death are unrelated to a person's attitudes.",
+          "a smaller decline, because those lost began with less traditional views.",
+          "a larger decline, because those lost began with more traditional views."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The 45% of the 1940 cohort who were later lost averaged 70 in 2000, compared with 62 for those who stayed, so the full 2000 mean would have been about 66. Set against a 2020 mean of 60, the cohort would seem to fall about 6 points instead of 2, with most of that drop produced by who left and not by anyone changing views. Losses to death need not be unrelated to attitudes, and here they were not.",
+        "skill": "research design: selective attrition"
+      },
+      {
+        "question": "The parenthood results in the youngest cohort are best interpreted as evidence that:",
+        "options": [
+          "people with more traditional views at age 20 were more likely to become parents.",
+          "roles taken on in adulthood can shift views formed during early socialization.",
+          "growing older moves adults toward traditional views whatever their roles.",
+          "the youngest cohort's overall change was produced by selective dropout."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Both subgroups scored 34 in 2000, then diverged by 10 points (38 versus 28) after one of them took on the parent role, which points to continued socialization in adulthood. Selection of already traditional people into parenthood is ruled out by the identical starting scores. The aging account fails because those who did not become parents aged the same 20 years and became less traditional.",
+        "skill": "socialization: adult role transitions"
+      }
+    ]
+  },
+  {
+    "id": "comp-ps-08",
+    "section": "psych-soc",
+    "discipline": "sociology",
+    "title": "A Housing Voucher Lottery and College Enrollment",
+    "passageText": "Children raised in high-poverty neighborhoods complete less schooling on average than other children. Families are not distributed across neighborhoods at random, however, so it is hard to tell whether neighborhoods themselves matter. A city housing agency created an opportunity to study the question. More families applied for a new rental voucher than the agency could fund, so the agency held a lottery among 4,000 applicant families, all of whom lived in neighborhoods where more than 40% of households were below the poverty line. Families that won were offered a voucher that could be used only in a neighborhood with a poverty rate under 10%. Families that lost received no offer and kept their existing housing assistance. At the time of the lottery, the two groups of families did not differ in household income, parental education or the number and ages of their children.\n\nHalf of the families offered a voucher used it to move, and this proportion did not differ by the age of the children. Almost no control families moved to a low-poverty neighborhood during the study. Throughout the study period, the city assigned students to public schools by a citywide lottery that did not take home address into account, and students kept their school assignment if they moved within the city.\n\nResearchers later used state records to determine whether each child had enrolled in college by age 20. The records covered public and private colleges, and the proportion of children who could not be matched to a record was 4% in both groups. They compared all children in families offered a voucher, whether or not the family moved, with all children in control families. Results were divided by the child's age at the time of the lottery (Table 1).\n\nTwo accounts of neighborhood effects were considered. The exposure account holds that the benefit of a low-poverty neighborhood grows with the number of childhood years spent there, through safer streets and through contact with adults and peers who expect to attend college. The disruption account holds that moving carries a cost, because it separates a child from established friends, mentors and community organizations, and that this cost is greater for children whose ties are more developed.",
+    "figure": "**Table 1.** College enrollment by age 20 (%), by age at the lottery and lottery result\n\n| Age at lottery | Control | Offered voucher |\n|---|---|---|\n| 12 or younger | 30 | 40 |\n| 13 to 17 | 30 | 27 |",
+    "questions": [
+      {
+        "question": "Which statement about Table 1 is accurate?",
+        "options": [
+          "The offer raised enrollment at both ages, with a larger gain for younger children.",
+          "Older children enrolled at lower rates than younger children in both groups.",
+          "The direction of the offer's effect depended on the child's age at the lottery.",
+          "Age at the lottery mattered among control children but not among offered children."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The offer was followed by a 10-point gain among children 12 or younger (30 to 40) and a 3-point loss among those 13 to 17 (30 to 27), so the effect changed sign with age. Older children did not enroll less in both groups: among control families the two age groups enrolled at the same 30% rate.",
+        "skill": "data interpretation: interaction of variables"
+      },
+      {
+        "question": "Assume that children aged 12 or younger whose families were offered a voucher but did not move enrolled at the control rate. What was the enrollment rate among children of that age whose families did move?",
+        "options": [
+          "45%",
+          "50%",
+          "55%",
+          "60%"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Half of the offered families moved, so the offered group's 40% is the average of the movers' rate and the nonmovers' 30%. The movers' rate must therefore be 50%, a 20-point gain that is twice the 10-point difference between the offered and control groups. Adding the 10-point difference twice to 40% to get 60% double counts the gain.",
+        "skill": "data interpretation: effect of an offer versus effect of moving"
+      },
+      {
+        "question": "A critic proposes comparing children whose families moved with all children whose families did not move. The main weakness of that comparison is that:",
+        "options": [
+          "it would shrink the sample to half of the families that applied.",
+          "it would measure enrollment at different ages in the two groups.",
+          "control families could no longer be located in state records.",
+          "families that chose to move may differ in ways tied to enrollment."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The lottery makes the offered and control groups alike on average, but only half of the offered families chose to use the voucher. Those families may differ in motivation, resources or plans for their children, so a movers-versus-nonmovers comparison brings back the self-selection the lottery was meant to remove. The critic's comparison still uses all families, so sample size is not the issue.",
+        "skill": "research design: self-selection and random assignment"
+      },
+      {
+        "question": "Which explanation for the gain among younger children is made least likely by a feature of the setting?",
+        "options": [
+          "Less exposure to neighborhood violence",
+          "More contact with college-educated adults",
+          "Attendance at better-resourced schools",
+          "More neighbors who expect to attend college"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The city assigned schools by a citywide lottery that ignored home address, and students who moved kept their school assignment, so winning a voucher did not change which school a child attended. The gain therefore has to run through the neighborhood itself, such as safety or contact with adults and neighbors who expect college, which a move does change.",
+        "skill": "sociology: neighborhood effects and educational attainment"
+      },
+      {
+        "question": "Which additional finding would most favor the disruption account over shorter exposure as the explanation for the result among children aged 13 to 17?",
+        "options": [
+          "Older movers who kept attending their former youth groups enrolled more often than older movers who did not.",
+          "Younger movers who spent more years in the new neighborhood enrolled more often than those who spent fewer.",
+          "Older children in control families enrolled about as often as younger children in control families did.",
+          "Families with older children accepted the voucher about as often as families with younger children did."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The disruption account says the cost of moving comes from severed ties to friends, mentors and community organizations, so older movers who preserved those ties should do better than those who lost them. A dose-response pattern among younger movers supports the exposure account instead, and shorter exposure alone predicts a smaller gain for older children, not the 3-point loss in Table 1.",
+        "skill": "sociology: social capital and residential mobility"
+      },
+      {
+        "question": "Because every family in the study had applied for a voucher, the results are most limited in:",
+        "options": [
+          "internal validity, since applicant families were not assigned at random.",
+          "external validity, since families that would not apply may respond differently.",
+          "reliability, since enrollment was taken from state administrative records.",
+          "construct validity, since a lottery cannot measure neighborhood poverty."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Among applicants, the lottery assigned the offer at random, so the offered-versus-control comparison is internally sound. What the study cannot show is whether families that never sought to move would respond in the same way, which is a limit on generalizing the result. The internal validity claim misreads the design: applying was voluntary, but the offer was random.",
+        "skill": "research design: external validity"
+      }
+    ]
+  },
+  {
+    "id": "comp-ps-09",
+    "section": "psych-soc",
+    "discipline": "psychology",
+    "title": "Payments, Coaching and Walking After a Program Ends",
+    "passageText": "Programs that pay people to exercise often increase activity while payments last, but their effects after payments end are disputed. Operant conditioning predicts that when a reinforcer is withdrawn, the reinforced behavior undergoes extinction and returns toward its earlier level. Self-determination theory makes a different prediction: a reward that is experienced as controlling can displace a person's own reasons for an activity, so that once the reward ends the person may be less inclined to do the activity than before the reward was introduced.\n\nResearchers recruited 180 office employees who volunteered for a study of walking and assigned them at random to three arms of 60. Participants were told that the study concerned daily activity patterns and were not told what the other arms received. The arms did not differ in age, sex or type of job at baseline. All participants wore a wrist tracker that recorded steps during a baseline week, a 12-week program and a 12-week follow-up, and all were asked to wear it during waking hours. In the Incentive arm, the tracker displayed the step count, and participants received 2 dollars for every day on which they reached 8,000 steps. In the Autonomy arm, the tracker displayed the step count, and participants met weekly with a coach, chose their own step goals and discussed their personal reasons for being active. No money was offered in this arm. In the Control arm, the tracker's display was covered so that participants could not see their counts, and there were no payments or meetings. Payments and coaching stopped at the end of week 12. All participants kept their trackers, with the displays unchanged, through week 24.\n\nAt baseline and again at week 24, participants rated the statement \"I enjoy walking for its own sake\" from 1 (strongly disagree) to 7 (strongly agree). Mean ratings were 4.0 in every arm at baseline. At week 24 they were 3.0 in the Incentive arm, 5.0 in the Autonomy arm and 4.0 in the Control arm.\n\nTable 1 reports the mean number of steps per day in each arm during each period of the study.",
+    "figure": "**Table 1.** Mean daily steps by arm and period\n\n| Arm | Baseline week | Weeks 1 to 12 (program) | Weeks 13 to 24 (follow-up) |\n|---|---|---|---|\n| Incentive | 5,000 | 8,000 | 4,500 |\n| Autonomy | 5,000 | 7,000 | 6,500 |\n| Control | 5,000 | 5,500 | 5,500 |",
+    "questions": [
+      {
+        "question": "Which value best estimates the increase in daily steps during weeks 1 to 12 that was produced by the Incentive arm's program, beyond the effect of simply taking part in the study?",
+        "options": [
+          "2,000",
+          "2,500",
+          "3,000",
+          "3,500"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Control participants received no program yet rose from 5,000 to 5,500 steps, so 500 steps of any arm's increase can come from taking part and being monitored. The Incentive arm's program effect is therefore 8,000 minus 5,500, or 2,500 steps. The value 3,000 compares the Incentive arm only with its own baseline and ignores the change in the Control arm.",
+        "skill": "research design: purpose of a control group"
+      },
+      {
+        "question": "Which result is hardest to explain by extinction alone?",
+        "options": [
+          "Incentive-arm steps declined once the payments ended.",
+          "Incentive-arm steps exceeded Autonomy-arm steps in weeks 1 to 12.",
+          "Autonomy-arm steps declined by 500 once the coaching ended.",
+          "Incentive-arm steps at follow-up were below that arm's baseline."
+        ],
+        "correctAnswer": 3,
+        "explanation": "The passage states that extinction returns a behavior toward its earlier level, which would be about 5,000 steps, or 5,500 as in the Control arm. The Incentive arm instead fell to 4,500, below both, and its enjoyment rating dropped from 4.0 to 3.0, as the self-determination account predicts. A decline after payments end is exactly what extinction predicts, so the decline by itself does not separate the theories.",
+        "skill": "motivation: extinction versus undermining of intrinsic motivation"
+      },
+      {
+        "question": "In weeks 1 to 12 the Autonomy arm walked 1,500 more steps per day than the Control arm. Which added arm would best show how much of this difference was due to coaching?",
+        "options": [
+          "An arm with a visible step display and no coaching or payments",
+          "An arm with a covered step display and both coaching and payments",
+          "An arm with a visible step display and both coaching and payments",
+          "An arm with no tracker that reports its own steps each week"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Autonomy arm differed from the Control arm in two ways: it had coaching and it could see its step counts, since the Control display was covered. An arm with a visible display and nothing else isolates the effect of self-monitoring, and the remaining gap between that arm and the Autonomy arm can be credited to coaching. Arms that add payments introduce a third difference instead of removing one.",
+        "skill": "research design: confounded treatment components"
+      },
+      {
+        "question": "The researchers credit the Autonomy arm's follow-up result to participants' choosing their own goals. Which feature of the design most limits that conclusion?",
+        "options": [
+          "Both program arms could see their step counts throughout the study.",
+          "All three arms began the study at the same mean daily step count.",
+          "Only the Autonomy arm had weekly personal contact with another person.",
+          "Follow-up lasted the same number of weeks in all three arms."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Coaching bundled goal choice with a weekly meeting and a discussion of personal reasons, and neither the Incentive arm nor the Control arm had any meetings. The sustained 6,500 steps could reflect social support or accountability to the coach as easily as goal choice. The visible display was shared by both program arms, so it cannot explain why they differed from each other at follow-up.",
+        "skill": "research design: attention and social contact as confounds"
+      },
+      {
+        "question": "Which additional information would most weaken the conclusion that payments reduced Incentive-arm participants' motivation to walk?",
+        "options": [
+          "During follow-up, Incentive-arm participants often left their trackers off while walking.",
+          "At week 12, Incentive-arm participants said they walked mainly to earn the payment.",
+          "During follow-up, Control-arm participants' enjoyment ratings remained at 4.0.",
+          "At week 12, Autonomy-arm participants had chosen goals averaging 7,000 steps."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The conclusion rests largely on the Incentive arm's 4,500 recorded steps at follow-up. If those participants stopped wearing trackers once wearing them no longer paid, the low count could reflect unrecorded walking and not less walking. Reports of walking mainly for the payment would strengthen the conclusion, since they describe the shift in reasons that self-determination theory proposes.",
+        "skill": "research design: measurement artifacts"
+      },
+      {
+        "question": "According to the self-determination account in the passage, which change to the Incentive arm would be expected to most reduce the drop in steps after week 12?",
+        "options": [
+          "Doubling the payment for each day on which 8,000 steps are reached",
+          "Taking 2 dollars from a deposit for each day the goal is missed",
+          "Paying one lump sum at week 12 for all days the goal was reached",
+          "Letting participants set goals and presenting payments as progress feedback"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The passage says a reward displaces a person's own reasons when it is experienced as controlling. Letting participants choose goals and treating payments as information about progress makes the reward less controlling, which is also how the Autonomy arm, with its 6,500 steps at follow-up, differed from the Incentive arm. Doubling the payment makes the reward a stronger external reason and should deepen the drop.",
+        "skill": "motivation: self-determination theory and controlling rewards"
+      }
+    ]
+  },
+  {
+    "id": "comp-ps-10",
+    "section": "psych-soc",
+    "discipline": "sociology",
+    "title": "Education and Completion of a Home Screening Kit",
+    "passageText": "Adults with less formal education are less likely to complete recommended cancer screening, a pattern that contributes to the social gradient in health. Sociologists disagree about why. A material explanation attributes the gap to resources: fees, transportation and time away from work weigh more heavily on people with less education, who on average earn less. A cultural capital explanation attributes the gap to unequal familiarity with the knowledge and skills that health care institutions take for granted, such as interpreting written medical instructions and knowing what a test result will lead to. A third view, often called fatalism, holds that people in disadvantaged positions come to believe that their health is outside their control and therefore see little point in prevention.\n\nA regional health system tested these explanations among 9,000 members aged 50 to 60 who were overdue for colon cancer screening. Members were grouped by education, and within each education group they were assigned at random to one of three arms, so that each arm contained 1,000 members at each education level. In the Usual care arm, members received a letter advising them to schedule a clinic visit, which carried a 30 dollar fee, to pick up a home test kit. In the Mailed kit arm, the kit was sent to the member's home at no charge with printed instructions and a prepaid return envelope. In the Mailed kit plus call arm, members received the same free kit and also a telephone call from a community health worker, who explained how to use the kit and what would happen after a positive or a negative result. The outcome was the percentage of members who returned a completed kit within 6 months (Table 1). Within each education level, the three arms did not differ in age, sex or time since the last screening.\n\nMembers in the Mailed kit arm who did not return a kit were asked for their main reason. Among those with the least education, 60% said they were unsure how to use the kit or what the result would mean, 10% said that screening would not change what happened to them, and the rest gave other reasons, most often forgetting.",
+    "figure": "**Table 1.** Members returning a completed kit within 6 months (%), by arm and education\n\n| Arm | No high school diploma | High school diploma | College degree |\n|---|---|---|---|\n| Usual care | 20 | 35 | 50 |\n| Mailed kit | 40 | 50 | 60 |\n| Mailed kit plus call | 58 | 60 | 62 |",
+    "questions": [
+      {
+        "question": "Which set of results in the Mailed kit arm (no diploma, high school diploma, college degree) would have most strongly supported the material explanation as a complete account of the gap?",
+        "options": [
+          "20%, 35%, 50%",
+          "30%, 45%, 60%",
+          "40%, 50%, 60%",
+          "50%, 50%, 50%"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The Mailed kit arm removed the fee, the travel and the clinic visit. If those resource barriers were the whole story, completion should no longer depend on education once they are gone, so the three groups should be equal. The observed 40%, 50% and 60% show a gap that narrowed from 30 points to 20 but did not close.",
+        "skill": "sociology: material explanations of health disparities"
+      },
+      {
+        "question": "Removing the fee and the clinic visit, with no telephone call, eliminated about what fraction of the Usual care gap between the lowest and highest education groups?",
+        "options": [
+          "One third",
+          "One half",
+          "Two thirds",
+          "Three quarters"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The gap between members with no diploma and members with a college degree was 30 points under Usual care (20% versus 50%) and 20 points in the Mailed kit arm (40% versus 60%). Ten of the original 30 points were removed, which is one third. Two thirds is the fraction of the gap that remained, not the fraction eliminated.",
+        "skill": "data interpretation: change in a disparity"
+      },
+      {
+        "question": "The reasons given by nonreturners with the least education most directly support which account of the gap that remained in the Mailed kit arm?",
+        "options": [
+          "Fatalism, because most doubted that screening could change their outcomes.",
+          "Cultural capital, because most were unsure how to use or interpret the kit.",
+          "Material barriers, because most could not afford the fee for a clinic visit.",
+          "Social selection, because poor health had earlier limited their schooling."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sixty percent said they were unsure how to use the kit or what the result would mean, which is a gap in the institutional know-how that the cultural capital explanation describes. Only 10% gave the fatalistic reason that screening would not change what happened to them. Material barriers cannot be the reason in this arm, because the kit was free and mailed to the home.",
+        "skill": "sociology: cultural capital and health care"
+      },
+      {
+        "question": "The call from the community health worker may also have reminded members that the kit had arrived. Which added arm would best show whether the call's explanation, and not its reminder, raised completion?",
+        "options": [
+          "A free kit with a call that explains the kit, made only to college graduates",
+          "A clinic visit with the fee waived and no call or printed instructions",
+          "A free kit with the printed instructions rewritten in simpler language",
+          "A free kit with a call that reminds members but explains nothing"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The call combined two things: an explanation and personal contact that could serve as a reminder, and forgetting was the most common other reason for not returning a kit. A reminder-only call holds the contact constant and removes the explanation, so any remaining advantage of the full call can be credited to the explanation. Simpler printed instructions test whether understanding matters but leave the call's two components tied together.",
+        "skill": "research design: isolating the active component of an intervention"
+      },
+      {
+        "question": "Which comparison in Table 1 most directly supports a causal conclusion?",
+        "options": [
+          "No diploma versus college degree, within the Usual care arm",
+          "No diploma in the Mailed kit arm versus college degree in Usual care",
+          "Usual care versus Mailed kit, among members with no diploma",
+          "High school diploma versus college degree, within the Mailed kit arm"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Members were assigned to arms at random within each education group, so members with no diploma in the Usual care and Mailed kit arms differ on average only in the treatment, and the rise from 20% to 40% can be attributed to it. Education was not assigned, so differences between education groups within an arm may reflect income, health or anything else that accompanies schooling.",
+        "skill": "research design: random assignment versus measured variables"
+      },
+      {
+        "question": "Which conclusion goes beyond what this study can show?",
+        "options": [
+          "Removing the fee and clinic visit raised kit completion at every education level.",
+          "Adding the call would narrow education differences in deaths from colon cancer.",
+          "Education differences in kit completion persisted when the kit was free.",
+          "Adding the call left only small education differences in kit completion."
+        ],
+        "correctAnswer": 1,
+        "explanation": "The only outcome measured was whether a completed kit was returned within 6 months. Whether equal screening leads to equal follow-up testing, treatment and survival was not examined, so a claim about deaths goes beyond the data. The other three statements can each be read from Table 1, for example the 4-point spread (58% to 62%) in the Mailed kit plus call arm.",
+        "skill": "research design: health behaviors versus health outcomes"
       }
     ]
   }

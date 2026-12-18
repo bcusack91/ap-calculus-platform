@@ -20,6 +20,7 @@ import { AvatarData } from '@/types/avatar';
 import { renderKatexSync, preloadKatex } from '@/lib/katex-lazy';
 import { CompetitiveRichText } from '@/components/competitive/CompetitiveRichText';
 import { PassagePane } from '@/components/competitive/PassagePane';
+import { PassageAnswerSheet } from '@/components/competitive/PassageAnswerSheet';
 import { passageIdOf } from '@/lib/mcat-passage-slug';
 import { splitPassage } from '@/lib/question-text';
 import { MatchFigure, prefetchMatchFigures } from '@/components/competitive/MatchFigure';
@@ -805,6 +806,8 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
     : (myPowerUps?.fiftyFifty && myPowerUps.fiftyFifty.questionIndex === hkIndex ? myPowerUps.fiftyFifty.eliminated : []);
   useAnswerHotkeys(
     matchState?.status === 'IN_PROGRESS' &&
+      // Passage mode has its own answer sheet (and its own keys).
+      passageIdOf(matchState?.questions as object[] | undefined) === null &&
       hkQuestion?.type === 'multiple-choice' &&
       !isSubmitting && !hkFeedbackCurrent && !frozenActive && myActiveEffects.length === 0,
     hkQuestion?.options?.length ?? 0,
@@ -1248,7 +1251,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
           <p className="mb-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
             <Target className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
             {matchPassageId
-              ? <>{matchState.questions.length} questions on one passage · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong · speed does not count</>
+              ? <>{matchState.questions.length} questions on one passage · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong · speed does not count · answer in any order, then hand in once</>
               : <>{matchState.questions.length} questions · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong, and a tie goes to the faster finish</>}
           </p>
         )}
@@ -1264,7 +1267,19 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
           {stormEffect && <StormOverlay effect={stormEffect} now={chaosNow} />}
           {freezeEffect && <FrostOverlay effect={freezeEffect} now={chaosNow} />}
           {timeWarpEffect && <TimeWarpOverlay effect={timeWarpEffect} now={chaosNow} />}
-          {!currentQuestion && isAccuracy ? (
+          {matchPassageId ? (
+            <PassageAnswerSheet
+              matchId={matchId}
+              questions={matchState.questions}
+              remainingSeconds={accuracyTimer}
+              submitted={
+                matchState.gameData?.[isPlayer1 ? 'player1Submitted' : 'player2Submitted'] === true ||
+                (isPlayer1 ? matchState.player1QuestionIndex : matchState.player2QuestionIndex) >= matchState.questions.length
+              }
+              opponentName={opp.name}
+              onSubmitted={() => void fetchMatchState()}
+            />
+          ) : !currentQuestion && isAccuracy ? (
             <div className="rounded-3xl border border-card-border bg-card p-8 text-center shadow-sm sm:p-12">
               <CheckCircle2 className="mx-auto mb-4 h-14 w-14 text-green-600 dark:text-green-400" aria-hidden="true" />
               <h2 className="mb-1 text-2xl font-bold text-foreground">All questions answered!</h2>

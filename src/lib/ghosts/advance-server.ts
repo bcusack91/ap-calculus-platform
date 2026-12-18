@@ -16,6 +16,7 @@ import { matchTimeLimitSeconds } from '@/lib/bot-pacing'
 import { settleLiveMatch, unratedReasonText } from '@/lib/rating/settle-server'
 import { ratingStamp } from '@/lib/rating/match-stamp'
 import {
+  accuracyWinner,
   catchUpScripted,
   lastStudentAnswerAt,
   scriptedOf,
@@ -132,6 +133,39 @@ async function finalize(tx: Tx, match: ScriptedMatchRow, gd: Gd, s: ScriptedMatc
     newMMR: isP1 ? settled.player1MMRAfter : settled.player2MMRAfter,
     ratingNote: unratedReasonText(isP1 ? settled.p1Reason : settled.p2Reason),
   }
+}
+
+/**
+ * Passage mode against a ghost or Rival: the student hands in every answer at
+ * once (match/[id]/submit-passage). The scripted opponent then plays the rest
+ * of its recorded answers up to the end of the clock, exactly as it would have
+ * had the student waited, and the match is finished here. Runs inside the
+ * caller's locked transaction. Returns null when the match is not scripted.
+ */
+export async function submitPassageScriptedInTx(
+  tx: Tx,
+  match: ScriptedMatchRow,
+  gameData: Gd,
+  humanAnswers: StoredAnswer[],
+): Promise<{ winnerId: string | null } | null> {
+  const plan = scriptedOf(gameData)
+  if (!plan) return null
+  const s = stateOf(match, gameData)
+  const human = humanSlotOf(plan)
+  const correct = humanAnswers.filter((a) => a.correct).length
+  if (human === 'player1') {
+    s.player1Answers = humanAnswers
+    s.player1Score = correct
+    s.player1QuestionIndex = s.questions.length
+  } else {
+    s.player2Answers = humanAnswers
+    s.player2Score = correct
+    s.player2QuestionIndex = s.questions.length
+  }
+  const res = catchUpScripted(s, plan, s.startedAtMs + s.timeLimitMs)
+  gameData[`${human}Submitted`] = true
+  const payload = await finalize(tx, match, gameData, s, res.complete ? res.winnerSlot : accuracyWinner(s), plan)
+  return { winnerId: payload.winnerId }
 }
 
 export type CatchUpOutcome =
