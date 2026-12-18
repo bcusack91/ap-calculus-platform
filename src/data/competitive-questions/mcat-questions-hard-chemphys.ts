@@ -66,29 +66,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-atomic-structure-mcat",
-    "question": "Samples of four salts, each containing a different metal ion, are weighed in a magnetic field. The pull on each sample toward the magnet, per mole of metal ion, increases with the number of unpaired electrons in the ion. Assuming free-ion ground-state configurations, which ion gives the strongest pull? (Atomic numbers: Cr 24, Fe 26, Cu 29)",
+    "question": "A sample is weighed in a magnetic field, and the pull toward the magnet per mole of metal increases with the number of unpaired electrons on each atom or ion. Each change below converts gaseous ground-state atoms into gaseous ground-state ions. For which change does the pull per mole increase? (Atomic numbers: Cr 24, Mn 25, Fe 26, Cu 29)",
     "options": [
-      "Fe²⁺",
-      "Cr³⁺",
-      "Fe³⁺",
-      "Cu⁺"
+      "Cr → Cr³⁺",
+      "Fe → Fe³⁺",
+      "Mn → Mn²⁺",
+      "Cu → Cu⁺"
     ],
-    "correctAnswer": 2,
-    "explanation": "Transition metals lose their 4s electrons first, so Fe³⁺ is [Ar]3d⁵ with 5 unpaired electrons, while Fe²⁺ (3d⁶) has 4, Cr³⁺ (3d³) has 3 and Cu⁺ (3d¹⁰) has none. Removing 3d electrons before 4s would wrongly give Fe³⁺ only 3 unpaired electrons and make Fe²⁺ look like the answer.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Fe is [Ar]4s²3d⁶ with 4 unpaired electrons, and because the 4s electrons leave first, Fe³⁺ is 3d⁵ with 5 unpaired electrons. Cr (4s¹3d⁵) falls from 6 to 3, Cu (4s¹3d¹⁰) falls from 1 to 0, and Mn stays at 5. The common mistake is to remove 3d electrons before 4s, which makes iron appear to lose unpaired electrons.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-atomic-structure-mcat",
-    "question": "A gas has the formula AF₄, in which A is a single central atom bonded to four fluorine atoms. Microwave spectroscopy shows that the molecule has a permanent dipole moment. Based on its valence-shell electron arrangement, which element could A be?",
+    "question": "A neutral gas has the formula AF₄, in which a single main-group atom A is bonded to four fluorine atoms. Microwave spectroscopy shows that the molecule has a permanent dipole moment. A strong Lewis acid then removes one fluoride ion, F⁻, from each molecule. According to VSEPR theory, which description fits the F–A–F bond angles in the resulting AF₃⁺ cation?",
     "options": [
-      "Carbon",
-      "Silicon",
-      "Xenon",
-      "Sulfur"
+      "All equal to 120°",
+      "All less than 109.5°",
+      "All equal to 109.5°",
+      "Two near 90°, one near 180°"
     ],
-    "correctAnswer": 3,
-    "explanation": "SF₄ has five electron domains around sulfur (four bonds and one lone pair), giving a seesaw shape whose bond dipoles do not cancel. CF₄ and SiF₄ are tetrahedral and XeF₄ is square planar, so all three are nonpolar. Xenon is tempting because it has lone pairs, but its two lone pairs sit opposite each other and the shape stays symmetric.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Four identical bonds give a dipole only in the seesaw shape, so A carries exactly one lone pair (tetrahedral and square planar AF₄ are nonpolar). Fluoride leaves with its bonding pair, so AF₃⁺ has three bonds and one lone pair: trigonal pyramidal, with angles compressed below 109.5°. Choosing 120° forgets that the lone pair stays on A.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-atomic-structure-mcat",
@@ -248,29 +248,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-stoichiometry-mcat",
-    "question": "A gaseous hydrocarbon is 85.7% carbon and 14.3% hydrogen by mass. At STP, where one mole of an ideal gas occupies 22.4 L, the gas has a density of 2.5 g/L. What is the molecular formula of the hydrocarbon?",
+    "question": "Complete combustion of a gaseous hydrocarbon gives CO₂ and H₂O in a 1:1 mole ratio. At 546 K and 1.0 atm, the hydrocarbon gas has a density of 1.25 g/L. One mole of an ideal gas occupies 22.4 L at 273 K and 1.0 atm. How many moles of O₂ are needed to burn 1.0 mol of the hydrocarbon completely?",
     "options": [
-      "C₂H₄",
-      "C₃H₆",
-      "C₄H₈",
-      "C₅H₁₀"
+      "$6.0\\ \\text{mol}$",
+      "$3.0\\ \\text{mol}$",
+      "$4.5\\ \\text{mol}$",
+      "$9.0\\ \\text{mol}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "The mass percents give $\\dfrac{85.7}{12} : \\dfrac{14.3}{1} \\approx 1 : 2$, so the empirical formula is CH₂ (14 g/mol). The molar mass is $2.5 \\times 22.4 = 56\\ \\text{g/mol}$, which is four CH₂ units, or C₄H₈. All four options fit the empirical formula, so stopping there leaves a guess.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Equal moles of CO₂ and H₂O mean an empirical formula of CH₂ (14 g/mol). At 546 K the molar volume doubles to 44.8 L, so the molar mass is 1.25 × 44.8 = 56 g/mol and the gas is C₄H₈, which burns as C₄H₈ + 6O₂ → 4CO₂ + 4H₂O. Using 22.4 L/mol gives 28 g/mol, C₂H₄, and only 3.0 mol of O₂.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-stoichiometry-mcat",
-    "question": "A 0.90 g sample of a pure metal dissolves completely in excess hydrochloric acid and releases 0.050 mol of H₂ gas. Molar masses in g/mol are Be 9, Na 23, Mg 24 and Al 27. Which metal is the sample?",
+    "question": "A 0.90 g sample of an unidentified pure metal dissolves completely in excess hydrochloric acid and releases 0.050 mol of H₂ gas. The solution is then evaporated to dryness, and the metal is recovered entirely as its anhydrous chloride. Given that chlorine has a molar mass of 35.5 g/mol, what mass of metal chloride is recovered?",
     "options": [
-      "Be",
-      "Na",
-      "Mg",
-      "Al"
+      "$2.68\\ \\text{g}$",
+      "$4.45\\ \\text{g}$",
+      "$8.00\\ \\text{g}$",
+      "$3.55\\ \\text{g}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "Forming 0.050 mol of H₂ takes 0.10 mol of electrons, so the metal supplies one mole of electrons per 9.0 g. Aluminum gives 3 electrons per 27 g, which matches. Beryllium is tempting because its molar mass is 9, but 0.10 mol of Be would give 0.20 mol of electrons and 0.10 mol of H₂.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Each H₂ released comes from 2 HCl, whose 2 Cl⁻ stay with the metal, so the chloride contains 0.10 mol of Cl (3.55 g) whatever the metal is. The chloride mass is 0.90 + 3.55 = 4.45 g. Using one Cl per H₂ gives 2.68 g, and 3.55 g leaves out the mass of the metal itself.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-thermodynamics-mcat",
@@ -287,16 +287,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-thermodynamics-mcat",
-    "question": "The following enthalpy changes are known: C(s) + O₂(g) → CO₂(g), $\\Delta H = -394\\ \\text{kJ}$, and CO(g) + ½O₂(g) → CO₂(g), $\\Delta H = -283\\ \\text{kJ}$. How much heat is released when 6.0 g of carbon (12 g/mol) burns incompletely to form only CO?",
+    "question": "The following enthalpy changes are known: C(s) + O₂(g) → CO₂(g), $\\Delta H = -394\\ \\text{kJ}$, and CO(g) + ½O₂(g) → CO₂(g), $\\Delta H = -283\\ \\text{kJ}$. When 1.0 mol of carbon burns completely in a limited supply of O₂, the only products are CO and CO₂, and 252.5 kJ of heat is released. How many moles of O₂ were consumed?",
     "options": [
-      "$55.5\\ \\text{kJ}$",
-      "$111\\ \\text{kJ}$",
-      "$141.5\\ \\text{kJ}$",
-      "$338.5\\ \\text{kJ}$"
+      "$0.50\\ \\text{mol}$",
+      "$0.64\\ \\text{mol}$",
+      "$1.0\\ \\text{mol}$",
+      "$0.75\\ \\text{mol}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "Adding the first reaction to the reverse of the second gives C + ½O₂ → CO with $\\Delta H = -394 + 283 = -111\\ \\text{kJ}$ per mole of carbon. Since 6.0 g is 0.50 mol, 55.5 kJ is released. The answer 111 kJ skips the conversion to moles, and 338.5 kJ comes from adding the two enthalpies instead of subtracting.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Forming CO releases 394 − 283 = 111 kJ per mole of carbon. The observed 252.5 kJ is exactly midway between 111 and 394, so half the carbon became CO₂ and half became CO. The O₂ used is 0.50(1) + 0.50(½) = 0.75 mol. Stopping at the 0.50 mol of CO₂ formed, or dividing 252.5 by 394, gives the wrong options.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-thermodynamics-mcat",
@@ -378,16 +378,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-thermodynamics-mcat",
-    "question": "A sample of pure liquid water is supercooled to $-10\\ ^\\circ\\text{C}$ at 1 atm in contact with a large reservoir at the same temperature. When disturbed, it freezes spontaneously. Which set of entropy changes describes the freezing process?",
+    "question": "A pure liquid has a normal melting point of 300 K and an enthalpy of fusion of 6.0 kJ/mol; treat the enthalpy and entropy of fusion as independent of temperature. One mole of the liquid is supercooled to 250 K in contact with a large reservoir at 250 K, and it then freezes completely. What is the entropy change of the universe for this process?",
     "options": [
-      "$\\Delta S_{\\text{sys}} < 0$, $\\Delta S_{\\text{surr}} > 0$, $\\Delta S_{\\text{univ}} > 0$",
-      "$\\Delta S_{\\text{sys}} < 0$, $\\Delta S_{\\text{surr}} > 0$, $\\Delta S_{\\text{univ}} = 0$",
-      "$\\Delta S_{\\text{sys}} > 0$, $\\Delta S_{\\text{surr}} < 0$, $\\Delta S_{\\text{univ}} > 0$",
-      "$\\Delta S_{\\text{sys}} < 0$, $\\Delta S_{\\text{surr}} < 0$, $\\Delta S_{\\text{univ}} < 0$"
+      "$-20\\ \\text{J/K}$",
+      "$0\\ \\text{J/K}$",
+      "$+24\\ \\text{J/K}$",
+      "$+4\\ \\text{J/K}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "Freezing orders the water, so the system's entropy falls, but the heat released raises the entropy of the surroundings by a larger amount, giving a net increase for any spontaneous process. A total change of zero applies only to the reversible phase change at 0°C, not to supercooled water.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The entropy of fusion is 6000/300 = 20 J/K, so the freezing system changes by −20 J/K. The 6000 J released enters surroundings at 250 K, raising their entropy by 6000/250 = +24 J/K. The total is +4 J/K, positive as required for a spontaneous change. Answering 0 treats freezing below the melting point as reversible, and −20 J/K counts the system alone.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-thermodynamics-mcat",
@@ -404,16 +404,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-kinetics-mcat",
-    "question": "Initial rates were measured for the reaction A + B → C.\n\n| Trial | [A] (M) | [B] (M) | Rate (M/s) |\n|---|---|---|---|\n| 1 | 0.10 | 0.10 | $2.0 \\times 10^{-3}$ |\n| 2 | 0.20 | 0.10 | $8.0 \\times 10^{-3}$ |\n| 3 | 0.40 | 0.20 | $6.4 \\times 10^{-2}$ |\n\nWhat is the value of the rate constant?",
+    "question": "Initial rates were measured for the reaction A + B → C, which goes to completion.\n\n| Trial | [A] (M) | [B] (M) | Rate (M/s) |\n|---|---|---|---|\n| 1 | 0.10 | 0.10 | $2.0 \\times 10^{-3}$ |\n| 2 | 0.20 | 0.10 | $8.0 \\times 10^{-3}$ |\n| 3 | 0.40 | 0.20 | $6.4 \\times 10^{-2}$ |\n\nTrial 1 is allowed to continue at the same temperature. What is the reaction rate at the moment when half of the A initially present has been consumed?",
     "options": [
-      "$0.20\\ \\text{M}^{-1}\\text{s}^{-1}$",
-      "$2.0\\ \\text{M}^{-2}\\text{s}^{-1}$",
-      "$20\\ \\text{M}^{-3}\\text{s}^{-1}$",
-      "$0.20\\ \\text{M}^{-2}\\text{s}^{-1}$"
+      "$1.0 \\times 10^{-3}\\ \\text{M/s}$",
+      "$2.5 \\times 10^{-4}\\ \\text{M/s}$",
+      "$5.0 \\times 10^{-4}\\ \\text{M/s}$",
+      "$1.25 \\times 10^{-4}\\ \\text{M/s}$"
     ],
     "correctAnswer": 1,
-    "explanation": "Trials 1 and 2 show the rate is second order in A. From trial 2 to 3 the rate rises 8-fold: 4-fold from doubling A, leaving 2-fold from doubling B, so it is first order in B. Then $k = \\dfrac{2.0 \\times 10^{-3}}{(0.10)^2(0.10)} = 2.0\\ \\text{M}^{-2}\\text{s}^{-1}$. Ignoring B gives $0.20\\ \\text{M}^{-1}\\text{s}^{-1}$.",
-    "difficulty": "medium"
+    "explanation": "Trials 1 and 2 show second order in A. From trial 2 to 3, doubling A alone would give a factor of 4, and the observed factor is 8, so the reaction is first order in B. In trial 1, A and B are consumed 1:1, so both are 0.050 M at the half point and the rate is $(\\tfrac{1}{2})^2(\\tfrac{1}{2}) = \\tfrac{1}{8}$ of the initial rate. Forgetting that B also falls gives $5.0 \\times 10^{-4}$ M/s.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-kinetics-mcat",
@@ -456,16 +456,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-kinetics-mcat",
-    "question": "The concentration of reactant A was 0.80 M, 0.60 M, 0.40 M and 0.20 M at 0 s, 10 s, 20 s and 30 s. If the experiment is repeated at the same temperature with an initial concentration of 1.60 M, how long will it take for half of the reactant to be consumed?",
+    "question": "The concentration of reactant A was 0.80 M, 0.40 M, 0.20 M and 0.10 M at 0 s, 10 s, 30 s and 70 s. If the experiment is repeated at the same temperature with an initial concentration of 1.60 M, how long will it take for the concentration of A to fall to 0.20 M?",
     "options": [
+      "$35\\ \\text{s}$",
+      "$30\\ \\text{s}$",
       "$40\\ \\text{s}$",
-      "$20\\ \\text{s}$",
-      "$10\\ \\text{s}$",
-      "$80\\ \\text{s}$"
+      "$50\\ \\text{s}$"
     ],
     "correctAnswer": 0,
-    "explanation": "The concentration falls by a constant 0.020 M each second, so the reaction is zero order. Consuming half of 1.60 M means losing 0.80 M, which takes $\\dfrac{0.80}{0.020} = 40\\ \\text{s}$. The answer 20 s assumes the half-life is independent of concentration, which is true only for first-order reactions.",
-    "difficulty": "medium"
+    "explanation": "Successive half-lives of 10, 20 and 40 s double each time the concentration halves, which is second-order behavior with half-life inversely proportional to the starting concentration. From 1.60 M the half-lives are 5, 10 and 20 s, for a total of 35 s. Assuming a constant 10 s half-life gives 30 s, and adding one 10 s half-life to the original 30 s gives 40 s.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-kinetics-mcat",
@@ -547,16 +547,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-    "question": "A 0.10 M solution of a weak monoprotic acid HA has a pH of 3.0. A technician dilutes a portion of this solution 100-fold with pure water, to 0.0010 M. What is the approximate pH of the diluted solution?",
+    "question": "A 0.10 M solution of a monoprotic acid HA has a pH of 3.0. A technician needs a solution of the same acid with a pH of 4.0 and plans to prepare it by diluting 10 mL of the 0.10 M solution with pure water. To approximately what final volume should the 10 mL portion be diluted?",
     "options": [
-      "4.0",
-      "5.0",
-      "3.5",
-      "4.5"
+      "$100\\ \\text{mL}$",
+      "$320\\ \\text{mL}$",
+      "$10\\ \\text{L}$",
+      "$1.0\\ \\text{L}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "From the first solution, $K_a = \\dfrac{(10^{-3})^2}{0.10} = 10^{-5}$. In the dilute solution $[\\text{H}^+] \\approx \\sqrt{(10^{-5})(10^{-3})} = 10^{-4}\\ \\text{M}$, so the pH is about 4.0. The answer 5.0 treats HA as a strong acid, for which a 100-fold dilution would raise the pH by 2 units.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "A 0.10 M acid with [H⁺] = $10^{-3}$ M is weak, with $K_a \\approx 10^{-5}$. For a weak acid [H⁺] is about $\\sqrt{K_a C}$, so a 10-fold drop in [H⁺] needs a 100-fold drop in concentration: 10 mL diluted to 1.0 L. Diluting 10-fold to 100 mL would work only for a strong acid and gives a pH near 3.5 here.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -586,16 +586,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-    "question": "A sugar exists in solution as three interconverting isomers. For A ⇌ B the equilibrium constant is 4.0, and for B ⇌ C it is 0.50. When a solution of pure A is allowed to come to equilibrium, what fraction of the sugar molecules are present as isomer C?",
+    "question": "A sugar exists in solution as three interconverting isomers. For A ⇌ B the equilibrium constant is 4.0, and for B ⇌ C it is 0.50. A solution of pure A comes to equilibrium, an enzyme then rapidly and irreversibly converts all of the C present into a product, and the enzyme is removed. After the remaining sugar re-equilibrates, what fraction of the original sugar molecules are isomer C?",
     "options": [
-      "$\\dfrac{2}{3}$",
-      "$\\dfrac{4}{7}$",
       "$\\dfrac{2}{7}$",
-      "$\\dfrac{1}{3}$"
+      "$\\dfrac{4}{49}$",
+      "$\\dfrac{10}{49}$",
+      "$\\dfrac{1}{7}$"
     ],
     "correctAnswer": 2,
-    "explanation": "If [A] is 1, then [B] is 4 and [C] is $0.50 \\times 4 = 2$, so C makes up $\\dfrac{2}{1 + 4 + 2} = \\dfrac{2}{7}$. The answer $\\dfrac{2}{3}$ uses the overall constant of 2.0 for A ⇌ C but leaves B out of the total.",
-    "difficulty": "medium"
+    "explanation": "At equilibrium A : B : C = 1 : 4 : 2, so C is 2/7 of the sugar. The enzyme removes that 2/7, leaving 5/7 of the original molecules, which re-equilibrate to the same 1 : 4 : 2 ratio. C is then 2/7 of 5/7, or 10/49 of the original. Answering 2/7 forgets that the pool of sugar has shrunk.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -612,16 +612,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-    "question": "An amine drug crosses cell membranes only in its neutral, unprotonated form. Its conjugate acid has a $\\text{p}K_a$ of 9.4. Compared with normal tissue at pH 7.4, the fraction of the drug that is in the membrane-permeable form in inflamed tissue at pH 6.4 is:",
+    "question": "An amine drug crosses membranes only in its neutral, unprotonated form, and its conjugate acid has a $\\text{p}K_a$ of 9.4. The drug distributes between the cytosol (pH 7.4) and the interior of a lysosome (pH 5.4) until the neutral form has the same concentration on both sides of the lysosomal membrane. Compared with the cytosol, the total drug concentration inside the lysosome is then:",
     "options": [
-      "About 10 times higher",
-      "About 2 times lower",
+      "About 100 times higher",
       "About 100 times lower",
-      "About 10 times lower"
+      "About 2 times higher",
+      "About the same value"
     ],
-    "correctAnswer": 3,
-    "explanation": "At pH 7.4 the ratio of neutral to protonated drug is $10^{-2}$, so about 1% is neutral. At pH 6.4 the ratio is $10^{-3}$, so about 0.1% is neutral, a 10-fold drop. The 10 times higher answer inverts the ratio and treats the protonated amine as the permeable form.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The ratio of protonated to neutral drug is $10^{\\text{p}K_a - \\text{pH}}$: 100 in the cytosol and 10 000 in the lysosome. With equal neutral concentrations, the totals are about 101 and 10 001 units, so the lysosome holds roughly 100 times more drug, trapped in its charged form. Choosing 100 times lower confuses the smaller neutral fraction with a smaller total.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -781,16 +781,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-general-chemistry-solubility-ions-mcat",
-    "question": "A salt MX, which dissolves as M⁺ and X⁻, has $K_{sp} = 1 \\times 10^{-6}$ at 50°C and $1 \\times 10^{-8}$ at 25°C. A saturated solution with no excess solid is prepared at 50°C and then cooled slowly to 25°C until equilibrium is reached. What percentage of the dissolved salt precipitates?",
+    "question": "A salt MX, which dissolves as M⁺ and X⁻, has $K_{sp} = 1 \\times 10^{-6}$ at 50°C and $1 \\times 10^{-8}$ at 25°C. A saturated solution with no excess solid is prepared at 50°C, diluted with an equal volume of water at 50°C, and then cooled slowly to 25°C until equilibrium is reached. What percentage of the dissolved salt precipitates?",
     "options": [
-      "99%",
       "90%",
-      "10%",
+      "80%",
+      "0%",
       "50%"
     ],
     "correctAnswer": 1,
-    "explanation": "Solubility is $\\sqrt{K_{sp}}$, so it falls from $10^{-3}\\ \\text{M}$ at 50°C to $10^{-4}\\ \\text{M}$ at 25°C. One tenth of the salt stays dissolved and 90% precipitates. The answer 99% uses the 100-fold ratio of the $K_{sp}$ values directly without taking square roots.",
-    "difficulty": "medium"
+    "explanation": "The saturated solution at 50°C is $1 \\times 10^{-3}$ M, and dilution makes it $5 \\times 10^{-4}$ M. At 25°C the solubility is $1 \\times 10^{-4}$ M, so $4 \\times 10^{-4}$ M of the $5 \\times 10^{-4}$ M comes out: 80%. Ignoring the dilution gives 90%, and 0% assumes that a solution diluted below saturation at 50°C stays unsaturated when cooled.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
@@ -833,29 +833,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-    "question": "A drug containing a carboxylic acid is masked as a prodrug. The ethyl ester version is hydrolyzed in plasma at pH 7.4 with a half-life of minutes, while the otherwise identical N-ethyl amide version persists for days. Which factor best accounts for the greater stability of the amide?",
+    "question": "In an ordinary amide the nitrogen is planar and its lone pair overlaps with the carbonyl. In a rigid bicyclic lactam with the nitrogen at a bridgehead, the ring system holds the nitrogen lone pair at a right angle to the carbonyl π orbitals, so the two cannot overlap. Compared with an ordinary amide, how should this lactam differ in C=O stretching frequency, basicity of nitrogen, and rate of hydrolysis?",
     "options": [
-      "Nitrogen withdraws electron density from the carbonyl more strongly than oxygen does",
-      "Nitrogen donates its lone pair to the carbonyl more strongly than oxygen does",
-      "The amide N–H bonds to water, which shields the carbonyl carbon from attack",
-      "The ethylamide anion is a better leaving group than the ethoxide anion is"
+      "Higher C=O frequency, more basic nitrogen, faster hydrolysis",
+      "Lower C=O frequency, more basic nitrogen, faster hydrolysis",
+      "Higher C=O frequency, less basic nitrogen, slower hydrolysis",
+      "Lower C=O frequency, less basic nitrogen, slower hydrolysis"
     ],
-    "correctAnswer": 1,
-    "explanation": "Nitrogen is less electronegative than oxygen, so it shares its lone pair with the carbonyl more fully, which makes the carbonyl carbon less electrophilic. The amide anion is also a far worse leaving group than an alkoxide. Saying nitrogen withdraws more strongly reverses the electronegativity trend and would predict a more reactive amide.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Without lone-pair donation the carbonyl keeps its full double-bond character (higher frequency, like a ketone), the nitrogen lone pair stays localized (basic, like an amine), and the carbonyl carbon is more electrophilic, so water attacks faster. The tempting error is to get the direction of the IR shift backward: resonance donation is what lowers an amide C=O frequency, so removing it raises the frequency.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-    "question": "A chemist measures the pKa values of four compounds in water: cyclohexanol, phenol, 4-methoxyphenol and 4-nitrophenol. The four values obtained are 7.2, 10.0, 10.2 and 16. Which compound has the pKa of 10.2, and why?",
+    "question": "A chemist measures the pKa values of phenol, 3-methoxyphenol and 4-methoxyphenol in water and obtains 9.6, 10.0 and 10.2, in some order. The methoxy group is attached through an electronegative oxygen that also carries lone pairs next to the ring. Which list places the three compounds in order from the lowest pKa to the highest pKa?",
     "options": [
-      "4-Methoxyphenol: resonance donation from –OCH₃ destabilizes the phenoxide",
-      "4-Nitrophenol: electron withdrawal by –NO₂ destabilizes the phenoxide",
-      "Phenol: with no substituent, its phenoxide has the least resonance",
-      "Cyclohexanol: its alkoxide is stabilized by donation from the ring"
+      "4-Methoxyphenol, 3-methoxyphenol, phenol",
+      "3-Methoxyphenol, phenol, 4-methoxyphenol",
+      "3-Methoxyphenol, 4-methoxyphenol, phenol",
+      "Phenol, 3-methoxyphenol, 4-methoxyphenol"
     ],
-    "correctAnswer": 0,
-    "explanation": "Cyclohexanol has no resonance stabilization of its conjugate base and is the 16; the nitro group stabilizes the phenoxide and gives 7.2. A para methoxy group donates electrons by resonance, slightly destabilizing the phenoxide, so 4-methoxyphenol is a little weaker than phenol (10.2 against 10.0). The tempting error is to treat methoxy as purely electron withdrawing because oxygen is electronegative, which would place phenol at 10.2.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "From the para position the methoxy oxygen donates a lone pair by resonance onto the same ring carbons that carry the phenoxide charge, which destabilizes the anion and makes 4-methoxyphenol the weakest acid (10.2). From the meta position that resonance donation cannot reach those carbons, so only the inductive withdrawal by oxygen operates and 3-methoxyphenol is slightly stronger than phenol (9.6). Treating methoxy as a donor at every position puts phenol first, and treating it as purely withdrawing puts phenol last.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
@@ -898,29 +898,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-    "question": "An active-site serine (side chain –CH₂OH, pKa about 16) is mutated to cysteine (side chain –CH₂SH, pKa about 8.5). At pH 8.5 the mutant reacts with the alkylating agent iodoacetamide thousands of times faster than the wild type does. Which pair of factors best explains the difference?",
+    "question": "An active-site cysteine thiol has a pKa of 8.5, and only its thiolate form reacts with the alkylating agent iodoacetamide. A mutation places a positively charged residue nearby and lowers the thiol pKa to 6.5, without changing the reactivity of the thiolate itself. At pH 7.5, how does the rate of alkylation of the mutant compare with that of the wild-type enzyme?",
     "options": [
-      "About half the thiol is deprotonated, and sulfur is more polarizable than oxygen",
-      "Nearly all the thiol is deprotonated, and sulfur is more electronegative than oxygen",
-      "About half the thiol is deprotonated, and the S–H bond is stronger than the O–H bond",
-      "Almost none of the thiol is deprotonated, but sulfur forms stronger hydrogen bonds"
+      "About 2 times faster",
+      "About 100 times faster",
+      "About 10 times slower",
+      "About 10 times faster"
     ],
-    "correctAnswer": 0,
-    "explanation": "When pH equals pKa, half of the thiol is present as the thiolate, while essentially none of the alcohol is deprotonated. The large, polarizable sulfur anion is also a better nucleophile than an oxygen nucleophile in water. Sulfur is less electronegative than oxygen, and the S–H bond is weaker, so the other pairings contain a false statement.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "At pH 7.5 the wild-type thiol (pKa 8.5) has a thiolate to thiol ratio of 1:10, so about 1/11 is reactive; the mutant (pKa 6.5) has a ratio of 10:1, so about 10/11 is reactive. The rate rises by a factor of about 10. The tempting answer of 100 comes from converting the 2-unit pKa shift directly into a rate factor, which ignores that the mutant thiol is already nearly fully deprotonated.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-    "question": "At 25 °C, the ¹H NMR spectrum of N,N-dimethylformamide, HCON(CH₃)₂, shows two separate methyl singlets of equal area. When the sample is warmed above about 120 °C, the two singlets broaden and merge into one. Which explanation best fits these observations?",
+    "question": "At 25 °C the ¹H NMR spectrum of N,N-dimethylformamide, HCON(CH₃)₂, shows two methyl singlets that merge into one above about 120 °C. When the amide is dissolved in a strong acid and fully protonated, the methyl groups still give two singlets at different chemical shifts, neither one split by an N–H hydrogen, and they no longer merge even at 150 °C. Which conclusion about the protonated amide is best supported?",
     "options": [
-      "The nitrogen is a stereocenter at 25 °C, and heating causes rapid inversion to a racemate",
-      "The two methyl groups split each other at 25 °C, and heating removes that coupling",
-      "Partial C–N double-bond character slows rotation, so the two methyls sit in different places",
-      "One methyl group is hydrogen-bonded to the carbonyl at 25 °C, and heating breaks that bond"
+      "Oxygen is protonated, which raises the C–N double-bond character",
+      "Nitrogen is protonated, which raises the C–N double-bond character",
+      "Nitrogen is protonated, which frees rotation about the C–N bond",
+      "Oxygen is protonated, which removes the C–N double-bond character"
     ],
-    "correctAnswer": 2,
-    "explanation": "Resonance gives the amide C–N bond partial double-bond character, so rotation is slow at room temperature and one methyl stays near the oxygen while the other stays near the formyl hydrogen. Heating speeds rotation until the two environments average to one signal. Splitting cannot be the cause, since mutual coupling would give multiplets, not two singlets.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Two methyl signals mean rotation about the C–N bond is slow, and a higher merging temperature means the barrier has risen. Protonation on oxygen makes the nitrogen lone pair donate even more strongly, giving a cation that is close to a full C=N double bond. Protonation on nitrogen would use up the lone pair, remove the double-bond character, make the methyls equivalent, and split their signal through coupling to the new N–H, none of which is seen.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -937,16 +937,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-    "question": "A student is asked to draw every stereoisomer of 1,4-dimethylcyclohexane and to predict which of them would rotate plane-polarized light. A classmate argues that the compound has two stereocenters and therefore four stereoisomers. How many stereoisomers actually exist, and how many are optically active?",
+    "question": "Dimethylcyclohexane has three constitutional isomers in which the two methyl groups are on different ring carbons: 1,2, 1,3 and 1,4. A student draws every stereoisomer of all three, treating the ring as flat because the chairs interconvert rapidly. Counting each enantiomer separately, how many stereoisomers exist in total, and how many of them are optically active when pure?",
     "options": [
-      "2 stereoisomers; both are optically active",
-      "3 stereoisomers; two are optically active",
-      "4 stereoisomers; all are optically active",
-      "2 stereoisomers; none is optically active"
+      "8 stereoisomers; 4 are optically active",
+      "9 stereoisomers; 6 are optically active",
+      "12 stereoisomers; 8 are optically active",
+      "6 stereoisomers; 0 are optically active"
     ],
-    "correctAnswer": 3,
-    "explanation": "C1 and C4 are not chiral centers, because the two ring paths leaving each carbon are identical. Only cis and trans forms exist, and each has a mirror plane through C1 and C4, so neither is chiral. Three stereoisomers with two active ones is the pattern for the 1,2 and 1,3 isomers, not the 1,4 isomer.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The 1,2 and 1,3 isomers each have a meso cis form and a trans pair of enantiomers, for 3 stereoisomers and 2 active ones apiece. In the 1,4 isomer C1 and C4 are not stereocenters in the usual sense, because the two ring paths from each are identical; only cis and trans exist and both have a mirror plane. The total is 3 + 3 + 2 = 8, with 4 active. Giving the 1,4 isomer the same pattern as the others yields 9 and 6.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -963,16 +963,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-    "question": "D-Glucose has four stereocenters in its open-chain form, at C2 through C5. A chemist prepares the stereoisomer in which only the C5 configuration is inverted and all other centers are unchanged. How is this new aldohexose related to D-glucose, and to which series does it belong?",
+    "question": "In the Fischer projection of D-glucose, the –OH groups on C2, C3, C4 and C5 point right, left, right and right. Nitric acid oxidizes both C1 and C6 of an aldohexose to –COOH groups without disturbing any stereocenter. Four aldohexoses are oxidized this way, and exactly one of them gives an optically inactive diacid. Which sugar is it?",
     "options": [
-      "The enantiomer of D-glucose, which belongs to the L series",
-      "A diastereomer of D-glucose that belongs to the D series",
-      "A diastereomer of D-glucose that belongs to the L series",
-      "An anomer of D-glucose, which belongs to the D series"
+      "D-Glucose itself",
+      "The C2 epimer of D-glucose",
+      "The C4 epimer of D-glucose",
+      "The C5 epimer of D-glucose"
     ],
     "correctAnswer": 2,
-    "explanation": "The D or L label is set by the stereocenter farthest from the carbonyl, C5, so inverting it gives an L sugar. Only one of four centers changed, so the product is a diastereomer (a C5 epimer, L-idose), not the mirror image. Assuming every L sugar is the enantiomer of D-glucose is the tempting error: L-glucose requires inversion at all four centers.",
-    "difficulty": "medium"
+    "explanation": "Once both ends are –COOH, the diacid is meso only if a mirror plane between C3 and C4 relates C2 to C5 and C3 to C4, which requires each pair to point the same way. The C4 epimer (right, left, left, right) meets this test; glucose (right, left, right, right), the C2 epimer (left, left, right, right) and the C5 epimer (right, left, right, left) do not. The C2 epimer is the trap: its pattern looks balanced, but its two halves are related by rotation, not reflection, so its diacid is still chiral.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -989,16 +989,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-    "question": "Optically pure (R)-3-methylpentan-2-one is reduced with NaBH₄ under conditions that do not disturb the existing stereocenter. The carbonyl carbon becomes a new stereocenter, and all of the alcohol formed is collected. Which description of the alcohol product mixture is correct?",
+    "question": "A single enantiomer of 3-hydroxybutan-2-one, CH₃COCH(OH)CH₃, is reduced with NaBH₄ under conditions that do not disturb the existing stereocenter, and hydride adds to both faces of the carbonyl. The crude butane-2,3-diol is then separated completely on an ordinary silica column, which is achiral, and each fraction is examined in a polarimeter. What is observed?",
     "options": [
-      "Two enantiomers in equal amounts; the mixture is optically inactive",
-      "Two diastereomers in unequal amounts; the mixture is optically active",
-      "Two diastereomers in equal amounts; the mixture is optically inactive",
-      "A single stereoisomer forms exclusively; the product is optically active"
+      "One fraction, a racemic mixture that does not rotate light",
+      "One fraction, a single stereoisomer that rotates light",
+      "Two fractions, and both of them rotate light",
+      "Two fractions, and only one of them rotates light"
     ],
-    "correctAnswer": 1,
-    "explanation": "Hydride can add to either face of the carbonyl, giving (2R,3R) and (2S,3R) alcohols, which are diastereomers because C3 stays R in both. The neighboring stereocenter makes the two faces unequal, so the amounts differ, and diastereomers do not cancel each other's rotation in any case. The tempting error is to apply the rule for an achiral ketone, where attack on the two faces gives a racemic pair.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Attack on the two faces gives two diols that differ only at the new stereocenter, so they are diastereomers and separate on achiral silica. Because the two carbons of butane-2,3-diol carry identical groups, the diol with opposite configurations at C2 and C3 is meso and inactive, while the one with matching configurations is a single chiral stereoisomer. The trap is the general rule that diastereomers made from an optically pure reactant are both optically active.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -1028,16 +1028,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-    "question": "In a tetrasubstituted alkene, one alkene carbon carries –Cl and –CH₂Br, and the other carries –CH₂OH and –CH(CH₃)₂. The –Cl and –CH₂OH groups lie on the same side of the double bond. What is the configuration, and which groups have the higher priority?",
+    "question": "In a tetrasubstituted alkene, one alkene carbon carries –CH=O and –CH₂Br, and the other alkene carbon carries –CH₂CH₂Br and –CH(CH₃)₂. The –CH=O and –CH(CH₃)₂ groups lie on the same side of the double bond. What is the configuration of the alkene, and which two groups have the higher priority on their respective carbons?",
     "options": [
-      "E, because –CH₂Br and –CH₂OH are the higher-priority groups",
-      "E, because –Cl and –CH(CH₃)₂ are the higher-priority groups",
-      "Z, because –CH₂Br and –CH(CH₃)₂ are the higher-priority groups",
-      "Z, because –Cl and –CH₂OH are the higher-priority groups"
+      "E, because –CH₂Br and –CH(CH₃)₂ are the higher-priority groups",
+      "Z, because –CH=O and –CH(CH₃)₂ are the higher-priority groups",
+      "Z, because –CH₂Br and –CH₂CH₂Br are the higher-priority groups",
+      "E, because –CH=O and –CH₂CH₂Br are the higher-priority groups"
     ],
-    "correctAnswer": 3,
-    "explanation": "Priority is decided at the first point of difference. Chlorine directly attached outranks the carbon of –CH₂Br, and the carbon of –CH₂OH (O, H, H) outranks that of the isopropyl group (C, C, H). The two winners are on the same side, so the alkene is Z; ranking by the heaviest atom anywhere in the group or by the number of carbons gives E.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Both groups on each carbon are attached through carbon, so the atoms on those carbons are compared, highest first. –CH₂Br (Br, H, H) beats –CH=O (O, O, H) because Br outranks O at the first point of difference, and –CH(CH₃)₂ (C, C, H) beats –CH₂CH₂Br (C, H, H) because the bromine is one atom too far away to count. The two winners are on opposite sides, so the alkene is E. Counting the doubled oxygen as outranking one bromine gives Z.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -1158,42 +1158,42 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
-    "question": "2-Bromopropane is treated in one flask with NaSH in DMF at 25 °C and in a second flask with sodium ethoxide in ethanol at 55 °C. What is the major organic product in each flask?",
+    "question": "trans-1-Bromo-2-methylcyclohexane, in which the bromine and the methyl group are on opposite faces of the ring, is heated with sodium ethoxide in ethanol. The rate depends on the concentrations of both the alkyl bromide and the ethoxide. What is the major organic product of the reaction?",
     "options": [
-      "Propane-2-thiol in the first flask; propene in the second flask",
-      "Propane-2-thiol in the first flask; an ethyl ether in the second",
-      "Propene in the first flask; an ethyl ether in the second flask",
-      "Propene in the first flask; propene in the second flask as well"
+      "1-Methylcyclohexene, the more substituted alkene",
+      "Methylenecyclohexane, by loss of a methyl hydrogen",
+      "cis-1-Ethoxy-2-methylcyclohexane, by backside attack",
+      "3-Methylcyclohexene, the less substituted alkene"
     ],
-    "correctAnswer": 0,
-    "explanation": "With a secondary halide, the outcome depends on the base strength of the nucleophile. HS⁻ is a strong nucleophile but a weak base, so SN2 wins, while ethoxide is a strong base and gives mainly E2, more so with heat. Expecting an ether from ethoxide treats the secondary halide as if it were primary.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The second-order rate with a strong base on a secondary halide means E2, which needs the bromine axial and a β-hydrogen axial on the opposite face. With bromine axial at C1, the trans methyl group occupies the axial position on C2, so the C2 hydrogen is equatorial and cannot be removed; only C6 has an axial hydrogen anti to bromine. Elimination therefore gives 3-methylcyclohexene. Choosing 1-methylcyclohexene applies the more-substituted-alkene rule without checking the geometry.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
-    "question": "A tertiary alkyl bromide undergoes elimination in ethanol containing sodium acetate. Replacing every β-hydrogen with deuterium, which makes those bonds harder to break, leaves the rate unchanged. Doubling the acetate concentration also leaves the rate unchanged. Which conclusion do these results support?",
+    "question": "2-Bromo-2-methylbutane is heated in ethanol with no added base, and alkenes form at a rate that is unchanged when a little sodium acetate is added. The experiment is repeated with (CH₃)₂CBr–CD₂CH₃, in which only the hydrogens on C3 are replaced by deuterium. C–D bonds break more slowly than C–H bonds. Compared with the unlabeled compound, what is expected?",
     "options": [
-      "E2: the C–H and C–Br bonds break together in a single concerted step",
-      "E1: the C–H bond breaks in the slow step, after the carbocation forms",
-      "E1: the C–Br bond breaks in the slow step, before any C–H bond breaks",
-      "E2: the base removes the proton in the slow step, before bromide leaves"
+      "Same rate of bromide loss; a smaller share of 2-methylbut-2-ene",
+      "Same rate of bromide loss; the same share of 2-methylbut-2-ene",
+      "Slower bromide loss; a smaller share of 2-methylbut-2-ene",
+      "Slower bromide loss; the same share of 2-methylbut-2-ene"
     ],
-    "correctAnswer": 2,
-    "explanation": "A rate that ignores the base concentration means the base is not in the rate-determining step, which rules out E2. No slowing on deuterium substitution means no C–H bond breaks in the slow step, so ionization of the C–Br bond is rate determining and deprotonation is fast. Placing the C–H cleavage in the slow step contradicts the absent isotope effect.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The rate ignores the base, so the slow step is ionization of the C–Br bond (E1) and deuterium on C3 does not change the rate. The carbocation then loses a proton in a fast step that decides the product: removing D from C3 gives 2-methylbut-2-ene, and removing H from a methyl gives 2-methylbut-1-ene. Slower C–D cleavage shifts the mixture toward the less substituted alkene. The trap is to say that no isotope effect on the rate means no effect at all.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-    "question": "A chemist wants to convert methyl 4-oxopentanoate, CH₃COCH₂CH₂COOCH₃, into 5-hydroxypentan-2-one, reducing the ester to a primary alcohol while keeping the ketone. Hydride reagents generally attack ketones faster than they attack esters. Which sequence accomplishes this?",
+    "question": "Methyl 4-oxopentanoate, CH₃COCH₂CH₂COOCH₃, is subjected to four different reaction sequences, each carried out in the order listed. Which sequence gives a final product that both shows a C=O stretch in its IR spectrum and contains a stereocenter?",
     "options": [
-      "LiAlH₄; then ethylene glycol with acid catalyst; then aqueous acid",
-      "Ethylene glycol with acid catalyst; then LiAlH₄; then aqueous acid",
-      "NaBH₄ in methanol; then aqueous acid; then ethylene glycol with acid",
-      "Ethylene glycol with acid catalyst; then NaBH₄; then aqueous base"
+      "LiAlH₄ in ether; then dilute aqueous acid",
+      "Ethylene glycol with acid; LiAlH₄; then aqueous acid",
+      "Ethylene glycol with acid; NaBH₄; then aqueous acid",
+      "NaBH₄ in methanol; then neutral aqueous workup"
     ],
-    "correctAnswer": 1,
-    "explanation": "The ketone is more reactive than the ester toward hydride, so it must be protected first as a cyclic acetal, which is inert to LiAlH₄. LiAlH₄ then reduces the ester, and aqueous acid removes the acetal. NaBH₄ does the opposite of what is needed: it reduces the ketone and leaves the ester.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "NaBH₄ reduces the ketone but not the ester, giving methyl 4-hydroxypentanoate, which keeps the ester C=O and has a new stereocenter at C4. LiAlH₄ alone reduces both groups (a stereocenter but no C=O). Protecting the ketone as an acetal and then using LiAlH₄ gives 5-hydroxypentan-2-one, and protecting it and then using NaBH₄ returns the keto compound; both have a C=O but no stereocenter. The trap is to assume the protecting-group route is always the one wanted.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -1223,16 +1223,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-    "question": "The rate of imine formation between cyclohexanone and a primary amine, RNH₂ (conjugate acid pKa 10.6), is greatest near pH 4.5. When the pH is lowered to 1, the rate falls nearly to zero. Which explanation best accounts for the slow rate at pH 1?",
+    "question": "Cyclohexanone is mixed with a primary amine (conjugate acid pKa 8.0) in water buffered at pH 11. Spectroscopy shows that the ketone C=O signal fades within minutes, but the C=N signal of the imine grows in only over many hours. Which species accumulates in the meantime, and why does it react so slowly?",
     "options": [
-      "Nearly all of the amine is protonated and cannot act as a nucleophile",
-      "Too little acid is present to protonate the carbonyl oxygen atom",
-      "The carbinolamine –OH cannot be protonated to leave as water",
-      "The ketone is converted entirely to its unreactive enol tautomer"
+      "The carbinolamine: too little acid is present to turn its –OH into water",
+      "The ammonium ion: the protonated amine cannot attack the carbonyl carbon",
+      "The iminium ion: too little base is present to remove its N–H proton",
+      "The enamine: a primary amine loses an α-hydrogen faster than an N–H"
     ],
     "correctAnswer": 0,
-    "explanation": "At pH 1 the amine is almost entirely RNH₃⁺, which has no lone pair to attack the carbonyl. Acid is still needed to turn the carbinolamine –OH into water, which is why the rate peaks at mildly acidic pH. Failure to protonate the –OH group explains the slow rate at high pH, not at pH 1.",
-    "difficulty": "medium"
+    "explanation": "At pH 11 the amine is almost entirely in its free, nucleophilic form, so addition to the carbonyl is fast and the ketone signal fades. The next step, loss of water from the carbinolamine, needs the –OH to be protonated, and at high pH that step becomes the bottleneck. A protonated, unreactive amine explains slow imine formation at low pH, not at pH 11, where the ketone would not be consumed quickly if the amine could not attack.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -1262,16 +1262,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-    "question": "Acetoacetate loses CO₂ spontaneously during ketone body metabolism. A student compares four isomeric keto acids by warming each one gently in dilute aqueous acid. Only one of them loses CO₂ readily, giving butan-2-one. Which isomer is it?",
+    "question": "Four isomeric hydroxy acids of formula C₅H₁₀O₃ are each treated with aqueous chromic acid, and each isolated product, or recovered starting material, is then warmed gently in dilute acid. Only one of the four samples releases CO₂ during the warming step. Which hydroxy acid was that sample made from?",
     "options": [
-      "2-Oxopentanoic acid",
-      "4-Oxopentanoic acid",
-      "3-Oxopentanoic acid",
-      "5-Oxopentanoic acid"
+      "4-Hydroxypentanoic acid",
+      "3-Hydroxypentanoic acid",
+      "3-Hydroxy-3-methylbutanoic acid",
+      "5-Hydroxypentanoic acid"
     ],
-    "correctAnswer": 2,
-    "explanation": "Easy decarboxylation needs a carbonyl at the β position, so that a six-membered cyclic transition state can deliver the acid proton to the ketone oxygen and form an enol. Only the 3-oxo acid is a β-keto acid, and its enol tautomerizes to butan-2-one. The 4-oxo acid would give the same ketone on paper, but its carbonyl is too far away to assist loss of CO₂.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Easy loss of CO₂ needs a carbonyl β to the carboxyl group, so that a six-membered cyclic transition state can form. Oxidizing the secondary alcohol of 3-hydroxypentanoic acid gives 3-oxopentanoic acid, a β-keto acid. 3-Hydroxy-3-methylbutanoic acid is the trap: its –OH is also on the β carbon, but it is tertiary and cannot be oxidized. The 4-hydroxy acid gives a γ-keto acid and the 5-hydroxy acid gives a 1,5-diacid, neither of which decarboxylates readily.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -1288,16 +1288,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-    "question": "Four optically pure ketones are each stirred in dilute aqueous NaOH at room temperature. No carbon-carbon bonds are formed or broken. After one day, only one sample has lost its optical activity. Which ketone is it?",
+    "question": "Optically pure (R)-3-methyl-3-phenylpentan-2-one, CH₃CO–C(CH₃)(C₆H₅)–CH₂CH₃, is stirred for a day in D₂O containing a little NaOD at room temperature. No carbon-carbon bonds are formed or broken. How many deuterium atoms does each recovered molecule carry, and is the recovered sample still optically active?",
     "options": [
-      "(R)-4-Phenylpentan-2-one",
-      "(R)-5-Phenylhexan-2-one",
-      "(R)-3-Methyl-3-phenylpentan-2-one",
-      "(R)-3-Phenylbutan-2-one"
+      "Three deuteriums; the sample is still optically pure",
+      "Three deuteriums; the sample is now racemic",
+      "Five deuteriums; the sample is now racemic",
+      "No deuterium; the sample is still optically pure"
     ],
-    "correctAnswer": 3,
-    "explanation": "Base removes an α-hydrogen to give a planar enolate, and reprotonation on either face racemizes a stereocenter only if that stereocenter is the α-carbon and bears a hydrogen. In 3-phenylbutan-2-one the stereocenter is C3 with one hydrogen. The 3-methyl-3-phenyl ketone has an α stereocenter with no hydrogen, and the other two have stereocenters farther from the carbonyl.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Only hydrogens on carbons next to the carbonyl exchange through the enolate, and here those are the three hydrogens of the C1 methyl group. The other α-carbon, C3, is the stereocenter, but it has no hydrogen, so an enolate can never form toward it and its configuration is untouched. The trap is the rule that base racemizes an α stereocenter, which applies only when that carbon bears a hydrogen. The ethyl CH₂ is β to the carbonyl and does not exchange.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -1379,29 +1379,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-    "question": "A polyene pigment has its absorption maximum at 450 nm, in the blue region of the visible spectrum. A mutant organism makes a version of the pigment with three additional conjugated C=C bonds. How does the original pigment appear, and how does the absorption of the new pigment compare?",
+    "question": "A pigment with a long conjugated system absorbs strongly at 450 nm (blue) and at 650 nm (red), and absorbs little in between. A mutant organism makes a version of the pigment with a shorter conjugated system, and both absorption maxima move by about 150 nm. How do the original pigment and the mutant pigment appear in white light?",
     "options": [
-      "Original appears blue; the new pigment absorbs at a longer wavelength",
-      "Original appears yellow-orange; the new pigment absorbs at a shorter wavelength",
-      "Original appears yellow-orange; the new pigment absorbs at a longer wavelength",
-      "Original appears blue; the new pigment absorbs at a shorter wavelength"
+      "Original appears green; mutant appears blue",
+      "Original appears purple; mutant appears orange",
+      "Original appears green; mutant appears red",
+      "Original appears purple; mutant appears blue-green"
     ],
     "correctAnswer": 2,
-    "explanation": "A compound shows the complement of the color it absorbs, so a blue absorber looks yellow-orange. Longer conjugation narrows the HOMO–LUMO gap, so the new pigment absorbs lower-energy, longer-wavelength light. Confusing absorbed color with observed color gives the answers that call the original pigment blue.",
-    "difficulty": "medium"
+    "explanation": "A pigment shows the light it does not absorb, so removing blue and red leaves green. Shorter conjugation widens the energy gap and moves both bands to shorter wavelengths, 300 nm (ultraviolet, invisible) and 500 nm (blue-green), and a compound that absorbs blue-green appears red. Moving the bands the wrong way puts one at 600 nm (orange) and gives blue; naming the absorbed colors instead of the transmitted ones gives the purple answers.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-    "question": "An acid chloride with a C=O stretch at 1800 cm⁻¹ is treated with excess dimethylamine. The purified product shows its C=O stretch at 1650 cm⁻¹. Which explanation best accounts for the lower frequency in the product?",
+    "question": "The C=O stretch of ethyl acetate, CH₃COOCH₂CH₃, appears at 1740 cm⁻¹, while that of phenyl acetate, CH₃COOC₆H₅, appears at 1765 cm⁻¹. In phenyl acetate the ring is bonded to the ester oxygen, not to the carbonyl carbon. Which explanation best accounts for the higher C=O frequency of phenyl acetate?",
     "options": [
-      "Nitrogen is heavier than chlorine, which raises the reduced mass of C=O",
-      "Hydrogen bonding between N–H and C=O groups weakens the carbonyl bond",
-      "Nitrogen withdraws electrons inductively, which stiffens the C=O bond",
-      "Nitrogen lone-pair donation gives the C=O bond more single-bond character"
+      "The phenyl ring is conjugated with the C=O, which gains single-bond character",
+      "The phenyl group is heavier than ethyl, which raises the reduced mass of C=O",
+      "The ring donates electrons to the ester oxygen, which then donates more to C=O",
+      "The ring shares the ester oxygen lone pair, which then donates less to C=O"
     ],
     "correctAnswer": 3,
-    "explanation": "The product is an amide, in which the nitrogen lone pair delocalizes into the carbonyl. This lowers the C=O bond order, weakens the bond, and lowers the stretching frequency; chlorine donates poorly and withdraws inductively, which keeps the acid chloride high. Hydrogen bonding cannot be the cause, since an N,N-dimethyl amide has no N–H bond.",
-    "difficulty": "medium"
+    "explanation": "Donation of the ester oxygen lone pair into the carbonyl gives C=O some single-bond character and lowers its frequency. In phenyl acetate the same lone pair is also delocalized into the ring, so less of it reaches the carbonyl, the C=O bond is stiffer, and the frequency rises. Each of the other choices would lower the frequency, and the conjugation answer also puts the ring on the wrong atom.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -1522,29 +1522,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-lab-separations-mcat",
-    "question": "A crude solid contains product P and a small amount of impurity Q. Solubilities in g per 100 mL are shown.\n\n| Solvent | P at 25 °C | P at boiling | Q at 25 °C | Q at boiling |\n|---|---|---|---|---|\n| Water | 0.3 | 0.5 | 12 | 30 |\n| Ethanol | 0.4 | 18 | 10 | 40 |\n| Acetone | 20 | 45 | 0.2 | 0.4 |\n| Hexane | 0.2 | 15 | 0.1 | 14 |\n\nWhich solvent is best for purifying P by recrystallization?",
+    "question": "A crude solid holds 9.0 g of product P and 1.0 g of impurity Q. Solubilities are in g per 100 mL.\n\n| Solvent | P at 25 °C | P at boiling | Q at 25 °C | Q at boiling |\n|---|---|---|---|---|\n| Ethanol | 0.4 | 18 | 10 | 40 |\n| Acetone | 20 | 45 | 0.2 | 0.4 |\n| Hexane | 0.2 | 15 | 0.1 | 14 |\n\nThe solid is dissolved in the minimum boiling solvent needed to dissolve all of P, then cooled to 25 °C. Which solvent gives the most pure crystalline P, and how much?",
     "options": [
-      "Water",
-      "Ethanol",
-      "Acetone",
-      "Hexane"
+      "Hexane; about 8.9 g",
+      "Ethanol; about 9.0 g",
+      "Ethanol; about 8.8 g",
+      "Acetone; about 5.0 g"
     ],
-    "correctAnswer": 1,
-    "explanation": "A good recrystallization solvent dissolves the product well when hot and poorly when cold, while the impurity stays dissolved in the cold solvent. Ethanol does this: P crystallizes on cooling and Q stays in solution. Hexane also has a large hot-to-cold difference for P, but Q would crystallize along with it.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "Dissolving 9.0 g of P in boiling ethanol takes 50 mL; at 25 °C that volume holds 0.2 g of P, so 8.8 g crystallizes, while all 1.0 g of Q stays dissolved (50 mL can hold 5 g). Hexane would return slightly more P, but 60 mL of cold hexane holds only 0.06 g of Q, so most of the impurity crystallizes with the product. Acetone keeps 4 g of P in solution. Forgetting the P left in the cold solvent gives 9.0 g.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-lab-separations-mcat",
-    "question": "A compound has a partition coefficient of 4 between ether and water (concentration in ether divided by concentration in water). A 100 mL aqueous solution holds 9.0 g of the compound. It is extracted twice, each time with 50 mL of fresh ether. About how much of the compound remains in the water?",
+    "question": "A weak acid HA (pKa 4.0) has a partition coefficient of 22 between ether and water for its neutral form (concentration of HA in ether divided by concentration of HA in water); the anion A⁻ does not enter ether. A 100 mL aqueous solution buffered at pH 5.0 holds 9.0 g of the acid in all its forms. It is extracted once with 100 mL of ether. About how much of the acid remains in the water?",
     "options": [
-      "1.8 g",
+      "0.4 g",
       "3.0 g",
-      "0.36 g",
-      "1.0 g"
+      "8.2 g",
+      "4.5 g"
     ],
-    "correctAnswer": 3,
-    "explanation": "With half the volume of ether, the amount in ether is $4 \\times \\dfrac{50}{100} = 2$ times the amount in water, so one third stays in the water after each extraction. Two extractions leave $9.0 \\times \\dfrac{1}{3} \\times \\dfrac{1}{3} = 1.0\\ \\text{g}$. Treating the two portions as one 100 mL extraction leaves one fifth, or 1.8 g, which understates the benefit of repeated small extractions.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "At pH 5.0, one unit above the pKa, the water layer holds A⁻ and HA in a 10:1 ratio, so only 1/11 of the acid in water is extractable HA. With equal volumes, the ether holds 22 × 1/11 = 2 times as much as the water, so one third of the total, 3.0 g, stays in the water. Ignoring ionization gives 9.0/23, about 0.4 g; treating the ionized 10/11 as fixed and unextractable gives about 8.2 g, which ignores that the buffer keeps converting A⁻ to HA as HA is removed.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-lab-separations-mcat",
@@ -1626,16 +1626,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-research-methods-biostats-mcat",
-    "question": "A study measures systolic blood pressure in a random sample of 100 adults and finds a mean of 130 mmHg with a standard deviation of 20 mmHg. A reviewer asks for the approximate 95% confidence interval for the population mean. Which range should be reported?",
+    "question": "A study measures systolic blood pressure in a random sample of 100 adults and finds a mean of 130 mmHg with a standard deviation of 20 mmHg. A reviewer asks that the 95% confidence interval for the population mean be narrowed to about 129 to 131 mmHg. Assuming the standard deviation stays the same, how many additional adults must be sampled?",
     "options": [
-      "128 to 132 mmHg",
-      "110 to 150 mmHg",
-      "90 to 170 mmHg",
-      "126 to 134 mmHg"
+      "300",
+      "400",
+      "1,500",
+      "1,600"
     ],
-    "correctAnswer": 3,
-    "explanation": "The standard error of the mean is $\\dfrac{20}{\\sqrt{100}} = 2\\ \\text{mmHg}$, and a 95% interval spans about two standard errors on each side: 130 ± 4. The range 90 to 170 uses two standard deviations, which describes where about 95% of individual values fall, not the uncertainty in the mean.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "A 95% interval is about two standard errors on each side, so a margin of 1 mmHg needs a standard error of 0.5 mmHg. Since the standard error is $\\dfrac{20}{\\sqrt{n}}$, $\\sqrt{n} = 40$ and $n = 1{,}600$, which is 1,500 more than the 100 already sampled. The interval is now 130 ± 4, and the tempting error is to cut the margin by a factor of 4 with 4 times the sample (400); precision improves only with the square root of n.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-research-methods-biostats-mcat",
@@ -1704,16 +1704,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-kinematics-mcat",
-    "question": "A small sample vial is dropped from rest down a tall evacuated tower. Sensors show that it covers the final $35\\ \\text{m}$ of its fall during the last $1\\ \\text{s}$ before reaching the bottom. Taking $g = 10\\ \\text{m/s}^2$, from what height above the bottom was the vial released?",
+    "question": "A small sample vial is dropped from rest down a tall evacuated tower. Sensors show that it covers the final $35\\ \\text{m}$ of its fall during the last $1\\ \\text{s}$ before reaching the bottom. Taking $g = 10\\ \\text{m/s}^2$, how fast was the vial moving as it passed the point halfway down the tower?",
     "options": [
-      "$45\\ \\text{m}$",
-      "$61\\ \\text{m}$",
-      "$80\\ \\text{m}$",
-      "$125\\ \\text{m}$"
+      "$20\\ \\text{m/s}$",
+      "$30\\ \\text{m/s}$",
+      "$28\\ \\text{m/s}$",
+      "$35\\ \\text{m/s}$"
     ],
     "correctAnswer": 2,
-    "explanation": "The distance covered in the last second is $5t^2 - 5(t-1)^2 = 10t - 5$, and setting this equal to 35 gives a total fall time of $4\\ \\text{s}$, so the height is $5(4)^2 = 80\\ \\text{m}$. The $61\\ \\text{m}$ choice treats $35\\ \\text{m/s}$ as the impact speed and uses $v^2 = 2gh$, but 35 m/s is only the average speed over the last second.",
-    "difficulty": "medium"
+    "explanation": "An average speed of $35\\ \\text{m/s}$ over the last second means the vial was moving at $35\\ \\text{m/s}$ at $3.5\\ \\text{s}$, so the fall lasts $4\\ \\text{s}$ and the tower is $80\\ \\text{m}$ tall. After falling $40\\ \\text{m}$, $v = \\sqrt{2(10)(40)} \\approx 28\\ \\text{m/s}$. The tempting $20\\ \\text{m/s}$ is half the final speed, which is the speed at half the time, not at half the height.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -1730,16 +1730,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-kinematics-mcat",
-    "question": "A car moving at a constant $20\\ \\text{m/s}$ passes a parked motorcycle officer. At that instant the officer starts from rest and accelerates at a constant $4\\ \\text{m/s}^2$ in the same direction. What is the greatest distance by which the car leads the officer before being overtaken?",
+    "question": "A car moving at a constant $20\\ \\text{m/s}$ passes a parked motorcycle officer. The officer starts from rest $1.0\\ \\text{s}$ later, accelerates at a constant $5\\ \\text{m/s}^2$ in the same direction until reaching a top speed of $30\\ \\text{m/s}$, and then holds that speed. How far from the officer's starting point does the officer draw level with the car?",
     "options": [
-      "$25\\ \\text{m}$",
-      "$50\\ \\text{m}$",
-      "$100\\ \\text{m}$",
-      "$200\\ \\text{m}$"
+      "$160\\ \\text{m}$",
+      "$180\\ \\text{m}$",
+      "$200\\ \\text{m}$",
+      "$240\\ \\text{m}$"
     ],
-    "correctAnswer": 1,
-    "explanation": "The gap grows as long as the car is faster, so it peaks when the officer reaches $20\\ \\text{m/s}$ at $t = 5\\ \\text{s}$. By then the car has gone $100\\ \\text{m}$ and the officer $\\dfrac{1}{2}(4)(5)^2 = 50\\ \\text{m}$, a lead of $50\\ \\text{m}$. The $200\\ \\text{m}$ choice is where the officer catches the car at $t = 10\\ \\text{s}$, when the gap is zero.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The officer needs $6\\ \\text{s}$ and $90\\ \\text{m}$ to reach $30\\ \\text{m/s}$, by which time the car, moving for $7\\ \\text{s}$, is at $140\\ \\text{m}$. The $50\\ \\text{m}$ gap closes at $10\\ \\text{m/s}$ in $5\\ \\text{s}$, so they meet $12\\ \\text{s}$ after the car passed, at $240\\ \\text{m}$. Setting $\\dfrac{1}{2}at^2 = vt$ ignores both the delay and the speed cap and gives $160\\ \\text{m}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -1821,16 +1821,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-kinematics-mcat",
-    "question": "A sprinter starts from rest and accelerates uniformly over the first $20\\ \\text{m}$ of a $100\\ \\text{m}$ race, covering that distance in $4.0\\ \\text{s}$. She then holds the speed she has reached for the rest of the race. What is her total time for the $100\\ \\text{m}$?",
+    "question": "A pacing robot moves at constant speed along a $100\\ \\text{m}$ track. At the instant it crosses the start line, a sprinter starts from rest beside it, accelerates uniformly for $5.0\\ \\text{s}$, and then holds the speed she has reached. Both cross the finish line together, $12.5\\ \\text{s}$ after the start. What is the greatest distance by which the robot leads the sprinter during the race?",
     "options": [
-      "$8\\ \\text{s}$",
-      "$12\\ \\text{s}$",
-      "$10\\ \\text{s}$",
-      "$20\\ \\text{s}$"
+      "$15\\ \\text{m}$",
+      "$20\\ \\text{m}$",
+      "$25\\ \\text{m}$",
+      "$16\\ \\text{m}$"
     ],
-    "correctAnswer": 1,
-    "explanation": "During uniform acceleration from rest the average speed is $\\dfrac{20}{4} = 5\\ \\text{m/s}$, so the final speed is twice that, $10\\ \\text{m/s}$. The remaining $80\\ \\text{m}$ takes $8\\ \\text{s}$, for a total of $12\\ \\text{s}$. The $20\\ \\text{s}$ choice wrongly uses the $5\\ \\text{m/s}$ average of the first phase as the speed for the last $80\\ \\text{m}$.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The robot moves at $8\\ \\text{m/s}$. If the sprinter's top speed is $v$, then $\\dfrac{1}{2}v(5) + v(7.5) = 100$, so $v = 10\\ \\text{m/s}$ and $a = 2\\ \\text{m/s}^2$. The lead is greatest when her speed equals the robot's, at $t = 4\\ \\text{s}$: $32 - 16 = 16\\ \\text{m}$. Evaluating the gap at the end of her acceleration, $40 - 25 = 15\\ \\text{m}$, misses that she is already closing by then.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
@@ -1847,16 +1847,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-    "question": "A $5\\ \\text{kg}$ crate is pushed up a ramp inclined at $37^\\circ$ ($\\sin 37^\\circ = 0.6$, $\\cos 37^\\circ = 0.8$) by a force parallel to the ramp. The coefficient of kinetic friction is 0.5 and $g = 10\\ \\text{m/s}^2$. What applied force keeps the crate moving up the ramp at constant speed?",
+    "question": "A $5\\ \\text{kg}$ crate is pushed up a ramp inclined at $37^\\circ$ ($\\sin 37^\\circ = 0.6$, $\\cos 37^\\circ = 0.8$) by a force that is directed horizontally, not parallel to the ramp. The coefficient of kinetic friction between crate and ramp is 0.5 and $g = 10\\ \\text{m/s}^2$. What magnitude of this horizontal force keeps the crate moving up the ramp at constant speed?",
     "options": [
       "$50\\ \\text{N}$",
-      "$10\\ \\text{N}$",
-      "$30\\ \\text{N}$",
-      "$55\\ \\text{N}$"
+      "$63\\ \\text{N}$",
+      "$100\\ \\text{N}$",
+      "$80\\ \\text{N}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "At constant speed the push balances the downslope weight component, $50(0.6) = 30\\ \\text{N}$, plus friction, $0.5(50)(0.8) = 20\\ \\text{N}$, both of which point down the ramp, giving $50\\ \\text{N}$. The $55\\ \\text{N}$ choice computes friction from the full weight, $0.5(50) = 25\\ \\text{N}$, instead of from the normal force.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "A horizontal push has a component $0.8F$ up the ramp and a component $0.6F$ into the ramp, which raises the normal force to $40 + 0.6F$. Balance along the ramp: $0.8F = 30 + 0.5(40 + 0.6F)$, so $0.5F = 50$ and $F = 100\\ \\text{N}$. Dividing the $50\\ \\text{N}$ needed for a parallel push by $\\cos 37^\\circ$ gives $63\\ \\text{N}$ and misses the extra friction the push itself creates.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
@@ -1938,16 +1938,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-    "question": "A $2\\ \\text{kg}$ block on a frictionless $30^\\circ$ incline is connected by a light string over an ideal pulley at the top of the incline to a second $2\\ \\text{kg}$ block hanging freely. The blocks are released from rest. Taking $g = 10\\ \\text{m/s}^2$, what is the tension in the string while they move?",
+    "question": "A $2\\ \\text{kg}$ block on a frictionless $30^\\circ$ incline is connected by a light string to a second $2\\ \\text{kg}$ block hanging freely. The string runs parallel to the incline, passes over an ideal pulley at the top, and then hangs vertically. The blocks are released from rest. Taking $g = 10\\ \\text{m/s}^2$, what is the magnitude of the total force the string exerts on the pulley while they move?",
     "options": [
-      "$5\\ \\text{N}$",
-      "$10\\ \\text{N}$",
       "$15\\ \\text{N}$",
-      "$20\\ \\text{N}$"
+      "$26\\ \\text{N}$",
+      "$30\\ \\text{N}$",
+      "$35\\ \\text{N}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "The net driving force is $20 - 20\\sin 30^\\circ = 10\\ \\text{N}$ on a total of $4\\ \\text{kg}$, so $a = 2.5\\ \\text{m/s}^2$. For the hanging block, $20 - T = 2(2.5)$, giving $T = 15\\ \\text{N}$. The $20\\ \\text{N}$ choice sets tension equal to the hanging weight, which is true only when the block is not accelerating.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The system accelerates at $\\dfrac{20 - 10}{4} = 2.5\\ \\text{m/s}^2$, so the tension is $20 - 2(2.5) = 15\\ \\text{N}$. The two string segments pull on the pulley along directions $60^\\circ$ apart, so the resultant is $2(15)\\cos 30^\\circ \\approx 26\\ \\text{N}$. Adding the tensions as if they were parallel gives $30\\ \\text{N}$, and using the hanging weight as the tension gives about $35\\ \\text{N}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
@@ -1977,29 +1977,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-    "question": "A cyclist riding on level ground at a steady $10\\ \\text{m/s}$ must supply $200\\ \\text{W}$ of mechanical power, essentially all of it to overcome air drag. If the drag force is proportional to the square of the speed, what power must the cyclist supply to ride at a steady $20\\ \\text{m/s}$?",
+    "question": "A cyclist and bicycle have a combined mass of $80\\ \\text{kg}$. Riding on level ground at a steady $10\\ \\text{m/s}$, the cyclist must supply $200\\ \\text{W}$, essentially all of it to overcome air drag, which is proportional to the square of the speed. Taking $g = 10\\ \\text{m/s}^2$, what power must the cyclist supply to ride at a steady $5\\ \\text{m/s}$ up a hill that rises $1\\ \\text{m}$ for every $20\\ \\text{m}$ of road?",
     "options": [
-      "$400\\ \\text{W}$",
-      "$800\\ \\text{W}$",
-      "$1600\\ \\text{W}$",
-      "$3200\\ \\text{W}$"
+      "$25\\ \\text{W}$",
+      "$200\\ \\text{W}$",
+      "$300\\ \\text{W}$",
+      "$225\\ \\text{W}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "Power is force times speed. Doubling the speed quadruples the drag force and also doubles the speed at which it is overcome, so power rises by a factor of 8 to $1600\\ \\text{W}$. The $800\\ \\text{W}$ choice accounts for the fourfold force but forgets the extra factor of speed in $P = Fv$.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The drag force at $10\\ \\text{m/s}$ is $\\dfrac{200}{10} = 20\\ \\text{N}$, so at half the speed it is $5\\ \\text{N}$ and costs $25\\ \\text{W}$. The slope adds a force of $800 \\times \\dfrac{1}{20} = 40\\ \\text{N}$, which costs $200\\ \\text{W}$ at $5\\ \\text{m/s}$, for a total of $225\\ \\text{W}$. Halving the drag power to $100\\ \\text{W}$ treats power as proportional to speed, when it scales with the cube.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-    "question": "A block sliding at speed $v_0$ on a frictionless horizontal surface runs into a light horizontal spring and compresses it until the block momentarily stops at maximum compression $x_{max}$. What is the block's speed at the instant the spring is compressed by $\\dfrac{1}{2}x_{max}$?",
+    "question": "A $1\\ \\text{kg}$ block is released from rest $0.40\\ \\text{m}$ above the top of a light vertical spring of force constant $100\\ \\text{N/m}$. The block lands on the spring and compresses it. Ignoring air resistance and taking $g = 10\\ \\text{m/s}^2$, what is the greatest speed the block reaches during its motion?",
     "options": [
-      "$0.50v_0$",
-      "$0.71v_0$",
-      "$0.75v_0$",
-      "$0.87v_0$"
+      "$2.6\\ \\text{m/s}$",
+      "$2.8\\ \\text{m/s}$",
+      "$3.0\\ \\text{m/s}$",
+      "$3.2\\ \\text{m/s}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "Spring energy goes as $x^2$, so at half the maximum compression the spring holds $\\dfrac{1}{4}$ of the initial kinetic energy and the block keeps $\\dfrac{3}{4}$. Speed is then $\\sqrt{0.75}\\,v_0 \\approx 0.87v_0$. The $0.50v_0$ choice assumes speed falls linearly with compression, and $0.75v_0$ forgets the square root.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "The block keeps speeding up after touching the spring until the spring force equals its weight, at a compression of $\\dfrac{mg}{k} = 0.10\\ \\text{m}$. Energy from release to that point: $\\dfrac{1}{2}(1)v^2 = (1)(10)(0.50) - \\dfrac{1}{2}(100)(0.10)^2 = 4.5\\ \\text{J}$, so $v = 3.0\\ \\text{m/s}$. The speed at first contact, $\\sqrt{2(10)(0.40)} \\approx 2.8\\ \\text{m/s}$, is not the maximum.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
@@ -2016,16 +2016,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-    "question": "A $3\\ \\text{kg}$ cart starts from rest on a frictionless track. A horizontal force on it rises linearly from zero to $30\\ \\text{N}$ over the first $2\\ \\text{m}$ of travel, then stays constant at $30\\ \\text{N}$ for the next $4\\ \\text{m}$. What is the cart's speed after it has traveled the full $6\\ \\text{m}$?",
+    "question": "A $3\\ \\text{kg}$ cart starts from rest on a frictionless level track. A horizontal force on it rises linearly from zero to $30\\ \\text{N}$ over the first $2\\ \\text{m}$ of travel, then stays constant at $30\\ \\text{N}$ for the next $4\\ \\text{m}$. How far from its starting point is the cart when it reaches half of the speed it will have at the $6\\ \\text{m}$ mark?",
     "options": [
-      "$4.5\\ \\text{m/s}$",
-      "$10\\ \\text{m/s}$",
-      "$8.9\\ \\text{m/s}$",
-      "$11\\ \\text{m/s}$"
+      "$1.5\\ \\text{m}$",
+      "$2.25\\ \\text{m}$",
+      "$3.0\\ \\text{m}$",
+      "$3.5\\ \\text{m}$"
     ],
     "correctAnswer": 1,
-    "explanation": "Work is the area under the force versus position graph: $\\dfrac{1}{2}(30)(2) + 30(4) = 150\\ \\text{J}$. Setting $\\dfrac{1}{2}(3)v^2 = 150$ gives $v = 10\\ \\text{m/s}$. The $11\\ \\text{m/s}$ choice treats the force as $30\\ \\text{N}$ over the whole $6\\ \\text{m}$, overcounting the work as $180\\ \\text{J}$.",
-    "difficulty": "medium"
+    "explanation": "The total work is $\\dfrac{1}{2}(30)(2) + 30(4) = 150\\ \\text{J}$, so the final speed is $10\\ \\text{m/s}$. Half that speed means one quarter of the kinetic energy, $37.5\\ \\text{J}$. The rising part of the force supplies $30\\ \\text{J}$, and the remaining $7.5\\ \\text{J}$ takes $0.25\\ \\text{m}$ at $30\\ \\text{N}$. Taking half the work, $75\\ \\text{J}$, gives $3.5\\ \\text{m}$, but that is where the speed is about 71% of the final value.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
@@ -2042,16 +2042,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-    "question": "A hospital lift uses a pulley system in which four rope segments support the movable load. A technician finds that a steady pull of $250\\ \\text{N}$ on the free end raises an $800\\ \\text{N}$ patient sling at constant speed. What is the efficiency of this pulley system?",
+    "question": "A hospital lift uses a pulley system in which four rope segments support a movable pulley block and the load. The bearings are essentially frictionless, but the movable block is heavy. A steady pull of $250\\ \\text{N}$ on the free end raises an $800\\ \\text{N}$ patient sling at constant speed. What is the efficiency of the same system when it raises an $1800\\ \\text{N}$ load at constant speed?",
     "options": [
-      "20%",
-      "31%",
-      "100%",
-      "80%"
+      "90%",
+      "75%",
+      "80%",
+      "100%"
     ],
-    "correctAnswer": 3,
-    "explanation": "With four supporting segments, the rope must be pulled $4h$ to raise the load $h$. Efficiency is work out over work in: $\\dfrac{800h}{250(4h)} = 0.80$. The 31% choice divides the input force by the load, $\\dfrac{250}{800}$, which ignores the different distances the two forces move through.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Four segments at $250\\ \\text{N}$ support $1000\\ \\text{N}$, so the movable block weighs $200\\ \\text{N}$. With an $1800\\ \\text{N}$ load the system lifts $2000\\ \\text{N}$ in total, and the useful fraction of the work is $\\dfrac{1800}{2000} = 90\\%$. The trap is to compute 80% from the first lift and treat efficiency as a fixed property of the machine. Here the wasted work is lifting the block, which is a smaller share of a heavier load.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
@@ -2146,16 +2146,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-    "question": "A $1500\\ \\text{kg}$ car traveling east at $20\\ \\text{m/s}$ and a $1000\\ \\text{kg}$ car traveling north at $40\\ \\text{m/s}$ collide at an icy intersection and lock together. Ignoring friction with the road, what is the speed of the wreckage immediately after the collision?",
+    "question": "A $1500\\ \\text{kg}$ car traveling east and a $1000\\ \\text{kg}$ car traveling north collide at an intersection and lock together. The wreckage slides $40\\ \\text{m}$ in a straight line directed $53^\\circ$ north of east ($\\sin 53^\\circ = 0.8$, $\\cos 53^\\circ = 0.6$) before stopping. The coefficient of kinetic friction with the road is 0.5 and $g = 10\\ \\text{m/s}^2$. How fast was the northbound car moving just before the collision?",
     "options": [
-      "$12\\ \\text{m/s}$",
+      "$16\\ \\text{m/s}$",
       "$20\\ \\text{m/s}$",
-      "$28\\ \\text{m/s}$",
-      "$30\\ \\text{m/s}$"
+      "$40\\ \\text{m/s}$",
+      "$50\\ \\text{m/s}$"
     ],
-    "correctAnswer": 1,
-    "explanation": "The momenta are $30\\,000\\ \\text{kg}\\cdot\\text{m/s}$ east and $40\\,000\\ \\text{kg}\\cdot\\text{m/s}$ north, which combine as a 3-4-5 triangle to $50\\,000\\ \\text{kg}\\cdot\\text{m/s}$. Dividing by $2500\\ \\text{kg}$ gives $20\\ \\text{m/s}$. The $28\\ \\text{m/s}$ choice adds the two momenta as scalars to get $70\\,000$, ignoring that they are perpendicular.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "The wreckage decelerates at $\\mu g = 5\\ \\text{m/s}^2$, so its initial speed is $\\sqrt{2(5)(40)} = 20\\ \\text{m/s}$ and its momentum is $(2500)(20) = 50\\,000\\ \\text{kg·m/s}$. The northward part, $0.8 \\times 50\\,000 = 40\\,000\\ \\text{kg·m/s}$, was carried entirely by the $1000\\ \\text{kg}$ car, giving $40\\ \\text{m/s}$. Taking the north component of the wreckage velocity, $16\\ \\text{m/s}$, forgets that the mass changes in the collision.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
@@ -2185,29 +2185,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-    "question": "In a materials test, a launcher fires 50 pellets per second at a rigid steel plate. Each pellet has a mass of $0.02\\ \\text{kg}$, strikes the plate head-on at $30\\ \\text{m/s}$, and rebounds straight back at essentially the same speed. What average force do the pellets exert on the plate?",
+    "question": "A dispenser releases 50 pellets per second from rest $1.8\\ \\text{m}$ above the pan of a balance that has been zeroed with the empty pan in place. Each pellet has a mass of $0.02\\ \\text{kg}$ and comes to rest in the pan without bouncing. Taking $g = 10\\ \\text{m/s}^2$, what force does the balance register at the instant when $10\\ \\text{kg}$ of pellets has collected and more are still arriving?",
     "options": [
-      "$1.2\\ \\text{N}$",
-      "$30\\ \\text{N}$",
-      "$450\\ \\text{N}$",
-      "$60\\ \\text{N}$"
+      "$6\\ \\text{N}$",
+      "$106\\ \\text{N}$",
+      "$100\\ \\text{N}$",
+      "$112\\ \\text{N}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "Each pellet's momentum changes by $0.02(30 - (-30)) = 1.2\\ \\text{kg}\\cdot\\text{m/s}$, and 50 pellets per second give a rate of momentum change of $60\\ \\text{N}$. The $30\\ \\text{N}$ choice uses a velocity change of only $30\\ \\text{m/s}$, which would apply if the pellets stopped at the plate instead of rebounding.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Pellets arrive at $\\sqrt{2(10)(1.8)} = 6\\ \\text{m/s}$ at a rate of $1\\ \\text{kg/s}$, so stopping them requires a steady force of $(1)(6) = 6\\ \\text{N}$. This adds to the $100\\ \\text{N}$ weight of the pellets already at rest, giving $106\\ \\text{N}$. Reading only the weight ignores the momentum the pan must absorb each second, and $112\\ \\text{N}$ would apply if the pellets rebounded at full speed.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-    "question": "A $2\\ \\text{kg}$ glider moving right at $6\\ \\text{m/s}$ on an air track strikes a stationary $4\\ \\text{kg}$ glider. After the collision the $2\\ \\text{kg}$ glider moves left at $2\\ \\text{m/s}$. What is the speed of the $4\\ \\text{kg}$ glider after the collision, and what type of collision occurred?",
+    "question": "A $2\\ \\text{kg}$ glider moving right at $6\\ \\text{m/s}$ on an air track strikes a stationary $4\\ \\text{kg}$ glider. Four students each report a different velocity for the $2\\ \\text{kg}$ glider just after the collision. Which reported velocity could be correct only if energy stored in the gliders, as in a compressed spring bumper, were released during the collision?",
     "options": [
-      "$4\\ \\text{m/s}$; inelastic",
-      "$4\\ \\text{m/s}$; elastic",
-      "$2\\ \\text{m/s}$; elastic",
-      "$2\\ \\text{m/s}$; inelastic"
+      "$4\\ \\text{m/s}$ to the left",
+      "$2\\ \\text{m/s}$ to the left",
+      "$0\\ \\text{m/s}$ (at rest)",
+      "$2\\ \\text{m/s}$ to the right"
     ],
-    "correctAnswer": 1,
-    "explanation": "Momentum conservation gives $12 = 2(-2) + 4v$, so $v = 4\\ \\text{m/s}$. Kinetic energy is $36\\ \\text{J}$ before and $4 + 32 = 36\\ \\text{J}$ after, so the collision is elastic. The $2\\ \\text{m/s}$ choices drop the negative sign on the rebounding glider's momentum, using $12 = 4 + 4v$.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Momentum fixes the $4\\ \\text{kg}$ glider's velocity in each case. A rebound at $4\\ \\text{m/s}$ requires the other glider to move at $5\\ \\text{m/s}$, for a total of $16 + 50 = 66\\ \\text{J}$, more than the initial $36\\ \\text{J}$. A rebound at $2\\ \\text{m/s}$ gives exactly $36\\ \\text{J}$ (elastic), and the other two give less. The error is to check only momentum, which every one of the four reports can satisfy.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
@@ -2224,16 +2224,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
-    "question": "A metal sample weighs $30\\ \\text{N}$ in air. When fully submerged in water (density $1000\\ \\text{kg/m}^3$) it has an apparent weight of $20\\ \\text{N}$, and when fully submerged in an unknown liquid it has an apparent weight of $22\\ \\text{N}$. What is the density of the unknown liquid?",
+    "question": "A metal sample weighs $30\\ \\text{N}$ in air and has an apparent weight of $20\\ \\text{N}$ when fully submerged in water (density $1000\\ \\text{kg/m}^3$). A beaker of oil (density $800\\ \\text{kg/m}^3$) sits on a scale that reads $50\\ \\text{N}$. The sample, hanging from a thread, is lowered into the oil until it is fully submerged without touching the beaker. What does the scale read now?",
     "options": [
-      "$730\\ \\text{kg/m}^3$",
-      "$1250\\ \\text{kg/m}^3$",
-      "$800\\ \\text{kg/m}^3$",
-      "$3000\\ \\text{kg/m}^3$"
+      "$50\\ \\text{N}$",
+      "$60\\ \\text{N}$",
+      "$80\\ \\text{N}$",
+      "$58\\ \\text{N}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "The buoyant force is $10\\ \\text{N}$ in water and $8\\ \\text{N}$ in the liquid. For the same displaced volume, buoyant force is proportional to fluid density, so the liquid's density is $0.8(1000) = 800\\ \\text{kg/m}^3$. The $3000\\ \\text{kg/m}^3$ choice is the density of the metal itself, found from $\\dfrac{30}{10}$.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The buoyant force in water is $10\\ \\text{N}$, so in oil of 0.8 times the density it is $8\\ \\text{N}$. The oil pushes up on the sample with $8\\ \\text{N}$, so the sample pushes down on the oil with $8\\ \\text{N}$, and the scale reads $58\\ \\text{N}$. Reasoning that the thread carries the sample, so nothing changes, ignores this reaction force. Adding the full $30\\ \\text{N}$ would be right only if the sample rested on the bottom.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -2289,16 +2289,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
-    "question": "Blood moves at $40\\ \\text{cm/s}$ through an artery of radius $4\\ \\text{mm}$. The artery divides into 32 identical smaller vessels, each of radius $1\\ \\text{mm}$. Treating blood as incompressible, what is the average flow speed in each of the smaller vessels?",
+    "question": "Blood moves at $40\\ \\text{cm/s}$ through an artery of radius $4\\ \\text{mm}$. The artery divides into 32 identical smaller vessels, each of radius $1\\ \\text{mm}$. Assuming steady laminar flow of an incompressible fluid of constant viscosity, the pressure drop per unit length along each smaller vessel is what multiple of the pressure drop per unit length along the artery?",
     "options": [
-      "$20\\ \\text{cm/s}$",
-      "$1.25\\ \\text{cm/s}$",
-      "$80\\ \\text{cm/s}$",
-      "$640\\ \\text{cm/s}$"
+      "0.5",
+      "16",
+      "256",
+      "8"
     ],
-    "correctAnswer": 0,
-    "explanation": "Area scales as $r^2$, so the artery's area is 16 units and the branches total $32(1) = 32$ units. Continuity gives $40(16) = v(32)$, so $v = 20\\ \\text{cm/s}$. The $640\\ \\text{cm/s}$ choice compares the artery with a single narrow branch and ignores that the flow is shared among 32 of them.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Each small vessel carries $\\dfrac{1}{32}$ of the flow, and for laminar flow the pressure drop per unit length is proportional to $\\dfrac{Q}{r^4}$. The radius factor is $4^4 = 256$, so the ratio is $\\dfrac{256}{32} = 8$. Using 256 alone forgets that the flow is shared among 32 vessels, and 0.5 is only the ratio of flow speeds from continuity.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -2458,16 +2458,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
-    "question": "Soft tissue attenuates ultrasound by about $1\\ \\text{dB}$ per centimeter of path for each megahertz of frequency. A $5\\ \\text{MHz}$ pulse travels to a reflector $4\\ \\text{cm}$ deep and back to the probe. Ignoring losses at the reflection itself, the returning intensity is what fraction of the emitted intensity?",
+    "question": "Soft tissue attenuates ultrasound by about $1\\ \\text{dB}$ per centimeter of path for each megahertz of frequency. A $5\\ \\text{MHz}$ probe can detect an echo only if its intensity is at least $10^{-8}$ of the emitted intensity. A certain tissue boundary reflects 1% of the intensity that reaches it. What is the greatest depth at which this boundary can be detected?",
     "options": [
-      "$10^{-2}$",
-      "$10^{-4}$",
-      "$10^{-8}$",
-      "$10^{-40}$"
+      "$8\\ \\text{cm}$",
+      "$6\\ \\text{cm}$",
+      "$12\\ \\text{cm}$",
+      "$16\\ \\text{cm}$"
     ],
     "correctAnswer": 1,
-    "explanation": "The round-trip path is $8\\ \\text{cm}$, so the loss is $1 \\times 5 \\times 8 = 40\\ \\text{dB}$. Each $10\\ \\text{dB}$ is a factor of 10 in intensity, so the intensity falls by $10^{4}$. The $10^{-2}$ choice counts only the one-way $4\\ \\text{cm}$ path, a loss of $20\\ \\text{dB}$.",
-    "difficulty": "medium"
+    "explanation": "A factor of $10^{-8}$ is a loss of $80\\ \\text{dB}$, and reflecting 1% costs $20\\ \\text{dB}$, leaving $60\\ \\text{dB}$ for attenuation. At $5\\ \\text{dB/cm}$ that allows $12\\ \\text{cm}$ of path, which is a depth of $6\\ \\text{cm}$ because the pulse travels down and back. Reporting $12\\ \\text{cm}$ forgets the return trip, and $8\\ \\text{cm}$ ignores the reflection loss.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -2484,29 +2484,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
-    "question": "A parallel-plate capacitor used to model a patch of cell membrane is charged by a battery and then disconnected, so it is electrically isolated. A slab with dielectric constant 4 is then slid in to fill the gap completely. Compared with their values just before the slab was inserted, what happens to the voltage across the plates and to the stored energy?",
+    "question": "Two identical air-filled parallel-plate capacitors are wired in parallel with each other and charged by a battery to voltage $V$, so each holds charge $Q_0$. The battery is then removed, leaving the two capacitors connected to each other but otherwise isolated. A slab of dielectric constant 3 is slid in to fill one capacitor completely. What are the final voltage across the pair and the final charge on the slab-filled capacitor?",
     "options": [
-      "Voltage is unchanged; energy rises to 4 times",
-      "Voltage falls to 1/4; energy falls to 1/16",
-      "Voltage falls to 1/4; energy falls to 1/4",
-      "Voltage falls to 1/4; energy is unchanged"
+      "$\\dfrac{V}{2}$ and $\\dfrac{3Q_0}{2}$",
+      "$\\dfrac{V}{3}$ and $Q_0$",
+      "$\\dfrac{V}{2}$ and $Q_0$",
+      "$V$ and $3Q_0$"
     ],
-    "correctAnswer": 2,
-    "explanation": "The isolated plates keep a fixed charge $Q$. Capacitance rises 4 times, so $V = \\dfrac{Q}{C}$ falls to 1/4 and $U = \\dfrac{Q^2}{2C}$ also falls to 1/4 (the field does work pulling the slab in). An unchanged voltage with 4 times the energy describes a capacitor that stays connected to its battery, and 1/16 comes from using $\\dfrac{1}{2}CV^2$ with the old capacitance.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The isolated pair keeps a total charge of $2Q_0$ while the total capacitance rises from $2C$ to $C + 3C = 4C$, so the shared voltage is $\\dfrac{2Q_0}{4C} = \\dfrac{V}{2}$. The filled capacitor then holds $3C \\times \\dfrac{V}{2} = \\dfrac{3Q_0}{2}$, because charge flows to it from its partner. The answer $\\dfrac{V}{3}$ with $Q_0$ treats the filled capacitor as if it were isolated on its own, and $V$ with $3Q_0$ assumes the battery is still attached.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
-    "question": "Two point charges are held in place on the x-axis: a charge of $+4q$ at $x = 0$ and a charge of $-q$ at $x = d$. A student wants to place a small test charge at a point on the axis where it will feel no net electric force. At which finite position is the net electric field zero?",
+    "question": "Two point charges are held in place on the x-axis: $+4q$ at $x = 0$ and $-q$ at $x = d$. A small test charge is placed at the one finite point on the axis where it feels no net electric force. Taking the potential to be zero at infinity and $k$ as the Coulomb constant, what is the electric potential at that point?",
     "options": [
-      "$x = 2d$",
-      "$x = \\dfrac{2d}{3}$",
-      "$x = \\dfrac{4d}{5}$",
-      "$x = -d$"
+      "$0$",
+      "$\\dfrac{kq}{d}$",
+      "$\\dfrac{2kq}{d}$",
+      "$\\dfrac{3kq}{d}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "The fields can cancel only outside the pair, on the side of the smaller charge. At $x = 2d$ the fields are $\\dfrac{k(4q)}{(2d)^2} = \\dfrac{kq}{d^2}$ and $\\dfrac{kq}{d^2}$ in opposite directions. At $x = \\dfrac{2d}{3}$ the two magnitudes are also equal, but between opposite charges both fields point the same way, so they add instead of canceling.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The fields cancel only outside the pair on the side of the smaller charge, at $x = 2d$, where $\\dfrac{k(4q)}{(2d)^2} = \\dfrac{kq}{d^2}$. The potential there is the scalar sum $\\dfrac{k(4q)}{2d} - \\dfrac{kq}{d} = \\dfrac{kq}{d}$. Assuming that zero field means zero potential gives $0$, and $\\dfrac{3kq}{d}$ comes from using $x = \\dfrac{2d}{3}$, where the field magnitudes match but the fields add.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
@@ -2536,16 +2536,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
-    "question": "A charged oil droplet hangs motionless between two horizontal plates that stay connected to a battery. The plate separation is then doubled while the droplet remains between the plates. Taking $g = 10\\ \\text{m/s}^2$, what is the droplet's acceleration immediately afterward?",
+    "question": "A charged oil droplet hangs motionless between two horizontal plates that are connected to a battery. With the battery still connected, the plate separation is doubled. The battery is then disconnected, and the plates are moved back to their original separation. The droplet is still between the plates. Taking $g = 10\\ \\text{m/s}^2$, what is the droplet's acceleration after both steps are complete?",
     "options": [
-      "$10\\ \\text{m/s}^2$ downward",
-      "$5\\ \\text{m/s}^2$ upward",
       "$5\\ \\text{m/s}^2$ downward",
-      "$0\\ \\text{m/s}^2$, still at rest"
+      "$0\\ \\text{m/s}^2$, at equilibrium",
+      "$10\\ \\text{m/s}^2$ upward",
+      "$10\\ \\text{m/s}^2$ downward"
     ],
-    "correctAnswer": 2,
-    "explanation": "With the battery connected the voltage is fixed, so $E = \\dfrac{V}{d}$ is halved and the upward electric force drops from $mg$ to $\\dfrac{mg}{2}$. The net force is $\\dfrac{mg}{2}$ downward, giving $5\\ \\text{m/s}^2$ downward. Zero acceleration would be right only for isolated plates, where the charge and therefore the field stay constant.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "With the battery attached the voltage is fixed, so doubling the gap halves the field $E = \\dfrac{V}{d}$ and the plate charge. Once the battery is removed the charge is fixed, and the field between the plates depends only on the charge per area, so it stays at half its original value when the plates move back. The electric force is $\\dfrac{mg}{2}$ upward, leaving a net $\\dfrac{mg}{2}$ downward. Assuming that restoring the gap restores the original field gives zero.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
@@ -2562,16 +2562,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
-    "question": "A proton fired directly at a fixed gold nucleus with speed $v$ comes momentarily to rest at a distance $d$ from the center of the nucleus. An alpha particle (twice the proton's charge, four times its mass) is then fired directly at the same nucleus with the same speed $v$. What is its distance of closest approach?",
+    "question": "A proton fired from far away directly at a fixed gold nucleus with speed $v$ comes momentarily to rest at a distance $d$ from the center of the nucleus. An alpha particle (twice the proton's charge, four times its mass) is then fired from far away directly at the same nucleus with the same speed $v$. What is the alpha particle's speed at the instant it is a distance $d$ from the center of the nucleus?",
     "options": [
-      "$2d$",
-      "$\\dfrac{d}{2}$",
-      "$\\dfrac{d}{4}$",
-      "$d$"
+      "$0$",
+      "$\\dfrac{v}{2}$",
+      "$\\dfrac{v}{\\sqrt{2}}$",
+      "$\\dfrac{\\sqrt{3}\\,v}{2}$"
     ],
-    "correctAnswer": 1,
-    "explanation": "At closest approach all kinetic energy has become potential energy, so $r = \\dfrac{kqQ}{K}$. The alpha particle has 4 times the kinetic energy (same speed, 4 times the mass) and 2 times the charge, so $r = \\dfrac{2}{4}d = \\dfrac{d}{2}$. The answer $2d$ accounts for the doubled charge but forgets the larger kinetic energy.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "For the proton, the potential energy at $d$ equals its initial kinetic energy $K_0 = \\dfrac{1}{2}mv^2$. The alpha particle starts with $4K_0$ and at distance $d$ has potential energy $2K_0$ because of its double charge, so it keeps $2K_0 = \\dfrac{1}{2}(4m)u^2$, giving $u = \\dfrac{v}{\\sqrt{2}}$. Forgetting the doubled charge leaves $3K_0$ and gives $\\dfrac{\\sqrt{3}\\,v}{2}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
@@ -2588,16 +2588,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
-    "question": "An electron released from rest at point X in a uniform electric field travels in a straight line to point Y, arriving with $30\\ \\text{eV}$ of kinetic energy. No other forces act on it. What is the potential of Y relative to X, and which way does the electric field point?",
+    "question": "Points X, Y and Z lie in that order along a straight line in a uniform electric field, with X and Y $2\\ \\text{cm}$ apart and Y and Z $1\\ \\text{cm}$ apart. An electron released from rest at X travels along the line and reaches Y with $30\\ \\text{eV}$ of kinetic energy. An alpha particle (charge $+2e$) is then launched from X toward Z with $100\\ \\text{eV}$ of kinetic energy. What is its kinetic energy when it reaches Z?",
     "options": [
-      "$+30\\ \\text{V}$; the field points from Y toward X",
-      "$+30\\ \\text{V}$; the field points from X toward Y",
-      "$-30\\ \\text{V}$; the field points from Y toward X",
-      "$-30\\ \\text{V}$; the field points from X toward Y"
+      "$10\\ \\text{eV}$",
+      "$40\\ \\text{eV}$",
+      "$55\\ \\text{eV}$",
+      "$190\\ \\text{eV}$"
     ],
     "correctAnswer": 0,
-    "explanation": "The electron loses $30\\ \\text{eV}$ of potential energy, and since $\\Delta U = q\\Delta V$ with $q = -e$, the potential must rise by $30\\ \\text{V}$: negative charges move spontaneously toward higher potential. The force on an electron is opposite the field, so the field points from Y back toward X. Treating the electron like a positive charge gives the $-30\\ \\text{V}$, X toward Y answer.",
-    "difficulty": "medium"
+    "explanation": "The electron speeds up from X to Y, so the potential rises by $30\\ \\text{V}$ over $2\\ \\text{cm}$, and in a uniform field it rises by $45\\ \\text{V}$ from X to Z. A positive charge moving toward higher potential slows down: the alpha particle loses $(2e)(45\\ \\text{V}) = 90\\ \\text{eV}$ and arrives with $10\\ \\text{eV}$. Stopping at Y gives $40\\ \\text{eV}$, using a charge of $e$ gives $55\\ \\text{eV}$, and treating the alpha particle like the electron gives $190\\ \\text{eV}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrostatics-mcat",
@@ -2640,16 +2640,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
-    "question": "Two $10\\ \\text{k}\\Omega$ resistors are connected in series across an ideal $12\\ \\text{V}$ battery. A student measures the voltage across one of the resistors with a voltmeter whose internal resistance is also $10\\ \\text{k}\\Omega$. What does the voltmeter read while it is connected?",
+    "question": "Two $10\\ \\text{k}\\Omega$ resistors are connected in series across an ideal $12\\ \\text{V}$ battery. A voltmeter connected across either resistor reads $4\\ \\text{V}$. The resistors are then replaced with two $20\\ \\text{k}\\Omega$ resistors, still in series across the same battery. What does the same voltmeter read when it is connected across one of the $20\\ \\text{k}\\Omega$ resistors?",
     "options": [
+      "$2\\ \\text{V}$",
       "$4\\ \\text{V}$",
-      "$6\\ \\text{V}$",
       "$3\\ \\text{V}$",
-      "$8\\ \\text{V}$"
+      "$6\\ \\text{V}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "The meter in parallel with one resistor makes a $5\\ \\text{k}\\Omega$ combination, which is in series with the other $10\\ \\text{k}\\Omega$. The combination takes $\\dfrac{5}{15}$ of $12\\ \\text{V}$, or $4\\ \\text{V}$. The answer $6\\ \\text{V}$ assumes an ideal voltmeter that draws no current.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "A reading of $4\\ \\text{V}$ leaves $8\\ \\text{V}$ on the other resistor, so the meter and its resistor together are $5\\ \\text{k}\\Omega$, which means the meter's own resistance is $10\\ \\text{k}\\Omega$. Across a $20\\ \\text{k}\\Omega$ resistor the combination is $\\dfrac{20}{3}\\ \\text{k}\\Omega$, which takes $\\dfrac{20/3}{20/3 + 20} = \\dfrac{1}{4}$ of $12\\ \\text{V}$, or $3\\ \\text{V}$. Using $5\\ \\text{k}\\Omega$ as the meter resistance gives $2\\ \\text{V}$, and an ideal meter would read $6\\ \\text{V}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
@@ -2692,16 +2692,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
-    "question": "A defibrillator capacitor discharges through a patient's chest, which acts as a resistor. With good electrode contact, the capacitor voltage falls to half its starting value in $7\\ \\text{ms}$. With poor contact, the resistance of the discharge path is doubled. In that case, how long does the voltage take to fall to one quarter of its starting value?",
+    "question": "A defibrillator capacitor discharges through a patient's chest, which acts as a resistor. With good electrode contact, the capacitor voltage falls to half its starting value in $7\\ \\text{ms}$. With poor contact, the resistance of the discharge path is three times as large. In that case, what fraction of the capacitor's initial stored energy is still in the capacitor $42\\ \\text{ms}$ after the discharge begins?",
     "options": [
-      "$7\\ \\text{ms}$",
-      "$14\\ \\text{ms}$",
-      "$56\\ \\text{ms}$",
-      "$28\\ \\text{ms}$"
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{16}$",
+      "$\\dfrac{1}{64}$",
+      "$\\dfrac{1}{4096}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "The halving time is proportional to the time constant $RC$, so doubling the resistance makes it $14\\ \\text{ms}$. Falling to one quarter takes two halvings, or $28\\ \\text{ms}$. The answer $14\\ \\text{ms}$ counts the two halvings but leaves out the doubled resistance.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The halving time is proportional to $RC$, so tripling the resistance makes it $21\\ \\text{ms}$, and $42\\ \\text{ms}$ is two halvings: the voltage is $\\dfrac{1}{4}$ of its starting value. Stored energy is $\\dfrac{1}{2}CV^2$, so $\\dfrac{1}{16}$ remains. The answer $\\dfrac{1}{4}$ reports the voltage fraction instead of the energy fraction, and $\\dfrac{1}{4096}$ uses six halvings by ignoring the larger resistance.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
@@ -2718,16 +2718,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
-    "question": "A $3\\ \\Omega$ resistor and a $6\\ \\Omega$ resistor are connected in parallel with each other, and this pair is connected in series with a $2\\ \\Omega$ resistor across an ideal $12\\ \\text{V}$ battery. Which resistor dissipates the most power, and how much does it dissipate?",
+    "question": "A $3\\ \\Omega$ resistor and a $6\\ \\Omega$ resistor are connected in parallel with each other, and this pair is connected in series with a $2\\ \\Omega$ resistor across an ideal variable voltage supply. Each of the three resistors will burn out if it dissipates more than $18\\ \\text{W}$. What is the largest supply voltage that can be applied without burning out any of the resistors?",
     "options": [
-      "The $6\\ \\Omega$ resistor; $24\\ \\text{W}$",
-      "The $3\\ \\Omega$ resistor; $48\\ \\text{W}$",
-      "The $2\\ \\Omega$ resistor; $72\\ \\text{W}$",
-      "The $2\\ \\Omega$ resistor; $18\\ \\text{W}$"
+      "$6\\ \\text{V}$",
+      "$15\\ \\text{V}$",
+      "$21\\ \\text{V}$",
+      "$12\\ \\text{V}$"
     ],
     "correctAnswer": 3,
-    "explanation": "The parallel pair is $2\\ \\Omega$, so the total is $4\\ \\Omega$ and the battery current is $3\\ \\text{A}$. The $2\\ \\Omega$ resistor carries all of it and dissipates $(3)^2(2) = 18\\ \\text{W}$, while the pair has $6\\ \\text{V}$ across it, giving $12\\ \\text{W}$ and $6\\ \\text{W}$. The other choices wrongly put the full $12\\ \\text{V}$ across a single resistor.",
-    "difficulty": "medium"
+    "explanation": "The pair is equivalent to $2\\ \\Omega$, so it takes half the supply voltage, the same as the $2\\ \\Omega$ resistor. The $2\\ \\Omega$ resistor carries the full current $I$ and dissipates $2I^2$, more than the $3\\ \\Omega$ resistor ($\\dfrac{4I^2}{3}$) or the $6\\ \\Omega$ resistor ($\\dfrac{2I^2}{3}$), so it reaches $18\\ \\text{W}$ first, at $I = 3\\ \\text{A}$ and a supply voltage of $(3)(4) = 12\\ \\text{V}$. Stopping at the $6\\ \\text{V}$ across that resistor, or assuming a parallel resistor is the limit, gives the other values.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-circuits-mcat",
@@ -2822,16 +2822,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-magnetism-mcat",
-    "question": "An electron and a proton with equal kinetic energies enter the same uniform magnetic field, each moving perpendicular to the field. Both speeds are far below the speed of light. How do the radii of their circular paths compare, and do the two particles circulate in the same sense?",
+    "question": "A velocity selector has a uniform electric field between a top plate and a bottom plate, and a uniform magnetic field perpendicular to both the electric field and the beam. Protons entering with speed $v$ pass straight through, while a proton entering along the same line with speed $2v$ is deflected toward the top plate. Toward which plate is an electron entering along that line with speed $\\dfrac{v}{2}$ deflected, and which force on it is larger?",
     "options": [
-      "Proton radius larger by $\\dfrac{m_p}{m_e}$; opposite senses",
-      "Proton radius larger by $\\sqrt{\\dfrac{m_p}{m_e}}$; opposite senses",
-      "Proton radius larger by $\\sqrt{\\dfrac{m_p}{m_e}}$; the same sense",
-      "Proton radius equal to the electron's; opposite senses"
+      "Top plate; the magnetic force is larger",
+      "Top plate; the electric force is larger",
+      "Bottom plate; the electric force is larger",
+      "Bottom plate; the magnetic force is larger"
     ],
     "correctAnswer": 1,
-    "explanation": "The radius is $r = \\dfrac{mv}{qB}$, and at kinetic energy $K$ the momentum is $mv = \\sqrt{2mK}$, so the radius scales with $\\sqrt{m}$ for equal charge magnitudes. Opposite charges feel opposite forces, so they circulate in opposite senses. A factor of $\\dfrac{m_p}{m_e}$ would apply to equal speeds, not equal kinetic energies.",
-    "difficulty": "medium"
+    "explanation": "For the fast proton the magnetic force $qvB$ exceeds $qE$, so the magnetic force on a proton points toward the top plate and the electric force toward the bottom plate. For an electron both forces reverse: electric toward the top, magnetic toward the bottom. At $\\dfrac{v}{2}$ the magnetic force is only half the electric force, so the electron goes to the top plate. Forgetting that both forces reverse with the sign of the charge gives the bottom plate.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-magnetism-mcat",
@@ -3004,16 +3004,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-    "question": "A concentration cell at $25^\\circ\\text{C}$ has two copper electrodes. One dips into $0.001\\ \\text{M}$ Cu²⁺ and the other into $0.1\\ \\text{M}$ Cu²⁺, with a salt bridge between the solutions. Using $\\dfrac{0.059\\ \\text{V}}{n}\\log Q$ for the Nernst term, what is the cell voltage, and which electrode is the anode?",
+    "question": "A cell at $25^\\circ\\text{C}$ has two silver electrodes joined by a salt bridge. One electrode dips into $0.10\\ \\text{M}$ AgNO₃. The other dips into $0.10\\ \\text{M}$ KCl that is saturated with solid AgCl. The measured cell voltage is $0.47\\ \\text{V}$. Taking the Nernst factor as $0.059\\ \\text{V}$ for each tenfold concentration ratio in a one-electron process, what is the approximate $K_{sp}$ of AgCl?",
     "options": [
-      "$0.118\\ \\text{V}$; the one in $0.001\\ \\text{M}$ solution",
-      "$0.059\\ \\text{V}$; the one in $0.1\\ \\text{M}$ solution",
-      "$0.118\\ \\text{V}$; the one in $0.1\\ \\text{M}$ solution",
-      "$0.059\\ \\text{V}$; the one in $0.001\\ \\text{M}$ solution"
+      "$10^{-10}$",
+      "$10^{-9}$",
+      "$10^{-8}$",
+      "$10^{-18}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "The cell runs to even out the concentrations, so copper is oxidized in the dilute solution (the anode) and Cu²⁺ is reduced in the concentrated one. With $E^\\circ = 0$ and $n = 2$, $E = -\\dfrac{0.059}{2}\\log\\dfrac{0.001}{0.1} = 0.059\\ \\text{V}$. The value $0.118\\ \\text{V}$ comes from using $n = 1$.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "This is a concentration cell in Ag⁺, and $\\dfrac{0.47}{0.059} \\approx 8$, so the Ag⁺ concentrations differ by a factor of $10^8$: the chloride side has $10^{-9}\\ \\text{M}$ Ag⁺. With $0.10\\ \\text{M}$ Cl⁻ present, $K_{sp} = (10^{-9})(10^{-1}) = 10^{-10}$. Reporting the Ag⁺ concentration itself gives $10^{-9}$, and squaring it, as if Ag⁺ and Cl⁻ were equal, gives $10^{-18}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrochemistry-mcat",
@@ -3121,16 +3121,16 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-    "question": "Standard reduction potentials are $+0.52\\ \\text{V}$ for Cu⁺ + e⁻ → Cu and $+0.16\\ \\text{V}$ for Cu²⁺ + e⁻ → Cu⁺. For the disproportionation 2Cu⁺ → Cu + Cu²⁺ in aqueous solution under standard conditions, what is $E^\\circ$, and is the reaction spontaneous as written?",
+    "question": "Standard reduction potentials are $+0.34\\ \\text{V}$ for Cu²⁺ + 2e⁻ → Cu and $+0.52\\ \\text{V}$ for Cu⁺ + e⁻ → Cu. For the disproportionation 2Cu⁺ → Cu + Cu²⁺ in aqueous solution under standard conditions, what is $E^\\circ$, and is the reaction spontaneous as written?",
     "options": [
-      "$+0.68\\ \\text{V}$; it is spontaneous",
-      "$-0.36\\ \\text{V}$; it is nonspontaneous",
-      "$+0.88\\ \\text{V}$; it is spontaneous",
-      "$+0.36\\ \\text{V}$; it is spontaneous"
+      "$+0.18\\ \\text{V}$; it is spontaneous",
+      "$+0.36\\ \\text{V}$; it is spontaneous",
+      "$-0.18\\ \\text{V}$; it is nonspontaneous",
+      "$+0.86\\ \\text{V}$; it is spontaneous"
     ],
-    "correctAnswer": 3,
-    "explanation": "One Cu⁺ is reduced to Cu (cathode, $+0.52\\ \\text{V}$) and another is oxidized to Cu²⁺ (anode couple, $+0.16\\ \\text{V}$), so $E^\\circ = 0.52 - 0.16 = +0.36\\ \\text{V}$ and the reaction is spontaneous. Adding the two reduction potentials gives $+0.68\\ \\text{V}$, which fails to reverse the sign for the oxidation half-reaction.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The oxidation half-reaction is Cu⁺ → Cu²⁺ + e⁻, whose couple is not given, and potentials for half-reactions with different electron counts must be combined through $\\Delta G^\\circ = -nFE^\\circ$. For Cu²⁺ + e⁻ → Cu⁺, $E^\\circ = (2)(0.34) - (1)(0.52) = +0.16\\ \\text{V}$, so the cell potential is $0.52 - 0.16 = +0.36\\ \\text{V}$ and the reaction is spontaneous. Subtracting the two listed values directly gives $0.18\\ \\text{V}$, which ignores the different numbers of electrons.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -3199,29 +3199,29 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
-    "question": "Two freshly prepared samples contain equal numbers of radioactive nuclei. Isotope A has a half-life of 1 day and isotope B has a half-life of 4 days. Which sample has the higher activity (decays per second) at the moment of preparation, and which has the higher activity 4 days later?",
+    "question": "Two freshly prepared samples have equal activities (decays per second). Isotope A has a half-life of 1 day and isotope B has a half-life of 4 days, and both decay to stable products. Four days later, what is the ratio of the number of undecayed B nuclei to the number of undecayed A nuclei?",
     "options": [
-      "A at first; A again after 4 days",
-      "A at first; B after 4 days",
-      "B at first; A after 4 days",
-      "B at first; B again after 4 days"
+      "$4$",
+      "$8$",
+      "$32$",
+      "$16$"
     ],
-    "correctAnswer": 1,
-    "explanation": "Activity equals the decay constant times the number of nuclei, and A's decay constant is 4 times B's, so A starts 4 times as active. After 4 days A has $\\dfrac{1}{16}$ of its nuclei and B has $\\dfrac{1}{2}$, so the ratio of activities is $4 \\times \\dfrac{1/16}{1/2} = \\dfrac{1}{2}$ and B is now more active. Assuming the faster decayer is always more active ignores how quickly it runs out of nuclei.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "Activity is the decay constant times the number of nuclei, and B's decay constant is one fourth of A's, so equal activities mean B starts with 4 times as many nuclei. After 4 days B keeps $\\dfrac{1}{2}$ of its nuclei and A keeps $\\dfrac{1}{16}$, so the ratio is $4 \\times \\dfrac{1/2}{1/16} = 32$. Starting from equal numbers of nuclei gives 8, which is the ratio of the activities at that time.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
-    "question": "In the fusion reaction ²H + ³H → ⁴He + n, the binding energies per nucleon are $1.1\\ \\text{MeV}$ for ²H, $2.8\\ \\text{MeV}$ for ³H and $7.1\\ \\text{MeV}$ for ⁴He. The free neutron has no binding energy. Approximately how much energy is released per reaction?",
+    "question": "In the fusion reaction ²H + ³H → ⁴He + n, the binding energies per nucleon are $1.1\\ \\text{MeV}$ for ²H, $2.8\\ \\text{MeV}$ for ³H and $7.1\\ \\text{MeV}$ for ⁴He. The reacting nuclei have negligible kinetic energy and momentum, and the energy released appears as kinetic energy of the two products. Approximately how much kinetic energy does the neutron carry away?",
     "options": [
-      "$3.2\\ \\text{MeV}$",
-      "$10.6\\ \\text{MeV}$",
       "$17.8\\ \\text{MeV}$",
-      "$39.0\\ \\text{MeV}$"
+      "$8.9\\ \\text{MeV}$",
+      "$3.6\\ \\text{MeV}$",
+      "$14.2\\ \\text{MeV}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "Total binding energy is the per-nucleon value times the number of nucleons: reactants have $2(1.1) + 3(2.8) = 10.6\\ \\text{MeV}$ and the product has $4(7.1) = 28.4\\ \\text{MeV}$. The energy released is the increase, $28.4 - 10.6 = 17.8\\ \\text{MeV}$. Subtracting the per-nucleon values directly, $7.1 - 1.1 - 2.8$, gives $3.2\\ \\text{MeV}$.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Total binding energy rises from $2(1.1) + 3(2.8) = 10.6\\ \\text{MeV}$ to $4(7.1) = 28.4\\ \\text{MeV}$, releasing $17.8\\ \\text{MeV}$. The products leave with equal and opposite momenta, and since $K = \\dfrac{p^2}{2m}$ the energy divides inversely with mass: the neutron takes $\\dfrac{4}{5}$, about $14.2\\ \\text{MeV}$. Giving the heavier helium nucleus the larger share assigns the neutron $3.6\\ \\text{MeV}$, and an equal split gives $8.9\\ \\text{MeV}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
