@@ -3051,7 +3051,7 @@ export const hardChemPhysQuestions: McatBankQuestion[] = [
       "Y²⁺ ions can oxidize solid copper metal"
     ],
     "correctAnswer": 1,
-    "explanation": "X reduces Cu²⁺ but not Fe²⁺, so its reduction potential lies between those of iron and copper. Y reduces Fe²⁺, so its reduction potential lies below iron's, making Y the stronger reducing agent and the anode in an X and Y cell. The first option reverses the link: the metal that is harder to oxidize (X) has the cation that is the stronger oxidizing agent.",
+    "explanation": "X reduces Cu²⁺ but not Fe²⁺, so its reduction potential lies between those of iron and copper. Y reduces Fe²⁺, so its reduction potential lies below iron's, making Y the stronger reducing agent and the anode in an X and Y cell. Calling X²⁺ the weaker oxidizing agent reverses the link: the metal that is harder to oxidize (X) has the cation that is the stronger oxidizing agent.",
     "difficulty": "medium"
   },
   {

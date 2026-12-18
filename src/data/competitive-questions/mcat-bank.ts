@@ -71,6 +71,18 @@ const AUTHORED: McatBankQuestion[] = [
   ...hardPsychSocQuestions,
 ]
 
+/**
+ * The Dec 2026 application tier is for competitive play only. Assessments that
+ * read this bank (the MCAT unit tests) leave these questions out, so their
+ * versions and recaps stay as they were.
+ */
+const APPLICATION_TIER_STEMS = new Set(
+  [...hardChemPhysQuestions, ...hardBioBiochemQuestions, ...hardPsychSocQuestions].map((q) => q.question.trim().toLowerCase()),
+)
+export function isApplicationTierQuestion(question: string): boolean {
+  return APPLICATION_TIER_STEMS.has(question.trim().toLowerCase())
+}
+
 /** Authored questions indexed by subtopic slug (built once). */
 const AUTHORED_BY_SUBTOPIC = new Map<string, McatBankQuestion[]>()
 for (const q of AUTHORED) {

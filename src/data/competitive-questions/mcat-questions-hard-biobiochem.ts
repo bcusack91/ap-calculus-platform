@@ -880,7 +880,7 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
       "It will carry both alleles, as the homologs did not separate"
     ],
     "correctAnswer": 2,
-    "explanation": "The first polar body receives one replicated homolog, so finding both alleles in it means a crossover between the gene and the centromere made its two chromatids different. The homolog kept by the secondary oocyte is then also A on one chromatid and a on the other, and meiosis II decides which one stays in the egg. The first two options assume that meiosis I always separates the two alleles, which is true only without a crossover.",
+    "explanation": "The first polar body receives one replicated homolog, so finding both alleles in it means a crossover between the gene and the centromere made its two chromatids different. The homolog kept by the secondary oocyte is then also A on one chromatid and a on the other, and meiosis II decides which one stays in the egg. Answers naming a single allele assume that meiosis I always separates the two alleles, which is true only without a crossover.",
     "difficulty": "hard"
   },
   {
@@ -2232,7 +2232,7 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
       "LH is low, but testosterone inside the testes is high"
     ],
     "correctAnswer": 1,
-    "explanation": "Injected testosterone suppresses GnRH, LH and FSH by negative feedback. Without LH the Leydig cells stop making testosterone, and sperm production depends on the very high local testosterone they normally supply, along with FSH acting on Sertoli cells. Blood levels from injections do not reproduce that local concentration, which is the step the last option gets wrong.",
+    "explanation": "Injected testosterone suppresses GnRH, LH and FSH by negative feedback. Without LH the Leydig cells stop making testosterone, and sperm production depends on the very high local testosterone they normally supply, along with FSH acting on Sertoli cells. Blood levels from injections do not reproduce that local concentration, which is the step missed by the answer that keeps testosterone inside the testes high.",
     "difficulty": "medium"
   },
   {
@@ -2336,7 +2336,7 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
       "No milk is made, as estrogen stays at pregnancy levels"
     ],
     "correctAnswer": 1,
-    "explanation": "Prolactin from the anterior pituitary drives milk synthesis, and that gland still works. Milk ejection requires oxytocin, released from the posterior pituitary in response to suckling, to contract the cells around the alveoli. With no oxytocin the milk is produced but stays in the breast. The first option assigns prolactin to the wrong lobe.",
+    "explanation": "Prolactin from the anterior pituitary drives milk synthesis, and that gland still works. Milk ejection requires oxytocin, released from the posterior pituitary in response to suckling, to contract the cells around the alveoli. With no oxytocin the milk is produced but stays in the breast. Blaming a halt in prolactin secretion assigns prolactin to the wrong lobe.",
     "difficulty": "medium"
   },
   {

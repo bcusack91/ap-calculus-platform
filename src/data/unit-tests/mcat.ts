@@ -1,4 +1,4 @@
-import { MCAT_SECTIONS, getMcatQuestions } from '@/data/competitive-questions/mcat-bank'
+import { MCAT_SECTIONS, getMcatQuestions, isApplicationTierQuestion } from '@/data/competitive-questions/mcat-bank'
 import type { CourseUnitTestConfig, UnitDef, UnitPoolQuestion } from '@/lib/unit-tests/engine'
 import { asAdded } from '@/lib/unit-tests/extras'
 import added from '@/data/unit-tests/extra/mcat-prep.json'
@@ -31,7 +31,8 @@ export const MCAT_UNITS: UnitDef[] = areas.map(({ section, area }, i) => ({
 }))
 
 const pool: UnitPoolQuestion[] = areas.flatMap(({ area }) =>
-  getMcatQuestions(ALL, area.slug).map((q) => ({
+  // The competitive-only application tier never enters a unit test.
+  getMcatQuestions(ALL, area.slug).filter((q) => !isApplicationTierQuestion(q.question)).map((q) => ({
     question: q.question,
     options: q.options,
     correctAnswer: q.correctAnswer,
