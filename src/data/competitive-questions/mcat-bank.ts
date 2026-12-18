@@ -48,6 +48,8 @@ import { behavioralQuestions2 } from './mcat-questions-behavioral-2'
 import { gapsChemPhysQuestions } from './mcat-questions-gaps-chemphys'
 import { gapsBioPsychQuestions } from './mcat-questions-gaps-biopsych'
 import { gapsWave2Questions } from './mcat-questions-gaps-wave2'
+// Application tier (Dec 2026): competitive mode only, NOT in the exit-quiz pool.
+import { hardChemPhysQuestions } from './mcat-questions-hard-chemphys'
 
 const AUTHORED: McatBankQuestion[] = [
   ...chemistryQuestions,
@@ -62,6 +64,7 @@ const AUTHORED: McatBankQuestion[] = [
   ...gapsChemPhysQuestions,
   ...gapsBioPsychQuestions,
   ...gapsWave2Questions,
+  ...hardChemPhysQuestions,
 ]
 
 /** Authored questions indexed by subtopic slug (built once). */
