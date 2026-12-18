@@ -27,42 +27,42 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-sensation-perception-mcat",
-    "question": "In a weight-comparison task, a participant can just barely tell a 400 g weight from a 408 g weight. Assume her discrimination follows the usual psychophysical law for lifted weights across the whole tested range. Which of the following pairs would she be LEAST likely to tell apart?",
+    "question": "At the start of a session, a participant can just barely tell a 400 g weight from a 408 g weight and easily tells 200 g from 206 g. At the end of the session she cannot tell 1000 g from 1015 g. The researcher concludes that fatigue has dulled her discrimination. Which additional result would most weaken this conclusion?",
     "options": [
-      "100 g and 103 g",
-      "250 g and 256 g",
-      "600 g and 613 g",
-      "1500 g and 1525 g"
+      "Rested the next morning, she can tell 1000 g from 1030 g",
+      "At the end of the session, she cannot tell 200 g from 203 g",
+      "Rested the next morning, she cannot tell 1000 g from 1015 g",
+      "At the end of the session, she cannot tell 400 g from 410 g"
     ],
-    "correctAnswer": 3,
-    "explanation": "Her just-noticeable difference is a constant 2% of the starting weight (8 out of 400). The differences offered are 3%, 2.4%, about 2.2%, and about 1.7%, so only 1500 g versus 1525 g falls below her 2% threshold even though it is the largest absolute gap. Choosing 100 g versus 103 g treats the threshold as a fixed number of grams.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "Her threshold is a constant 2% of the starting weight (8 out of 400), and 15 g is only 1.5% of 1000 g, so she should fail that pair even when fresh. Showing the same failure when rested removes any need for fatigue. Failing 400 g versus 410 g (2.5%) at the end would actually support fatigue, and the other two results are expected under either account. The trap is treating 15 g as large because it exceeds the 8 g she detected earlier.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-sensation-perception-mcat",
-    "question": "A patient keeps bumping into objects on both sides. With only her left eye open she misses objects on her far left, and with only her right eye open she misses objects on her far right. Central vision is normal in each eye. Which set of fibers is most likely damaged?",
+    "question": "With only her left eye open, a patient sees nothing to the left of the point she is looking at. With only her right eye open, she sees nothing to the right of it. Each eye sees the other half of its field normally. With both eyes open and her gaze fixed on a central cross, a word is flashed just to the left of the cross. What is expected?",
     "options": [
-      "Fibers from the nasal half of each retina, where they cross at the chiasm",
-      "Fibers from the temporal half of each retina, which stay on the same side",
-      "Fibers from the left half of each retina, traveling in the left optic tract",
-      "Fibers from the whole left retina, traveling in the left optic nerve"
+      "She sees it through the right eye's temporal retina, via the right hemisphere",
+      "She sees it through the right eye's nasal retina, via the left hemisphere",
+      "She sees it through the left eye's temporal retina, via the left hemisphere",
+      "She does not see it, since both eyes have lost the left half of the field"
     ],
     "correctAnswer": 0,
-    "explanation": "Each eye has lost its outer (temporal) visual field, and the optics of the eye project the temporal field onto the nasal retina. Nasal fibers from both eyes are together only where they cross at the optic chiasm. Picking the temporal retinal fibers confuses the lost half of the visual field with the half of the retina that receives it.",
-    "difficulty": "medium"
+    "explanation": "Each eye has lost its outer field, which falls on the nasal retina, so the crossing nasal fibers are damaged at the chiasm. A word left of fixation lands on the right eye's temporal retina, whose uncrossed fibers are intact and run to the right hemisphere. Saying she cannot see it confuses losing the outer field of each eye with losing the same side of space in both eyes.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-sensation-perception-mcat",
-    "question": "After 30 minutes in the dark, participants detect a very dim flash more often when it lands 20 degrees from the fovea than when it lands on the fovea. Under bright light, however, two closely spaced dots are seen as separate at the fovea but merge into one at that same peripheral spot. Which single property of the peripheral retina best explains both results?",
+    "question": "After 30 minutes in the dark, people detect dimmer flashes 20 degrees from the fovea than at the fovea. One explanation is that each rod is more sensitive to light than each cone. A second is that many rods feed one ganglion cell, so their signals add. Which finding in the dark-adapted peripheral retina would most specifically support the second explanation?",
     "options": [
-      "Rod pigment regenerates much faster than cone pigment after bleaching",
-      "Many rods converge onto each ganglion cell, pooling their signals",
-      "Peripheral ganglion cells have smaller receptive fields than foveal ones",
-      "Lateral inhibition between neighboring cones is strongest in the periphery"
+      "Flashes of blue-green light are detected at lower energy than flashes of red light",
+      "Flashes become detectable at lower and lower energy across the first 30 minutes",
+      "A single rod, recorded alone, gives a measurable response to a single photon",
+      "A fixed amount of light is detected equally well in a tiny spot or a wider patch"
     ],
-    "correctAnswer": 1,
-    "explanation": "Pooling many rods onto one ganglion cell adds weak signals together, which raises sensitivity to dim light, but the cell cannot tell which rod was hit, which lowers acuity. Convergence therefore explains both findings at once. Smaller receptive fields would predict better, not worse, peripheral acuity.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "If many rods pool onto one ganglion cell, what matters is the total light falling within that pool, not how tightly it is focused, so spreading the same light over a wider patch should not hurt detection. The color and dark-adaptation findings reflect rod pigment and fit either explanation. A single rod responding to one photon supports the first explanation, the sensitivity of each receptor, which is the tempting but opposite choice.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-sensation-perception-mcat",
@@ -144,16 +144,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-learning-memory-mcat",
-    "question": "A lab instrument finishes a run exactly every 40 minutes, and a technician can collect results only by checking after a run has ended. The lab then switches to an instrument whose runs end at unpredictable times that average 40 minutes. How should the technician's pattern of checking change?",
+    "question": "Pigeon A receives grain after a number of pecks that varies unpredictably around 50. In a linked chamber, grain becomes available to pigeon B at each moment A earns grain, and B collects it with its next single peck. Both birds therefore eat equally often and at nearly the same unpredictable times. After many sessions, how should their pecking compare?",
     "options": [
-      "From a steady, moderate rate to pauses then accelerating checks",
-      "From pauses then accelerating checks to a steady, moderate rate",
-      "From pauses then rapid bursts to a very high, constant rate",
-      "From a steady, moderate rate to a very high, constant rate"
+      "A pecks much faster, since only its own rate controls how soon grain comes",
+      "B pecks much faster, since it must keep checking for grain it cannot predict",
+      "They peck at similar rates, since grain arrives equally often for both birds",
+      "Both pause after each feeding, then peck faster as the next grain time nears"
     ],
-    "correctAnswer": 1,
-    "explanation": "Reward depends on elapsed time, not on the number of checks, so both schedules are interval schedules. A fixed interval produces a pause after each reward and faster responding as the time approaches, while a variable interval produces steady, moderate responding. The very high constant rate belongs to a variable-ratio schedule, where more responses earn more rewards.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "A is on a variable-ratio schedule, where faster pecking brings grain sooner. B is in effect on a variable-interval schedule, where extra pecks earn nothing and a steady moderate rate is enough. Equal reinforcement frequency does not give equal response rates, which is the tempting error, and pausing then accelerating belongs to fixed schedules.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-learning-memory-mcat",
@@ -248,16 +248,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-learning-memory-mcat",
-    "question": "Two patients practice mirror tracing every day for a week. Patient X becomes fast and accurate, but each day insists he has never seen the apparatus before. Patient Y describes every earlier session in detail, but traces no better on day 7 than on day 1. Which pairing of damaged structures best fits?",
+    "question": "After a week of daily mirror-tracing practice, Patient X, with hippocampal damage, traces quickly but denies ever seeing the apparatus. Patient Y, with basal ganglia and cerebellar damage, recalls every session but traces no better than on day 1. A researcher argues that Y's data are essential for concluding that skill learning and event memory rely on separate systems. Why?",
     "options": [
-      "X: cerebellum and basal ganglia. Y: hippocampus",
-      "X: amygdala. Y: hippocampus and nearby cortex",
-      "X: hippocampus. Y: amygdala and nearby cortex",
-      "X: hippocampus. Y: cerebellum and basal ganglia"
+      "X alone could mean that skill learning depends on an intact hippocampus",
+      "X alone could mean event recall is simply the harder task for a damaged brain",
+      "X alone could mean that the cerebellum stores the memories of past events",
+      "Y alone could mean that event memories fade faster than practiced skills do"
     ],
-    "correctAnswer": 3,
-    "explanation": "Patient X forms procedural (implicit) memories but no new episodic memories, the pattern after hippocampal damage. Patient Y has the reverse, intact explicit memory with no skill learning, which points to the cerebellum and basal ganglia. The amygdala supports emotional memory and would not account for a failure to improve at a motor skill.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "With only Patient X, a single memory system could explain the data if recalling events simply demands more of that system than tracing does. Patient Y shows the reverse pattern, which a single system with one harder task cannot produce, so two systems are needed. X's preserved skill learning argues against the hippocampus being needed for skills, so that option reverses the finding.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-learning-memory-mcat",
@@ -274,16 +274,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-cognition-language-mcat",
-    "question": "A resident has never personally seen a case of pheochromocytoma, a tumor found in about 1 in 1000 patients with high blood pressure. A new hypertensive patient has headaches, sweating, and a racing heart, the textbook triad for the tumor. The resident says the chance of pheochromocytoma is about 80%. Which error best describes this estimate?",
+    "question": "A tumor is present in 1 of every 1000 patients with high blood pressure. A triad of headaches, sweating and a racing heart occurs in 90% of patients with the tumor and in 10% of hypertensive patients without it. A resident who has never seen a case meets a hypertensive patient with the triad and says the chance of the tumor is about 80%. What is the actual chance, and which error best explains his estimate?",
     "options": [
-      "Availability heuristic",
-      "Anchoring and adjustment",
-      "Confirmation bias",
-      "Representativeness heuristic"
+      "About 1%; availability heuristic",
+      "About 9%; representativeness heuristic",
+      "About 1%; representativeness heuristic",
+      "About 90%; anchoring and adjustment"
     ],
-    "correctAnswer": 3,
-    "explanation": "The resident judged probability by how closely the patient resembles the textbook prototype and ignored the very low base rate, which is the representativeness heuristic. Availability is tempting, but it relies on examples that come easily to mind, and the resident has no remembered cases. No starting number was given to anchor on, and no evidence was selectively sought.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "Of 1000 hypertensive patients, about 1 has the tumor and the triad, while about 100 of the other 999 also have the triad, so the chance is roughly 1 in 100. He judged by how well the patient matches the textbook picture and ignored the base rate, which is representativeness. Availability would not inflate the estimate here, since he has no remembered cases, and 90% confuses the chance of the triad given the tumor with the chance of the tumor given the triad.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-cognition-language-mcat",
@@ -508,16 +508,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-motivation-emotion-personality-mcat",
-    "question": "Researchers score 300 children for honesty in 20 different situations. Honesty in any one situation correlates only 0.2 with honesty in any other single situation. However, a child's average across 10 of the situations correlates 0.8 with that child's average across the other 10. Which conclusion is best supported?",
+    "question": "Researchers score 300 children for honesty in 20 unsupervised situations. Honesty in one situation correlates only 0.2 with honesty in another, but a child's average over 10 situations correlates 0.8 with her average over the other 10. For which outcome would a child's 20-situation average be LEAST useful as a predictor?",
     "options": [
-      "Traits are an illusion, since situations alone determine honest behavior",
-      "Traits strongly predict how a child will act in any single situation",
-      "Traits predict behavior averaged over many situations, not single acts",
-      "Honesty is unstable in childhood and becomes a trait only in adulthood"
+      "Whether she copies on one quiz with the answer key left in her view",
+      "Whether she copies on one quiz with the teacher standing at her desk",
+      "How often she copies across ten quizzes taken with no adult present",
+      "How honest she is on average in ten new situations at her home"
     ],
-    "correctAnswer": 2,
-    "explanation": "The low single-situation correlations show that one act is a poor guide to another, but the high correlation between averages shows a stable individual difference underneath. Traits therefore predict aggregate tendencies. Concluding that traits are an illusion uses only the first result and ignores the second.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Traits predict averages well and single acts weakly, and they predict least of all when the situation is so constraining that nearly every child behaves the same way. With the teacher at her desk almost no child copies, so there is no variation left for the trait to explain. The single unsupervised quiz is predicted only weakly, but children still differ there, and the two aggregated outcomes are predicted well.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-motivation-emotion-personality-mcat",
@@ -599,16 +599,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-consciousness-sleep-mcat",
-    "question": "A man has injected the same dose of heroin in his own bathroom every evening for a year, with no days off. While traveling, he injects his usual dose from his usual supply in a hotel stairwell and nearly dies of respiratory depression. Which explanation is most likely?",
+    "question": "Rats receive heroin daily in Room A for 30 days. A large test dose then kills far fewer of them in Room A than in unfamiliar Room B. A new group, after identical training, receives saline injections in Room A for 20 days and then dies at a high rate when given the test dose in Room A. Which comparison group is most needed to conclude that this group's protection was lost through extinction of a learned response?",
     "options": [
-      "A period without the drug let his metabolic tolerance decline sharply",
-      "Repeated use sensitized his brainstem to the drug's depressant effect",
-      "Travel stress released endorphins that added to the drug's effect",
-      "Familiar cues normally trigger a conditioned response opposing the drug"
+      "Trained rats given heroin in Room A for 20 more days, then tested there",
+      "Trained rats left in home cages for 20 days, then tested in Room A",
+      "Trained rats given saline in Room A for 40 days, then tested in Room A",
+      "Untrained rats given saline in Room A for 20 days, then tested in Room A"
     ],
-    "correctAnswer": 3,
-    "explanation": "Cues that reliably precede a drug become conditioned stimuli that trigger compensatory responses, which account for part of tolerance. In a new setting those cues are missing, so the usual dose acts like a larger one. Loss of tolerance from abstinence is the usual explanation for overdose, but he had no break in use.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The saline group differs from the original rats in two ways: Room A cues were presented without the drug, and 20 drug-free days passed. Rats that simply wait 20 days in home cages isolate the passage of time, so if they stay protected, the loss in the saline group reflects extinction of the conditioned response to the room. Continuing heroin changes drug exposure too, and untrained rats were never tolerant.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-consciousness-sleep-mcat",
@@ -833,16 +833,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-social-psychology-mcat",
-    "question": "Participants complete either a simple maze or a complex maze on a computer. When an evaluator watches each person's score, simple-maze performance improves and complex-maze performance worsens relative to working alone. When scores are instead pooled so that no individual can be identified, complex-maze performance is better than in the watched condition. Which account best explains the pooled result on the complex maze?",
+    "question": "Participants complete a simple maze or a complex maze. When an evaluator watches each person's score, simple-maze times improve and complex-maze times worsen relative to working alone. In a third condition, scores are pooled so that no individual can be identified. One account says pooling simply makes people try less; another says pooling lowers evaluation pressure and therefore arousal. Compared with the watched condition, which pooled result would favor the second account over the first?",
     "options": [
-      "Diffusion of responsibility reduced effort, which aids dominant responses",
-      "Lower evaluation concern reduced arousal, which aids nondominant responses",
-      "Loss of self-awareness reduced restraint, which aids antinormative responses",
-      "The presence of coworkers raised arousal, which aids dominant responses"
+      "Slower on the simple maze, faster on the complex maze",
+      "Slower on the simple maze, slower on the complex maze",
+      "Faster on the simple maze, slower on the complex maze",
+      "Faster on the simple maze, faster on the complex maze"
     ],
-    "correctAnswer": 1,
-    "explanation": "Being evaluated raises arousal, which strengthens dominant responses and hurts complex tasks where the correct response is not dominant; removing identifiability lowers arousal and so helps the complex task. Calling the pooled condition social loafing is tempting, but reduced effort would predict worse performance, not better.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Lower arousal weakens the dominant response, which hurts a simple task but helps a complex task where the dominant response is usually wrong. Reduced effort, the social loafing account, predicts worse performance on both mazes, so the two accounts differ only on the complex maze. Choosing slower times on both mazes treats every pooled-score effect as loafing.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-social-psychology-mcat",
@@ -1158,16 +1158,16 @@ export const hardPsychSocQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-psych-identity-self-concept-mcat",
-    "question": "Participants take a first test and all are told they scored very high. For half, the problems were solvable; for the other half, they were unsolvable, so the praised success could not be traced to skill. Before a second test, each participant may take a drug said to impair performance or one said to enhance it. Which prediction is most consistent with research on protecting self-image?",
+    "question": "Participants are praised for a high score on problems that were in fact unsolvable, so they cannot tell why they succeeded. Before a second test, most choose a drug said to impair performance over one said to enhance it. Compared with a participant who takes no drug and earns the same second-test score, how will a participant who took the impairing drug most likely rate his or her own ability?",
     "options": [
-      "The solvable group more often picks the impairing drug",
-      "Both groups pick the enhancing drug at equally high rates",
-      "The unsolvable group more often picks the enhancing drug",
-      "The unsolvable group more often picks the impairing drug"
+      "Higher after a low score; lower after a high score",
+      "Higher after a low score; higher after a high score",
+      "Lower after a low score; lower after a high score",
+      "Lower after a low score; higher after a high score"
     ],
-    "correctAnswer": 3,
-    "explanation": "People who succeeded without knowing why doubt they can repeat it, so they create an obstacle in advance: failure can then be blamed on the drug and the flattering first result stays intact. This is self-handicapping. Expecting the insecure group to choose the enhancing drug assumes the goal is a higher score, when the goal is a protected self-image.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Self-handicapping changes the attribution for either outcome. A low score can be blamed on the drug, so ability is discounted as a cause, and a high score earned despite the drug implies even more ability than the same score earned without it. Treating the handicap as useful only after failure misses the second benefit, which is why the choice protects self-image whatever happens.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-psych-identity-self-concept-mcat",
