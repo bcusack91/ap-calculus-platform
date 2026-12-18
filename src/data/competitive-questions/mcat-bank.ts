@@ -50,6 +50,7 @@ import { gapsBioPsychQuestions } from './mcat-questions-gaps-biopsych'
 import { gapsWave2Questions } from './mcat-questions-gaps-wave2'
 // Application tier (Dec 2026): competitive mode only, NOT in the exit-quiz pool.
 import { hardChemPhysQuestions } from './mcat-questions-hard-chemphys'
+import { hardBioBiochemQuestions } from './mcat-questions-hard-biobiochem'
 
 const AUTHORED: McatBankQuestion[] = [
   ...chemistryQuestions,
@@ -65,6 +66,7 @@ const AUTHORED: McatBankQuestion[] = [
   ...gapsBioPsychQuestions,
   ...gapsWave2Questions,
   ...hardChemPhysQuestions,
+  ...hardBioBiochemQuestions,
 ]
 
 /** Authored questions indexed by subtopic slug (built once). */
