@@ -5,8 +5,9 @@ import CourseToolGrid from '@/components/CourseToolGrid'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import ActScoreLogCard from '@/components/act/ActScoreLogCard'
-import MistakeLogChip from '@/components/MistakeLogChip'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('act')
@@ -125,67 +126,6 @@ const features = [
   },
 ]
 
-const sections = [
-  {
-    title: 'English',
-    topics: [
-      'Grammar & Usage',
-      'Punctuation',
-      'Sentence Structure',
-      'Rhetorical Skills',
-      'Organization',
-      'Style & Tone',
-    ],
-    color: 'blue',
-  },
-  {
-    title: 'Math',
-    topics: [
-      'Pre-Algebra',
-      'Elementary Algebra',
-      'Intermediate Algebra',
-      'Coordinate Geometry',
-      'Plane Geometry',
-      'Trigonometry',
-    ],
-    color: 'purple',
-  },
-  {
-    title: 'Reading',
-    topics: [
-      'Social Studies Passages',
-      'Natural Sciences Passages',
-      'Literary Narrative / Prose Fiction',
-      'Humanities Passages',
-    ],
-    color: 'green',
-  },
-  {
-    title: 'Science',
-    topics: [
-      'Data Representation',
-      'Research Summaries',
-      'Conflicting Viewpoints',
-      'Experimental Design',
-    ],
-    color: 'amber',
-  },
-]
-
-const sectionColors: Record<string, string> = {
-  blue: 'text-blue-700 dark:text-blue-400',
-  purple: 'text-purple-700 dark:text-purple-400',
-  green: 'text-green-700 dark:text-green-400',
-  amber: 'text-amber-700 dark:text-amber-400',
-}
-
-const checkColors: Record<string, string> = {
-  blue: 'text-blue-500',
-  purple: 'text-purple-500',
-  green: 'text-green-500',
-  amber: 'text-amber-500',
-}
-
 export default function ACTLandingPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-red-50 via-white to-orange-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -208,36 +148,8 @@ export default function ACTLandingPage() {
         accentTo="orange"
         leadWord='Ace the'
       />
-      <CourseToolGrid courseSlug="act-prep" />
+      <CourseToolGrid courseSlug="act-prep" heading={landingToolsHeading('act')} details={toolDetails(features)} />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <MistakeLogChip course="act" className="mb-4" />
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}
-                  >
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-red-600 dark:text-white dark:group-hover:text-red-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl">
@@ -245,39 +157,11 @@ export default function ACTLandingPage() {
         </div>
       </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* Sections Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {sections.map(sec => (
-              <div
-                key={sec.title}
-                className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800"
-              >
-                <h3 className={`mb-4 text-lg font-bold ${sectionColors[sec.color]}`}>
-                  {sec.title}
-                </h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {sec.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${checkColors[sec.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="act" />
+
 
       {/* ACT Info */}
       <section className="container pb-16">

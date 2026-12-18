@@ -8,7 +8,9 @@ import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { AP_CALCULUS_BC_UNIT_TESTS_CONFIG } from '@/data/unit-tests/ap-calculus-bc'
 import { variantCountFor } from '@/lib/unit-tests/engine'
 import { apCalcBCFRQs } from '@/data/ap-calc-bc-frq/questions'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 // Counts come from the data the linked pages serve, so the copy cannot drift.
@@ -132,21 +134,6 @@ const features = [
   },
 ]
 
-const units = [
-  { title: 'Units 1–5: Limits and Derivatives (AB)', topics: ['Limits & Continuity', 'Derivative Rules, Chain Rule & Implicit Differentiation', 'Motion, Related Rates & L’Hospital’s Rule', 'Mean Value Theorem, Extrema & Optimization'], color: 'emerald' },
-  { title: 'Units 6–8: Integration, Differential Equations & Applications', topics: ['Riemann Sums, the FTC & u-Substitution', 'Integration by Parts, Partial Fractions & Improper Integrals (BC)', 'Slope Fields, Euler’s Method & Logistic Growth (BC)', 'Area, Volume & Arc Length (BC)'], color: 'blue' },
-  { title: 'Unit 9: Parametric & Polar', topics: ['Parametric Equations', 'Vector-Valued Functions', 'Polar Coordinates', 'Area in Polar'], color: 'purple' },
-  { title: 'Unit 10: Infinite Series', topics: ['Convergence Tests', 'Taylor & Maclaurin Series', 'Power Series', 'Radius of Convergence', 'Error Bounds'], color: 'amber' },
-]
-
-const unitColors: Record<string, string> = {
-  emerald: 'text-emerald-700 dark:text-emerald-400', blue: 'text-blue-700 dark:text-blue-400',
-  purple: 'text-purple-700 dark:text-purple-400', amber: 'text-amber-700 dark:text-amber-400',
-}
-const checkColors: Record<string, string> = {
-  emerald: 'text-emerald-500', blue: 'text-blue-500', purple: 'text-purple-500', amber: 'text-amber-500',
-}
-
 export default function APCalculusBCHub() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-white to-teal-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -167,46 +154,14 @@ export default function APCalculusBCHub() {
         accentFrom="emerald"
         accentTo="teal"
       />
-      <CourseToolGrid courseSlug="ap-calculus-bc" />
+      <CourseToolGrid courseSlug="ap-calculus-bc" heading={landingToolsHeading('ap-calculus-bc')} details={toolDetails(features)} />
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl"><div className="grid gap-6 sm:grid-cols-2">
-          {features.map(f => (
-            <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
-              <div className="mb-4 flex items-center justify-between">
-                <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>{f.icon}</div>
-                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-              </div>
-              <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-emerald-600 dark:text-white dark:group-hover:text-emerald-400">{f.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-            </Link>
-          ))}
-        </div></div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">What&apos;s Covered</h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-4 text-lg font-bold ${unitColors[u.color]}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${checkColors[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="ap-calculus-bc" />
+
 
       <section className="container pb-16">
         <div className="mx-auto max-w-3xl rounded-2xl border border-gray-200 bg-white p-5 sm:p-8 dark:border-gray-700 dark:bg-gray-800">

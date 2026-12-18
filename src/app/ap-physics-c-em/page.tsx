@@ -5,7 +5,9 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('ap-physics-c-em')
@@ -136,50 +138,6 @@ const features = [
   },
 ]
 
-const units = [
-  {
-    title: 'Unit 1: Electrostatics',
-    topics: ['Charge & Coulomb\'s Law', 'Electric Fields', 'Gauss\'s Law', 'Electric Potential'],
-    color: 'amber',
-  },
-  {
-    title: 'Unit 2: Conductors, Capacitors, Dielectrics',
-    topics: ['Conductors & Charge Distribution', 'Capacitance', 'Energy in Capacitors', 'Dielectrics'],
-    color: 'orange',
-  },
-  {
-    title: 'Unit 3: Electric Circuits',
-    topics: ['Current & Resistance', 'DC Circuits (Kirchhoff\'s Laws)', 'RC Circuits', 'Power & Energy'],
-    color: 'red',
-  },
-  {
-    title: 'Unit 4: Magnetic Fields',
-    topics: ['Magnetic Forces on Charges & Wires', 'Biot-Savart Law', 'Ampère\'s Law', 'Magnetic Flux'],
-    color: 'purple',
-  },
-  {
-    title: 'Unit 5: Electromagnetism',
-    topics: ['Faraday\'s Law', 'Lenz\'s Law', 'Inductance & LR Circuits', 'Maxwell\'s Equations'],
-    color: 'indigo',
-  },
-]
-
-const unitColors: Record<string, string> = {
-  amber: 'text-amber-700 dark:text-amber-400',
-  orange: 'text-orange-700 dark:text-orange-400',
-  red: 'text-red-700 dark:text-red-400',
-  purple: 'text-purple-700 dark:text-purple-400',
-  indigo: 'text-indigo-700 dark:text-indigo-400',
-}
-
-const checkColors: Record<string, string> = {
-  amber: 'text-amber-500',
-  orange: 'text-orange-500',
-  red: 'text-red-500',
-  purple: 'text-purple-500',
-  indigo: 'text-indigo-500',
-}
-
 export default function APPhysicsCEMHub() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-amber-50 via-white to-orange-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -200,51 +158,14 @@ export default function APPhysicsCEMHub() {
         accentFrom="amber"
         accentTo="orange"
       />
-      <CourseToolGrid courseSlug="ap-physics-c-em" />
+      <CourseToolGrid courseSlug="ap-physics-c-em" heading={landingToolsHeading('ap-physics-c-em')} details={toolDetails(features)} />
 
-      {/* Features */}
-      <section className="container pb-16">
-        <div className="mx-auto max-w-6xl">
-          <h2 className="mb-8 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            Everything You Need to Score a 5
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {features.map(f => (
-              <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition dark:border-gray-700 dark:bg-gray-800">
-                <div className={`mb-3 inline-flex rounded-xl bg-gradient-to-br ${f.color} p-3 text-white`}>{f.icon}</div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 dark:text-white">{f.title}</h3>
-                <p className="mb-3 text-sm text-gray-500 dark:text-gray-400">{f.description}</p>
-                <span className="text-xs font-semibold text-gray-600 dark:text-gray-400">{f.stats}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* Units */}
-      <section className="container pb-20">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold text-gray-900 dark:text-white">What You&apos;ll Master</h2>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-2 font-bold ${unitColors[u.color]}`}>{u.title}</h3>
-                <ul className="space-y-1">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300">
-                      <svg className={`h-4 w-4 ${checkColors[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="ap-physics-c-em" />
+
       <section className="container pb-16">
         <div className="mx-auto max-w-3xl rounded-2xl border border-gray-200 bg-white p-5 sm:p-8 dark:border-gray-700 dark:bg-gray-800">
           <h2 className="mb-4 text-xl font-bold text-gray-900 dark:text-white">About the AP Physics C: E&amp;M Exam</h2>

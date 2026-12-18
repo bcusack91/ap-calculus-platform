@@ -3,8 +3,9 @@
  *
  * Mirrors the visual structure of the AP Chemistry hub at /ap-chemistry:
  *   • Hero with badge + gradient title + dual CTAs
- *   • 2-column grid of feature cards
- *   • "What's Covered" units grid
+ *   • The tools as Learn / Practice / Test / Track (CourseToolGrid), which
+ *     shows each feature's numbers; `features` is data for it, not cards
+ *   • Every lesson, linked (CourseLessonList); `units` is no longer rendered
  *   • Optional "About the Exam" panel (AP courses only)
  *
  * Used to bring courses currently rendered through /courses/[slug]
@@ -18,6 +19,9 @@ import { courseJsonLd } from '@/lib/jsonld'
 import { courseHubPaths } from '@/data/course-metadata'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
+import CourseLessonList from '@/components/CourseLessonList'
+import { courseLanding, landingToolsHeading } from '@/lib/course-landing'
+import { toolDetails } from '@/lib/course-nav'
 
 export type HubIconName =
   | 'lessons'
@@ -37,60 +41,6 @@ export type HubIconName =
   | 'sparkle'
   | 'chart'
   | 'puzzle'
-
-const HUB_ICONS: Record<HubIconName, React.ReactNode> = {
-  lessons: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-  ),
-  diagnostic: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-  ),
-  flashcards: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-  ),
-  competitive: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
-  ),
-  daily: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-  ),
-  scorePredictor: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 3v18h18M7 14l3-3 3 2 4-5" />
-  ),
-  exitQuiz: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-  ),
-  frq: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
-  ),
-  practice: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h16M4 12h16M4 18h12" />
-  ),
-  studyPlan: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-  ),
-  fullExam: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-  ),
-  labs: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-  ),
-  periodicTable: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
-  ),
-  reference: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 4v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6H6a2 2 0 00-2 2z M14 2v6h6 M9 13h6 M9 17h6" />
-  ),
-  sparkle: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v4M3 5h4M6 17v4M4 19h4M13 3l3.5 7L24 12l-7.5 2L13 21l-3.5-7L2 12l7.5-2z" />
-  ),
-  chart: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 3v18h18M9 17V9m4 8V5m4 12v-7" />
-  ),
-  puzzle: (
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 4a3 3 0 016 0v1h2a2 2 0 012 2v3h-1a3 3 0 100 6h1v3a2 2 0 01-2 2h-3v-1a3 3 0 10-6 0v1H5a2 2 0 01-2-2v-3h1a3 3 0 100-6H3V7a2 2 0 012-2h6V4z" />
-  ),
-}
 
 export interface HubFeature {
   title: string
@@ -124,37 +74,6 @@ export type HubUnitColor =
   | 'violet'
   | 'sky'
   | 'red'
-
-const UNIT_TITLE_COLORS: Record<HubUnitColor, string> = {
-  indigo: 'text-indigo-700 dark:text-indigo-400',
-  blue: 'text-blue-700 dark:text-blue-400',
-  purple: 'text-accent-hover dark:text-accent-muted',
-  green: 'text-green-700 dark:text-green-400',
-  amber: 'text-amber-700 dark:text-amber-400',
-  teal: 'text-teal-700 dark:text-teal-400',
-  pink: 'text-pink-700 dark:text-pink-400',
-  rose: 'text-rose-700 dark:text-rose-400',
-  cyan: 'text-cyan-700 dark:text-cyan-400',
-  orange: 'text-orange-700 dark:text-orange-400',
-  violet: 'text-violet-700 dark:text-violet-400',
-  sky: 'text-sky-700 dark:text-sky-400',
-  red: 'text-red-700 dark:text-red-400',
-}
-const UNIT_CHECK_COLORS: Record<HubUnitColor, string> = {
-  indigo: 'text-indigo-500',
-  blue: 'text-blue-500',
-  purple: 'text-accent',
-  green: 'text-green-500',
-  amber: 'text-amber-500',
-  teal: 'text-teal-500',
-  pink: 'text-pink-500',
-  rose: 'text-rose-500',
-  cyan: 'text-cyan-500',
-  orange: 'text-orange-500',
-  violet: 'text-violet-500',
-  sky: 'text-sky-500',
-  red: 'text-red-500',
-}
 
 export type HubAccent =
   | 'teal'
@@ -388,14 +307,6 @@ export interface CourseHubProps {
   exam?: HubExamInfo
 }
 
-function HubIcon({ name }: { name: HubIconName }) {
-  return (
-    <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      {HUB_ICONS[name]}
-    </svg>
-  )
-}
-
 /**
  * Derive a guided "Start Here" path from the hub's own features. Each step
  * reuses a real feature's href, so links are always valid; steps whose feature
@@ -522,59 +433,15 @@ export function CourseHub(props: CourseHubProps) {
       )}
 
       {/* The course's tools as Learn / Practice / Test / Track (src/lib/course-nav.ts). */}
-      <CourseToolGrid courseSlug={props.courseSlug} />
+      <CourseToolGrid
+        courseSlug={props.courseSlug}
+        heading={landingToolsHeading(courseLanding(props.courseSlug)?.key ?? '')}
+        details={toolDetails(props.features)}
+      />
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="sr-only">All {props.courseName} features</h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {props.features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
-                    <HubIcon name={f.icon} />
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-                </div>
-                <h3 className={`mb-1 text-lg font-bold text-gray-900 dark:text-white ${a.cardHover}`}>{f.title}</h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">What&apos;s Covered</h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {props.units.map(u => (
-              <div
-                key={u.title}
-                className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800"
-              >
-                <h3 className={`mb-4 text-lg font-bold ${UNIT_TITLE_COLORS[u.color]}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={typeof t === 'string' ? t : t.href} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${UNIT_CHECK_COLORS[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      {typeof t === 'string' ? t : (
-                        <Link href={t.href} className="hover:underline">{t.label}</Link>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course={props.courseSlug} />
+
 
       {props.exam ? (
         <section className="container pb-16">

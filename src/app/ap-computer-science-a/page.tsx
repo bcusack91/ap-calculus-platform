@@ -5,7 +5,9 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('ap-computer-science-a')
@@ -123,43 +125,6 @@ const features = [
     stats: '42 MCQ + 4 FRQ · 3 hours · Timed',
   },]
 
-const units = [
-  {
-    title: 'Units 1–2: Primitives & Objects',
-    topics: ['Variables & Types', 'Expressions & Operators', 'Strings & Objects', 'Using Objects'],
-    color: 'amber',
-  },
-  {
-    title: 'Units 3–4: Control Flow',
-    topics: ['Boolean & Conditionals', 'If/Else Statements', 'Iteration & Loops', 'Nested Loops'],
-    color: 'blue',
-  },
-  {
-    title: 'Units 5–8: Classes & Data Structures',
-    topics: ['Writing Classes', 'Arrays', 'ArrayList', '2D Arrays'],
-    color: 'green',
-  },
-  {
-    title: 'Units 9–10: Inheritance & Recursion',
-    topics: ['Inheritance', 'Polymorphism', 'Recursion', 'Sorting & Searching'],
-    color: 'purple',
-  },
-]
-
-const unitColors: Record<string, string> = {
-  amber: 'text-amber-700 dark:text-amber-400',
-  blue: 'text-blue-700 dark:text-blue-400',
-  green: 'text-green-700 dark:text-green-400',
-  purple: 'text-purple-700 dark:text-purple-400',
-}
-
-const checkColors: Record<string, string> = {
-  amber: 'text-amber-500',
-  blue: 'text-blue-500',
-  green: 'text-green-500',
-  purple: 'text-purple-500',
-}
-
 export default function ApComputerScienceAHub() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-amber-50 via-white to-orange-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -181,62 +146,14 @@ export default function ApComputerScienceAHub() {
         accentFrom="amber"
         accentTo="orange"
       />
-      <CourseToolGrid courseSlug="ap-computer-science-a" />
+      <CourseToolGrid courseSlug="ap-computer-science-a" heading={landingToolsHeading('ap-computer-science-a')} details={toolDetails(features)} />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-amber-600 dark:text-white dark:group-hover:text-amber-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* Units Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-4 text-lg font-bold ${unitColors[u.color]}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${checkColors[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="ap-computer-science-a" />
+
 
       {/* Exam Info */}
       <section className="container pb-16">

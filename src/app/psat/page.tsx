@@ -4,7 +4,9 @@ import { InArticleAd } from '@/components/ad-banner'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('psat')
@@ -93,49 +95,8 @@ export default function PsatHubPage() {
         accentFrom="indigo"
         accentTo="blue"
       />
-      <CourseToolGrid courseSlug="psat" />
+      <CourseToolGrid courseSlug="psat" heading={landingToolsHeading('psat')} details={toolDetails(features)} />
 
-      <section className="container pb-16">
-        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2">
-          {features.map((f) => (
-            <Link
-              key={f.title}
-              href={f.href}
-              className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-            >
-              <div className="mb-4 flex items-center justify-between">
-                <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
-                  <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={f.icon} />
-                  </svg>
-                </div>
-                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-              </div>
-              <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">{f.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-            </Link>
-          ))}
-        </div>
-
-        {/* In-article ad — single, mid-page placement after the feature grid */}
-        <div className="mx-auto mt-10 max-w-5xl">
-          <InArticleAd />
-        </div>
-
-        <div className="mx-auto mt-10 max-w-3xl rounded-2xl border border-indigo-200 bg-indigo-50/60 p-6 text-center dark:border-indigo-800 dark:bg-indigo-900/20">
-          <p className="text-sm text-gray-700 dark:text-gray-300">
-            <strong>Sophomore or junior?</strong> A strong PSAT can qualify you for National Merit (<Link href="/psat-selection-index" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">check your Selection Index</Link>) — and the exact same prep carries straight into your{' '}
-            <Link href="/sat" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">SAT preparation</Link>.
-          </p>
-          <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-            The PSAT/NMSQT uses the same adaptive design as the Digital SAT: read the{' '}
-            <Link href="/sat/digital-sat-guide" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Digital SAT strategy guide</Link>{' '}
-            and learn the{' '}
-            <Link href="/sat/desmos-guide" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">built-in Desmos calculator</Link>, or start with the{' '}
-            <Link href="/sat-diagnostic" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">free diagnostic</Link>.
-          </p>
-        </div>
-      </section>
       <section className="container pb-16">
         <div className="mx-auto max-w-3xl rounded-2xl border border-gray-200 bg-white p-5 sm:p-8 dark:border-gray-700 dark:bg-gray-800">
           <h2 className="mb-4 text-xl font-bold text-gray-900 dark:text-white">About the Digital PSAT/NMSQT</h2>
@@ -167,6 +128,27 @@ export default function PsatHubPage() {
               <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
           </div>
+        </div>
+      </section>
+      <CourseLessonList course="psat" />
+      <section className="container pb-12">
+        {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
+        <div className="mx-auto mt-10 max-w-5xl">
+          <InArticleAd />
+        </div>
+
+        <div className="mx-auto mt-10 max-w-3xl rounded-2xl border border-indigo-200 bg-indigo-50/60 p-6 text-center dark:border-indigo-800 dark:bg-indigo-900/20">
+          <p className="text-sm text-gray-700 dark:text-gray-300">
+            <strong>Sophomore or junior?</strong> A strong PSAT can qualify you for National Merit (<Link href="/psat-selection-index" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">check your Selection Index</Link>) — and the exact same prep carries straight into your{' '}
+            <Link href="/sat" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">SAT preparation</Link>.
+          </p>
+          <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
+            The PSAT/NMSQT uses the same adaptive design as the Digital SAT: read the{' '}
+            <Link href="/sat/digital-sat-guide" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Digital SAT strategy guide</Link>{' '}
+            and learn the{' '}
+            <Link href="/sat/desmos-guide" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">built-in Desmos calculator</Link>, or start with the{' '}
+            <Link href="/sat-diagnostic" className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">free diagnostic</Link>.
+          </p>
         </div>
       </section>
       <CourseLandingGuide course="psat" />

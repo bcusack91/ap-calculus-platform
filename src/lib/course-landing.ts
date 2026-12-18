@@ -2,8 +2,7 @@
  * Search-facing copy for the course landing pages (/ap-calculus-ab, /sat, …).
  *
  * One registry drives every landing page's <title>, meta description, the
- * "practice tests and flashcards" link list, the questions-and-answers block
- * and the related-course links, so the 39 pages cannot drift apart and none of
+ * tools heading, the questions-and-answers block and the related-course links, so the 39 pages cannot drift apart and none of
  * them can claim a tool the course does not have: every link and every answer
  * is built from src/data/course-feature-config.ts.
  *
@@ -19,11 +18,8 @@
  */
 import {
   courseDiagnosticMap,
-  courseScorePredictorMap,
-  courseDailyQuestionMap,
   coursePracticeTestMap,
   courseFRQMap,
-  courseStudyPlanMap,
   courseUnitTestsMap,
   courseFlashcardMap,
 } from '@/data/course-feature-config'
@@ -109,57 +105,15 @@ export function courseLanding(keyOrSlug: string): CourseLanding | null {
   )
 }
 
-export interface LandingResource {
-  /** Link text: says what the page is, with the course name in it. */
-  label: string
-  href: string
-  /** One sentence on when to use it. */
-  note: string
-}
-
-/**
- * The course's tools as descriptive links, in the order a student uses them.
- * Only tools registered in course-feature-config.ts are listed.
- */
-export function landingResources(c: CourseLanding): LandingResource[] {
+/** Heading for the tools section: the course name plus what students search for. */
+export function landingToolsHeading(key: string): string {
+  const c = COURSE_LANDINGS[key]
+  if (!c) return 'Find your way around'
   const k = c.toolKey
-  const out: LandingResource[] = []
-  const practice = coursePracticeTestMap[k]
-  if (courseDiagnosticMap[k]) {
-    out.push({ label: `${c.name} diagnostic test`, href: courseDiagnosticMap[k].href, note: 'Start here. It shows what you already know and builds your study plan.' })
-  }
-  if (practice) {
-    out.push({ label: `${c.name} practice test`, href: practice.href, note: 'A timed, mixed test across the whole course, with an explanation for every question.' })
-  }
-  if (courseUnitTestsMap[k]) {
-    out.push({ label: `${c.name} unit tests`, href: courseUnitTestsMap[k].href, note: 'Test one unit at a time. Each unit has more than one version.' })
-  }
-  if (courseFRQMap[k]) {
-    out.push({ label: `${c.name} free-response questions`, href: courseFRQMap[k].href, note: 'Write out exam-style answers and check them against a scoring rubric.' })
-  }
-  if (courseFlashcardMap[k]) {
-    out.push({ label: `${c.name} flashcards`, href: courseFlashcardMap[k].href, note: 'Spaced review of the formulas, terms and rules from each topic.' })
-  }
-  if (courseDailyQuestionMap[k]) {
-    out.push({ label: `${c.name} question of the day`, href: courseDailyQuestionMap[k].href, note: 'One new question every day.' })
-  }
-  if (courseScorePredictorMap[k]) {
-    out.push({ label: `${c.name} score predictor`, href: courseScorePredictorMap[k].href, note: 'An estimate of your score from your work so far.' })
-  }
-  if (courseStudyPlanMap[k]) {
-    out.push({ label: `${c.name} study schedules`, href: courseStudyPlanMap[k].href, note: 'Dated week-by-week schedules for different amounts of time before the test.' })
-  }
-  return out
-}
-
-/** Heading for the tool list, naming only what the course has. */
-export function landingResourcesHeading(c: CourseLanding): string {
-  const k = c.toolKey
-  const parts: string[] = []
+  const parts = ['lessons']
   if (coursePracticeTestMap[k]) parts.push('practice tests')
-  if (courseUnitTestsMap[k]) parts.push('unit tests')
+  else if (courseUnitTestsMap[k]) parts.push('unit tests')
   if (courseFlashcardMap[k]) parts.push('flashcards')
-  if (parts.length === 0) return `${c.name} practice`
   const list = parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`
   return `${c.name} ${list}`
 }
@@ -214,17 +168,12 @@ export function courseLandingMetadata(key: string) {
   }
 }
 
-export interface LandingStats {
-  lessonCount: number
-  /** Section names in teaching order (CED units for some courses, topic areas for others). */
-  unitNames: string[]
-}
-
 /**
- * Questions students ask about a course, answered from the site's own data.
- * Nothing here states an exam fact: those live in each page's exam panel.
+ * Questions students ask about a course, answered from the site's own tool
+ * registry. Nothing here states an exam fact: those live in each page's exam
+ * panel.
  */
-export function landingFaqs(c: CourseLanding, stats: LandingStats): { question: string; answer: string }[] {
+export function landingFaqs(c: CourseLanding): { question: string; answer: string }[] {
   const k = c.toolKey
   const called = c.short && c.short !== c.name ? c.short : c.name
   const faqs: { question: string; answer: string }[] = []
@@ -233,14 +182,6 @@ export function landingFaqs(c: CourseLanding, stats: LandingStats): { question: 
     question: `Is this ${c.name} course free?`,
     answer: `Yes. Every ${c.name} lesson, quiz and set of flashcards on this page is free to use.`,
   })
-
-  if (stats.lessonCount > 0 && stats.unitNames.length > 0) {
-    const units = stats.unitNames.length
-    faqs.push({
-      question: `What does the ${c.name} course cover?`,
-      answer: `${stats.lessonCount} lessons in ${units === 1 ? 'one section' : `${units} sections`}: ${stats.unitNames.join('; ')}.`,
-    })
-  }
 
   const practice = coursePracticeTestMap[k]
   const unitTests = courseUnitTestsMap[k]

@@ -89,7 +89,7 @@ export default function OrganicChemistryChooser() {
           </Link>
         </div>
 
-        {/* In-article ad — single, mid-page placement after the course-choice cards */}
+        {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
         <div className="mx-auto mt-10 max-w-5xl">
           <InArticleAd />
         </div>

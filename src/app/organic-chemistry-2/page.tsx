@@ -4,7 +4,9 @@ import { courseJsonLd } from '@/lib/jsonld'
 import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('organic-chemistry-2')
@@ -20,23 +22,6 @@ const features = [
   { title: 'Daily question', description: 'A fresh organic question every day — keep advanced mechanisms sharp.', href: '/ochem-daily-question', stats: 'New daily', color: 'from-rose-500 to-pink-500', icon: '📅' },
   { title: 'Exit Quizzes', description: 'Per-lesson assessments confirm mastery before you advance.', href: '/courses/organic-chemistry-2', stats: 'Per topic · Instant feedback', color: 'from-cyan-500 to-blue-500', icon: '✅' },
 ]
-
-const units = [
-  { title: 'Unit 1 · Conjugation, Pericyclic & Aromatics', topics: ['Conjugated dienes; 1,2 vs 1,4 addition', 'Diels-Alder & pericyclic reactions (FMO)', 'Aromaticity & Hückel\'s rule', 'EAS: directing & activating effects', 'Nucleophilic Aromatic Substitution (SNAr & benzyne)', 'Phenols & quinones'], color: 'emerald' },
-  { title: 'Unit 2 · Carbonyls & Acyl Substitution', topics: ['Aldehydes & ketones (NaBH₄, Grignard, Wittig, acetals)', 'Carboxylic acid derivatives & their reactivity ladder'], color: 'teal' },
-  { title: 'Unit 3 · Enolates & α-Substitution', topics: ['Enol/enolate formation; LDA kinetic enolates', 'Aldol & Claisen condensations (incl. Dieckmann)', 'Michael addition & Robinson annulation'], color: 'green' },
-  { title: 'Unit 4 · Amines & Nitrogen Chemistry', topics: ['Amine basicity, synthesis, alkylation/acylation', 'Diazonium salts & Sandmeyer chemistry'], color: 'cyan' },
-  { title: 'Unit 5 · Biomolecules', topics: ['Carbohydrates (Fischer/Haworth, anomers, glycosides)', 'Amino acids, peptides & protein structure', 'Lipids & nucleic acids'], color: 'lime' },
-  { title: 'Unit 6 · Advanced Spectroscopy & Synthesis', topics: ['Advanced & 2D NMR: DEPT, COSY, HSQC, HMBC, NOESY', 'Multi-step synthesis & retrosynthetic analysis (synthons, FGI, protecting groups)'], color: 'emerald' },
-]
-
-const colorClasses: Record<string, { text: string; check: string }> = {
-  lime: { text: 'text-lime-700 dark:text-lime-400', check: 'text-lime-500' },
-  emerald: { text: 'text-emerald-700 dark:text-emerald-400', check: 'text-emerald-500' },
-  green: { text: 'text-green-700 dark:text-green-400', check: 'text-green-500' },
-  teal: { text: 'text-teal-700 dark:text-teal-400', check: 'text-teal-500' },
-  cyan: { text: 'text-cyan-700 dark:text-cyan-400', check: 'text-cyan-500' },
-}
 
 export default function OrganicChemistry2Hub() {
   return (
@@ -68,47 +53,14 @@ export default function OrganicChemistry2Hub() {
           </Link>
         </div>
       </CourseHero>
-      <CourseToolGrid courseSlug="organic-chemistry-2" />
+      <CourseToolGrid courseSlug="organic-chemistry-2" heading={landingToolsHeading('organic-chemistry-2')} details={toolDetails(features)} />
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl"><div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map(f => (
-            <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
-              <div className="mb-4 flex items-center justify-between">
-                <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-2xl text-white ${f.color}`}>{f.icon}</div>
-                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-              </div>
-              <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-emerald-600 dark:text-white dark:group-hover:text-emerald-400">{f.title}</h3>
-              <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-            </Link>
-          ))}
-        </div></div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-2 text-center text-2xl font-bold text-gray-900 dark:text-white">Organic Chemistry 2 Curriculum</h2>
-          <p className="mb-6 text-center text-sm text-gray-500 dark:text-gray-400">6 units · 17 topics · expanded for AP-equivalent depth</p>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-4 text-lg font-bold ${colorClasses[u.color].text}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${colorClasses[u.color].check}`} fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="organic-chemistry-2" />
+
 
       <section className="container pb-16">
         <div className="mx-auto max-w-3xl rounded-2xl border border-gray-200 bg-white p-5 sm:p-8 dark:border-gray-700 dark:bg-gray-800">

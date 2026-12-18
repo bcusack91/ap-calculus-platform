@@ -67,9 +67,32 @@ const LESSON_COURSE: Record<string, string> = {
 }
 
 /** Extra tools that only some courses have (not in course-feature-config). */
-const EXTRAS: Record<string, { practice?: CourseNavItem[]; track?: CourseNavItem[] }> = {
+const GRADE_FLASHCARDS = (grade: number): { learn: CourseNavItem[] } => ({
+  learn: [{ title: 'Flashcards', when: 'Review the cards due today. A topic’s cards unlock when you clear it.', href: `/flashcards?course=grade-${grade}-math` }],
+})
+
+const EXTRAS: Record<string, { learn?: CourseNavItem[]; practice?: CourseNavItem[]; track?: CourseNavItem[] }> = {
+  'ap-chemistry': {
+    learn: [{ title: 'Periodic table', when: 'An interactive table with trends and element data.', href: '/periodic-table' }],
+    practice: [{ title: 'Virtual labs', when: 'Run the core AP Chemistry experiments on screen.', href: '/ap-chem-labs' }],
+  },
+  psat: {
+    practice: [{ title: 'Reading practice', when: 'Short Reading and Writing passages, one question each.', href: '/sat-reading-practice' }],
+    track: [{ title: 'Selection Index calculator', when: 'Turn section scores into a National Merit Selection Index.', href: '/psat-selection-index' }],
+  },
+  asvab: {
+    track: [{ title: 'AFQT calculator', when: 'Estimate your AFQT percentile from four subtest scores.', href: '/asvab-afqt-calculator' }],
+  },
+  'grade-4-math': GRADE_FLASHCARDS(4),
+  'grade-5-math': GRADE_FLASHCARDS(5),
+  'grade-6-math': GRADE_FLASHCARDS(6),
+  'grade-7-math': GRADE_FLASHCARDS(7),
   sat: {
-    practice: [{ title: 'Build a practice set', when: 'Choose the domains, difficulty and length yourself.', href: '/sat/qbank' }],
+    practice: [
+      { title: 'Build a practice set', when: 'Choose the domains, difficulty and length yourself.', href: '/sat/qbank' },
+      { title: 'Reading practice', when: 'Short Reading and Writing passages, one question each.', href: '/sat-reading-practice' },
+      { title: 'Grid-in practice', when: 'Math questions where you type the answer.', href: '/sat-grid-in' },
+    ],
     track: [
       { title: 'Mistake log', when: 'Re-quiz the questions you missed or flagged.', href: '/sat/mistakes' },
       { title: 'Study time', when: 'How long you studied this week, by activity.', href: '/study-time?course=sat' },
@@ -117,6 +140,9 @@ export function courseNavGroups(slug: string): CourseNavGroup[] {
   if (courseFlashcardMap[key]) {
     learn.push({ title: 'Flashcards', when: 'Review the cards due today. A topic’s cards unlock when you clear it.', href: courseFlashcardMap[key].href })
   }
+  for (const item of extras.learn ?? []) {
+    if (!learn.some((l) => l.title === item.title)) learn.push(item)
+  }
 
   const practice: CourseNavItem[] = []
   if (courseDailyQuestionMap[key]) {
@@ -161,4 +187,40 @@ export function courseNavGroups(slug: string): CourseNavGroup[] {
     { id: 'track', title: 'Track', purpose: 'See what you have done and plan what comes next.', items: track },
   ]
   return groups.filter((g) => g.items.length > 0)
+}
+
+/**
+ * What kind of tool a title names, so a landing page's own facts about a tool
+ * ("35 questions · 45 min") can be shown beside the matching link whatever
+ * each side happens to call it.
+ */
+export type ToolKind =
+  | 'lessons' | 'flashcards' | 'daily' | 'frq' | 'diagnostic' | 'unit-tests' | 'practice-test' | 'score-predictor' | 'schedules'
+
+export function toolKind(title: string): ToolKind | null {
+  const t = title.toLowerCase()
+  if (/diagnostic/.test(t)) return 'diagnostic'
+  if (/unit test/.test(t)) return 'unit-tests'
+  if (/flashcard/.test(t)) return 'flashcards'
+  if (/daily|question of the day/.test(t)) return 'daily'
+  if (/frq|free-response|free response/.test(t)) return 'frq'
+  if (/score predictor/.test(t)) return 'score-predictor'
+  if (/study (plan|schedule)/.test(t)) return 'schedules'
+  if (/practice (test|exam)|full-length/.test(t)) return 'practice-test'
+  if (/lesson/.test(t)) return 'lessons'
+  return null
+}
+
+/**
+ * The facts worth showing beside a tool link, taken from a landing page's
+ * feature list. Only labels with a number in them are kept ("21 FRQs ·
+ * Timed"); slogans ("Real-time · Leaderboard") are dropped.
+ */
+export function toolDetails(features: { title: string; stats?: string }[]): Partial<Record<ToolKind, string>> {
+  const out: Partial<Record<ToolKind, string>> = {}
+  for (const f of features) {
+    const kind = toolKind(f.title)
+    if (kind && f.stats && /\d/.test(f.stats) && !out[kind]) out[kind] = f.stats
+  }
+  return out
 }

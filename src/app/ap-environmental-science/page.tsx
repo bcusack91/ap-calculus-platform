@@ -5,7 +5,9 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('ap-environmental-science')
@@ -123,43 +125,6 @@ const features = [
     stats: '80 MCQ + 3 FRQ · 2h 40m · Timed',
   },]
 
-const units = [
-  {
-    title: 'Unit 1–2: Ecosystems & Biodiversity',
-    topics: ['Ecosystem Structure', 'Energy Flow', 'Biogeochemical Cycles', 'Biodiversity'],
-    color: 'green',
-  },
-  {
-    title: 'Unit 3–4: Populations & Earth Systems',
-    topics: ['Population Ecology', 'Human Population', 'Earth Systems', 'Land & Water Use'],
-    color: 'blue',
-  },
-  {
-    title: 'Unit 5–6: Land & Water Resources',
-    topics: ['Agriculture', 'Forestry', 'Water Resources', 'Mining & Fishing'],
-    color: 'amber',
-  },
-  {
-    title: 'Unit 7–9: Energy & Pollution',
-    topics: ['Energy Sources', 'Atmospheric Pollution', 'Climate Change', 'Global Change'],
-    color: 'purple',
-  },
-]
-
-const unitColors: Record<string, string> = {
-  green: 'text-green-700 dark:text-green-400',
-  blue: 'text-blue-700 dark:text-blue-400',
-  amber: 'text-amber-700 dark:text-amber-400',
-  purple: 'text-purple-700 dark:text-purple-400',
-}
-
-const checkColors: Record<string, string> = {
-  green: 'text-green-500',
-  blue: 'text-blue-500',
-  amber: 'text-amber-500',
-  purple: 'text-purple-500',
-}
-
 export default function ApEnvironmentalScienceHub() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-emerald-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -181,62 +146,14 @@ export default function ApEnvironmentalScienceHub() {
         accentFrom="green"
         accentTo="emerald"
       />
-      <CourseToolGrid courseSlug="ap-environmental-science" />
+      <CourseToolGrid courseSlug="ap-environmental-science" heading={landingToolsHeading('ap-environmental-science')} details={toolDetails(features)} />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-green-600 dark:text-white dark:group-hover:text-green-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* Units Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-4 text-lg font-bold ${unitColors[u.color]}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${checkColors[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="ap-environmental-science" />
+
 
       {/* Exam Info */}
       <section className="container pb-16">

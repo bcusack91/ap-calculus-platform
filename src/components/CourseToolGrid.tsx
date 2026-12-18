@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { BookOpen, PenLine, ClipboardCheck, TrendingUp, ChevronRight, type LucideIcon } from 'lucide-react'
-import { courseNavGroups, type CourseNavGroupId } from '@/lib/course-nav'
+import { courseNavGroups, toolKind, type CourseNavGroupId, type ToolKind } from '@/lib/course-nav'
 
 /**
  * A course's tools as four groups (Learn / Practice / Test / Track), the
@@ -20,6 +20,8 @@ export interface CourseToolGridProps {
   courseSlug: string
   /** Heading text. Defaults to "Find your way around". */
   heading?: string
+  /** Facts shown beside a tool ("35 questions · 45 min"), from toolDetails(). */
+  details?: Partial<Record<ToolKind, string>>
   className?: string
 }
 
@@ -33,6 +35,7 @@ const GROUP_ICON: Record<CourseNavGroupId, LucideIcon> = {
 export default function CourseToolGrid({
   courseSlug,
   heading = 'Find your way around',
+  details,
   className = '',
 }: CourseToolGridProps) {
   const groups = courseNavGroups(courseSlug)
@@ -67,7 +70,10 @@ export default function CourseToolGrid({
                 </div>
                 <p className="mb-3 text-xs text-gray-600 dark:text-gray-400">{group.purpose}</p>
                 <ul className="space-y-1">
-                  {group.items.map((item) => (
+                  {group.items.map((item) => {
+                    const kind = toolKind(item.title)
+                    const detail = kind ? details?.[kind] : undefined
+                    return (
                     <li key={item.href}>
                       <Link
                         href={item.href}
@@ -78,6 +84,9 @@ export default function CourseToolGrid({
                             {item.title}
                           </span>
                           <span className="block text-xs text-gray-600 dark:text-gray-400">{item.when}</span>
+                          {detail && (
+                            <span className="mt-0.5 block text-xs font-medium text-gray-800 dark:text-gray-200">{detail}</span>
+                          )}
                         </span>
                         <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-gray-500 group-hover:text-accent dark:text-gray-400" aria-hidden />
                       </Link>
@@ -95,7 +104,8 @@ export default function CourseToolGrid({
                         </div>
                       )}
                     </li>
-                  ))}
+                    )
+                  })}
                 </ul>
               </nav>
             )

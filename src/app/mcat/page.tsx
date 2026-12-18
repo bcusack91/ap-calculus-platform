@@ -7,86 +7,13 @@ import { McatHubTop, SignedOutOnly } from '@/components/mcat/McatAudience'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import { courseLandingMetadata } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('mcat')
 
 // The lesson list below reads the database; refresh it hourly.
 export const revalidate = 3600
-
-const sections = [
-  {
-    title: 'Chemical & Physical Foundations (Chem/Phys)',
-    topics: [
-      'General Chemistry',
-      'Organic Chemistry',
-      'Physics: Mechanics',
-      'Physics: Electricity & Optics',
-      'Biochemistry Foundations',
-    ],
-    color: 'emerald',
-  },
-  {
-    title: 'Critical Analysis & Reasoning Skills (CARS)',
-    topics: [
-      'CARS Strategy & Approach',
-      'CARS Passage Analysis',
-      'CARS Reasoning & Inference',
-    ],
-    color: 'blue',
-  },
-  {
-    title: 'Biological & Biochemical Foundations (Bio/Biochem)',
-    topics: [
-      'Cell Biology',
-      'Molecular Biology',
-      'Organ Systems',
-      'Genetics & Evolution',
-      'Anatomy & Physiology',
-      'Microbiology',
-    ],
-    color: 'amber',
-  },
-  {
-    title: 'Psychological, Social & Biological Foundations (Psych/Soc)',
-    topics: [
-      'Psychology & Behavior',
-      'Sociology',
-    ],
-    color: 'purple',
-  },
-  {
-    title: 'Strategy (All Sections)',
-    topics: [
-      'Science Passage Strategy',
-      'Test Day Strategy',
-    ],
-    color: 'teal',
-  },
-]
-
-const sectionColorMap: Record<string, { heading: string; icon: string }> = {
-  emerald: {
-    heading: 'text-emerald-700 dark:text-emerald-400',
-    icon: 'text-emerald-500',
-  },
-  blue: {
-    heading: 'text-blue-700 dark:text-blue-400',
-    icon: 'text-blue-500',
-  },
-  amber: {
-    heading: 'text-amber-700 dark:text-amber-400',
-    icon: 'text-amber-500',
-  },
-  purple: {
-    heading: 'text-purple-700 dark:text-purple-400',
-    icon: 'text-purple-500',
-  },
-  teal: {
-    heading: 'text-teal-700 dark:text-teal-400',
-    icon: 'text-teal-500',
-  },
-}
 
 export default function MCATLandingPage() {
   return (
@@ -128,52 +55,8 @@ export default function MCATLandingPage() {
 
       {/* For visitors: what the exam covers. A signed-in student's page ends at the four groups. */}
       <SignedOutOnly>
-      {/* What's Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {sections.map(sec => {
-              const colors = sectionColorMap[sec.color] ?? sectionColorMap.emerald
-              return (
-                <div
-                  key={sec.title}
-                  className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800"
-                >
-                  <h3 className={`mb-4 text-lg font-bold ${colors.heading}`}>
-                    {sec.title}
-                  </h3>
-                  <ul className="grid grid-cols-1 gap-2">
-                    {sec.topics.map(t => (
-                      <li
-                        key={t}
-                        className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300"
-                      >
-                        <svg
-                          className={`h-4 w-4 shrink-0 ${colors.icon}`}
-                          fill="none"
-                          viewBox="0 0 24 24"
-                          stroke="currentColor"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M5 13l4 4L19 7"
-                          />
-                        </svg>
-                        {t}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="mcat" />
+
 
       <MCATOrganSystemChart />
 

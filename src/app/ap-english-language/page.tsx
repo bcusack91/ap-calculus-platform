@@ -5,7 +5,9 @@ import type { Metadata } from 'next'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('ap-english-language')
@@ -123,78 +125,6 @@ const features = [
     stats: '45 MCQ + 3 Essays · 3 hr 15 min · Timed',
   },]
 
-const units = [
-  {
-    title: 'Unit 1: Rhetorical Situation (Reading)',
-    topics: ['SOAPSTone Analysis', 'Purpose & Audience', 'Exigence & Context', 'Appeals & Rhetorical Choices'],
-    color: 'cyan',
-  },
-  {
-    title: 'Unit 2: Rhetorical Situation (Writing)',
-    topics: ['Writing for an Audience', 'Establishing Purpose', 'Strategic Choices', 'Genre Conventions'],
-    color: 'teal',
-  },
-  {
-    title: 'Unit 3: Claims & Evidence (Reading)',
-    topics: ['Identifying Claims', 'Evaluating Evidence', 'Types of Support', 'Source Credibility'],
-    color: 'blue',
-  },
-  {
-    title: 'Unit 4: Claims & Evidence (Writing)',
-    topics: ['Developing a Thesis', 'Selecting Evidence', 'Commentary & Analysis', 'Integrating Sources'],
-    color: 'indigo',
-  },
-  {
-    title: 'Unit 5: Reasoning & Organization (Reading)',
-    topics: ['Line of Reasoning', 'Methods of Development', 'Logical Fallacies', 'Counterargument'],
-    color: 'green',
-  },
-  {
-    title: 'Unit 6: Reasoning & Organization (Writing)',
-    topics: ['Organizing an Argument', 'Transitions', 'Cohesion & Coherence', 'Structuring Paragraphs'],
-    color: 'emerald',
-  },
-  {
-    title: 'Unit 7: Style (Reading)',
-    topics: ['Diction & Word Choice', 'Syntax & Sentence Structure', 'Tone & Voice', 'Ethos, Pathos, Logos'],
-    color: 'violet',
-  },
-  {
-    title: 'Unit 8: Style (Writing)',
-    topics: ['Developing Voice', 'Strategic Syntax', 'Rhetorical Devices', 'Audience Awareness'],
-    color: 'purple',
-  },
-  {
-    title: 'Unit 9: Developing a Complex Argument',
-    topics: ['Synthesis Essay', 'Rhetorical Analysis Essay', 'Argument Essay', 'Timed Writing Strategies'],
-    color: 'rose',
-  },
-]
-
-const unitColors: Record<string, string> = {
-  cyan: 'text-cyan-700 dark:text-cyan-400',
-  teal: 'text-teal-700 dark:text-teal-400',
-  blue: 'text-blue-700 dark:text-blue-400',
-  indigo: 'text-indigo-700 dark:text-indigo-400',
-  green: 'text-green-700 dark:text-green-400',
-  emerald: 'text-emerald-700 dark:text-emerald-400',
-  violet: 'text-violet-700 dark:text-violet-400',
-  purple: 'text-purple-700 dark:text-purple-400',
-  rose: 'text-rose-700 dark:text-rose-400',
-}
-
-const checkColors: Record<string, string> = {
-  cyan: 'text-cyan-500',
-  teal: 'text-teal-500',
-  blue: 'text-blue-500',
-  indigo: 'text-indigo-500',
-  green: 'text-green-500',
-  emerald: 'text-emerald-500',
-  violet: 'text-violet-500',
-  purple: 'text-purple-500',
-  rose: 'text-rose-500',
-}
-
 export default function ApEnglishLanguageHub() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-cyan-50 via-white to-teal-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -216,62 +146,14 @@ export default function ApEnglishLanguageHub() {
         accentFrom="cyan"
         accentTo="teal"
       />
-      <CourseToolGrid courseSlug="ap-english-language" />
+      <CourseToolGrid courseSlug="ap-english-language" heading={landingToolsHeading('ap-english-language')} details={toolDetails(features)} />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-cyan-600 dark:text-white dark:group-hover:text-cyan-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* Units Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {units.map(u => (
-              <div key={u.title} className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
-                <h3 className={`mb-4 text-lg font-bold ${unitColors[u.color]}`}>{u.title}</h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {u.topics.map(t => (
-                    <li key={t} className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300">
-                      <svg className={`h-4 w-4 shrink-0 ${checkColors[u.color]}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="ap-english-language" />
+
 
       {/* Exam Info */}
       <section className="container pb-16">

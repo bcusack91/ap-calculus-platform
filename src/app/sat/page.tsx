@@ -6,7 +6,9 @@ import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import BluebookPromptCard from '@/components/BluebookPromptCard'
 import { GuideLinks } from '@/components/SatGuideParts'
-import { courseLandingMetadata } from '@/lib/course-landing'
+import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
+import CourseLessonList from '@/components/CourseLessonList'
+import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('sat')
@@ -125,39 +127,6 @@ const features = [
   },
 ]
 
-const sections = [
-  {
-    title: 'Reading & Writing',
-    topics: [
-      'Reading Comprehension',
-      'Vocabulary in Context',
-      'Central Ideas & Details',
-      'Command of Evidence',
-      'Grammar & Conventions',
-      'Punctuation',
-      'Sentence Structure',
-      'Rhetorical Synthesis',
-      'Transitions',
-    ],
-    color: 'blue',
-  },
-  {
-    title: 'Math',
-    topics: [
-      'Linear Equations & Inequalities',
-      'Systems of Equations',
-      'Quadratic Equations',
-      'Functions & Graphs',
-      'Exponents & Radicals',
-      'Polynomials & Factoring',
-      'Statistics & Data',
-      'Geometry & Trigonometry',
-      'Circles & Complex Numbers',
-    ],
-    color: 'purple',
-  },
-]
-
 export default function SATLandingPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
@@ -179,37 +148,8 @@ export default function SATLandingPage() {
         accentTo="pink"
         leadWord='Ace the'
       />
-      <CourseToolGrid courseSlug="sat-prep" />
+      <CourseToolGrid courseSlug="sat-prep" heading={landingToolsHeading('sat')} details={toolDetails(features)} />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}
-                  >
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">
-                    {f.stats}
-                  </span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-purple-600 dark:text-white dark:group-hover:text-purple-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Bluebook companion + free guides and tools */}
       <section className="container pb-12">
@@ -219,62 +159,11 @@ export default function SATLandingPage() {
         </div>
       </section>
 
-      {/* In-article ad — single, mid-page placement between features and "What's Covered" */}
+      {/* In-article ad: one mid-page placement, between the tools and the lesson list */}
       <InArticleAd />
 
-      {/* What's Covered */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-6 text-center text-2xl font-bold text-gray-900 dark:text-white">
-            What&apos;s Covered
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {sections.map(sec => (
-              <div
-                key={sec.title}
-                className="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800"
-              >
-                <h3
-                  className={`mb-4 text-lg font-bold ${
-                    sec.color === 'blue'
-                      ? 'text-blue-700 dark:text-blue-400'
-                      : 'text-purple-700 dark:text-purple-400'
-                  }`}
-                >
-                  {sec.title}
-                </h3>
-                <ul className="grid grid-cols-1 gap-2">
-                  {sec.topics.map(t => (
-                    <li
-                      key={t}
-                      className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300"
-                    >
-                      <svg
-                        className={`h-4 w-4 shrink-0 ${
-                          sec.color === 'blue'
-                            ? 'text-blue-500'
-                            : 'text-purple-500'
-                        }`}
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M5 13l4 4L19 7"
-                        />
-                      </svg>
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CourseLessonList course="sat" />
+
 
       {/* Digital SAT Info */}
       <section className="container pb-16">

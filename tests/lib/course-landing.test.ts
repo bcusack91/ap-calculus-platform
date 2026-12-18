@@ -7,12 +7,11 @@ import {
   courseLandingMetadata,
   landingDescription,
   landingFaqs,
-  landingResources,
-  landingResourcesHeading,
+  landingToolsHeading,
   relatedLandings,
 } from '@/lib/course-landing'
 import { coursePracticeTestMap, courseFlashcardMap, courseUnitTestsMap } from '@/data/course-feature-config'
-import { courseLandingIntros } from '@/data/course-landing-intros'
+import { courseNavGroups, toolDetails, toolKind } from '@/lib/course-nav'
 
 const all = Object.values(COURSE_LANDINGS)
 const appDir = path.join(process.cwd(), 'src/app')
@@ -50,8 +49,8 @@ describe('course landing registry', () => {
 
   it('never promises a tool the course does not have', () => {
     for (const c of all) {
-      const words = `${c.title} ${landingDescription(c)} ${landingResourcesHeading(c)}`.toLowerCase()
-      const faq = landingFaqs(c, { lessonCount: 10, unitNames: ['A', 'B'] })
+      const words = `${c.title} ${landingDescription(c)} ${landingToolsHeading(c.key)}`.toLowerCase()
+      const faq = landingFaqs(c)
         .map((f) => `${f.question} ${f.answer}`)
         .join(' ')
         .toLowerCase()
@@ -59,14 +58,42 @@ describe('course landing registry', () => {
         expect(words, c.key).not.toMatch(/practice test|unit test/)
         expect(faq, c.key).not.toMatch(/practice test/)
       }
-      if (!courseFlashcardMap[c.toolKey]) {
+      if (!courseFlashcardMap[c.toolKey] && !/^grade-[4-7]-math$/.test(c.key)) {
         expect(words, c.key).not.toMatch(/flashcard/)
       }
-      for (const r of landingResources(c)) {
-        expect(r.href.startsWith('/'), r.href).toBe(true)
-        expect(r.label.startsWith(c.name), r.label).toBe(true)
-      }
     }
+  })
+
+  it('lists each tool once: the page has no second card grid or coverage panel', () => {
+    for (const c of all) {
+      const src = fs.readFileSync(path.join(appDir, c.key, 'page.tsx'), 'utf8')
+      expect(src, c.key).not.toMatch(/features\.map\(|units\.map\(|What(&apos;|')s Covered/)
+      const hrefs = courseNavGroups(c.toolKey).flatMap((g) => g.items.map((i) => i.href))
+      expect(new Set(hrefs).size, c.key).toBe(hrefs.length)
+    }
+  })
+
+  it('keeps the links the old cards had that the groups lacked', () => {
+    const hrefs = (key: string) => courseNavGroups(key).flatMap((g) => g.items.map((i) => i.href))
+    expect(hrefs('ap-chemistry')).toEqual(expect.arrayContaining(['/ap-chem-labs', '/periodic-table']))
+    expect(hrefs('sat')).toEqual(expect.arrayContaining(['/sat-grid-in', '/sat-reading-practice']))
+    expect(hrefs('psat')).toEqual(expect.arrayContaining(['/psat-selection-index', '/sat-reading-practice']))
+    expect(hrefs('asvab')).toContain('/asvab-afqt-calculator')
+    expect(hrefs('grade-4-math')).toContain('/flashcards?course=grade-4-math')
+  })
+
+  it('shows a tool fact only when it has a number in it', () => {
+    const d = toolDetails([
+      { title: 'Diagnostic Test', stats: '35 questions · 45 min' },
+      { title: 'Competitive Mode', stats: 'Real-time · Leaderboard' },
+      { title: 'Flashcards', stats: 'Formulas · Theorems · Rules' },
+      { title: 'Full-Length Practice Exam', stats: '42 MCQ + 6 FRQ · 3h 10m · Timed' },
+      { title: 'FRQ Practice', stats: '21 FRQs · Auto-graded · Timed' },
+    ])
+    expect(d).toEqual({ diagnostic: '35 questions · 45 min', 'practice-test': '42 MCQ + 6 FRQ · 3h 10m · Timed', frq: '21 FRQs · Auto-graded · Timed' })
+    expect(toolKind('Free-response practice')).toBe('frq')
+    expect(toolKind('Unit Tests')).toBe('unit-tests')
+    expect(toolKind('Competitive match')).toBeNull()
   })
 
   it('links related courses that exist and never itself', () => {
@@ -90,28 +117,9 @@ describe('course landing registry', () => {
     expect(courseLanding('nope')).toBeNull()
   })
 
-  it('answers the questions from the numbers it is given', () => {
-    const faqs = landingFaqs(COURSE_LANDINGS['ap-calculus-ab'], { lessonCount: 42, unitNames: ['Limits', 'Derivatives'] })
-    expect(faqs.find((f) => /cover/.test(f.question))?.answer).toBe('42 lessons in 2 sections: Limits; Derivatives.')
+  it('asks about the practice test by the name students use', () => {
+    const faqs = landingFaqs(COURSE_LANDINGS['ap-calculus-ab'])
     expect(faqs.some((f) => f.question === 'Is there a free AP Calc AB practice test?')).toBe(true)
-    // No lesson data (database down): the coverage question is left out.
-    const none = landingFaqs(COURSE_LANDINGS['ap-calculus-ab'], { lessonCount: 0, unitNames: [] })
-    expect(none.some((f) => /cover/.test(f.question))).toBe(false)
-  })
-})
-
-describe('course landing intros', () => {
-  it('have no em dashes and no claims the accuracy pass removed', () => {
-    for (const [slug, intro] of Object.entries(courseLandingIntros)) {
-      const text = [intro.headline, ...intro.paragraphs].join(' ')
-      expect(text, slug).not.toMatch(/—/)
-      expect(text, slug).not.toMatch(/released CB|examiner feedback|translation drill|60-second timer|dedicated module/i)
-    }
-  })
-
-  it('exist only for real landing pages', () => {
-    for (const slug of Object.keys(courseLandingIntros)) {
-      expect(COURSE_LANDINGS[slug], slug).toBeTruthy()
-    }
+    expect(faqs.length).toBeLessThanOrEqual(4)
   })
 })
