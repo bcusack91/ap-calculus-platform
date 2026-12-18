@@ -9,13 +9,38 @@
 let katexModule: typeof import('katex') | null = null
 let loading: Promise<void> | null = null
 
+/** Waits before each further attempt when the KaTeX download fails. */
+const RETRY_DELAYS_MS = [1000, 3000, 8000]
+
+/**
+ * Run `load`, trying again after each delay if it fails. A dropped connection
+ * or a chunk request that fails once used to leave every formula on the page
+ * as typed `$...$` code until a full reload. Rejects only when the last
+ * attempt fails.
+ */
+export async function loadWithRetry<T>(
+  load: () => Promise<T>,
+  delays: readonly number[] = RETRY_DELAYS_MS,
+  wait: (ms: number) => Promise<void> = (ms) => new Promise((r) => setTimeout(r, ms)),
+): Promise<T> {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await load()
+    } catch (err) {
+      if (attempt >= delays.length) throw err
+      await wait(delays[attempt])
+    }
+  }
+}
+
 /** Load the npm KaTeX module once (concurrent callers share one import). */
 function ensureKatex(): Promise<void> {
   if (katexModule) return Promise.resolve()
   if (!loading) {
-    loading = import('katex').then((mod) => {
+    loading = loadWithRetry(() => import('katex')).then((mod) => {
       katexModule = mod
     }).catch((err) => {
+      // Cleared so a later caller (a new question, a new page) starts afresh.
       loading = null
       throw err
     })
