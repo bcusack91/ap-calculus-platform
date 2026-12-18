@@ -319,17 +319,21 @@ export default async function CoursePage({ params }: CoursePageProps) {
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">What You&apos;ll Learn</h3>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {allCategories.slice(0, 12).map((cat) => (
-                    <div key={cat.id} className="flex gap-3 rounded-xl border border-gray-100 bg-gray-50/70 p-3 dark:border-gray-800 dark:bg-gray-800/40">
+                    <a
+                      key={cat.id}
+                      href={`#${cat.slug ?? cat.id}`}
+                      className="group flex gap-3 rounded-xl border border-gray-100 bg-gray-50/70 p-3 transition hover:border-accent-muted hover:bg-accent-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:border-gray-800 dark:bg-gray-800/40 dark:hover:bg-accent-light/20"
+                    >
                       <span className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br ${colors.gradient} text-sm font-bold text-white`}>
                         {cat.icon || cat.name.charAt(0).toUpperCase()}
                       </span>
                       <div className="min-w-0">
-                        <p className="text-sm font-semibold text-gray-900 dark:text-white">{cat.name}</p>
+                        <p className="text-sm font-semibold text-gray-900 group-hover:text-accent-hover dark:text-white dark:group-hover:text-accent-muted">{cat.name}</p>
                         <p className="text-xs text-gray-600 dark:text-gray-400 line-clamp-2">
                           {cat.description || `${cat.topics.length} ${cat.topics.length === 1 ? 'topic' : 'topics'}`}
                         </p>
                       </div>
-                    </div>
+                    </a>
                   ))}
                 </div>
                 {allCategories.length > 12 && (
@@ -567,7 +571,7 @@ export default async function CoursePage({ params }: CoursePageProps) {
           normalContent={allCategories.length > 0 ? (
           <div className="space-y-12">
             {allCategories.map((category) => (
-              <div key={category.id} id={category.slug ?? category.id} className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-8 shadow-sm">
+              <div key={category.id} id={category.slug ?? category.id} className="scroll-mt-24 bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-8 shadow-sm">
                 <div className="flex items-center justify-between gap-4 mb-6">
                   <div className="flex items-center gap-3 min-w-0">
                     <CategoryGlyph icon={category.icon} name={category.name} gradient={colors.gradient} />
