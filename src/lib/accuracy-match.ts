@@ -3,7 +3,9 @@
  * 19/20"). Scored out of EVERY question in the match: one still unanswered when
  * the clock runs out counts as wrong. Equal scores go to the player who
  * answered more, then to the one who finished sooner. Equal on all three is a
- * tie. Pure; shared by every place that ends a match (match/[id]/answer,
+ * tie. A passage match (`accuracyOnly`) is decided by correct answers alone:
+ * equal scores are a tie, however fast either player was (owner, 2026-12-18).
+ * Pure; shared by every place that ends a match (match/[id]/answer,
  * match/[id]/complete, ghosts and Rivals) so they cannot disagree.
  */
 export type AccuracyAnswer = { correct: boolean; /** Server time (ms); missing on old rows. */ at?: number }
@@ -29,8 +31,9 @@ export function accuracySide(answers: readonly AccuracyAnswer[] | null | undefin
   }
 }
 
-export function accuracyMatchWinner(p1: AccuracySide, p2: AccuracySide): 'player1' | 'player2' | null {
+export function accuracyMatchWinner(p1: AccuracySide, p2: AccuracySide, opts: { accuracyOnly?: boolean } = {}): 'player1' | 'player2' | null {
   if (p1.correct !== p2.correct) return p1.correct > p2.correct ? 'player1' : 'player2'
+  if (opts.accuracyOnly) return null
   if (p1.answered !== p2.answered) return p1.answered > p2.answered ? 'player1' : 'player2'
   if (p1.finishedAt !== null && p2.finishedAt !== null && p1.finishedAt !== p2.finishedAt) return p1.finishedAt < p2.finishedAt ? 'player1' : 'player2'
   return null

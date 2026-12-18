@@ -19,6 +19,8 @@ import { CosmeticNameplate } from '@/components/PowerUps';
 import { AvatarData } from '@/types/avatar';
 import { renderKatexSync, preloadKatex } from '@/lib/katex-lazy';
 import { CompetitiveRichText } from '@/components/competitive/CompetitiveRichText';
+import { PassagePane } from '@/components/competitive/PassagePane';
+import { passageIdOf } from '@/lib/mcat-passage-slug';
 import { splitPassage } from '@/lib/question-text';
 import { MatchFigure, prefetchMatchFigures } from '@/components/competitive/MatchFigure';
 import { POWER_UPS, activeEffects, type ActiveEffect, type PowerUpId, type PowerUpsState } from '@/lib/chaos-powerups';
@@ -853,6 +855,8 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
 
   const modeCard = GAME_MODE_CARDS.find(m => m.key === matchState.gameMode) ?? GAME_MODE_CARDS[0];
   const isAccuracy = matchState.gameMode === 'ACCURACY_CHALLENGE';
+  // Passage mode: both players read the same passage; only accuracy counts.
+  const matchPassageId = passageIdOf(matchState.questions as { passageId?: unknown }[]);
   const fromSlug = searchParams.get('from');
   const courseName = COMPETITIVE_COURSES.find(c => c.slug === fromSlug)?.name ?? null;
   const me = {
@@ -1179,7 +1183,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
           onUse={useChaosPowerUp}
         />
       )}
-      <div className="mx-auto max-w-3xl">
+      <div className={`mx-auto ${matchPassageId ? 'max-w-6xl' : 'max-w-3xl'}`}>
         <VersusHeader
           you={{
             name: <CosmeticNameplate name={me.name} />,
@@ -1243,13 +1247,17 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
         {isAccuracy && matchState.status === 'IN_PROGRESS' && (
           <p className="mb-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
             <Target className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
-            {matchState.questions.length} questions · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong, and a tie goes to the faster finish
+            {matchPassageId
+              ? <>{matchState.questions.length} questions on one passage · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong · speed does not count</>
+              : <>{matchState.questions.length} questions · {formatMinutes(matchTimeLimitSeconds(matchState.gameData))} clock · most correct wins · blanks count as wrong, and a tie goes to the faster finish</>}
           </p>
         )}
 
         {/* Chaos effect layer: flip rotates the whole play area; ink splats
             overlay it. Effects always land — prefers-reduced-motion only cuts
             the animated transition (the flip snaps instead of spinning). */}
+        <div className={matchPassageId ? 'grid items-start gap-4 lg:grid-cols-2' : undefined}>
+        {matchPassageId && <PassagePane passageId={matchPassageId} />}
         <div className={`relative transition-transform duration-500 motion-reduce:transition-none ${flipActive ? 'rotate-180' : ''} ${shakeActive ? 'chaos-shake' : ''}`}>
           {inkEffect && <InkSplatOverlay effect={inkEffect} now={chaosNow} />}
           {blackoutEffect && <DarkOverlay effect={blackoutEffect} now={chaosNow} intensity={0.85} />}
@@ -1421,6 +1429,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
           )}
         </div>
         {/* end chaos effect layer */}
+        </div>
       </div>
     </div>
   );

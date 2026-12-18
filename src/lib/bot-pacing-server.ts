@@ -28,6 +28,7 @@ import {
 } from '@/lib/bot-pacing'
 import { isClassVocabSlug } from '@/lib/class-vocab-slug'
 import { isMultiSlug, parseMultiSlug, type MatchQuestion } from '@/lib/competitive-utils'
+import { passageSectionOf, passageTimeLimitSeconds } from '@/lib/mcat-passage-slug'
 
 type SlugCarrier = { topicSlug?: string }
 type BankScan = [PaceCourseKey, () => Promise<SlugCarrier[]>]
@@ -145,6 +146,12 @@ export async function paceMatchQuestions<T extends MatchQuestion>(
   const paced = isClassVocabSlug(topicSlug)
     ? questions.map((q) => ({ ...q, expectedSeconds: VOCAB_QUESTION_SECONDS }))
     : annotateExpectedSeconds(questions, paceCourseKey)
+  // Passage mode: the clock is the real exam's pace for that many questions,
+  // reading included, not the per-question discrete estimate.
+  const passageSection = passageSectionOf(topicSlug)
+  if (passageSection) {
+    return { questions: paced, pacing: { paceCourseKey, timeLimitSeconds: passageTimeLimitSeconds(passageSection, paced.length) } }
+  }
   const pacing: MatchPacing =
     gameMode === 'ACCURACY_CHALLENGE'
       ? { paceCourseKey, timeLimitSeconds: accuracyChallengeLimitSeconds(paced, paceCourseKey) }

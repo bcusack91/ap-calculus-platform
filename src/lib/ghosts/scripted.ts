@@ -17,6 +17,7 @@
  * never get scripted opponents.
  */
 import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match'
+import { passageIdOf } from '@/lib/mcat-passage-slug'
 
 
 /** The student page shows right/wrong feedback this long before the next question. */
@@ -175,7 +176,9 @@ function answersOf(state: ScriptedMatchState, slot: Slot): StoredAnswer[] {
 /** Accuracy Challenge winner, by the one rule in src/lib/accuracy-match.ts. */
 export function accuracyWinner(state: ScriptedMatchState): Slot | null {
   const total = state.questions.length
-  return accuracyMatchWinner(accuracySide(state.player1Answers, total), accuracySide(state.player2Answers, total))
+  return accuracyMatchWinner(accuracySide(state.player1Answers, total), accuracySide(state.player2Answers, total), {
+    accuracyOnly: passageIdOf(state.questions as { passageId?: unknown }[]) !== null,
+  })
 }
 
 /** Ms since match start when the next scripted answer is due (null = none left). */

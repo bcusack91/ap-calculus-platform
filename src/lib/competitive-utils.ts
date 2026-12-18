@@ -979,6 +979,8 @@ async function drawForTier<T extends { difficulty?: unknown }>(
  */
 export interface MatchQuestionsMeta {
   fellBack?: boolean
+  /** Passage mode: passages these players have already played, most recent first. */
+  avoidPassageIds?: string[]
 }
 
 export async function generateMatchQuestions(totalQuestions: number = 10, topicSlug?: string, completedTopics?: string[], tier?: MatchTier, meta?: MatchQuestionsMeta): Promise<MatchQuestion[]> {
@@ -1059,6 +1061,18 @@ export async function generateMatchQuestions(totalQuestions: number = 10, topicS
           } as MatchQuestion
         })
       }
+    }
+  }
+
+  // MCAT passage mode: one whole passage, its questions in written order, the
+  // same for both players. The requested count is ignored.
+  if (topicSlug) {
+    const { passageSectionOf, pickPassage, passageMatchQuestions } = await import('@/lib/mcat-passage-match')
+    const section = passageSectionOf(topicSlug)
+    if (section) {
+      const passage = pickPassage(section, meta?.avoidPassageIds ?? [])
+      if (!passage) throw new Error(`No competitive passages for ${section}`)
+      return passageMatchQuestions(passage)
     }
   }
 

@@ -1,4 +1,5 @@
 import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match';
+import { passageIdOf } from '@/lib/mcat-passage-slug';
 import { NextRequest, NextResponse } from 'next/server';
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete';
 import { auth } from '@/lib/auth';
@@ -101,7 +102,7 @@ export async function POST(
       const p2Side = accuracySide(gameData.player2Answers, total);
       const p1Accuracy = p1Side.share;
       const p2Accuracy = p2Side.share;
-      const winnerSlot = accuracyMatchWinner(p1Side, p2Side);
+      const winnerSlot = accuracyMatchWinner(p1Side, p2Side, { accuracyOnly: passageIdOf(gameData.questions) !== null });
       const winnerId = winnerSlot === 'player1' ? current.player1Id : winnerSlot === 'player2' ? current.player2Id : null;
 
       // Ratings through the one rating service (src/lib/rating): ladder

@@ -3,6 +3,8 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE, type MatchTier } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
+import { passageGameMode } from '@/lib/mcat-passage-slug'
+import { passageMetaFor } from '@/lib/mcat-passage-match-server'
 import type { CompetitiveMode, Prisma } from '@prisma/client'
 import { activeMatchFor, classroomRole, drawPoolQuestions } from '@/lib/class-pool-server'
 import { isClassVocabSlug } from '@/lib/class-vocab-slug'
@@ -30,7 +32,7 @@ export async function POST(req: NextRequest) {
 
     const body = (await req.json().catch(() => null)) ?? {}
     let topicSlug: string | undefined = typeof body.topicSlug === 'string' && body.topicSlug.length <= 200 ? body.topicSlug : undefined
-    let gameMode = (body.gameMode || 'SPEED_RACE') as CompetitiveMode
+    let gameMode = passageGameMode(topicSlug, (body.gameMode || 'SPEED_RACE') as CompetitiveMode) as CompetitiveMode
     if (!PRACTICE_MODES.includes(gameMode)) return NextResponse.json({ error: 'Unknown game mode' }, { status: 400 })
     // A class's word list is playable only through that class's own pool (below).
     if (isClassVocabSlug(topicSlug)) return NextResponse.json({ error: 'Open this from your class match.' }, { status: 400 })
@@ -214,7 +216,7 @@ export async function POST(req: NextRequest) {
     const questionCount = matchQuestionCount(gameMode)
     const drawn = isClassVocabSlug(topicSlug)
       ? await drawPoolQuestions(questionCount, topicSlug as string)
-      : await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier)
+      : await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier, await passageMetaFor([user.id], topicSlug))
     // The bot paces itself off these numbers (bot-pacing.ts): the course's
     // exam pacing × item difficulty × item length, stored once here.
     const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug || 'the-unit-circle', gameMode || 'SPEED_RACE')

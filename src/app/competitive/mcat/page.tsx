@@ -8,12 +8,16 @@ import AsyncChallengeButton from '@/components/AsyncChallengeButton'
 import QueueSearchPanel, { QUEUE_POLL_TIMEOUT_SEC, useLeaveQueueOnExit } from '@/components/competitive/QueueSearchPanel'
 import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 import { toBankSlugs } from '@/lib/mcat-topic-map'
-import { ChevronDown, ChevronRight, Check, Shuffle, Users, Bot, Info } from 'lucide-react'
+import { passageSlug } from '@/lib/mcat-passage-slug'
+import type { MCATSection } from '@/data/mcat/types'
+import { ChevronDown, ChevronRight, Check, Shuffle, Users, Bot, Info, BookOpen, ListChecks } from 'lucide-react'
 
 interface Subtopic { slug: string; title: string; questionCount: number }
 interface Area { slug: string; title: string; emoji: string; questionCount: number; subtopics: Subtopic[] }
 interface Section { slug: string; title: string; short: string; emoji: string; gradient: string; questionCount: number; areas: Area[] }
 interface TopicsResponse { sections: Section[]; allSlug: string; totalQuestions: number }
+/** One passage-mode section (GET /api/competitive/passage). */
+interface PassageSection { section: MCATSection; slug: string; short: string; name: string; passages: number; typicalSeconds: number }
 interface QueueStatus { status: string; matchId?: string; position?: number; estimatedWait?: number; [k: string]: unknown }
 
 const MULTI_PREFIX = 'multi:'
@@ -25,6 +29,12 @@ const MAX_TOPICS = 12
  * opponent. Surface the queue fallback much sooner for those searches.
  */
 const COMPOSITE_QUEUE_FALLBACK_SEC = 15
+
+/** 480 → "8 min", 570 → "9.5 min". */
+function formatClock(seconds: number): string {
+  const m = Math.round(seconds / 30) / 2
+  return `${m} min`
+}
 
 function buildSlug(selected: string[], allSlug: string): string {
   if (selected.length === 0) return allSlug
@@ -43,6 +53,10 @@ function McatCompetitiveInner() {
   const [selected, setSelected] = useState<string[]>([])
   const [openSections, setOpenSections] = useState<Record<string, boolean>>({})
   const [selectedMode, setSelectedMode] = useState('SPEED_RACE')
+  // Discrete questions (the topic picker below) or one shared passage.
+  const [format, setFormat] = useState<'discrete' | 'passage'>('discrete')
+  const [passageSection, setPassageSection] = useState<MCATSection>('chem-phys')
+  const [passageSections, setPassageSections] = useState<PassageSection[]>([])
   const [inQueue, setInQueue] = useState(false)
   const [queueStatus, setQueueStatus] = useState<QueueStatus | null>(null)
   const [error, setError] = useState('')
@@ -140,7 +154,20 @@ function McatCompetitiveInner() {
     return () => clearInterval(i)
   }, [inQueue, checkQueue, leaveQueue])
 
-  const effectiveSlug = useMemo(() => buildSlug(selected, data?.allSlug ?? 'mcat'), [selected, data])
+  const discreteSlug = useMemo(() => buildSlug(selected, data?.allSlug ?? 'mcat'), [selected, data])
+  // Passage mode plays its own slug and is always accuracy-only.
+  const effectiveSlug = format === 'passage' ? passageSlug(passageSection) : discreteSlug
+  const playMode = format === 'passage' ? 'ACCURACY_CHALLENGE' : selectedMode
+  const passageInfo = passageSections.find((p) => p.section === passageSection)
+
+  useEffect(() => {
+    let live = true
+    fetch('/api/competitive/passage')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { sections?: PassageSection[] } | null) => { if (live && d?.sections) setPassageSections(d.sections) })
+      .catch(() => {})
+    return () => { live = false }
+  }, [])
   const isComposite = effectiveSlug.startsWith(MULTI_PREFIX)
 
   const selectedQuestionCount = useMemo(() => {
@@ -205,7 +232,7 @@ function McatCompetitiveInner() {
       const res = await fetch('/api/competitive/queue', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ topicSlug, gameMode: selectedMode }),
+        body: JSON.stringify({ topicSlug, gameMode: playMode }),
       })
       const d: QueueStatus = await res.json()
       if (!res.ok) { setError((d as { error?: string }).error || 'Could not join the queue.'); return }
@@ -220,7 +247,7 @@ function McatCompetitiveInner() {
       const res = await fetch('/api/competitive/practice-ai', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ topicSlug: effectiveSlug, gameMode: selectedMode }),
+        body: JSON.stringify({ topicSlug: effectiveSlug, gameMode: playMode }),
       })
       const d = await res.json()
       if (!res.ok) { setError(d.error || 'Could not start a practice match.'); return }
@@ -252,6 +279,31 @@ function McatCompetitiveInner() {
           </div>
         )}
 
+        {/* Format: discrete questions or one shared passage */}
+        <div className="mb-5 grid grid-cols-2 gap-3" role="radiogroup" aria-label="Match format">
+          {([
+            { key: 'discrete', title: 'Discrete questions', desc: 'Stand-alone questions on the topics you pick.', Icon: ListChecks },
+            { key: 'passage', title: 'Passage', desc: 'One passage and its questions. You and your opponent get the same one.', Icon: BookOpen },
+          ] as const).map(({ key, title, desc, Icon }) => (
+            <button
+              key={key}
+              role="radio"
+              aria-checked={format === key}
+              disabled={inQueue}
+              onClick={() => setFormat(key)}
+              className={`rounded-xl border-2 p-3 text-left transition-all disabled:opacity-60 ${
+                format === key
+                  ? 'border-accent bg-accent-subtle dark:bg-accent-light/20'
+                  : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:border-accent-muted'
+              }`}
+            >
+              <div className="flex items-center gap-2 font-bold text-sm text-gray-900 dark:text-white"><Icon className="w-4 h-4 text-accent" aria-hidden /> {title}</div>
+              <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">{desc}</div>
+            </button>
+          ))}
+        </div>
+
+        {format === 'discrete' && (<>
         {/* Selection summary */}
         <div className="mb-5 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -376,6 +428,42 @@ function McatCompetitiveInner() {
           ))}
         </div>
 
+        </>)}
+
+        {format === 'passage' && (
+          <div className="mb-6">
+            <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">Section</h2>
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4" role="radiogroup" aria-label="Passage section">
+              {passageSections.map((p) => (
+                <button
+                  key={p.section}
+                  role="radio"
+                  aria-checked={passageSection === p.section}
+                  disabled={inQueue || p.passages === 0}
+                  onClick={() => setPassageSection(p.section)}
+                  className={`rounded-xl border-2 p-3 text-left transition-all disabled:opacity-50 ${
+                    passageSection === p.section
+                      ? 'border-accent bg-accent-subtle dark:bg-accent-light/20'
+                      : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:border-accent-muted'
+                  }`}
+                >
+                  <div className="font-bold text-sm text-gray-900 dark:text-white">{p.short}</div>
+                  <div className="text-xs text-gray-500 dark:text-gray-400">
+                    {p.passages === 0 ? 'Coming soon' : `${p.passages} passage${p.passages === 1 ? '' : 's'} · ${formatClock(p.typicalSeconds)} clock`}
+                  </div>
+                </button>
+              ))}
+            </div>
+            <p className="flex items-start gap-2 text-sm text-gray-600 dark:text-gray-400" role="note">
+              <Info className="mt-0.5 w-4 h-4 flex-shrink-0 text-accent" aria-hidden />
+              <span>
+                Both players read the same passage and answer the same questions. The clock is set at real MCAT® pace
+                {passageInfo ? ` (about ${formatClock(passageInfo.typicalSeconds)})` : ''}. Most correct wins, unanswered questions count as wrong, and speed does not count.
+              </span>
+            </p>
+          </div>
+        )}
+
         {/* Actions */}
         {!inQueue && queueTimedOut && (
           <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-700/50 dark:bg-amber-900/20 dark:text-amber-300">
@@ -389,7 +477,7 @@ function McatCompetitiveInner() {
               position={queueStatus?.position}
               estimatedWait={queueStatus?.estimatedWait}
               onCancel={leaveQueue}
-              scriptedFallback={rivalModeSupported(selectedMode)}
+              scriptedFallback={rivalModeSupported(playMode)}
               fallbackAfterSec={
                 (queuedSlug ?? effectiveSlug).startsWith(MULTI_PREFIX) ? COMPOSITE_QUEUE_FALLBACK_SEC : undefined
               }
@@ -404,6 +492,15 @@ function McatCompetitiveInner() {
                 </div>
               }
             />
+          </div>
+        ) : format === 'passage' ? (
+          <div className="flex flex-wrap gap-3">
+            <button onClick={() => void joinQueue()} disabled={!passageInfo || passageInfo.passages === 0} className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-accent to-accent-secondary px-6 py-3 text-sm font-semibold text-white shadow hover:opacity-90 disabled:opacity-50">
+              <Users className="w-4 h-4" aria-hidden /> Find opponent
+            </button>
+            <button onClick={playAI} disabled={!passageInfo || passageInfo.passages === 0} className="inline-flex items-center gap-2 rounded-lg border-2 border-accent px-6 py-3 text-sm font-semibold text-accent-hover dark:text-accent-muted disabled:opacity-50">
+              <Bot className="w-4 h-4" aria-hidden /> Practice bot
+            </button>
           </div>
         ) : isComposite ? (
           // Custom (multi:) topic mixes are paired on exact-slug equality, so a
@@ -449,7 +546,7 @@ function McatCompetitiveInner() {
             </button>
           </div>
         )}
-        {!inQueue && <RivalButton topicSlug={effectiveSlug} gameMode={selectedMode} className="mt-3 max-w-md" />}
+        {!inQueue && <RivalButton topicSlug={effectiveSlug} gameMode={playMode} className="mt-3 max-w-md" />}
       </div>
     </div>
   )

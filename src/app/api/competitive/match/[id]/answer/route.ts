@@ -1,4 +1,5 @@
 import { accuracyMatchWinner, accuracySide } from '@/lib/accuracy-match';
+import { passageIdOf } from '@/lib/mcat-passage-slug';
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
@@ -197,7 +198,7 @@ export async function POST(
         const p2Side = accuracySide(gameData.player2Answers, ACCURACY_TOTAL_QUESTIONS);
         const p1Accuracy = p1Side.share;
         const p2Accuracy = p2Side.share;
-        const winnerSlot = accuracyMatchWinner(p1Side, p2Side);
+        const winnerSlot = accuracyMatchWinner(p1Side, p2Side, { accuracyOnly: passageIdOf(gameData.questions) !== null });
         const winnerId = winnerSlot === 'player1' ? match.player1Id : winnerSlot === 'player2' ? match.player2Id : null;
 
         // Ratings: one service for every human result (src/lib/rating). It

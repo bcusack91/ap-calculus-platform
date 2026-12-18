@@ -21,6 +21,8 @@ import { prisma } from '@/lib/prisma'
 import { AI_BOT_EMAIL_DOMAIN } from '@/lib/ai-opponent'
 import { generateMatchQuestions, matchQuestionCount, type MatchTier } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
+import { passageMetaFor } from '@/lib/mcat-passage-match-server'
+import { isMcatPassageSlug, MCAT_PASSAGE_SLUG_PREFIX } from '@/lib/mcat-passage-slug'
 import { questionExpectedSeconds } from '@/lib/bot-pacing'
 import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import type { LadderDef } from '@/lib/ladders'
@@ -91,6 +93,9 @@ export async function createGhostMatch(input: ScriptedMatchInput): Promise<Creat
     where: {
       ladder: ladder.id,
       gameMode: input.gameMode,
+      // Passage mode: the opponent must have played a passage in this section
+      // (the new match copies their passage). Discrete play never draws one.
+      ...(isMcatPassageSlug(input.topicSlug) ? { topicSlug: input.topicSlug } : { NOT: { topicSlug: { startsWith: MCAT_PASSAGE_SLUG_PREFIX } } }),
       replayable: true,
       under13: false,
       userId: { not: userId },
@@ -231,7 +236,7 @@ export async function createRivalMatch(input: ScriptedMatchInput): Promise<Creat
   const studentRating = input.studentRating ?? (await currentLadderRating(prisma, userId, ladder))
   const [state, params] = await Promise.all([getOrCreateRivalState(prisma, userId, ladder.id), loadRivalParams(prisma, ladder.id)])
 
-  const drawn = await generateMatchQuestions(matchQuestionCount(input.gameMode), input.topicSlug, input.completedTopicSlugs, input.tier)
+  const drawn = await generateMatchQuestions(matchQuestionCount(input.gameMode), input.topicSlug, input.completedTopicSlugs, input.tier, await passageMetaFor([userId], input.topicSlug))
   const { questions, pacing } = await paceMatchQuestions(drawn, input.topicSlug, input.gameMode)
   const keys = questions.map((q) => matchQuestionKey(q as Record<string, unknown>))
   const learned = await loadItemDifficulties(prisma, keys)

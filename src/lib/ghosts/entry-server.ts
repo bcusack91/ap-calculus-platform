@@ -3,6 +3,7 @@
  * (POST /api/competitive/ghost, POST /api/competitive/rival): the name gate,
  * competitive unlock, one live match at a time, and leaving the public queue.
  */
+import { isMcatPassageSlug } from '@/lib/mcat-passage-slug'
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requirePlayableName } from '@/lib/name-gate-server'
@@ -24,7 +25,7 @@ export async function prepareScriptedEntry(userId: string, body: unknown, via: S
   if (!topicSlug || topicSlug.length > 500) {
     return { response: NextResponse.json({ error: 'Choose a topic first.' }, { status: 400 }) }
   }
-  const gameMode: ScriptedMode = b.gameMode === 'ACCURACY_CHALLENGE' ? 'ACCURACY_CHALLENGE' : 'SPEED_RACE'
+  const gameMode: ScriptedMode = b.gameMode === 'ACCURACY_CHALLENGE' || isMcatPassageSlug(typeof b.topicSlug === 'string' ? b.topicSlug : null) ? 'ACCURACY_CHALLENGE' : 'SPEED_RACE'
   if (b.gameMode !== undefined && b.gameMode !== 'SPEED_RACE' && b.gameMode !== 'ACCURACY_CHALLENGE') {
     return { response: NextResponse.json({ error: 'Rivals and recorded runs play Speed Race or Accuracy Challenge.' }, { status: 400 }) }
   }

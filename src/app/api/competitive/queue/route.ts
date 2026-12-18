@@ -1,3 +1,5 @@
+import { passageGameMode } from '@/lib/mcat-passage-slug'
+import { passageMetaFor } from '@/lib/mcat-passage-match-server'
 import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
@@ -34,7 +36,9 @@ export async function POST(req: NextRequest) {
     if (!parsed.success) {
       return NextResponse.json({ error: parsed.error }, { status: 400 })
     }
-    const { topicSlug, gameMode, tier } = parsed.data
+    const { topicSlug, tier } = parsed.data
+    // A passage match is always an Accuracy Challenge.
+    const gameMode = passageGameMode(topicSlug, parsed.data.gameMode ?? 'SPEED_RACE')
 
     const user = await prisma.user.findUnique({
       where: { email: session.user.email },
@@ -172,7 +176,7 @@ export async function POST(req: NextRequest) {
 
       // Match tier: the claiming joiner's choice, else the waiting opponent's.
       const matchTier = (tier ?? opponent.tier ?? undefined) as 'easy' | 'medium' | 'hard' | undefined
-      const drawn = await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, matchTier)
+      const drawn = await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, matchTier, await passageMetaFor([opponent.userId, user.id], topicSlug))
       // Pacing is stamped at creation (course key, per-question expected
       // seconds, the Accuracy clock) so both clients read the same numbers.
       const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug, gameMode || 'SPEED_RACE')
@@ -390,7 +394,7 @@ export async function GET() {
 
       // Match tier: the waiting player's choice, else the claimed opponent's.
       const matchTier = (entry.tier ?? opponent.tier ?? undefined) as 'easy' | 'medium' | 'hard' | undefined
-      const drawn = await generateMatchQuestions(questionCount, entry.topicSlug, completedTopicSlugs, matchTier)
+      const drawn = await generateMatchQuestions(questionCount, entry.topicSlug, completedTopicSlugs, matchTier, await passageMetaFor([opponent.userId, user.id], entry.topicSlug))
       const { questions, pacing } = await paceMatchQuestions(drawn, entry.topicSlug, entry.gameMode || 'SPEED_RACE')
       const competitiveMatch = await tx.competitiveMatch.create({
         data: {
