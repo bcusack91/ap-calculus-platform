@@ -15,6 +15,8 @@ import {
 } from '@/data/cram-plans'
 import { getCourseMetadata } from '@/data/course-metadata'
 import { breadcrumbJsonLd } from '@/lib/jsonld'
+import { cramComponents, planSteps } from '@/components/cram/cram-mdx'
+import { CramProgress } from '@/components/cram/CramChecklist'
 import 'katex/dist/katex.min.css'
 
 const planDir = path.join(process.cwd(), 'content/cram-plans')
@@ -128,7 +130,7 @@ export default async function CramPlanPage(props: PageProps) {
     file.data.description ?? planConfig.descriptionFragment.replace('the AP exam', courseName)
   const slugUrl = `https://www.studymondo.com/courses/${slug}/cram/${plan}`
 
-  let MdxContent: React.ComponentType
+  let MdxContent: React.ComponentType<{ components?: typeof cramComponents }>
   try {
     const mod = await import(`@/../content/cram-plans/${slug}/${plan}.mdx`)
     MdxContent = mod.default
@@ -137,6 +139,7 @@ export default async function CramPlanPage(props: PageProps) {
   }
 
   const otherPlans = CRAM_PLANS.filter((p) => p.slug !== plan)
+  const steps = planSteps(file.content)
 
   return (
     <div className="container py-10">
@@ -184,23 +187,41 @@ export default async function CramPlanPage(props: PageProps) {
         </nav>
 
         <header
-          className={`relative overflow-hidden rounded-2xl bg-gradient-to-br ${meta.gradient} text-white p-8 md:p-10 mb-8 shadow-lg`}
+          className={`relative overflow-hidden rounded-2xl bg-gradient-to-br ${meta.gradient} px-6 py-7 text-white shadow-lg sm:px-9 sm:py-9 mb-6`}
         >
-          <div className="text-5xl mb-3">{planConfig.icon}</div>
-          <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-3">{title}</h1>
-          <p className="text-base md:text-lg text-white/90 mb-4">{planConfig.tagline}</p>
-          <div className="flex flex-wrap gap-3 text-sm">
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 backdrop-blur-sm">
-              ⏱️ {planConfig.estimate}
-            </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 backdrop-blur-sm">
-              {meta.icon} {courseName}
-            </span>
+          <p className="mb-2 text-xs font-bold uppercase tracking-widest text-white/80">
+            {meta.icon} {courseName}
+          </p>
+          <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{title}</h1>
+          <p className="mt-2 max-w-xl text-base text-white/90 sm:text-lg">{planConfig.tagline}</p>
+          <div className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+            <span className="rounded-full bg-white/20 px-3 py-1">{planConfig.estimate}</span>
+            {steps.length > 0 && (
+              <span className="rounded-full bg-white/20 px-3 py-1">
+                {steps.length} {steps[0].label.startsWith('Week') ? 'weeks' : 'days'}
+              </span>
+            )}
           </div>
         </header>
 
-        <article className="prose prose-lg dark:prose-invert max-w-none prose-headings:scroll-mt-20 prose-a:text-accent dark:prose-a:text-accent-muted prose-a:no-underline hover:prose-a:underline">
-          <MdxContent />
+        {steps.length > 1 && (
+          <nav aria-label="Jump to a day" className="mb-4 flex flex-wrap gap-2">
+            {steps.map((s) => (
+              <a
+                key={s.id}
+                href={`#${s.id}`}
+                className="rounded-full border border-gray-200 bg-white px-3.5 py-1.5 text-sm font-semibold text-gray-800 transition hover:border-accent hover:text-accent-hover dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
+              >
+                {s.label}
+              </a>
+            ))}
+          </nav>
+        )}
+
+        <CramProgress />
+
+        <article className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 prose-p:leading-relaxed prose-strong:text-gray-900 dark:prose-strong:text-white prose-a:font-medium prose-a:text-accent dark:prose-a:text-accent-muted prose-a:no-underline hover:prose-a:underline prose-code:rounded-md prose-code:border prose-code:border-gray-200 prose-code:bg-gray-50 prose-code:px-1.5 prose-code:py-0.5 prose-code:text-[0.85em] prose-code:font-semibold prose-code:text-gray-900 prose-code:before:content-none prose-code:after:content-none dark:prose-code:border-gray-700 dark:prose-code:bg-gray-800 dark:prose-code:text-gray-100 prose-ol:pl-5 prose-li:my-1">
+          <MdxContent components={cramComponents} />
         </article>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
