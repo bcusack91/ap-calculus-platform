@@ -1,7 +1,7 @@
 import { prisma } from '@/lib/prisma'
 import { resolveUnlockContexts } from '@/lib/study-context'
 import { effectiveDailyLimits } from '@/lib/flashcard-daily-limits'
-import { lessonParts, partOfVideo, stepDone, videoDeckKey, type ProgressSteps, type VisibleStep } from '@/lib/video-lesson-core'
+import { lessonParts, parseProgressSteps, partOfVideo, stepDone, videoDeckKey, visibleSteps, type ProgressSteps, type StoredStep, type VisibleStep } from '@/lib/video-lesson-core'
 import { REVIEW_DECKS } from '@/data/video-lesson-flashcards'
 
 /**
@@ -151,4 +151,41 @@ export async function unlockVideoModuleCards(
         ? `Module ${modules[0].module} of ${topic.title}`
         : topic.title
   return { newCards: newInActive, topicTitle: label }
+}
+
+/** The step fields visibleSteps needs (matches stepInclude in video-lessons-server.ts). */
+const STEP_FIELDS = {
+  order: true,
+  clipId: true,
+  yield: true,
+  questions: true,
+  clip: { select: { title: true, provider: true, providerId: true, durationSec: true, tags: true } },
+} as const
+
+/**
+ * Every video of the topic's video lessons the student has finished. Used after
+ * an "empty" deck reset (src/lib/flashcard-deck-reset.ts): retaking the exit
+ * quiz returns the cards of videos finished before the reset, which can never
+ * be "newly finished" again.
+ */
+export async function finishedVideosForTopic(userId: string, topicSlug: string): Promise<FinishedModule[]> {
+  // Same filter and step fields as src/lib/video-lessons-server.ts (not imported:
+  // it pulls in the shot lists, which every unlock route would then bundle).
+  const lessons = await prisma.videoLesson.findMany({
+    where: { topicSlug, published: true, archived: false, instructor: { isActive: true } },
+    select: { id: true, steps: { orderBy: { order: 'asc' }, select: STEP_FIELDS } },
+  })
+  if (lessons.length === 0) return []
+  const [progress, user] = await Promise.all([
+    prisma.videoLessonProgress.findMany({ where: { userId, lessonId: { in: lessons.map((l) => l.id) } }, select: { lessonId: true, steps: true } }),
+    prisma.user.findUnique({ where: { id: userId }, select: { lessonIncludeLowYield: true } }),
+  ])
+  const out: FinishedModule[] = []
+  for (const lesson of lessons) {
+    const row = progress.find((p) => p.lessonId === lesson.id)
+    if (!row) continue
+    const visible = visibleSteps(lesson.steps as StoredStep[], !!user?.lessonIncludeLowYield)
+    out.push(...finishedVideos(visible, parseProgressSteps(row.steps)))
+  }
+  return out
 }

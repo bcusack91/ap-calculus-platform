@@ -9,6 +9,8 @@ import { mcatCreditSlugs } from '@/lib/mcat-topic-split'
 import { satCreditSlugs } from '@/lib/sat-topic-split'
 import { actCreditSlugs, actTrackOf } from '@/lib/act-topic-split'
 import { trickleVocabForSelfStudy, vocabDeckForCourse, withoutVocabWords } from '@/lib/vocab-release'
+import { lastEmptyResetAt } from '@/lib/flashcard-deck-reset'
+import { finishedVideosForTopic, unlockVideoModuleCards } from '@/lib/video-lesson-cards'
 
 /** `slug` plus any retired topic whose passes and attendance count toward it (MCAT and SAT splits). */
 const creditSlugs = (slug: string) => [...new Set([...mcatCreditSlugs(slug), ...satCreditSlugs(slug), ...actCreditSlugs(slug)])]
@@ -142,13 +144,22 @@ export async function maybeUnlockFlashcards(
   // the lesson check in (a).
   const progress = await prisma.topicProgress.findUnique({
     where: { userId_topicId: { userId, topicId: topic.id } },
-    select: { status: true, masteryLevel: true, masteredParts: true },
+    select: { status: true, masteryLevel: true, masteredParts: true, lastAccessed: true },
   })
+
+  // After an "empty" deck reset of this subject (src/lib/flashcard-deck-reset.ts)
+  // only work done since the reset earns cards back: an exit quiz taken after
+  // it, or for a quiz-less topic, lesson work after it. Without this, switching
+  // deck (study-context backfill) or any later save would refill the deck from
+  // quizzes taken before the reset.
+  // Fails open: a lookup error must never stop a student earning cards.
+  const resetAt = await lastEmptyResetAt(userId, topic.category?.course?.slug ?? null).catch(() => null)
+  const touchedSinceReset = !resetAt || (progress?.lastAccessed ?? new Date(0)) > resetAt
 
   // Entrance-mastery waiver (owner decision 2026-09-09), NARROWED Sept 2026:
   // only a student who aced the ENTRANCE quiz skips the exit quiz. Mastery that
   // merely came from finishing lesson parts does not — see isEntranceMastery.
-  const entranceMastered = isEntranceMastery({
+  const entranceMastered = touchedSinceReset && isEntranceMastery({
     topicSlug,
     masteryLevel: progress?.masteryLevel,
     masteredParts: progress?.masteredParts,
@@ -157,10 +168,12 @@ export async function maybeUnlockFlashcards(
   if (hasExitQuiz(topicSlug) && !entranceMastered) {
     const quizAttempt = await prisma.exitQuizAttempt.findFirst({
       // A split topic's retired slug counts for each of its successors.
-      where: { userId, topicSlug: { in: creditSlugs(topicSlug) } },
+      where: { userId, topicSlug: { in: creditSlugs(topicSlug) }, ...(resetAt ? { completedAt: { gt: resetAt } } : {}) },
       select: { id: true },
     })
     if (!quizAttempt) return LOCKED
+  } else if (!hasExitQuiz(topicSlug) && !touchedSinceReset) {
+    return LOCKED
   }
 
   // (a) lesson done — self-paced completion, or in-class deck attendance.
@@ -174,6 +187,15 @@ export async function maybeUnlockFlashcards(
     lessonDone = presented !== null
   }
   if (!lessonDone) return LOCKED
+
+  // Earned back after an empty reset: the videos finished before it can never
+  // be "newly finished" again, so their cards return with the quiz.
+  if (resetAt) {
+    const videos = await finishedVideosForTopic(userId, topicSlug).catch(() => [])
+    if (videos.length > 0) {
+      await unlockVideoModuleCards(userId, { id: topic.id, title: topic.title }, topic.category?.course?.slug ?? null, videos).catch(() => null)
+    }
+  }
 
   // Ensure the topic has cards (legacy topics without authored cards get
   // auto-generated ones, same generation the old paths used).

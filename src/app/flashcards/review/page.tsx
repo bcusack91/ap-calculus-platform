@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { Layers } from 'lucide-react'
 import StudyModeSwitcher from '@/components/StudyModeSwitcher'
 import FlashcardDailyLimits from '@/components/FlashcardDailyLimits'
+import FlashcardDeckReset from '@/components/FlashcardDeckReset'
 import { CardCheckBanner } from '@/components/CardCheckBanner'
 import VocabProgressNote from '@/components/VocabProgressNote'
 import ClassMatchBanner from '@/components/competitive/ClassMatchBanner'
@@ -205,6 +206,9 @@ export default function FlashcardReviewDashboard() {
         {/* Anki-style daily pacing settings — saving refetches the counts,
             since the effective limits change what's "due today". */}
         <FlashcardDailyLimits onChanged={() => { void loadStats() }} />
+
+        {/* Start a subject over: empty it, or keep the cards and make them new (typed confirm). */}
+        <FlashcardDeckReset onChanged={() => { void loadStats() }} />
 
         {/* How It Works */}
         <div className="bg-white border-2 border-gray-200 rounded-xl p-8 mb-8">

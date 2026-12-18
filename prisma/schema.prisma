@@ -138,6 +138,7 @@ model User {
   userFlashcards             UserFlashcard[]
   examGoals                  ExamGoal[]
   hiddenStudyPlans           HiddenStudyPlan[]
+  flashcardDeckResets        FlashcardDeckReset[]
   frqAttempts                FrqAttempt[]
   diagnosticChallenges       DiagnosticChallenge[]
   diagnosticChallengeEntries DiagnosticChallengeEntry[]
@@ -849,6 +850,22 @@ model HiddenStudyPlan {
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([userId, courseKey])
+}
+
+/// A student reset their flashcards (src/lib/flashcard-deck-reset.ts).
+/// mode 'empty' removed the cards: old exit quizzes and videos no longer
+/// earn them back, only work after resetAt does. mode 'fresh' kept the cards
+/// and made them new again. courseSlug '' = every subject.
+model FlashcardDeckReset {
+  id         String   @id @default(cuid())
+  userId     String
+  courseSlug String   @default("")
+  mode       String
+  cards      Int      @default(0)
+  resetAt    DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, resetAt])
 }
 
 /// A student's score goal for an exam, with the colleges it's aimed at.
