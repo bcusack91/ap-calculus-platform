@@ -2418,80 +2418,80 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "psychology",
     "title": "Restudy and Retrieval Practice",
-    "passageText": "Researchers compared two ways of reviewing newly learned material. In Phase 1, 240 undergraduates studied 40 pairs, each made up of a common noun (the cue) and a pronounceable nonword (the target), for 5 seconds per pair. All sessions were run individually at a computer, and participants were told not to rehearse the pairs outside the laboratory. In Phase 2, participants were randomly assigned to one of two review conditions. The Restudy group viewed each intact pair three more times. The Retrieval group saw each cue alone three times and tried to type its target. No feedback was given, so these participants never saw a target again after Phase 1. During Phase 2, the Retrieval group typed the correct target on an average of 70% of attempts.\n\nAt the end of Phase 2, every participant predicted the percentage of targets that he or she would be able to recall one week later. The mean prediction was 70% in the Restudy group and 50% in the Retrieval group.\n\nThe final test presented each cue and asked for its original target. Each participant took the final test only once, either 5 minutes or 7 days after the end of Phase 2. Immediately before the final test, half of the participants in each cell spent 3 minutes studying a second list in which the 40 original cues were paired with new nonword targets. The other half spent the same 3 minutes solving arithmetic problems.\n\nTable 1 shows the mean percentage of original targets recalled on the final test. When Restudy participants who had studied the second list made errors, the most common error was typing the target that had been paired with that cue in the second list, and blank responses were rare.\n\nThe researchers proposed that reading an intact pair makes the material feel well learned without strengthening the route from cue to target, whereas attempting to produce the target strengthens that route even when no feedback follows. They also noted that the review method that produced the best performance shortly after learning was not the method that produced the best performance after a delay, and that learners' own forecasts did not track this difference.",
+    "passageText": "Researchers compared two ways of reviewing newly learned material. In Phase 1, 240 undergraduates studied 40 pairs, each made up of a common noun (the cue) and a pronounceable nonword (the target), for 5 seconds per pair. All sessions were run individually at a computer, and participants were told not to rehearse the pairs outside the laboratory. In Phase 2, participants were randomly assigned to one of two review conditions. The Restudy group viewed each intact pair three more times. The Retrieval group saw each cue alone three times and tried to type its target. No feedback was given, so these participants never saw a target again after Phase 1. Retrieval participants typed the correct target on 70% of attempts and produced the target at least once for 75% of the pairs.\n\nAt the end of Phase 2, every participant predicted the percentage of targets that he or she would be able to recall one week later. The mean prediction was 70% in the Restudy group and 50% in the Retrieval group.\n\nThe final test presented each cue and asked for its original target, again without feedback. Each participant took the final test only once, either 5 minutes or 7 days after the end of Phase 2. Immediately before the final test, half of the participants in each cell spent 3 minutes studying a second list in which the 40 original cues were paired with new nonword targets. The other half spent the same 3 minutes solving arithmetic problems.\n\nTable 1 shows the mean percentage of original targets recalled on the final test. When Restudy participants who had studied the second list made errors, the most common error was typing the target that had been paired with that cue in the second list, and blank responses were rare.\n\nThe researchers also examined the Retrieval group pair by pair. In the cell tested after 7 days with arithmetic, recall was 80% for pairs that the participant had produced at least once in Phase 2 and 0% for pairs that the participant had never produced. No participant withdrew before the final test.",
     "figure": "**Table 1.** Mean percentage of original targets recalled on the final test\n\n| Review condition | 5 minutes, arithmetic | 5 minutes, second list | 7 days, arithmetic | 7 days, second list |\n|---|---|---|---|---|\n| Restudy | 80 | 60 | 40 | 20 |\n| Retrieval | 70 | 65 | 60 | 55 |",
     "questions": [
       {
-        "question": "Among participants who solved arithmetic problems instead of studying the second list, which statement describes the results in Table 1?",
+        "question": "A student summarizes the arithmetic columns of Table 1 by saying that retrieval practice improves recall. The data show that this summary is incomplete because, relative to the Restudy condition, the Retrieval condition:",
         "options": [
-          "Restudy produced higher recall than retrieval practice at both of the delays.",
-          "Restudy produced higher recall at 5 minutes but lower recall at 7 days.",
-          "Retrieval practice produced higher recall than restudy at both of the delays.",
-          "The two review methods produced equal forgetting between the two delays."
+          "raised recall by 10 points at 5 minutes and raised it by 20 points at 7 days.",
+          "lowered recall by 10 points at 5 minutes and raised it by 20 points at 7 days.",
+          "lowered recall by 10 points at 5 minutes and lowered it by 20 points at 7 days.",
+          "raised recall by 20 points at 5 minutes and lowered it by 10 points at 7 days."
         ],
         "correctAnswer": 1,
-        "explanation": "In the arithmetic columns, Restudy leads at 5 minutes (80% versus 70%) and trails at 7 days (40% versus 60%). The claim of equal forgetting fails because Restudy lost 40 points across the delay and Retrieval lost only 10.",
-        "skill": "memory: retrieval practice and forgetting"
+        "explanation": "With arithmetic, Retrieval trails Restudy at 5 minutes (70% versus 80%) and leads at 7 days (60% versus 40%), so the effect of review condition reverses with delay. The option with a 20-point gain at 5 minutes swaps the two delays.",
+        "skill": "data interpretation: crossover interaction"
       },
       {
-        "question": "Which comparison of Table 1 values isolates the amount of retroactive interference in the Restudy group at the 7-day delay?",
+        "question": "Which statement about the effect of the second list on the Restudy group's recall of the original targets is supported by the passage?",
         "options": [
-          "80% versus 40%",
-          "60% versus 20%",
-          "20% versus 55%",
-          "40% versus 20%"
-        ],
-        "correctAnswer": 3,
-        "explanation": "Retroactive interference is the loss of older material caused by newer learning, so it is isolated by holding review condition and delay constant and varying only the second list: 40% with arithmetic versus 20% with the second list. The 80% versus 40% comparison holds the arithmetic task constant and varies the delay, so it measures forgetting over time, not interference.",
-        "skill": "memory: interference"
-      },
-      {
-        "question": "Compared with actual 7-day recall in the arithmetic condition, the predictions made at the end of Phase 2 show that:",
-        "options": [
-          "the Restudy group overestimated and the Retrieval group underestimated its recall.",
-          "both groups overestimated recall, and the Restudy group did so by the larger margin.",
-          "both groups underestimated recall, and the Retrieval group did so by the larger margin.",
-          "the Restudy group underestimated and the Retrieval group overestimated its recall."
+          "It reflects retroactive interference that cost 20 points at each delay, a larger share of recall at 7 days.",
+          "It reflects proactive interference that cost 20 points at each delay, a larger share of recall at 7 days.",
+          "It reflects retroactive interference that cost more points at 7 days than it did at the 5-minute delay.",
+          "It reflects proactive interference that cost more points at 5 minutes than it did at the 7-day delay."
         ],
         "correctAnswer": 0,
-        "explanation": "The Restudy group predicted 70% and recalled 40%, an overestimate of 30 points, while the Retrieval group predicted 50% and recalled 60%, an underestimate of 10 points. The option that has both groups overestimating fails because the Retrieval group's actual recall exceeded its prediction.",
+        "explanation": "The second list was learned after the original pairs and the test asked for the original targets, so newer learning disrupted older memories, which is retroactive interference. The cost was 20 points at both delays (80% to 60%, and 40% to 20%), which is one quarter of recall at 5 minutes and one half at 7 days. Proactive interference would be older learning disrupting recall of the second list, which was never tested.",
+        "skill": "memory: retroactive versus proactive interference"
+      },
+      {
+        "question": "Which statement about the forecasts made at the end of Phase 2 is supported by the passage?",
+        "options": [
+          "Each group's forecast fell within 10 points of its own 7-day recall in the arithmetic condition.",
+          "The Retrieval group's forecast matched the rate at which it typed correct targets in Phase 2.",
+          "Both groups forecast higher recall than they went on to show at 7 days with arithmetic.",
+          "The group with the higher forecast showed the lower 7-day recall in both task conditions."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Restudy participants forecast 70% and Retrieval participants 50%, yet at 7 days Restudy recall was lower with arithmetic (40% versus 60%) and with the second list (20% versus 55%). The claim that both groups overestimated fails because the Retrieval group forecast 50% and recalled 60% with arithmetic.",
         "skill": "cognition: metacognition and judgments of learning"
       },
       {
-        "question": "A critic claims that the Retrieval group's advantage at 7 days simply reflects greater exposure to the targets. Which detail of the method most directly undermines this claim?",
+        "question": "A student argues that retrieval practice doubles long-term retention, citing the 80% recall of produced pairs in the Retrieval group against the 40% recall of the Restudy group at 7 days with arithmetic. The main flaw in this comparison is that:",
         "options": [
-          "Each participant took the final test at only one of the two delays.",
-          "Participants were assigned to the two review conditions at random.",
-          "No feedback was given after the retrieval attempts in Phase 2.",
-          "Each pair was presented for 5 seconds during the Phase 1 study."
+          "the Restudy group saw each target four times, while the Retrieval group saw each target only once.",
+          "each participant was tested at only one delay, so no participant contributed to both of the figures.",
+          "the produced pairs were singled out by recall success, while the 40% figure covers every studied pair.",
+          "the Retrieval group received no feedback, so its participants could not tell which pairs were correct."
         ],
         "correctAnswer": 2,
-        "explanation": "Because no feedback was given, Retrieval participants saw each target once (Phase 1 only), while Restudy participants saw each target four times, so the group with less exposure recalled more at 7 days. Random assignment rules out preexisting group differences but says nothing about how often the targets were seen.",
-        "skill": "research design: ruling out alternative explanations"
+        "explanation": "Pairs produced in Phase 2 are the 75% that each participant already found easiest to recall, so comparing them with all 40 Restudy pairs mixes the effect of retrieval with the selection of easy pairs. The fair comparison is all pairs against all pairs (60% versus 40%). The unequal number of exposures is true but works against the Retrieval group, so it cannot explain away its advantage.",
+        "skill": "research design: selection effects within conditions"
       },
       {
-        "question": "Why did the researchers test each participant at only one delay instead of at both 5 minutes and 7 days?",
+        "question": "Suppose every participant had taken the final test at 5 minutes and then again at 7 days, with arithmetic before each test. Based on the passage, how would the 7-day results most likely differ from those in Table 1?",
         "options": [
-          "A second test would lengthen the retention interval for the Retrieval group only.",
-          "A 5-minute test would itself be retrieval practice and could alter 7-day recall.",
-          "A within-subjects comparison would reduce the statistical power of the study.",
-          "A repeated test would prevent random assignment to the two review conditions."
+          "Retrieval recall would fall, because typing the same targets twice creates interference between tests.",
+          "Restudy recall would fall, because a test without feedback weakens pairs that were only reread.",
+          "Neither group would change, because a final test without feedback provides no new exposure to targets.",
+          "Restudy recall would rise, because the 5-minute test would act as a largely successful retrieval attempt."
         ],
-        "correctAnswer": 1,
-        "explanation": "The study's own manipulation shows that attempting recall changes later memory, so an early final test would give Restudy participants retrieval practice and contaminate the 7-day comparison. The power argument fails because within-subjects comparisons generally increase power, not reduce it.",
+        "correctAnswer": 3,
+        "explanation": "The Retrieval condition shows that attempting recall without feedback preserves memory over a week (60% versus 40%). A 5-minute test would give Restudy participants such an attempt, and they would succeed on about 80% of pairs, so their 7-day recall should rise above 40%. The claim that nothing changes fails because the Retrieval group benefited without ever seeing the targets again.",
         "skill": "research design: testing effects and carryover"
       },
       {
-        "question": "The most common error made by Restudy participants who had studied the second list indicates that:",
+        "question": "The second list lowered recall by 20 points in the Restudy group but by only 5 points in the Retrieval group. A critic suggests that Retrieval participants simply paid less attention to the second list. Which additional result would best answer this critic?",
         "options": [
-          "the original targets were never encoded during the Phase 1 study period.",
-          "the original targets had faded through the passage of time alone.",
-          "participants could not recognize the cues presented on the final test.",
-          "newer targets tied to the same cues competed with the original targets."
+          "The two groups solved a similar number of arithmetic problems in the 3-minute period.",
+          "The two groups recalled the second-list targets equally well when tested on that list.",
+          "The two groups recalled the original targets equally well at the very end of Phase 1.",
+          "The two groups made blank responses on the final test at a similar and very low rate."
         ],
-        "correctAnswer": 3,
-        "explanation": "Participants typed the second-list target for the cue, which shows that the cue was recognized and that the newer association was retrieved in place of the older one. Simple decay over time would produce blank responses, which the passage says were rare, and it would not explain the drop from 80% to 60% after only 5 minutes.",
-        "skill": "memory: interference versus decay"
+        "correctAnswer": 1,
+        "explanation": "The critic claims the Retrieval group learned less of the second list, so the direct check is a test of second-list learning. Equal learning of the second list would mean that the smaller loss (5 points versus 20) reflects resistance to interference. Equal recall at the end of Phase 1 shows only that the groups started alike, which random assignment already makes likely.",
+        "skill": "research design: ruling out alternative explanations"
       }
     ]
   },
@@ -2500,80 +2500,80 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "social psychology",
     "title": "Agreement With an Incorrect Majority",
-    "passageText": "Researchers examined why people adopt a group's incorrect judgment. Each participant was seated with five other people, who were introduced as fellow volunteers but were actually confederates. The group viewed a series of dot images for 2 seconds each. After each image, the group members indicated how many dots it contained by choosing among three answer options, and the participant always answered last. On 12 critical trials, the confederates chose an option that had been designated in advance as the wrong answer.\n\nTwo variables were manipulated between participants, who were assigned to conditions at random. None reported suspecting during the session that the other group members were working with the researchers. First, the images were either clear (10 to 15 large dots that could be counted easily) or ambiguous (about 200 small dots, with answer options that differed by 10%). Second, the response format varied. In the public unanimous condition, all five confederates gave the designated wrong answer aloud, and the participant then answered aloud. In the private unanimous condition, the confederates answered aloud, but the participant wrote each answer on a slip that was sealed in an envelope and that, the participant was told, no group member would ever see. In the public dissenter condition, four confederates gave the designated wrong answer and one confederate chose the third option, which was also incorrect. In the alone condition, participants judged the same images with no one else present.\n\nTable 1 shows the percentage of critical trials on which participants chose the designated wrong answer.\n\nOn critical trials with ambiguous images, the designated wrong answer was always the highest of the three options. One week later, the participants who had judged ambiguous images returned and judged a new set of ambiguous images alone, with no mention of the earlier session. Participants from the two unanimous conditions chose the highest option on 45% of these trials, compared with 12% for participants from the alone condition.\n\nIn interviews after the second session, most participants from the clear-image public condition said that they had known the group was wrong. Most participants from the ambiguous-image conditions said that they had assumed five people were more likely to be right than one.",
+    "passageText": "Researchers examined why people adopt a group's incorrect judgment. Each participant was seated with five other people, who were introduced as fellow volunteers but were actually confederates. Participants were told that the volunteers came from different campuses and would not meet again. The group viewed a series of dot images for 2 seconds each. After each image, the group members indicated how many dots it contained by choosing among three answer options, and the participant always answered last. On 12 critical trials, the confederates chose an option that had been designated in advance as the wrong answer.\n\nTwo variables were manipulated between participants, who were assigned to conditions at random. None reported suspecting during the session that the other group members were working with the researchers. First, the images were either clear (10 to 15 large dots that could be counted easily) or ambiguous (about 200 small dots, with answer options that differed by 10%). Second, the response format varied. In the public unanimous condition, all five confederates gave the designated wrong answer aloud, and the participant then answered aloud. In the private unanimous condition, the confederates answered aloud, but the participant wrote each answer on a slip that was sealed in an envelope and that, the participant was told, no group member would ever see. In the public dissenter condition, four confederates gave the designated wrong answer and one confederate chose the third option, which was also incorrect. In the alone condition, participants judged the same images with no one else present.\n\nTable 1 shows the percentage of critical trials on which participants chose the designated wrong answer.\n\nThe researchers considered two accounts of the dissenter's effect. On the first, a dissenter spares the participant from being the only person to disagree openly. On the second, a divided group seems a less trustworthy guide to the correct answer.\n\nOn critical trials with ambiguous images, the designated wrong answer was always the highest of the three options. One week later, the participants who had judged ambiguous images returned and judged a new set of ambiguous images alone, with no mention of the earlier session. All participants returned. Participants from the two unanimous conditions chose the highest option on 45% of these trials, compared with 12% for participants from the alone condition.",
     "figure": "**Table 1.** Percentage of critical trials on which participants chose the designated wrong answer\n\n| Condition | Clear images | Ambiguous images |\n|---|---|---|\n| Public, unanimous | 30 | 60 |\n| Private, unanimous | 5 | 50 |\n| Public, dissenter | 10 | 40 |\n| Alone | 2 | 10 |",
     "questions": [
       {
-        "question": "For clear images, the difference between the public unanimous and private unanimous conditions suggests that agreement in the public condition was driven mainly by:",
+        "question": "Which conclusion about the unanimous group's effect on judgments of ambiguous images is best supported by Table 1?",
         "options": [
-          "informational influence, because participants doubted their own count.",
-          "obedience, because the experimenter directed how participants responded.",
-          "normative influence, because participants sought to avoid standing out.",
-          "social loafing, because responsibility for accuracy was spread widely."
+          "It was mainly normative, because agreement was highest when the answers were given aloud (60%).",
+          "It was mainly normative, because private responding lowered agreement by 10 percentage points.",
+          "It was mainly informational, because 40 of the 50 points above the alone level remained in private.",
+          "It was mainly informational, because participants alone chose the designated answer on 10% of trials."
         ],
         "correctAnswer": 2,
-        "explanation": "With clear images, agreement fell from 30% to 5% once the group could no longer see the participant's answer, which is the signature of normative influence (going along to avoid disapproval). Informational influence would persist in private, as it did for ambiguous images (50%), because a person who truly doubts the count still relies on the group when unobserved.",
+        "explanation": "For ambiguous images the group raised agreement from 10% (alone) to 60% in public, a 50-point effect, and 40 of those points (50% minus 10%) survived when no group member could see the answer. Influence that persists without an audience is informational. The 10-point drop in private is the normative part, and it is the smaller share.",
         "skill": "social psychology: normative versus informational influence"
       },
       {
-        "question": "The responses given one week later by participants from the ambiguous-image unanimous conditions are best classified as:",
+        "question": "Which added condition, run with ambiguous images, would best separate the two accounts of the dissenter's effect?",
         "options": [
-          "internalization, since the group's judgment persisted with no group present.",
-          "compliance, since the public response departed from the privately held belief.",
-          "identification, since the participants wished to resemble the confederates.",
-          "deindividuation, since the participants lost self-awareness within the group."
+          "Private responding, with four confederates agreeing and one choosing the third option",
+          "Public responding, with four confederates agreeing and one choosing the correct option",
+          "Public responding, with three confederates who all choose the designated wrong option",
+          "Private responding, with no confederates present while the participant judges images"
         ],
         "correctAnswer": 0,
-        "explanation": "A week later and alone, these participants chose the highest option on 45% of trials versus 12% for the alone group, so the group's judgment had been adopted as their own. Compliance fails because it disappears when the group is absent, as the private condition with clear images shows.",
-        "skill": "social psychology: types of conformity"
+        "explanation": "When the participant answers in private, no one can see a disagreement, so the first account predicts that a dissenter adds nothing and agreement stays near 50%. The second account predicts a drop below 50%, because a divided group is a weaker source of information even in private. A dissenter who gives the correct answer would add new information about the count and would lower agreement under either account.",
+        "skill": "research design: separating competing explanations"
       },
       {
-        "question": "Having the dissenter choose the third option, which was also incorrect, allowed the researchers to rule out which explanation for the lower agreement in the dissenter condition?",
+        "question": "Taken together, the private unanimous results and the one-week follow-up indicate that most agreement in the public unanimous condition is best classified as:",
         "options": [
-          "Participants agreed less often because their answers were kept private.",
-          "Participants agreed less often because the images were easier to count.",
-          "Participants agreed less often because the group had fewer members.",
-          "Participants agreed less often because someone supplied the right answer."
+          "internalization for clear images and compliance for ambiguous images.",
+          "identification for clear images and compliance for ambiguous images.",
+          "compliance for clear images and identification for ambiguous images.",
+          "compliance for clear images and internalization for ambiguous images."
         ],
         "correctAnswer": 3,
-        "explanation": "If the dissenter had given the correct answer, lower agreement could reflect new information about what was right. Because the dissenter was also wrong, the drop (30% to 10% for clear images) must come from the break in unanimity itself. Privacy is not at issue because participants in the dissenter condition still answered aloud.",
-        "skill": "research design: control conditions"
+        "explanation": "For clear images, agreement fell from 30% to 5% once answers were private, so most public agreement was outward only, which is compliance. For ambiguous images, agreement stayed at 50% in private and the bias toward the highest option was still present a week later with no group and no reminder (45% versus 12%), which is internalization. Identification fails because participants were told they would never meet these strangers again, so there was no valued relationship to maintain.",
+        "skill": "social psychology: compliance, identification and internalization"
       },
       {
-        "question": "Which statement is supported by Table 1?",
+        "question": "Which statement comparing the private unanimous and public dissenter conditions is supported by Table 1?",
         "options": [
-          "A dissenter lowered agreement to the alone level for ambiguous images.",
-          "Private responding lowered agreement more for clear images than for ambiguous ones.",
-          "Ambiguity raised agreement only when the participants responded aloud.",
-          "Private responding lowered agreement more than a dissenter did for both image types."
+          "Privacy left less agreement than a dissenter did for both types of image.",
+          "Privacy left less agreement than a dissenter did for clear images only.",
+          "Privacy left less agreement than a dissenter did for ambiguous images only.",
+          "Privacy left more agreement than a dissenter did for both types of image."
         ],
         "correctAnswer": 1,
-        "explanation": "Moving from public to private responding cut agreement by 25 points for clear images (30% to 5%) but by only 10 points for ambiguous images (60% to 50%). The claim that privacy beat a dissenter for both image types fails for ambiguous images, where the dissenter condition (40%) was lower than the private condition (50%).",
+        "explanation": "For clear images, agreement was 5% in private and 10% with a dissenter, so privacy left less. For ambiguous images the order reversed: 50% in private and 40% with a dissenter. The options that describe the same ordering for both image types ignore this reversal.",
         "skill": "data interpretation: interaction of variables"
       },
       {
-        "question": "What is the main purpose of the alone condition for the ambiguous images?",
+        "question": "Suppose the designated wrong answer on ambiguous critical trials had been spread evenly across the three options instead of always being the highest. Which question could the researchers no longer answer with their data?",
         "options": [
-          "To show how often the designated wrong answer is chosen with no group influence",
-          "To show that ambiguous images lead to more agreement than clear images do",
-          "To show that participants in the group conditions accepted the cover story",
-          "To show how often participants choose correctly when they respond in private"
-        ],
-        "correctAnswer": 0,
-        "explanation": "With ambiguous images, a participant can pick the designated wrong answer by honest error, and the alone condition shows that this happens on 10% of trials. Only against that baseline can the 50% and 60% in the unanimous conditions be attributed to the group. The alone condition does not measure private responding in a group, which is what the private unanimous condition does.",
-        "skill": "research design: baseline and control groups"
-      },
-      {
-        "question": "Observers who later watched recordings of the public unanimous sessions with clear images described the participants who agreed as weak-willed and did not mention the five confederates. The observers' explanation illustrates:",
-        "options": [
-          "the self-fulfilling prophecy.",
-          "the mere exposure effect.",
-          "the fundamental attribution error.",
-          "the foot-in-the-door compliance technique."
+          "Whether a unanimous group raised agreement above the level seen in participants who judged alone",
+          "Whether responding in private reduced agreement less for ambiguous images than for clear images",
+          "Whether the group's judgment carried over to new images that participants later judged alone",
+          "Whether a single dissenter reduced agreement while the participant still responded aloud"
         ],
         "correctAnswer": 2,
-        "explanation": "The observers explained the behavior by a trait (weak will) and overlooked a strong situational cause, a unanimous majority of five, which Table 1 shows raised agreement from 2% to 30%. A self-fulfilling prophecy would require the observers' expectation to have caused the behavior, but they watched recordings after the fact.",
-        "skill": "social psychology: attribution"
+        "explanation": "The follow-up used new images and no group, so the only trace of the earlier group was a lasting tendency to choose the highest option (45% versus 12%). That tendency exists only because the group had pushed consistently in one direction. The other three comparisons use the Table 1 percentages, which can be computed whichever option is designated on each trial.",
+        "skill": "research design: purpose of a design feature"
+      },
+      {
+        "question": "A researcher predicts that making images ambiguous increases a group's influence only by increasing the pressure a person feels when answering in front of others. Which pair of Table 1 values most directly contradicts this prediction?",
+        "options": [
+          "Private unanimous: 5% for clear images and 50% for ambiguous images",
+          "Public dissenter: 10% for clear images and 40% for ambiguous images",
+          "Public unanimous: 30% for clear images and 60% for ambiguous images",
+          "Ambiguous images: 60% for public unanimous and 40% for public dissenter"
+        ],
+        "correctAnswer": 0,
+        "explanation": "In the private unanimous condition no group member could see the answer, yet ambiguity raised agreement by 45 points (5% to 50%), so ambiguity increased the group's influence without any public pressure. The public unanimous values (30% and 60%) fit the prediction, since those answers were given aloud.",
+        "skill": "social psychology: conformity and task ambiguity"
       }
     ]
   },
@@ -2582,80 +2582,80 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "sociology",
     "title": "Income Position and Chronic Illness",
-    "passageText": "Sociologists followed 6,000 adults aged 35 to 50 in one metropolitan area for 10 years. At baseline, participants were sorted into three equal groups (tertiles) by household income, and a clinical examination recorded whether each participant had a chronic cardiometabolic condition, defined as hypertension or type 2 diabetes. Participants who were free of both conditions at baseline were examined again 10 years later. The three tertiles were similar in age and in the proportion of participants who were women.\n\nTwo hypotheses about the link between class position and health were considered. The social causation hypothesis holds that the circumstances attached to lower positions, such as chronic financial strain, hazardous work and under-resourced neighborhoods, produce illness. The social selection hypothesis holds that illness comes first: people who become ill lose earnings and drift downward, so that the ill accumulate in lower positions.\n\nTable 1 reports baseline prevalence and 10-year incidence, which is the percentage of participants free of both conditions at baseline who had developed one by year 10. Because unequal access to medical care is a commonly proposed explanation for class differences in health, the last column restricts the incidence calculation to initially healthy participants who reported at baseline that they had a regular source of primary care. The same clinical examination protocol was used at baseline and at year 10 for every participant, regardless of income or insurance status.\n\nTo examine selection directly, the researchers tracked income mobility among participants who began in the middle tertile. By year 10, 15% of those who had a chronic condition at baseline had fallen into the low tertile, compared with 12% of those who did not have a condition at baseline.\n\nFinally, the researchers looked within the low tertile. Among initially healthy low-tertile participants, 10-year incidence was 18% for those who at baseline belonged to at least one local organization (such as a congregation, union or neighborhood association) and reported having neighbors they could ask for help, and 28% for those who reported neither. The researchers cautioned that organizational membership was measured only at baseline and that participants had not been assigned to their neighborhoods or their memberships.",
+    "passageText": "Sociologists followed 6,000 adults aged 35 to 50 in one metropolitan area for 10 years. At baseline, participants were sorted into three equal groups (tertiles) by household income, and a clinical examination recorded whether each participant had a chronic cardiometabolic condition, defined as hypertension or type 2 diabetes. Participants who were free of both conditions at baseline were examined again 10 years later. The three tertiles were similar in age and in the proportion of participants who were women.\n\nTwo hypotheses about the link between class position and health were considered. The social causation hypothesis holds that the circumstances attached to lower positions, such as chronic financial strain, hazardous work and under-resourced neighborhoods, produce illness. The social selection hypothesis holds that illness comes first: people who become ill lose earnings and drift downward, so that the ill accumulate in lower positions.\n\nTable 1 reports baseline prevalence and 10-year incidence, which is the percentage of participants free of both conditions at baseline who had developed one by year 10. Because unequal access to medical care is a commonly proposed explanation for class differences in health, the last column restricts the incidence calculation to initially healthy participants who reported at baseline that they had a regular source of primary care. The same clinical examination protocol was used at baseline and at year 10 for every participant, regardless of income or insurance status.\n\nTo examine selection directly, the researchers used household income, which was recorded again for every participant at year 10, to track mobility among the 2,000 participants who began in the middle tertile. By year 10, 15% of those who had a chronic condition at baseline had fallen into the low tertile, compared with 12% of those who did not have a condition at baseline.\n\nFinally, the researchers looked within the low tertile. Among initially healthy low-tertile participants, 10-year incidence was 18% for those who at baseline belonged to at least one local organization (such as a congregation, union or neighborhood association) and reported having neighbors they could ask for help, and 28% for those who reported neither. Membership was recorded only at baseline, and participants had not been assigned to their neighborhoods or their memberships.",
     "figure": "**Table 1.** Chronic cardiometabolic conditions by baseline income tertile\n\n| Income tertile | Baseline prevalence (%) | 10-year incidence, all initially healthy (%) | 10-year incidence, initially healthy with a regular source of care (%) |\n|---|---|---|---|\n| Low | 30 | 24 | 22 |\n| Middle | 20 | 16 | 15 |\n| High | 10 | 8 | 8 |",
     "questions": [
       {
-        "question": "The baseline prevalence figures in Table 1 are best described as showing:",
+        "question": "An analyst claims that income matters for health only below a poverty line, so that excess illness is confined to the poorest group. Which comparison of 10-year incidence in Table 1 most directly contradicts this claim?",
         "options": [
-          "a threshold effect, in which only the lowest income group has elevated illness.",
-          "a ceiling effect, in which illness cannot rise above the level of the low group.",
-          "a reversal, in which the middle income group has the least illness of the three.",
-          "a gradient, in which illness falls with each step up the income scale."
+          "Low tertile: all participants versus those with regular care (24% versus 22%)",
+          "High tertile: all participants versus those with regular care (8% versus 8%)",
+          "All participants: low tertile versus middle tertile (24% versus 16%)",
+          "All participants: middle tertile versus high tertile (16% versus 8%)"
         ],
         "correctAnswer": 3,
-        "explanation": "Prevalence falls from 30% to 20% to 10% across the tertiles, so each step up in income carries lower illness. A threshold effect fails because the middle tertile (20%) is also well above the high tertile (10%), so the excess is not confined to the poorest group.",
+        "explanation": "If only the poorest group were at excess risk, the middle and high tertiles would have the same incidence, but the middle tertile's rate is twice the high tertile's (16% versus 8%). The low versus middle difference is what the analyst's claim itself predicts, so it cannot contradict the claim.",
         "skill": "sociology: social gradient in health"
       },
       {
-        "question": "Why does the 10-year incidence column provide stronger support for social causation than the baseline prevalence column does?",
+        "question": "Limiting the comparison to participants with a regular source of care removes about what fraction of the low-to-high gap in 10-year incidence?",
         "options": [
-          "Incidence is computed from a larger number of participants than prevalence is.",
-          "Incidence counts illness that arose after income position was already recorded.",
-          "Incidence is unaffected by the income differences among the three tertiles.",
-          "Incidence was established by self-report instead of by clinical examination."
-        ],
-        "correctAnswer": 1,
-        "explanation": "Baseline prevalence is cross-sectional, so it cannot show whether low income preceded illness or illness preceded low income. Incidence is computed only for people who were healthy when income was measured, so income position came first. The sample-size option is backward: incidence uses the smaller group that was condition-free at baseline.",
-        "skill": "research design: temporal order and causation"
-      },
-      {
-        "question": "The income mobility findings for the middle tertile suggest that social selection:",
-        "options": [
-          "explains most of the gap, since ill participants fell more often than healthy ones.",
-          "operates in reverse, since ill participants tended to rise into the high tertile.",
-          "plays a small part, since healthy participants fell almost as often as ill ones.",
-          "cannot be assessed, since household income was recorded only at baseline."
-        ],
-        "correctAnswer": 2,
-        "explanation": "Downward moves were only slightly more common with a baseline condition (15%) than without one (12%), so illness-driven drift is real but small. It cannot account for most of a pattern in which low-tertile prevalence is three times high-tertile prevalence, and the incidence data show the gap arising among people who started out healthy.",
-        "skill": "sociology: social selection versus social causation"
-      },
-      {
-        "question": "Comparing the last two columns of Table 1 indicates that differences in having a regular source of care:",
-        "options": [
-          "explain little of the income gradient in new cases.",
-          "explain nearly all of the income gradient in new cases.",
-          "reverse the direction of the income gradient in new cases.",
-          "raise the rate of new cases within every income tertile."
+          "One-eighth",
+          "One-quarter",
+          "One-half",
+          "Three-quarters"
         ],
         "correctAnswer": 0,
-        "explanation": "Among participants who all had a regular source of care, incidence still ran 22%, 15% and 8%, almost the same as the 24%, 16% and 8% for everyone. If access explained the gradient, holding access constant would have flattened it. The last option fails because incidence in the restricted column is equal or slightly lower, not higher.",
+        "explanation": "Among all initially healthy participants the gap is 24% minus 8%, or 16 points. Among those with a regular source of care it is 22% minus 8%, or 14 points. The gap shrinks by 2 of 16 points, one-eighth, so access to a regular source of care accounts for little of the gradient.",
         "skill": "sociology: health care access and health disparities"
       },
       {
-        "question": "The lower incidence among low-tertile participants who belonged to local organizations and had neighbors to call on is most consistent with a protective effect of:",
+        "question": "Of the participants who moved from the middle tertile to the low tertile by year 10, approximately what percentage had a chronic condition at baseline?",
         "options": [
-          "cultural capital, the knowledge and credentials that institutions reward.",
-          "meritocracy, the allocation of rewards according to individual effort.",
-          "social capital, the resources available through networks of relationships.",
-          "social reproduction, the passing of class position across generations."
+          "About 15%",
+          "About 24%",
+          "About 44%",
+          "About 56%"
         ],
-        "correctAnswer": 2,
-        "explanation": "Memberships and neighbors who can be asked for help are network ties, and the benefits that flow through such ties are social capital (18% versus 28% incidence). Cultural capital refers to knowledge, tastes and credentials, none of which the researchers measured in this comparison.",
-        "skill": "sociology: social and cultural capital"
+        "correctAnswer": 1,
+        "explanation": "The middle tertile held 2,000 people, of whom 20% (400) had a condition at baseline and 1,600 did not. Those who fell numbered 15% of 400, or 60, and 12% of 1,600, or 192, so 60 of 252 who fell (about 24%) had been ill. The 56% figure comes from comparing 15 with 12 directly and ignores that the healthy group was four times as large.",
+        "skill": "data interpretation: base rates and social mobility"
       },
       {
-        "question": "Which alternative explanation for the organizational membership finding is left open by the study's design?",
+        "question": "The researchers interpret the lower incidence among organization members as a protective effect of social capital. A critic counters that people in better health are simply more likely to join organizations. Which additional result would most favor the researchers over the critic?",
         "options": [
-          "People who were healthier at baseline in ways the exam missed were more likely to join.",
-          "People who developed a condition during follow-up later gave up their memberships.",
-          "People in the high tertile belonged to more organizations than people in the low tertile.",
-          "People who had a condition at baseline were more likely to report having weak ties."
+          "The same gap in incidence appears between members and nonmembers in the high income tertile.",
+          "Members who developed a condition were more likely to have left their organizations by year 10.",
+          "The gap persists among members and nonmembers matched on baseline blood pressure and glucose.",
+          "Members named more neighbors whom they could ask for help than nonmembers were able to name."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The critic's account requires members to have been healthier at the start in ways short of a diagnosis. If the gap (18% versus 28%) remains among people with the same baseline blood pressure and glucose, that head start cannot explain it. Finding the same gap in the high tertile does not help, because healthier people could be the ones who join there too.",
+        "skill": "research design: selection and confounding"
+      },
+      {
+        "question": "In a further analysis, initially healthy middle-tertile participants who had fallen into the low tertile by year 10 showed higher 10-year incidence than those who remained in the middle tertile. This result cannot by itself favor social causation over social selection because:",
+        "options": [
+          "income and health were recorded only at baseline and year 10, so which change came first is unknown.",
+          "the same examination protocol was used for every participant at both baseline and year 10.",
+          "the income tertiles were defined at baseline among adults who lived in one metropolitan area.",
+          "the middle tertile had a lower baseline prevalence of chronic conditions than the low tertile."
         ],
         "correctAnswer": 0,
-        "explanation": "Memberships were not assigned, so people with more energy or better health that fell short of a diagnosis may have been the ones who joined, which would make membership a marker of good health instead of its cause. Dropping memberships after becoming ill cannot explain the result because membership was measured only at baseline, and the comparison includes only low-tertile participants who were condition-free at baseline.",
-        "skill": "research design: selection and confounding"
+        "explanation": "With only two measurement points, a participant who both fell in income and became ill could have lost income first (causation) or become ill first and then lost earnings (selection). The uniform examination protocol is a strength of the study, since it rules out differences in detection, and it says nothing about the order of events.",
+        "skill": "research design: temporal order and reverse causation"
+      },
+      {
+        "question": "Which finding is most difficult to explain by the social selection hypothesis alone?",
+        "options": [
+          "Baseline prevalence was three times as high in the low tertile as in the high tertile.",
+          "Participants with a baseline condition left the middle tertile for the low tertile more often.",
+          "Baseline prevalence in the middle tertile lay midway between those of the other tertiles.",
+          "Incidence among those healthy at baseline was three times as high in the low tertile."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Selection says illness comes first and low position follows. Participants in the incidence columns were healthy when their income tertile was recorded, yet new illness was three times as common in the low tertile as in the high tertile (24% versus 8%), so position preceded illness. Baseline prevalence is a snapshot in which the ill could already have drifted downward, so selection can explain it.",
+        "skill": "sociology: social selection versus social causation"
       }
     ]
   },
@@ -2664,68 +2664,80 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "psychology",
     "title": "Instructions About Arousal Before a Stressful Speech",
-    "passageText": "Researchers tested whether instructions about how to think about bodily arousal change the response to an acute social stressor. Ninety undergraduates were randomly assigned to three groups of 30. All participants were told that they would have 3 minutes to prepare and would then deliver a 5-minute speech about their personal weaknesses to two evaluators, who had been trained to remain expressionless. The evaluators did not know which instruction a participant had received.\n\nBefore preparing, the reappraisal group read a passage stating that a pounding heart and fast breathing are signs that the body is delivering oxygen for peak performance, and these participants were asked to interpret any arousal they noticed in that way. The suppression group was asked to keep the face and voice from showing any feeling during the speech. The control group read a neutral passage of equal length.\n\nThree measures were taken. Heart rate was recorded continuously, and the increase from resting baseline to the first minute of the speech was calculated. Immediately after the speech, participants rated the anxiety they had felt while speaking on a scale from 1 to 10, entering the rating at a computer with the evaluators out of the room. Saliva was collected before the instructions and again 20 minutes after the speech began, and the increase in cortisol concentration was calculated. The researchers chose this interval because salivary cortisol peaks roughly 20 minutes after a stressor begins. Because cortisol is highest shortly after waking and declines through the day, every session was run between 2 p.m. and 5 p.m. Participants were asked not to eat, drink caffeine or exercise during the 2 hours before the session, since each of these can alter cortisol independently of stress. Baseline heart rate and baseline cortisol did not differ among the three groups.\n\nTable 1 shows the group means.\n\nThe researchers concluded that the label a person attaches to arousal, and not the amount of arousal, determined the emotion that the reappraisal group reported. They further concluded that this label influenced the slower hormonal arm of the stress response as well as the reported emotion. They also noted that concealing an emotion is not the same as reducing it.",
+    "passageText": "Researchers tested whether instructions about how to think about bodily arousal change the response to an acute social stressor. Ninety undergraduates were randomly assigned to three groups of 30. All participants were told that they would have 3 minutes to prepare and would then deliver a 5-minute speech about their personal weaknesses to two evaluators, who had been trained to remain expressionless. The evaluators did not know which instruction a participant had received.\n\nBefore preparing, the reappraisal group read a passage stating that a pounding heart and fast breathing are signs that the body is delivering oxygen for peak performance, and these participants were asked to interpret any arousal they noticed in that way. The suppression group was asked to keep the face and voice from showing any feeling during the speech. The control group read a neutral passage of equal length.\n\nThree measures were taken. Heart rate was recorded continuously, and the increase from resting baseline to the first minute of the speech was calculated. Immediately after the speech, participants rated the anxiety they had felt while speaking on a scale from 1 to 10, entering the rating at a computer with the evaluators out of the room. Saliva was collected before the instructions and again 20 minutes after the speech began, when salivary cortisol is near its peak, and the increase in cortisol concentration was calculated. Because cortisol declines through the day, every session was run between 2 p.m. and 5 p.m. Baseline heart rate and baseline cortisol did not differ among the three groups.\n\nTable 1 shows the group means.\n\nAfter the final saliva sample, participants indicated whether they agreed with the statement that a racing heart had helped them during the speech. Twenty of the 30 reappraisal participants agreed, compared with 6 of the 30 control participants and 6 of the 30 suppression participants. Among the 20 reappraisal participants who agreed, the mean cortisol increase was 2 nmol/L.\n\nThe researchers proposed that the reappraisal instruction worked by changing the meaning that participants gave to their arousal. A second account holds that any reassuring message read before a stressor would have the same effect, whether or not it mentions the body.",
     "figure": "**Table 1.** Mean responses to the speech task by group\n\n| Group | Heart rate increase (beats/min) | Anxiety rating (1 to 10) | Cortisol increase (nmol/L) |\n|---|---|---|---|\n| Control | 20 | 7 | 8 |\n| Reappraisal | 20 | 4 | 4 |\n| Suppression | 26 | 7 | 8 |",
     "questions": [
       {
-        "question": "The researchers' conclusion about the reappraisal group's heart rate and anxiety ratings applies which theory of emotion?",
+        "question": "Which theory of emotion is best supported by the results for the control and reappraisal groups, and why?",
         "options": [
-          "Schachter-Singer, in which emotion depends on arousal plus a cognitive label",
-          "James-Lange, in which each emotion follows from a distinct bodily pattern",
-          "Cannon-Bard, in which arousal and emotion arise separately and at once",
-          "Yerkes-Dodson, in which performance peaks at a moderate level of arousal"
+          "James-Lange, because the reappraisal group's lower anxiety followed a smaller rise in heart rate",
+          "Cannon-Bard, because heart rate and anxiety fell together after the reappraisal instruction",
+          "Schachter-Singer, because equal rises in heart rate were paired with unequal anxiety ratings",
+          "James-Lange, because equal anxiety ratings were paired with unequal rises in heart rate"
         ],
-        "correctAnswer": 0,
-        "explanation": "The reappraisal and control groups had the same heart rate increase (20 beats/min) but different anxiety (4 versus 7), and the researchers attribute the difference to the label attached to the arousal, which is the two-factor account. Cannon-Bard gives no role to the interpretation of arousal, and Yerkes-Dodson concerns performance, which was not what differed here.",
+        "correctAnswer": 2,
+        "explanation": "The two groups had the same heart rate increase (20 beats/min) but different anxiety ratings (7 versus 4), and the only difference between them was the meaning they were told to give the arousal. That is the two-factor account, in which emotion depends on arousal plus a cognitive label. The James-Lange option fails on the data, since the reappraisal group's heart rate rise was not smaller.",
         "skill": "emotion: theories of emotion"
       },
       {
-        "question": "A second laboratory repeated the control condition but collected the second saliva sample 2 minutes after the speech began. Heart rate rose by 20 beats/min, yet cortisol had barely changed. The best explanation is that:",
+        "question": "A critic argues that reappraisal participants gave lower anxiety ratings only because the instruction revealed how the researchers hoped they would feel. Which finding is hardest for this critic to explain?",
         "options": [
-          "the evaluators in the second laboratory were less threatening to participants.",
-          "cortisol is released by sympathetic nerves acting on the adrenal medulla.",
-          "the hormonal cascade that releases cortisol is slower than sympathetic firing.",
-          "salivary cortisol declines through the afternoon in nearly all participants."
-        ],
-        "correctAnswer": 2,
-        "explanation": "The passage states that salivary cortisol peaks about 20 minutes after a stressor begins, because the hypothalamic-pituitary-adrenal cascade works through successive hormone signals, while sympathetic effects on the heart appear within seconds. Weaker evaluators cannot be the reason, since heart rate rose by the same 20 beats/min as in the original control group.",
-        "skill": "stress: sympathetic and endocrine responses"
-      },
-      {
-        "question": "Suppose the control group had been run at 8 a.m. and the reappraisal group at 4 p.m. The main problem for interpreting the cortisol results would be that:",
-        "options": [
-          "random assignment would no longer be possible within either group.",
-          "time of day would be confounded with the instruction received.",
-          "cortisol could no longer be measured from samples of saliva.",
-          "the heart rate measure would lose its resting baseline value."
+          "The reappraisal and control groups showed the same mean rise in heart rate.",
+          "The reappraisal group's cortisol rise was half that of the control group.",
+          "The suppression and control groups reported the same mean anxiety rating.",
+          "The three groups did not differ in resting heart rate before the speech."
         ],
         "correctAnswer": 1,
-        "explanation": "The passage notes that cortisol is highest soon after waking and declines through the day, which is why all sessions ran between 2 p.m. and 5 p.m. If the groups were run at different times, a cortisol difference could reflect the daily rhythm instead of the instruction, so the two could not be separated.",
-        "skill": "research design: confounding variables"
+        "explanation": "Demand characteristics can shift what participants report, but participants cannot adjust a hormone level to please the researchers, and the reappraisal group's cortisol increase was 4 nmol/L against 8 nmol/L for controls. The equal heart rate rise does not trouble the critic, who claims that nothing but the ratings changed.",
+        "skill": "research design: demand characteristics"
+      },
+      {
+        "question": "Which added group would best separate the researchers' account of the reappraisal instruction from the second account?",
+        "options": [
+          "A group that reads a reassuring passage about the task that never mentions bodily arousal",
+          "A group that reads the reappraisal passage and then is excused from giving the speech",
+          "A group that reads no passage of any kind before preparing and delivering the speech",
+          "A group that reads both the reappraisal passage and the suppression instruction"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The two accounts differ on whether the message must concern the body. A reassuring passage that never mentions arousal should lower anxiety and cortisol under the second account and should leave them near control levels (7 and 8 nmol/L) under the researchers' account. A group with no passage only repeats the role of the control group, which already read neutral text.",
+        "skill": "research design: control conditions"
       },
       {
         "question": "Compared with the control group, the suppression group's results indicate that hiding the outward signs of emotion:",
         "options": [
-          "lowered felt anxiety and also lowered sympathetic activation.",
-          "lowered felt anxiety but raised the secretion of salivary cortisol.",
-          "left both felt anxiety and sympathetic activation unchanged.",
-          "left felt anxiety unchanged but raised sympathetic activation."
+          "changed neither felt anxiety nor either of the two physiological measures.",
+          "raised both sympathetic activation and the hormonal stress response.",
+          "lowered felt anxiety at the cost of a larger sympathetic response.",
+          "raised sympathetic activation but not the hormonal stress response."
         ],
         "correctAnswer": 3,
-        "explanation": "The suppression group reported the same anxiety as controls (7) and the same cortisol increase (8 nmol/L) but a larger heart rate increase (26 versus 20 beats/min). The option citing raised cortisol fails because the cortisol increase was identical in the two groups.",
+        "explanation": "The suppression group had a larger heart rate increase than controls (26 versus 20 beats/min), which reflects greater sympathetic activation, while its cortisol increase (8 nmol/L) and anxiety rating (7) matched the control values. The option claiming that both systems responded more fails on the identical cortisol figures.",
         "skill": "emotion: emotion regulation and physiological arousal"
       },
       {
-        "question": "Which additional finding would most weaken the claim that relabeling arousal was responsible for the reappraisal group's smaller cortisol rise?",
+        "question": "The mean cortisol increase among the 10 reappraisal participants who did not agree with the statement was:",
         "options": [
-          "Baseline cortisol was the same in the reappraisal and control groups.",
-          "Reappraisal participants later described their arousal just as controls did.",
-          "Cortisol had returned to baseline in all three groups after 60 minutes of rest.",
-          "Evaluators rated the reappraisal group's speeches as more persuasive."
+          "4 nmol/L",
+          "6 nmol/L",
+          "8 nmol/L",
+          "10 nmol/L"
         ],
-        "correctAnswer": 1,
-        "explanation": "The claim is that a changed interpretation of arousal produced the smaller rise (4 versus 8 nmol/L). If reappraisal participants interpreted their arousal no differently from controls, the proposed mechanism did not operate, and something else about the instruction must explain the result. Equal baseline cortisol strengthens the claim, since it rules out a preexisting difference.",
-        "skill": "research design: manipulation checks"
+        "correctAnswer": 2,
+        "explanation": "The group mean of 4 nmol/L across 30 participants gives a total of 120. The 20 who agreed contribute 20 times 2, or 40, leaving 80 for the other 10, a mean of 8 nmol/L. That equals the control mean, so the instruction lowered cortisol only among participants who took up the new interpretation.",
+        "skill": "data interpretation: subgroup means"
+      },
+      {
+        "question": "Within the reappraisal group, participants who agreed with the statement showed a smaller cortisol rise than those who did not. Why can this comparison not show, by itself, that adopting the new interpretation reduced the cortisol response?",
+        "options": [
+          "Those who agreed were a majority of the group, so their mean dominates the overall group mean.",
+          "Evaluators were unaware of the instruction, so they could not treat the two subsets differently.",
+          "Agreement was rare in the control group, so the instruction did change how arousal was viewed.",
+          "Agreement was not assigned, so those who reacted less may have been the ones who later agreed."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Random assignment applied to the three instruction groups, not to who agreed, and agreement was recorded after the speech. Participants who happened to respond mildly could have concluded afterward that their arousal had helped, which would reverse the causal direction. The blinding of evaluators is a strength of the study and does nothing to create this problem.",
+        "skill": "research design: self-selection and reverse causation"
       }
     ]
   },
@@ -2734,67 +2746,68 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "research methods",
     "title": "Two Studies of Social Media Use and Loneliness",
-    "passageText": "Two research teams studied whether social media use affects loneliness in college students.\n\nTeam A surveyed 2,000 students at four universities. Daily social media use was defined as each student's own estimate of hours per day over the past month, and loneliness was measured with a 20-item questionnaire on which higher scores indicate greater loneliness. Reported use and loneliness were positively correlated (r = 0.30), and the correlation was similar at all four universities. Team A concluded that social media use makes students lonelier. In a subsample of 200 students who agreed to share the screen-time logs kept by their phones, students with high loneliness scores reported about 1 hour per day more than their logs showed, while students with low loneliness scores reported amounts close to their logs.\n\nTeam B recruited 200 students who each used social media for at least 2 hours per day. One hundred were randomly assigned to limit their use to 30 minutes per day for 3 weeks, and 100 were assigned to continue as usual. Use was defined by phone screen-time logs, and loneliness was measured with the same 20-item questionnaire at the start and at the end of the 3 weeks. Participants knew which group they were in. The two groups had similar loneliness scores at the start. Thirty participants in the limit group and five in the continue group withdrew before the end, and only those who finished were analyzed. Among those who finished, logged use averaged 75 minutes per day in the limit group and 150 minutes per day in the continue group. The change in loneliness did not differ between the groups, and Team B concluded that social media use has no effect on loneliness.\n\nA reviewer who compared the two reports noted that the teams had defined use in different ways, that neither team had recorded what students actually did on the platforms, and that each conclusion went beyond what its design could show. The reviewer added that the two sets of findings were not necessarily in conflict.",
+    "passageText": "Two research teams studied whether social media use affects loneliness in college students.\n\nTeam A surveyed 2,000 students at four universities. The survey was completed online, and responses were anonymous. Daily social media use was defined as each student's own estimate of hours per day over the past month, and loneliness was measured with a 20-item questionnaire on which scores range from 20 to 80 and higher scores indicate greater loneliness. Reported use and loneliness were positively correlated (r = 0.30), and the correlation was similar at all four universities. Team A concluded that social media use makes students lonelier. In a subsample of 200 students who agreed to share the screen-time logs kept by their phones, students with high loneliness scores reported about 1 hour per day more than their logs showed, while students with low loneliness scores reported amounts close to their logs.\n\nTeam B recruited 200 students who each used social media for at least 2 hours per day. One hundred were randomly assigned to limit their use to 30 minutes per day for 3 weeks, and 100 were assigned to continue as usual. Use was defined by phone screen-time logs, and loneliness was measured with the same 20-item questionnaire at the start and at the end of the 3 weeks. Participants knew which group they were in, and the two groups were similar in age and in year of study. Some participants withdrew before the end, and only those who finished were included in the analysis of change. Table 1 summarizes the two groups. Because the change in loneliness among those who finished did not differ between the groups, Team B concluded that social media use has no effect on loneliness.\n\nA reviewer who compared the two reports noted that the teams had defined use in different ways and that neither team had recorded what students actually did on the platforms. The reviewer proposed two explanations of Team A's correlation that would be consistent with Team B's result: lonely students may turn to social media more often, or some other characteristic of students may raise both their use and their loneliness.",
+    "figure": "**Table 1.** Team B: participants, loneliness scores and logged use by group\n\n| Measure | Limit group | Continue group |\n|---|---|---|\n| Students assigned | 100 | 100 |\n| Students who finished | 70 | 95 |\n| Mean starting loneliness, all assigned | 44 | 44 |\n| Mean starting loneliness, those who finished | 41 | 44 |\n| Mean final loneliness, those who finished | 39 | 42 |\n| Mean logged use, those who finished (min/day) | 75 | 150 |",
     "questions": [
       {
-        "question": "Which alternative explanation is left open by Team A's design but addressed by Team B's design?",
+        "question": "The mean starting loneliness score of the students who withdrew from the limit group was:",
         "options": [
-          "Students may have responded to knowing which group they were in.",
-          "Students who withdrew may have differed from those who remained.",
-          "Students may have exceeded the limit they were assigned to follow.",
-          "Students who were already lonely may have sought out social media."
+          "44",
+          "47",
+          "51",
+          "58"
         ],
-        "correctAnswer": 3,
-        "explanation": "Team A measured use and loneliness at one time, so loneliness could have led to heavier use instead of the reverse. Team B assigned the level of use at random, so prior loneliness could not determine who used more. The other three options are weaknesses of Team B's experiment and do not apply to Team A's survey.",
-        "skill": "research design: correlation, causation and directionality"
+        "correctAnswer": 2,
+        "explanation": "The 100 students assigned to the limit group had a total starting score of 100 times 44, or 4,400. The 70 who finished account for 70 times 41, or 2,870, which leaves 1,530 for the 30 who withdrew, a mean of 51. The students who left the limit group were therefore lonelier at the start than those who stayed.",
+        "skill": "data interpretation: subgroup means"
       },
       {
-        "question": "The pattern of withdrawals in Team B's study most directly threatens:",
+        "question": "Which threat to Team B's conclusion is most strongly indicated by Table 1?",
         "options": [
-          "internal validity, because the analyzed groups may no longer be equivalent.",
-          "external validity, because the sample included only college students.",
-          "reliability, because loneliness was measured at two different times.",
-          "construct validity, because use was taken from phone screen-time logs."
+          "Differential attrition, because the limit group's finishers began less lonely than its full roster",
+          "Selection at assignment, because the two groups began the study with unequal loneliness scores",
+          "Regression to the mean, because the students were recruited for extreme loneliness scores",
+          "A testing effect, because only the limit group completed the loneliness questionnaire twice"
         ],
         "correctAnswer": 0,
-        "explanation": "Thirty of 100 withdrew from the limit group but only 5 of 100 from the continue group, and only finishers were analyzed. Random assignment made the groups equivalent at the start, but unequal dropout can leave finishers who differ systematically, for example if those who felt worse under the limit quit. The all-student sample does limit generalization, but that is not a consequence of the withdrawals.",
+        "explanation": "Thirty students left the limit group and 5 left the continue group, and the limit group's finishers started at 41 although everyone assigned to that group averaged 44. The analyzed groups were therefore no longer equivalent, even though random assignment had made them equal at the start (44 and 44). That equality is why selection at assignment fails.",
         "skill": "research design: attrition and internal validity"
       },
       {
-        "question": "The subsample finding about screen-time logs suggests that Team A's correlation was:",
+        "question": "If Team A recomputed its correlation in the subsample of 200 students using logged hours in place of reported hours, the correlation would most likely be:",
         "options": [
-          "weakened by random error in the reported hours.",
-          "weakened by a restricted range of loneliness scores.",
-          "inflated by reporting error that grew with loneliness.",
-          "inflated by the large number of students surveyed."
+          "larger, because logs remove random error that weakens any correlation.",
+          "smaller, because only the lonelier students had overstated their use.",
+          "unchanged, because all of the students overstated use by a similar amount.",
+          "negative, because the lonelier students had used social media the least."
         ],
-        "correctAnswer": 2,
-        "explanation": "Lonelier students overstated their use by about 1 hour per day while less lonely students reported accurately, so the error in the use measure was tied to the outcome. That pushes reported hours up exactly where loneliness is high and makes the correlation larger than one based on actual use. Random error would be unrelated to loneliness and would weaken a correlation, not create one.",
+        "correctAnswer": 1,
+        "explanation": "Lonelier students reported about 1 hour per day more than their logs showed, while less lonely students reported accurately, so the reporting error pushed reported use up exactly where loneliness was high. Replacing reports with logs removes that built-in link and should lower the correlation. Random error does weaken correlations, but this error was tied to loneliness and was not random.",
         "skill": "research design: operational definitions and measurement bias"
       },
       {
-        "question": "Given the logged use among those who finished, which statement is the most that Team B's result could support?",
+        "question": "Given Table 1, which statement is the most that Team B's result could support?",
         "options": [
-          "Cutting use to 30 minutes per day for 3 weeks does not change loneliness.",
-          "Cutting use about in half for 3 weeks did not detectably change loneliness.",
-          "Cutting use for any period of time has no effect on loneliness in students.",
-          "Cutting use raises loneliness as often as it lowers loneliness in students."
+          "Cutting use to 30 minutes per day for 3 weeks makes no difference to loneliness in college students.",
+          "Cutting use for any length of time makes no difference to loneliness in students who are heavy users.",
+          "Cutting use by about half raises loneliness in as many heavy users as it lowers loneliness.",
+          "Cutting use by about half for 3 weeks made no difference to loneliness in heavy users who finished."
         ],
-        "correctAnswer": 1,
-        "explanation": "The limit group averaged 75 minutes per day, not 30, against 150 minutes in the continue group, so the contrast actually tested was roughly a halving of use over 3 weeks. The 30-minute statement describes the assigned treatment, which most finishers did not follow, and the result says nothing about longer periods.",
+        "correctAnswer": 3,
+        "explanation": "Finishers in the limit group averaged 75 minutes per day, not 30, against 150 minutes in the continue group, and both groups' scores fell by the same 2 points. The contrast actually tested was a halving of use over 3 weeks among students who used at least 2 hours per day and stayed in the study. The 30-minute statement describes the assigned limit, which the logs show was not achieved on average.",
         "skill": "research design: treatment fidelity and limits of inference"
       },
       {
-        "question": "Which new finding would best reconcile the two teams' results?",
+        "question": "Which new finding would best distinguish between the reviewer's two explanations of Team A's correlation?",
         "options": [
-          "A repeat of Team A's survey at four other universities yields a similar correlation.",
-          "Team B's finishers report that they enjoyed taking part in the study.",
-          "Team B's continue group is found to include more first-year students.",
-          "Team A's correlation disappears after controlling for social anxiety."
+          "The correlation of 0.30 is found again when the survey is repeated at four other universities.",
+          "Among students matched on personality and background, loneliness predicts a later rise in logged use.",
+          "Team B's two groups still show the same change in loneliness when the limit lasts for 6 weeks.",
+          "Lonelier students in a new subsample overstate their daily use by more than 1 hour per day."
         ],
-        "correctAnswer": 3,
-        "explanation": "If social anxiety drives both heavier use and greater loneliness, Team A would observe a correlation of 0.30 even though changing use, as Team B did, would leave loneliness unchanged. A replication of the survey only confirms that the correlation exists and does nothing to explain why the experiment found no effect.",
-        "skill": "research design: third variables"
+        "correctAnswer": 1,
+        "explanation": "If loneliness is followed by rising use even among students who are alike in other characteristics, the correlation reflects lonely students turning to social media and not a shared outside cause. A longer version of Team B's experiment tests whether use affects loneliness, which both of the reviewer's explanations already deny, so it cannot separate them.",
+        "skill": "research design: reverse causation versus third variables"
       }
     ]
   },
@@ -2803,71 +2816,71 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "psychology",
     "title": "Detecting a Faint Tone Under Different Payoffs",
-    "passageText": "Researchers studying auditory detection asked 40 young adults with normal hearing to listen through headphones to 200 one-second bursts of white noise in each block of trials. In half of the bursts, selected at random, a faint 1,000 Hz tone was embedded. The remaining bursts contained noise alone. After each burst, participants pressed one key to report \"tone\" and another to report \"no tone.\" The tone's intensity was the same for every participant and was never changed during the experiment.\n\nEach participant completed four blocks in the same order. In the Neutral block, every correct response earned 5 cents and every error cost 5 cents. In the Lenient block, a correctly reported tone earned 10 cents and a \"tone\" report on a noise-alone burst cost 1 cent. In the Strict block these two values were reversed: a correctly reported tone earned 1 cent and a \"tone\" report on a noise-alone burst cost 10 cents. In the Dual-task block the Neutral payoffs were restored, but participants also watched a stream of digits on a screen and pressed a foot pedal whenever two odd digits appeared in a row. Accuracy on the digit task was 96% in the Dual-task block and 97% when the digit task had been practiced alone before the experiment.\n\nThe researchers analyzed the data with signal detection theory, which separates two influences on a \"tone\" report. Sensitivity is the observer's ability to tell tone-plus-noise from noise alone. It is summarized by the index $d'$, which is computed from the hit rate and the false alarm rate together. The criterion is the amount of evidence an observer requires before reporting a tone. A change in the criterion alone moves the hit rate and the false alarm rate in the same direction and leaves $d'$ unchanged. Table 1 shows the mean results for each block.\n\nA separate group of 40 adults aged 65 to 75, all of whom passed the same hearing screening as the young adults, completed only the Neutral block at the same tone intensity. Their mean hit rate was 70% and their mean false alarm rate was 6%.",
+    "passageText": "Researchers studying auditory detection asked 40 young adults with normal hearing to listen through headphones to 200 one-second bursts of white noise in each block of trials. In half of the bursts, selected at random, a faint 1,000 Hz tone was embedded. The remaining bursts contained noise alone. After each burst, participants pressed one key to report \"tone\" and another to report \"no tone.\" The tone's intensity was never changed during the experiment.\n\nEach participant completed four blocks in the same order: Neutral, Lenient, Strict and then Dual-task. In the Neutral block, every correct response earned 5 cents and every error cost 5 cents. In the Lenient block, only \"tone\" reports changed earnings: a correctly reported tone earned 10 cents and a \"tone\" report on a noise-alone burst cost 5 cents. In the Strict block, only \"no tone\" reports changed earnings: a correct \"no tone\" report earned 10 cents and a \"no tone\" report on a tone burst cost 5 cents. In the Dual-task block the Neutral payoffs were restored, but participants also watched a stream of digits on a screen and pressed a foot pedal whenever two odd digits appeared in a row. Accuracy on the digit task was 96% in the Dual-task block and 97% when the digit task had been practiced alone before the experiment.\n\nThe researchers analyzed the data with signal detection theory, which separates two influences on a \"tone\" report. Sensitivity is the observer's ability to tell tone-plus-noise from noise alone. It is summarized by the index $d'$, which is computed from the hit rate and the false alarm rate together. The criterion is the amount of evidence an observer requires before reporting a tone. A change in the criterion alone moves the hit rate and the false alarm rate in the same direction and leaves $d'$ unchanged. Table 1 shows the young adults' mean results.\n\nA separate group of 40 adults aged 65 to 75, all of whom passed the same hearing screening as the young adults, completed only the Neutral block followed by the Dual-task block, at the same tone intensity. Their mean hit rate and false alarm rate were 69% and 7% in the Neutral block and 16% and 16% in the Dual-task block. Their digit task accuracy was 95% in the Dual-task block and 96% when practiced alone.",
     "figure": "**Table 1.** Mean response rates of the young adults in each block (100 tone bursts and 100 noise-alone bursts per block)\n\n| Block | Hit rate (%) | False alarm rate (%) | $d'$ |\n|---|---|---|---|\n| Neutral | 84 | 16 | 2.0 |\n| Lenient | 93 | 31 | 2.0 |\n| Strict | 69 | 7 | 2.0 |\n| Dual-task | 69 | 31 | 1.0 |",
     "questions": [
       {
-        "question": "In the Strict block, on how many of the 200 bursts did the average participant respond correctly?",
+        "question": "The young adults' hit rate was 69% in both the Strict block and the Dual-task block. Compared with the Neutral block, the two blocks differ in that:",
         "options": [
-          "76",
-          "138",
-          "162",
-          "186"
-        ],
-        "correctAnswer": 2,
-        "explanation": "Correct responses are hits plus correct rejections. The 69% hit rate gives 69 of the 100 tone bursts, and the 7% false alarm rate means 93 of the 100 noise-alone bursts were correctly called \"no tone,\" for 162. The value 76 is the number of \"tone\" reports (69 hits plus 7 false alarms), not the number of correct responses.",
-        "skill": "sensation: signal detection outcomes"
-      },
-      {
-        "question": "The hit rate was 69% in both the Strict block and the Dual-task block. Compared with the Neutral block, the two blocks differ in that:",
-        "options": [
-          "both lowered sensitivity, as shown by equal drops in the hit rate.",
           "Strict raised the criterion, whereas Dual-task lowered sensitivity.",
-          "both raised the criterion, as shown by fewer tone reports overall.",
+          "both lowered sensitivity, as shown by equal drops in the hit rate.",
+          "both raised the criterion, as shown by fewer correct tone reports.",
           "Strict lowered sensitivity, whereas Dual-task lowered the criterion."
         ],
-        "correctAnswer": 1,
-        "explanation": "In the Strict block the hit rate and the false alarm rate both fell (84 to 69 and 16 to 7) while $d'$ stayed at 2.0, the signature of a higher criterion. In the Dual-task block the hit rate fell while the false alarm rate rose (16 to 31), and $d'$ dropped to 1.0. The claim that both raised the criterion fails because Dual-task participants still said \"tone\" on 100 of 200 bursts, the same as in the Neutral block.",
+        "correctAnswer": 0,
+        "explanation": "From Neutral to Strict the hit rate and the false alarm rate both fell (84 to 69 and 16 to 7) and $d'$ stayed at 2.0, which is a criterion shift. From Neutral to Dual-task the hit rate fell while the false alarm rate rose (16 to 31) and $d'$ dropped to 1.0, which is a loss of sensitivity. Reading the equal hit rates as equal losses of sensitivity ignores the false alarm column.",
         "skill": "sensation: sensitivity versus response bias"
       },
       {
-        "question": "A researcher concludes from the older group's 70% hit rate that older adults are less able than young adults to distinguish the tone from noise. Which response is best supported by Table 1?",
+        "question": "Suppose the average young adult had responded in the Lenient block exactly as in the Neutral block (hit rate 84%, false alarm rate 16%). Compared with what was actually earned in the Lenient block, Lenient earnings would have been:",
         "options": [
-          "The older group's rates resemble the Strict block, so a stricter criterion with similar sensitivity could explain them.",
-          "The older group's rates resemble the Dual-task block, so divided attention with a similar criterion could explain them.",
-          "The older group's false alarm rate is lower, so their sensitivity must be greater than the young adults' sensitivity.",
-          "The older group completed only one block, so less fatigue with a more lenient criterion could explain them."
+          "90 cents lower, because 9 fewer tones would have been reported correctly.",
+          "15 cents lower, although 6 more bursts would have been answered correctly.",
+          "the same, because $d'$ was 2.0 under both ways of responding.",
+          "15 cents higher, because 6 more bursts would have been answered correctly."
         ],
-        "correctAnswer": 0,
-        "explanation": "The older group's 70% hits and 6% false alarms nearly match the Strict block (69% and 7%), in which young adults had the same $d'$ of 2.0 as in the Neutral block. Fewer hits together with fewer false alarms points to a more cautious criterion, not poorer discrimination. The Dual-task comparison fails because that block paired the low hit rate with a high false alarm rate of 31%.",
+        "correctAnswer": 1,
+        "explanation": "Actual Lenient earnings were 93 × 10 minus 31 × 5, or 775 cents; Neutral-style responding would have earned 84 × 10 minus 16 × 5, or 760 cents, which is 15 cents less. Yet Neutral-style responding gives 84 + 84 = 168 correct bursts against 93 + 69 = 162. The 90-cent figure counts the 9 lost hits and forgets the 15 false alarms avoided at 5 cents each.",
+        "skill": "sensation: payoffs and the decision criterion"
+      },
+      {
+        "question": "What do the older group's Dual-task rates indicate about their tone detection in that block?",
+        "options": [
+          "They kept a sensitivity near 1.0, since their false alarm rate matched the young adults' Neutral rate.",
+          "They adopted a stricter criterion with sensitivity intact, since few bursts drew a tone report.",
+          "They became more sensitive than the young adults, since their false alarm rate was half as high.",
+          "They could no longer tell tone from noise, since a tone report was equally likely on both burst types."
+        ],
+        "correctAnswer": 3,
+        "explanation": "A hit rate of 16% equal to a false alarm rate of 16% means the presence of the tone made no difference to the response, so sensitivity was zero. A stricter criterion alone would have moved both rates down from the older group's Neutral values of 69% and 7%, but the false alarm rate rose from 7% to 16% while the hit rate fell.",
+        "skill": "sensation: interpreting hit and false alarm rates"
+      },
+      {
+        "question": "From the older group's Neutral hit rate of 69%, a researcher concludes that older adults are less able than young adults to distinguish the tone from noise. Which response is best supported?",
+        "options": [
+          "The conclusion holds, because 69% equals the young adults' Dual-task hit rate, where $d'$ was 1.0.",
+          "The conclusion holds, because a group that reports fewer tones must have weaker sensory evidence.",
+          "The conclusion fails, because both older rates match the young adults' Strict block, where $d'$ was 2.0.",
+          "The conclusion fails, because the older group's lower false alarm rate shows a $d'$ that is well above 2.0."
+        ],
+        "correctAnswer": 2,
+        "explanation": "The older group's Neutral rates (69% hits, 7% false alarms) are the same pair the young adults produced in the Strict block, where $d'$ was 2.0, so the lower hit rate reflects a stricter criterion with equal sensitivity. The Dual-task match is on the hit rate only: that block had a 31% false alarm rate, not 7%.",
         "skill": "sensation: applying signal detection theory to group differences"
       },
       {
-        "question": "The researchers attribute the lower $d'$ in the Dual-task block to the digit task. Which change to the procedure would best rule out the alternative that $d'$ fell because participants had been listening for a long time?",
+        "question": "A critic argues that the young adults' $d'$ fell in the Dual-task block because of fatigue and not because of the digit task. If a fifth block with Neutral payoffs and no digit task were added, which hit rate and false alarm rate in that block would most favor the critic?",
         "options": [
-          "Using Lenient payoffs in place of Neutral payoffs during the Dual-task block",
-          "Removing the noise-alone bursts from the Dual-task block only",
-          "Raising the tone's intensity during the Dual-task block only",
-          "Having half of the participants complete the Dual-task block first"
+          "69% and 7%",
+          "69% and 31%",
+          "84% and 16%",
+          "93% and 31%"
         ],
-        "correctAnswer": 3,
-        "explanation": "Every participant completed the blocks in the same order, with the Dual-task block last, so the digit task is confounded with time on task. Varying the order across participants lets the Dual-task block be compared with the others at the same point in the session. Raising the tone's intensity would change $d'$ for a reason unrelated to either explanation.",
-        "skill": "research design: order effects and counterbalancing"
+        "correctAnswer": 1,
+        "explanation": "Fatigue predicts that sensitivity stays low once the digit task is removed, and 69% with 31% is the pair that gave $d'$ = 1.0 in Table 1. The pair 69% and 7% is tempting because the hit rate is still low, but it is the Strict pattern with $d'$ = 2.0, a criterion shift with sensitivity restored. The pairs 84% with 16% and 93% with 31% also correspond to $d'$ = 2.0.",
+        "skill": "research design: order effects"
       },
       {
-        "question": "In a follow-up block with Neutral payoffs, participants are told truthfully that the tone will be present in 80% of bursts. Compared with the Neutral block in Table 1, signal detection theory predicts:",
-        "options": [
-          "higher hit and false alarm rates, with $d'$ near 2.0.",
-          "a higher hit rate and a lower false alarm rate, with $d'$ above 2.0.",
-          "lower hit and false alarm rates, with $d'$ near 2.0.",
-          "an unchanged hit rate and a higher false alarm rate, with $d'$ below 2.0."
-        ],
-        "correctAnswer": 0,
-        "explanation": "Expecting the tone on most bursts lowers the evidence a participant requires before saying \"tone,\" just as the Lenient payoffs did, so hits and false alarms rise together. The tone and the listeners' hearing are unchanged, so $d'$ should stay near 2.0. A higher hit rate with a lower false alarm rate would require better sensitivity, which nothing in the new block provides.",
-        "skill": "sensation: expectation and the decision criterion"
-      },
-      {
-        "question": "The digit task accuracy figures (96% and 97%) most directly support which account of the Dual-task block?",
+        "question": "The young adults' digit task accuracy figures (96% and 97%) most directly support which account of their Dual-task block?",
         "options": [
           "Participants ignored the digits, so the lower $d'$ reflects sensory adaptation to the tone.",
           "Participants split attention at no cost, because the two tasks used different senses.",
@@ -2875,7 +2888,7 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
           "Participants let both tasks slip equally, so the criterion for reporting a tone rose."
         ],
         "correctAnswer": 2,
-        "explanation": "Digit accuracy was essentially the same with and without the tone task (96% versus 97%), while $d'$ for the tone fell from 2.0 to 1.0, so the cost of doing two things at once fell on tone detection. That is the pattern expected when attention is a limited resource and one task is given priority. The no-cost account fails because $d'$ was halved even though one task was visual and the other auditory.",
+        "explanation": "Digit accuracy was essentially unchanged (96% against 97% alone) while $d'$ for the tone fell from 2.0 to 1.0, so the cost of dividing attention fell on the tone task. Ignoring the digits would have produced poor digit accuracy, and a cost-free split would have left $d'$ at 2.0.",
         "skill": "attention: divided attention and limited capacity"
       }
     ]
@@ -2885,21 +2898,9 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "psychology",
     "title": "Age, Birth Cohort and Views of Gender Roles",
-    "passageText": "Whether adults grow more traditional in their views as they age is a long-standing question in the study of socialization. The aging hypothesis holds that growing older itself moves people toward traditional views. The cohort hypothesis holds that views are shaped mainly by the social climate in which a person comes of age and change little afterward, so that people born in different decades differ from one another at every age.\n\nTo compare these accounts, researchers used a panel study that surveyed the same adults in 2000 and again in 2020. Participants came from three birth cohorts: people born in 1940, in 1960 and in 1980. Each cohort was recruited in 2000 as a random sample of 1,200 adults drawn from national population registers, and the 2020 survey was sent to every original participant who could be located. The questionnaire was completed on paper, in private, at both waves. At each wave they rated their agreement with the same 10 statements about the proper division of paid work and housework between women and men. Ratings were combined into a traditionalism score from 0 to 100, with higher scores indicating more traditional views. Table 1 reports mean scores for participants who completed both waves.\n\nNot everyone completed both waves. Retention was 90% in the 1980 cohort, 85% in the 1960 cohort and 55% in the 1940 cohort, in which most losses were due to death or serious illness. In the 1940 cohort, the participants who were later lost had a mean score of 70 in 2000.\n\nThe researchers also examined a life event within the youngest cohort. Of the 1980-cohort participants included in Table 1, 40% became parents between the two waves. Their mean score rose from 34 in 2000 to 38 in 2020. The mean score of the 60% who did not become parents fell from 34 to 28 over the same period. Retention in this cohort did not differ between those who became parents and those who did not.\n\nThe researchers noted that the two waves were separated by two decades in which women's participation in the paid labor force rose in the country where the study was conducted, and that public discussion of the division of housework became more common during those years.",
+    "passageText": "Whether adults grow more traditional in their views as they age is a long-standing question in the study of socialization. The aging hypothesis holds that growing older itself moves people toward traditional views. The cohort hypothesis holds that views are shaped mainly by the social climate in which a person comes of age and change little afterward, so that people born in different decades differ from one another at every age.\n\nTo compare these accounts, researchers used a panel study that surveyed the same adults in 2000 and again in 2020. Participants came from three birth cohorts: people born in 1940, in 1960 and in 1980. Each cohort was recruited in 2000 as a random sample of 1,200 adults drawn from national population registers, and the 2020 survey was sent to every original participant who could be located. The questionnaire was completed on paper, in private, at both waves. At each wave participants rated their agreement with the same 10 statements about the proper division of paid work and housework between women and men. Ratings were combined into a traditionalism score from 0 to 100, with higher scores indicating more traditional views. Table 1 reports mean scores for participants who completed both waves.\n\nNot everyone completed both waves. Retention was 90% in the 1980 cohort, 85% in the 1960 cohort and 50% in the 1940 cohort, in which most losses were due to death or serious illness. In the 1940 cohort, the participants who were later lost had a mean score of 70 in 2000.\n\nThe researchers also examined a life event within the youngest cohort. Of the 1980-cohort participants included in Table 1, 40% became parents between the two waves. Their mean score rose from 34 in 2000 to 38 in 2020. The mean score of the 60% who did not become parents fell from 34 to 28 over the same period. Retention in this cohort did not differ between those who became parents and those who did not.\n\nThe researchers noted that the two waves were separated by two decades in which women's participation in the paid labor force rose in the country where the study was conducted, and that public discussion of the division of housework became more common during those years.",
     "figure": "**Table 1.** Mean traditionalism score (0 to 100) of participants who completed both waves\n\n| Birth cohort | Age in 2000 | Score in 2000 | Age in 2020 | Score in 2020 |\n|---|---|---|---|---|\n| 1940 | 60 | 62 | 80 | 60 |\n| 1960 | 40 | 48 | 60 | 46 |\n| 1980 | 20 | 34 | 40 | 32 |",
     "questions": [
-      {
-        "question": "Taken alone, the 2000 scores in Table 1:",
-        "options": [
-          "favor the aging hypothesis, because scores rise by 14 points with every 20 years of age.",
-          "fit both hypotheses, because in a single wave the older participants are also the earlier-born.",
-          "favor the cohort hypothesis, because all three cohorts were surveyed in the same year.",
-          "fit neither hypothesis, because no participant was measured at more than one age."
-        ],
-        "correctAnswer": 1,
-        "explanation": "In one wave, age and birth year are perfectly tied: the 60-year-olds are the 1940 cohort and the 20-year-olds are the 1980 cohort. The rise from 34 to 48 to 62 is what aging would produce and also what lasting cohort differences would produce. The 14-point steps are real, but they cannot be credited to aging until the same people are followed over time.",
-        "skill": "research design: cross-sectional comparisons and cohort effects"
-      },
       {
         "question": "Which comparison from Table 1 shows a difference between birth cohorts while holding age constant?",
         "options": [
@@ -2909,56 +2910,68 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
           "The 1940 cohort in 2020 with the 1980 cohort in 2000"
         ],
         "correctAnswer": 2,
-        "explanation": "The 1960 cohort in 2000 and the 1980 cohort in 2020 were both 40 years old, and their scores were 48 and 32, a 16-point difference at the same age. Comparing the 1960 and 1980 cohorts within the 2000 wave does compare cohorts, but those groups were 40 and 20 years old, so age is not held constant.",
+        "explanation": "The 1960 cohort in 2000 and the 1980 cohort in 2020 were both 40 years old, and their scores were 48 and 32, so cohorts differ at the same age. Comparing two cohorts in the same year, such as 1960 and 1980 in 2000, is tempting but leaves the cohorts 20 years apart in age.",
         "skill": "research design: separating age and cohort"
       },
       {
-        "question": "The researchers plan a third wave in 2040. Which mean score for the 1980 cohort at age 60 would most favor the aging hypothesis over the cohort hypothesis?",
+        "question": "An analyst who has only the Table 1 scores for the 2000 wave treats the gap between that year's 40-year-olds and 60-year-olds as the effect of 20 years of aging. For the 1960 cohort, how does this estimate compare with the change that was observed?",
         "options": [
-          "18",
-          "30",
-          "32",
-          "46"
+          "It is 2 points too high, since the cohort rose 12 points instead of 14.",
+          "It is 12 points too high, since the cohort rose 2 points instead of 14.",
+          "It is 14 points too high, since the cohort's score did not change at all.",
+          "It is 16 points too high, since the cohort fell 2 points instead of rising 14."
         ],
         "correctAnswer": 3,
-        "explanation": "If aging drives traditionalism, people who reach 60 should come to resemble earlier 60-year-olds, and the 1960 cohort scored 46 at age 60. The cohort hypothesis predicts that the 1980 cohort stays near its own earlier level of 32. A score of 30 would continue the 2-point drift seen in every cohort and would favor the cohort hypothesis.",
-        "skill": "development: predictions of aging and cohort accounts"
+        "explanation": "In 2000 the 60-year-olds scored 62 and the 40-year-olds 48, so the single-wave estimate of 20 years of aging is a rise of 14 points. The 1960 cohort itself went from 48 at age 40 to 46 at age 60, a fall of 2, so the estimate is off by 16. An answer of 12 treats the 2-point change as a rise.",
+        "skill": "research design: cross-sectional versus longitudinal estimates"
+      },
+      {
+        "question": "Suppose the 1940 cohort's 2000 mean had been computed from everyone surveyed that year, and its 2020 mean from those still participating. The change within that cohort would then have appeared as a decline of:",
+        "options": [
+          "2 points, since losses caused by death are unrelated to a person's views.",
+          "6 points, since half of the 2000 sample began with a mean score of 70.",
+          "8 points, since those lost scored 8 points higher than those retained.",
+          "10 points, since those lost began at 70 and those retained ended at 60."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Retention was 50%, so the full 2000 sample was half completers (mean 62) and half later-lost participants (mean 70), for a mean of 66. Against the 2020 mean of 60 that is an apparent decline of 6 points, of which 4 come from who remained and not from change in any person. The 10-point answer compares the lost group alone with the survivors.",
+        "skill": "research design: selective attrition"
+      },
+      {
+        "question": "The researchers attribute the divergence within the 1980 cohort to becoming a parent. Which alternative explanation of the divergence is NOT excluded by information in the passage?",
+        "options": [
+          "Views that were growing more traditional after 2000 led some participants to have children.",
+          "Participants who went on to become parents already held more traditional views in the year 2000.",
+          "Participants who did not become parents dropped out of the study at a higher rate.",
+          "Public discussion between the waves moved the whole cohort toward traditional views."
+        ],
+        "correctAnswer": 0,
+        "explanation": "With only two waves, the order of the change in views and the birth of a child between 2000 and 2020 is unknown, so reverse causation remains open. A difference in starting views is excluded because both groups scored 34 in 2000, differential dropout is excluded because retention did not differ, and a cohort-wide shift toward traditional views conflicts with the fall from 34 to 32.",
+        "skill": "research design: reverse causation"
       },
       {
         "question": "Every cohort's mean fell by 2 points between the waves. The design of the study cannot determine whether this decline reflects:",
         "options": [
           "growing 20 years older or events between 2000 and 2020 that reached every cohort.",
-          "being born in an earlier decade or being born in a later decade of the century.",
+          "being born in an earlier decade or being born in a later decade of the same century.",
           "a change in the participants or a change in the 10 statements they were rating.",
           "participants who completed both waves or participants who were lost after 2000."
         ],
         "correctAnswer": 0,
-        "explanation": "Within a cohort, everyone aged 20 years and everyone lived through the same two decades, so age and historical period changed together and cannot be pulled apart. The passage notes rising labor force participation by women in those years, which could have moved every cohort. The statements were the same at both waves and Table 1 includes only people who completed both, so those two alternatives are settled by the design.",
+        "explanation": "Within a cohort followed from 2000 to 2020, 20 years of aging and 20 years of history (the rise in women's paid work and public discussion) always occur together, so they cannot be separated. Birth cohort is fixed within each row, the 10 statements were the same at both waves, and Table 1 includes only people who completed both waves.",
         "skill": "research design: age and period effects in longitudinal data"
       },
       {
-        "question": "Suppose the 1940 cohort's 2000 mean had been computed from everyone surveyed that year, and its 2020 mean from those still participating. The change within that cohort would then have appeared as:",
+        "question": "The researchers plan a third wave in 2040. Which mean score for the 1960 cohort at age 80 would most favor the aging hypothesis over the cohort hypothesis?",
         "options": [
-          "an increase, because survivors tend to be those with more traditional views.",
-          "no change, because losses due to death are unrelated to a person's attitudes.",
-          "a smaller decline, because those lost began with less traditional views.",
-          "a larger decline, because those lost began with more traditional views."
+          "30",
+          "44",
+          "46",
+          "60"
         ],
         "correctAnswer": 3,
-        "explanation": "The 45% of the 1940 cohort who were later lost averaged 70 in 2000, compared with 62 for those who stayed, so the full 2000 mean would have been about 66. Set against a 2020 mean of 60, the cohort would seem to fall about 6 points instead of 2, with most of that drop produced by who left and not by anyone changing views. Losses to death need not be unrelated to attitudes, and here they were not.",
-        "skill": "research design: selective attrition"
-      },
-      {
-        "question": "The parenthood results in the youngest cohort are best interpreted as evidence that:",
-        "options": [
-          "people with more traditional views at age 20 were more likely to become parents.",
-          "roles taken on in adulthood can shift views formed during early socialization.",
-          "growing older moves adults toward traditional views whatever their roles.",
-          "the youngest cohort's overall change was produced by selective dropout."
-        ],
-        "correctAnswer": 1,
-        "explanation": "Both subgroups scored 34 in 2000, then diverged by 10 points (38 versus 28) after one of them took on the parent role, which points to continued socialization in adulthood. Selection of already traditional people into parenthood is ruled out by the identical starting scores. The aging account fails because those who did not become parents aged the same 20 years and became less traditional.",
-        "skill": "socialization: adult role transitions"
+        "explanation": "The aging hypothesis says views depend on age, so the 1960 cohort at 80 should resemble the 1940 cohort at 80, which scored 60. The cohort hypothesis predicts little change from this cohort's own earlier scores of 48 and 46, so 44 or 46 would favor it instead.",
+        "skill": "development: predictions of aging and cohort accounts"
       }
     ]
   },
@@ -2967,80 +2980,80 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "sociology",
     "title": "A Housing Voucher Lottery and College Enrollment",
-    "passageText": "Children raised in high-poverty neighborhoods complete less schooling on average than other children. Families are not distributed across neighborhoods at random, however, so it is hard to tell whether neighborhoods themselves matter. A city housing agency created an opportunity to study the question. More families applied for a new rental voucher than the agency could fund, so the agency held a lottery among 4,000 applicant families, all of whom lived in neighborhoods where more than 40% of households were below the poverty line. Families that won were offered a voucher that could be used only in a neighborhood with a poverty rate under 10%. Families that lost received no offer and kept their existing housing assistance. At the time of the lottery, the two groups of families did not differ in household income, parental education or the number and ages of their children.\n\nHalf of the families offered a voucher used it to move, and this proportion did not differ by the age of the children. Almost no control families moved to a low-poverty neighborhood during the study. Throughout the study period, the city assigned students to public schools by a citywide lottery that did not take home address into account, and students kept their school assignment if they moved within the city.\n\nResearchers later used state records to determine whether each child had enrolled in college by age 20. The records covered public and private colleges, and the proportion of children who could not be matched to a record was 4% in both groups. They compared all children in families offered a voucher, whether or not the family moved, with all children in control families. Results were divided by the child's age at the time of the lottery (Table 1).\n\nTwo accounts of neighborhood effects were considered. The exposure account holds that the benefit of a low-poverty neighborhood grows with the number of childhood years spent there, through safer streets and through contact with adults and peers who expect to attend college. The disruption account holds that moving carries a cost, because it separates a child from established friends, mentors and community organizations, and that this cost is greater for children whose ties are more developed.",
-    "figure": "**Table 1.** College enrollment by age 20 (%), by age at the lottery and lottery result\n\n| Age at lottery | Control | Offered voucher |\n|---|---|---|\n| 12 or younger | 30 | 40 |\n| 13 to 17 | 30 | 27 |",
+    "passageText": "Children raised in high-poverty neighborhoods complete less schooling on average than other children. Families are not distributed across neighborhoods at random, however, so it is hard to tell whether neighborhoods themselves matter. A city housing agency created an opportunity to study the question. More families applied for a new rental voucher than the agency could fund, so the agency held a lottery among 4,000 applicant families, all of whom lived in neighborhoods where more than 40% of households were below the poverty line. Families that won were offered a voucher that could be used only in a neighborhood with a poverty rate under 10%. Families that lost received no offer and kept their existing housing assistance. At the time of the lottery, the two groups of families did not differ in household income, parental education or the number and ages of their children.\n\nHalf of the families offered a voucher used it to move, and this proportion did not differ by the age of the children. Almost no control families moved to a low-poverty neighborhood during the study. Throughout the study period, the city assigned students to public schools by a citywide lottery that did not take home address into account, and students kept their school assignment if they moved within the city.\n\nResearchers later used state records to determine whether each child had enrolled in college by age 20. The records covered public and private colleges, and the proportion of children who could not be matched to a record was 4% in both groups. The researchers compared all children in families offered a voucher, whether or not the family moved, with all children in control families. Results were divided by the child's age at the time of the lottery (Table 1).\n\nTwo accounts of neighborhood effects were considered. The exposure account holds that the benefit of a low-poverty neighborhood grows with the number of childhood years spent there, through safer streets and through contact with adults and peers who expect to attend college. The disruption account holds that moving carries a cost, because it separates a child from established friends, mentors and community organizations, and that this cost is greater for children whose ties are more developed.",
+    "figure": "**Table 1.** College enrollment by age 20 (%), by age at the lottery and lottery result\n\n| Age at lottery | Control | Offered voucher |\n|---|---|---|\n| 8 or younger | 25 | 40 |\n| 9 to 12 | 25 | 29 |\n| 13 to 17 | 25 | 22 |",
     "questions": [
       {
-        "question": "Which statement about Table 1 is accurate?",
+        "question": "Assume that children in offered families that did not move enrolled at the control rate. Among children whose families did move, the enrollment rate of those aged 8 or younger exceeded that of those aged 13 to 17 by how many percentage points?",
         "options": [
-          "The offer raised enrollment at both ages, with a larger gain for younger children.",
-          "Older children enrolled at lower rates than younger children in both groups.",
-          "The direction of the offer's effect depended on the child's age at the lottery.",
-          "Age at the lottery mattered among control children but not among offered children."
+          "18",
+          "30",
+          "36",
+          "44"
         ],
         "correctAnswer": 2,
-        "explanation": "The offer was followed by a 10-point gain among children 12 or younger (30 to 40) and a 3-point loss among those 13 to 17 (30 to 27), so the effect changed sign with age. Older children did not enroll less in both groups: among control families the two age groups enrolled at the same 30% rate.",
-        "skill": "data interpretation: interaction of variables"
-      },
-      {
-        "question": "Assume that children aged 12 or younger whose families were offered a voucher but did not move enrolled at the control rate. What was the enrollment rate among children of that age whose families did move?",
-        "options": [
-          "45%",
-          "50%",
-          "55%",
-          "60%"
-        ],
-        "correctAnswer": 1,
-        "explanation": "Half of the offered families moved, so the offered group's 40% is the average of the movers' rate and the nonmovers' 30%. The movers' rate must therefore be 50%, a 20-point gain that is twice the 10-point difference between the offered and control groups. Adding the 10-point difference twice to 40% to get 60% double counts the gain.",
+        "explanation": "Half of each offered group moved, so the offered rate is the average of the movers' rate and 25%. For the youngest, 40 = (x + 25)/2 gives 55%; for the oldest, 22 = (y + 25)/2 gives 19%; the difference is 36 points. The answer 18 is the gap between the offered columns (40 minus 22), which mixes movers with families that stayed.",
         "skill": "data interpretation: effect of an offer versus effect of moving"
       },
       {
-        "question": "A critic proposes comparing children whose families moved with all children whose families did not move. The main weakness of that comparison is that:",
+        "question": "Which feature of Table 1 could NOT be produced by the exposure account acting alone?",
         "options": [
-          "it would shrink the sample to half of the families that applied.",
-          "it would measure enrollment at different ages in the two groups.",
-          "control families could no longer be located in state records.",
-          "families that chose to move may differ in ways tied to enrollment."
+          "The offer's gain was larger for children 8 or younger than for children 9 to 12.",
+          "Offered children aged 13 to 17 enrolled less often than control children that age.",
+          "Offered children aged 9 to 12 gained less than a third as much as the youngest did.",
+          "Offered children aged 13 to 17 enrolled less often than offered children aged 9 to 12."
         ],
-        "correctAnswer": 3,
-        "explanation": "The lottery makes the offered and control groups alike on average, but only half of the offered families chose to use the voucher. Those families may differ in motivation, resources or plans for their children, so a movers-versus-nonmovers comparison brings back the self-selection the lottery was meant to remove. The critic's comparison still uses all families, so sample size is not the issue.",
-        "skill": "research design: self-selection and random assignment"
+        "correctAnswer": 1,
+        "explanation": "Exposure predicts a benefit that shrinks toward zero as fewer childhood years remain, which fits smaller gains at older ages (15, then 4 points) but can never put offered children below controls. The 22% against 25% among those aged 13 to 17 requires a cost of moving. The other three statements describe gains that simply decline with age.",
+        "skill": "sociology: neighborhood effects and competing accounts"
       },
       {
-        "question": "Which explanation for the gain among younger children is made least likely by a feature of the setting?",
+        "question": "Which explanation for the gain among the youngest children is made least likely by a feature of the setting?",
         "options": [
           "Less exposure to neighborhood violence",
           "More contact with college-educated adults",
-          "Attendance at better-resourced schools",
-          "More neighbors who expect to attend college"
+          "More neighbors who expect to attend college",
+          "Attendance at better-resourced schools"
         ],
-        "correctAnswer": 2,
-        "explanation": "The city assigned schools by a citywide lottery that ignored home address, and students who moved kept their school assignment, so winning a voucher did not change which school a child attended. The gain therefore has to run through the neighborhood itself, such as safety or contact with adults and neighbors who expect college, which a move does change.",
+        "correctAnswer": 3,
+        "explanation": "Schools were assigned by a citywide lottery that ignored home address, and children kept their assignment after a move, so moving did not change which school a child attended. Safety and contact with neighbors who expect college are the pathways named in the exposure account and are not ruled out by anything in the setting.",
         "skill": "sociology: neighborhood effects and educational attainment"
       },
       {
         "question": "Which additional finding would most favor the disruption account over shorter exposure as the explanation for the result among children aged 13 to 17?",
         "options": [
           "Older movers who kept attending their former youth groups enrolled more often than older movers who did not.",
-          "Younger movers who spent more years in the new neighborhood enrolled more often than those who spent fewer.",
-          "Older children in control families enrolled about as often as younger children in control families did.",
-          "Families with older children accepted the voucher about as often as families with younger children did."
+          "Younger movers who spent more years in the new neighborhood enrolled more often than those who spent fewer years there.",
+          "Older movers who were 13 at the lottery enrolled more often than older movers who were 17 at the lottery.",
+          "Older children in control families enrolled about as often as the youngest children in control families."
         ],
         "correctAnswer": 0,
-        "explanation": "The disruption account says the cost of moving comes from severed ties to friends, mentors and community organizations, so older movers who preserved those ties should do better than those who lost them. A dose-response pattern among younger movers supports the exposure account instead, and shorter exposure alone predicts a smaller gain for older children, not the 3-point loss in Table 1.",
+        "explanation": "Only the disruption account ties the cost to severed ties, so better outcomes among movers who preserved those ties, with exposure held equal, point to disruption. The comparison of 13-year-olds with 17-year-olds does not separate the accounts: a 13-year-old has both more years of exposure ahead and less developed ties, so both accounts predict that result.",
         "skill": "sociology: social capital and residential mobility"
       },
       {
-        "question": "Because every family in the study had applied for a voucher, the results are most limited in:",
+        "question": "Estimating the effect of moving from Table 1 requires assuming that the offer itself, apart from any move, did not change enrollment. Which finding would most undermine that assumption?",
         "options": [
-          "internal validity, since applicant families were not assigned at random.",
-          "external validity, since families that would not apply may respond differently.",
-          "reliability, since enrollment was taken from state administrative records.",
-          "construct validity, since a lottery cannot measure neighborhood poverty."
+          "Families that used the voucher had higher incomes than offered families that stayed.",
+          "Half of the families that were offered a voucher decided not to use it to move.",
+          "Almost no control families moved to a low-poverty neighborhood during the study.",
+          "Offered families that stayed were given college counseling by the housing agency."
+        ],
+        "correctAnswer": 3,
+        "explanation": "If offered families that stayed received college counseling, the offer could raise enrollment without any move, so the offered-versus-control difference could no longer be credited to moving alone. An income difference between movers and stayers concerns who chose to move; it does not show that the offer acted on children by another route, and the lottery comparison of all offered with all control families is unaffected by it.",
+        "skill": "research design: assumptions behind a causal estimate"
+      },
+      {
+        "question": "In relative terms, the offer changed the enrollment rate of children aged 8 or younger and of children aged 13 to 17 by about:",
+        "options": [
+          "+15% and −3%",
+          "+60% and −12%",
+          "+37.5% and −12%",
+          "+60% and −3%"
         ],
         "correctAnswer": 1,
-        "explanation": "Among applicants, the lottery assigned the offer at random, so the offered-versus-control comparison is internally sound. What the study cannot show is whether families that never sought to move would respond in the same way, which is a limit on generalizing the result. The internal validity claim misreads the design: applying was voluntary, but the offer was random.",
-        "skill": "research design: external validity"
+        "explanation": "For the youngest, a rise of 15 points on a control rate of 25% is a 60% relative increase; for the oldest, a fall of 3 points on 25% is a 12% relative decrease. The pair +15% and −3% reports percentage point changes as if they were relative changes, and 37.5% divides the 15 points by the offered rate of 40% instead of the control rate.",
+        "skill": "data interpretation: absolute versus relative change"
       }
     ]
   },
@@ -3049,35 +3062,47 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "psychology",
     "title": "Payments, Coaching and Walking After a Program Ends",
-    "passageText": "Programs that pay people to exercise often increase activity while payments last, but their effects after payments end are disputed. Operant conditioning predicts that when a reinforcer is withdrawn, the reinforced behavior undergoes extinction and returns toward its earlier level. Self-determination theory makes a different prediction: a reward that is experienced as controlling can displace a person's own reasons for an activity, so that once the reward ends the person may be less inclined to do the activity than before the reward was introduced.\n\nResearchers recruited 180 office employees who volunteered for a study of walking and assigned them at random to three arms of 60. Participants were told that the study concerned daily activity patterns and were not told what the other arms received. The arms did not differ in age, sex or type of job at baseline. All participants wore a wrist tracker that recorded steps during a baseline week, a 12-week program and a 12-week follow-up, and all were asked to wear it during waking hours. In the Incentive arm, the tracker displayed the step count, and participants received 2 dollars for every day on which they reached 8,000 steps. In the Autonomy arm, the tracker displayed the step count, and participants met weekly with a coach, chose their own step goals and discussed their personal reasons for being active. No money was offered in this arm. In the Control arm, the tracker's display was covered so that participants could not see their counts, and there were no payments or meetings. Payments and coaching stopped at the end of week 12. All participants kept their trackers, with the displays unchanged, through week 24.\n\nAt baseline and again at week 24, participants rated the statement \"I enjoy walking for its own sake\" from 1 (strongly disagree) to 7 (strongly agree). Mean ratings were 4.0 in every arm at baseline. At week 24 they were 3.0 in the Incentive arm, 5.0 in the Autonomy arm and 4.0 in the Control arm.\n\nTable 1 reports the mean number of steps per day in each arm during each period of the study.",
-    "figure": "**Table 1.** Mean daily steps by arm and period\n\n| Arm | Baseline week | Weeks 1 to 12 (program) | Weeks 13 to 24 (follow-up) |\n|---|---|---|---|\n| Incentive | 5,000 | 8,000 | 4,500 |\n| Autonomy | 5,000 | 7,000 | 6,500 |\n| Control | 5,000 | 5,500 | 5,500 |",
+    "passageText": "Programs that pay people to exercise often increase activity while payments last, but their effects after payments end are disputed. Operant conditioning predicts that when a reinforcer is withdrawn, the reinforced behavior undergoes extinction and returns toward its earlier level. Self-determination theory makes a different prediction: a reward that is experienced as controlling can displace a person's own reasons for an activity, so that once the reward ends the person may be less inclined to do the activity than before the reward was introduced.\n\nResearchers recruited 180 office employees who volunteered for a study of walking. Before assignment, each rated the statement \"I enjoy walking for its own sake\" from 1 (strongly disagree) to 7 (strongly agree). The 90 volunteers with the highest ratings were classed as high-enjoyment and the other 90 as low-enjoyment. Within each class, volunteers were assigned at random to three arms, so that every arm contained 30 high-enjoyment and 30 low-enjoyment participants. Participants were told that the study concerned daily activity patterns and were not told what the other arms received. The arms did not differ in age, sex or type of job at baseline.\n\nAll participants wore a wrist tracker that recorded steps during a baseline week, a 12-week program and a 12-week follow-up, and all were asked to wear it during waking hours. In the Incentive arm, the tracker displayed the step count, and participants received 2 dollars for every day on which they reached 8,000 steps. In the Autonomy arm, the tracker displayed the step count, and participants met weekly with a coach, chose their own step goals and discussed their personal reasons for being active. Each meeting lasted about 20 minutes. No money was offered in this arm. In the Control arm, the tracker's display was covered so that participants could not see their counts, and there were no payments or meetings. Payments and coaching stopped at the end of week 12. All participants kept their trackers, with the displays unchanged, through week 24.\n\nTable 1 reports the mean number of steps per day in each arm and enjoyment class during each period of the study.",
+    "figure": "**Table 1.** Mean daily steps by arm, baseline enjoyment class and period\n\n| Arm | Enjoyment class | Baseline week | Weeks 1 to 12 (program) | Weeks 13 to 24 (follow-up) |\n|---|---|---|---|---|\n| Incentive | High | 6,000 | 8,500 | 5,000 |\n| Incentive | Low | 4,000 | 7,500 | 4,500 |\n| Autonomy | High | 6,000 | 7,500 | 7,000 |\n| Autonomy | Low | 4,000 | 6,500 | 6,000 |\n| Control | High | 6,000 | 6,500 | 6,500 |\n| Control | Low | 4,000 | 4,500 | 4,500 |",
     "questions": [
       {
-        "question": "Which value best estimates the increase in daily steps during weeks 1 to 12 that was produced by the Incentive arm's program, beyond the effect of simply taking part in the study?",
+        "question": "Measured against Control participants of the same enjoyment class, which subgroup shows the largest gain in follow-up steps and which shows the largest loss?",
         "options": [
-          "2,000",
-          "2,500",
-          "3,000",
-          "3,500"
+          "Largest gain: Autonomy, high enjoyment. Largest loss: Incentive, low enjoyment.",
+          "Largest gain: Autonomy, low enjoyment. Largest loss: Incentive, high enjoyment.",
+          "Largest gain: Autonomy, high enjoyment. Largest loss: Incentive, high enjoyment.",
+          "Largest gain: Autonomy, low enjoyment. Largest loss: Incentive, low enjoyment."
         ],
         "correctAnswer": 1,
-        "explanation": "Control participants received no program yet rose from 5,000 to 5,500 steps, so 500 steps of any arm's increase can come from taking part and being monitored. The Incentive arm's program effect is therefore 8,000 minus 5,500, or 2,500 steps. The value 3,000 compares the Incentive arm only with its own baseline and ignores the change in the Control arm.",
+        "explanation": "At follow-up, Autonomy exceeds same-class controls by 6,000 minus 4,500 = 1,500 in the low class and by 7,000 minus 6,500 = 500 in the high class. Incentive differs from same-class controls by 0 in the low class (4,500 against 4,500) and by 1,500 fewer steps in the high class (5,000 against 6,500). Picking the highest and lowest raw follow-up values (7,000 and 4,500) ignores where each class would have been without a program.",
+        "skill": "data interpretation: comparing subgroups against controls"
+      },
+      {
+        "question": "Low-enjoyment participants in the Incentive arm averaged 4,500 steps at follow-up, above their baseline of 4,000. The best interpretation of this rise is that:",
+        "options": [
+          "payments built a walking habit that outlasted the reinforcer in this subgroup.",
+          "spontaneous recovery restored a part of the previously reinforced behavior.",
+          "payments left no lasting effect, since low-enjoyment controls rose equally.",
+          "payments undermined motivation, since steps fell by 3,000 after week 12."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Low-enjoyment Control participants, who received no payments, also went from 4,000 to 4,500, so the 500-step rise reflects taking part in the study and not a residue of payment. A lasting habit would require the Incentive subgroup to end above its controls, and undermining would require it to end below them.",
         "skill": "research design: purpose of a control group"
       },
       {
-        "question": "Which result is hardest to explain by extinction alone?",
+        "question": "After payments ended, high-enjoyment Incentive participants fell below their own baseline while low-enjoyment Incentive participants did not. Which account best fits this difference?",
         "options": [
-          "Incentive-arm steps declined once the payments ended.",
-          "Incentive-arm steps exceeded Autonomy-arm steps in weeks 1 to 12.",
-          "Autonomy-arm steps declined by 500 once the coaching ended.",
-          "Incentive-arm steps at follow-up were below that arm's baseline."
+          "Regression to the mean, since subgroups selected for extreme ratings drift back toward the average.",
+          "Extinction, since behavior that a reinforcer maintained returns to its earlier level once it stops.",
+          "The overjustification effect, since payment can displace only reasons for walking a person already holds.",
+          "A ceiling effect, since high-enjoyment participants had less room to add steps during the program."
         ],
-        "correctAnswer": 3,
-        "explanation": "The passage states that extinction returns a behavior toward its earlier level, which would be about 5,000 steps, or 5,500 as in the Control arm. The Incentive arm instead fell to 4,500, below both, and its enjoyment rating dropped from 4.0 to 3.0, as the self-determination account predicts. A decline after payments end is exactly what extinction predicts, so the decline by itself does not separate the theories.",
-        "skill": "motivation: extinction versus undermining of intrinsic motivation"
+        "correctAnswer": 2,
+        "explanation": "Only participants who began with their own reasons for walking had intrinsic motivation for a controlling reward to displace, which is why the high-enjoyment class alone ended below baseline (5,000 against 6,000). Regression to the mean fails because high-enjoyment Control participants, selected the same way, did not drift down (6,000 to 6,500). Extinction alone predicts a return to the earlier level in both classes, not a fall below it in one.",
+        "skill": "motivation: intrinsic motivation and external rewards"
       },
       {
-        "question": "In weeks 1 to 12 the Autonomy arm walked 1,500 more steps per day than the Control arm. Which added arm would best show how much of this difference was due to coaching?",
+        "question": "In weeks 1 to 12 the Autonomy arm walked more than the Control arm in both enjoyment classes. Which added arm would best show how much of this difference was due to coaching?",
         "options": [
           "An arm with a visible step display and no coaching or payments",
           "An arm with a covered step display and both coaching and payments",
@@ -3085,44 +3110,32 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
           "An arm with no tracker that reports its own steps each week"
         ],
         "correctAnswer": 0,
-        "explanation": "The Autonomy arm differed from the Control arm in two ways: it had coaching and it could see its step counts, since the Control display was covered. An arm with a visible display and nothing else isolates the effect of self-monitoring, and the remaining gap between that arm and the Autonomy arm can be credited to coaching. Arms that add payments introduce a third difference instead of removing one.",
+        "explanation": "The Autonomy arm differed from the Control arm in two ways: coaching and a visible step display, since the Control display was covered. An arm with a visible display and no coaching would isolate the effect of seeing one's count, and the remainder could be credited to coaching. Arms that add payments introduce a third difference.",
         "skill": "research design: confounded treatment components"
       },
       {
-        "question": "The researchers credit the Autonomy arm's follow-up result to participants' choosing their own goals. Which feature of the design most limits that conclusion?",
+        "question": "The researchers credit the Autonomy arm's follow-up results to participants' choosing their own goals. Which feature of the design most limits that conclusion?",
         "options": [
           "Both program arms could see their step counts throughout the study.",
-          "All three arms began the study at the same mean daily step count.",
-          "Only the Autonomy arm had weekly personal contact with another person.",
-          "Follow-up lasted the same number of weeks in all three arms."
+          "Every arm contained equal numbers of high- and low-enjoyment participants.",
+          "Follow-up lasted the same number of weeks in all three arms.",
+          "Only the Autonomy arm had weekly personal contact with another person."
         ],
-        "correctAnswer": 2,
-        "explanation": "Coaching bundled goal choice with a weekly meeting and a discussion of personal reasons, and neither the Incentive arm nor the Control arm had any meetings. The sustained 6,500 steps could reflect social support or accountability to the coach as easily as goal choice. The visible display was shared by both program arms, so it cannot explain why they differed from each other at follow-up.",
+        "correctAnswer": 3,
+        "explanation": "Goal choice was delivered inside weekly meetings with a coach, so the attention and social contact of those meetings is confounded with choosing goals. The visible display was shared with the Incentive arm, whose follow-up steps did not stay elevated, so the display cannot be what set the Autonomy arm apart.",
         "skill": "research design: attention and social contact as confounds"
       },
       {
-        "question": "Which additional information would most weaken the conclusion that payments reduced Incentive-arm participants' motivation to walk?",
+        "question": "Which additional information would most weaken the conclusion that payments reduced high-enjoyment participants' motivation to walk?",
         "options": [
-          "During follow-up, Incentive-arm participants often left their trackers off while walking.",
-          "At week 12, Incentive-arm participants said they walked mainly to earn the payment.",
-          "During follow-up, Control-arm participants' enjoyment ratings remained at 4.0.",
-          "At week 12, Autonomy-arm participants had chosen goals averaging 7,000 steps."
+          "At week 12, high-enjoyment Incentive participants said that they walked mainly in order to earn the payment.",
+          "During follow-up, high-enjoyment Incentive participants often left their trackers off while walking.",
+          "During follow-up, high-enjoyment Control participants were unable to see their own step counts.",
+          "At week 12, high-enjoyment Autonomy participants had chosen goals averaging 7,500 steps."
         ],
-        "correctAnswer": 0,
-        "explanation": "The conclusion rests largely on the Incentive arm's 4,500 recorded steps at follow-up. If those participants stopped wearing trackers once wearing them no longer paid, the low count could reflect unrecorded walking and not less walking. Reports of walking mainly for the payment would strengthen the conclusion, since they describe the shift in reasons that self-determination theory proposes.",
+        "correctAnswer": 1,
+        "explanation": "If these participants often walked without the tracker, the recorded 5,000 steps understates their walking, and the apparent fall below baseline could be a measurement artifact. A report of walking mainly for the payment would support the conclusion, since it is what a displaced personal reason looks like.",
         "skill": "research design: measurement artifacts"
-      },
-      {
-        "question": "According to the self-determination account in the passage, which change to the Incentive arm would be expected to most reduce the drop in steps after week 12?",
-        "options": [
-          "Doubling the payment for each day on which 8,000 steps are reached",
-          "Taking 2 dollars from a deposit for each day the goal is missed",
-          "Paying one lump sum at week 12 for all days the goal was reached",
-          "Letting participants set goals and presenting payments as progress feedback"
-        ],
-        "correctAnswer": 3,
-        "explanation": "The passage says a reward displaces a person's own reasons when it is experienced as controlling. Letting participants choose goals and treating payments as information about progress makes the reward less controlling, which is also how the Autonomy arm, with its 6,500 steps at follow-up, differed from the Incentive arm. Doubling the payment makes the reward a stronger external reason and should deepen the drop.",
-        "skill": "motivation: self-determination theory and controlling rewards"
       }
     ]
   },
@@ -3131,8 +3144,8 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
     "section": "psych-soc",
     "discipline": "sociology",
     "title": "Education and Completion of a Home Screening Kit",
-    "passageText": "Adults with less formal education are less likely to complete recommended cancer screening, a pattern that contributes to the social gradient in health. Sociologists disagree about why. A material explanation attributes the gap to resources: fees, transportation and time away from work weigh more heavily on people with less education, who on average earn less. A cultural capital explanation attributes the gap to unequal familiarity with the knowledge and skills that health care institutions take for granted, such as interpreting written medical instructions and knowing what a test result will lead to. A third view, often called fatalism, holds that people in disadvantaged positions come to believe that their health is outside their control and therefore see little point in prevention.\n\nA regional health system tested these explanations among 9,000 members aged 50 to 60 who were overdue for colon cancer screening. Members were grouped by education, and within each education group they were assigned at random to one of three arms, so that each arm contained 1,000 members at each education level. In the Usual care arm, members received a letter advising them to schedule a clinic visit, which carried a 30 dollar fee, to pick up a home test kit. In the Mailed kit arm, the kit was sent to the member's home at no charge with printed instructions and a prepaid return envelope. In the Mailed kit plus call arm, members received the same free kit and also a telephone call from a community health worker, who explained how to use the kit and what would happen after a positive or a negative result. The outcome was the percentage of members who returned a completed kit within 6 months (Table 1). Within each education level, the three arms did not differ in age, sex or time since the last screening.\n\nMembers in the Mailed kit arm who did not return a kit were asked for their main reason. Among those with the least education, 60% said they were unsure how to use the kit or what the result would mean, 10% said that screening would not change what happened to them, and the rest gave other reasons, most often forgetting.",
-    "figure": "**Table 1.** Members returning a completed kit within 6 months (%), by arm and education\n\n| Arm | No high school diploma | High school diploma | College degree |\n|---|---|---|---|\n| Usual care | 20 | 35 | 50 |\n| Mailed kit | 40 | 50 | 60 |\n| Mailed kit plus call | 58 | 60 | 62 |",
+    "passageText": "Adults with less formal education are less likely to complete recommended cancer screening, a pattern that contributes to the social gradient in health. Sociologists disagree about why. A material explanation attributes the gap to resources: fees, transportation and time away from work weigh more heavily on people with less education, who on average earn less. A cultural capital explanation attributes the gap to unequal familiarity with the knowledge and skills that health care institutions take for granted, such as interpreting written medical instructions and knowing what a test result will lead to. A third view, often called fatalism, holds that people in disadvantaged positions come to believe that their health is outside their control and therefore see little point in prevention.\n\nA regional health system tested these explanations among 12,000 members aged 50 to 60 who were overdue for colon cancer screening. Members were grouped by education, and within each education group they were assigned at random to one of four arms, so that each arm contained 1,000 members at each education level. In the Usual care arm, members received a letter advising them to schedule a clinic visit, which carried a 30 dollar fee, to pick up a home test kit. In the Mailed kit arm, the kit was sent to the member's home at no charge with a prepaid return envelope. In the Reminder call arm, members received the same free kit and a telephone call from a community health worker, who said only that the kit had been mailed and should be returned. In the Explanatory call arm, members received the same free kit and a call from the same team of workers, who gave the same reminder and also explained how to use the kit and what would happen after a positive or a negative result. Every kit, in every arm, contained the same printed instructions. The outcome was the percentage of members who returned a completed kit within 6 months (Table 1).\n\nAll members of the Mailed kit arm who did not return a kit were asked for their main reason, and all answered. Among those with no high school diploma, 60% said they were unsure how to use the kit or what the result would mean, 10% said that screening would not change what happened to them, and the rest gave other reasons, most often forgetting.",
+    "figure": "**Table 1.** Members returning a completed kit within 6 months (%), by arm and education\n\n| Arm | No high school diploma | High school diploma | College degree |\n|---|---|---|---|\n| Usual care | 20 | 35 | 50 |\n| Mailed kit | 40 | 50 | 60 |\n| Reminder call | 48 | 55 | 62 |\n| Explanatory call | 58 | 60 | 62 |",
     "questions": [
       {
         "question": "Which set of results in the Mailed kit arm (no diploma, high school diploma, college degree) would have most strongly supported the material explanation as a complete account of the gap?",
@@ -3143,68 +3156,68 @@ export const COMPETITIVE_PASSAGES: MCATPassage[] = [
           "50%, 50%, 50%"
         ],
         "correctAnswer": 3,
-        "explanation": "The Mailed kit arm removed the fee, the travel and the clinic visit. If those resource barriers were the whole story, completion should no longer depend on education once they are gone, so the three groups should be equal. The observed 40%, 50% and 60% show a gap that narrowed from 30 points to 20 but did not close.",
+        "explanation": "If fees, travel and time off work were the whole story, a free kit delivered to the home would remove the barrier and the education groups would complete at the same rate, as in 50%, 50%, 50%. The actual 40%, 50%, 60% shows a gain at every level but leaves a 20-point gap that resources cannot explain.",
         "skill": "sociology: material explanations of health disparities"
       },
       {
-        "question": "Removing the fee and the clinic visit, with no telephone call, eliminated about what fraction of the Usual care gap between the lowest and highest education groups?",
+        "question": "By how many percentage points did the explanation, beyond the reminder alone, narrow the gap in completion between the lowest and highest education groups?",
         "options": [
-          "One third",
-          "One half",
-          "Two thirds",
-          "Three quarters"
+          "4",
+          "10",
+          "14",
+          "16"
         ],
-        "correctAnswer": 0,
-        "explanation": "The gap between members with no diploma and members with a college degree was 30 points under Usual care (20% versus 50%) and 20 points in the Mailed kit arm (40% versus 60%). Ten of the original 30 points were removed, which is one third. Two thirds is the fraction of the gap that remained, not the fraction eliminated.",
+        "correctAnswer": 1,
+        "explanation": "The gap was 62 minus 48 = 14 points in the Reminder call arm and 62 minus 58 = 4 points in the Explanatory call arm, so the explanation narrowed it by 10. The answer 16 compares the Explanatory call arm with the Mailed kit arm (20 minus 4) and so credits the explanation with the reminder's share as well.",
         "skill": "data interpretation: change in a disparity"
       },
       {
-        "question": "The reasons given by nonreturners with the least education most directly support which account of the gap that remained in the Mailed kit arm?",
+        "question": "Suppose every member with no diploma in the Mailed kit arm who said that screening would not change what happened to them had returned the kit instead. The gap between the lowest and highest education groups in that arm would then have been:",
         "options": [
-          "Fatalism, because most doubted that screening could change their outcomes.",
-          "Cultural capital, because most were unsure how to use or interpret the kit.",
-          "Material barriers, because most could not afford the fee for a clinic visit.",
-          "Social selection, because poor health had earlier limited their schooling."
+          "6 points",
+          "10 points",
+          "14 points",
+          "18 points"
         ],
-        "correctAnswer": 1,
-        "explanation": "Sixty percent said they were unsure how to use the kit or what the result would mean, which is a gap in the institutional know-how that the cultural capital explanation describes. Only 10% gave the fatalistic reason that screening would not change what happened to them. Material barriers cannot be the reason in this arm, because the kit was free and mailed to the home.",
+        "correctAnswer": 2,
+        "explanation": "In that arm 60% of members with no diploma, or 600 of 1,000, did not return a kit, and 10% of those 600 gave the fatalistic reason, which is 60 members or 6 percentage points. Completion would have been 46% against 60% for college graduates, a gap of 14 points. Subtracting the 10% directly from the 20-point gap treats a share of nonreturners as a share of all members.",
+        "skill": "sociology: fatalism and health behavior"
+      },
+      {
+        "question": "The added benefit of the explanation, beyond the reminder, shrank as education rose. Which account best fits this pattern, given how the two call arms were run?",
+        "options": [
+          "Cultural capital: graduates already held the knowledge that the explanation supplied.",
+          "Social capital: the call gave less educated members a tie to a community worker.",
+          "Material resources: less educated members gained most from a service given free.",
+          "Social desirability: less educated members felt more pressure to satisfy a caller."
+        ],
+        "correctAnswer": 0,
+        "explanation": "The two call arms differed only in the explanation of how to use the kit and what a result leads to, which is the institutional know-how that the cultural capital explanation says is unequally held. A tie to a community health worker, a free service and pressure from a caller were all present in the Reminder call arm too, so none of them can account for a difference between the two arms.",
         "skill": "sociology: cultural capital and health care"
       },
       {
-        "question": "The call from the community health worker may also have reminded members that the kit had arrived. Which added arm would best show whether the call's explanation, and not its reminder, raised completion?",
+        "question": "The health system concludes that the 30 dollar fee explains why completion was lower in the Usual care arm than in the Mailed kit arm. Which feature of the design most limits this conclusion?",
         "options": [
-          "A free kit with a call that explains the kit, made only to college graduates",
-          "A clinic visit with the fee waived and no call or printed instructions",
-          "A free kit with the printed instructions rewritten in simpler language",
-          "A free kit with a call that reminds members but explains nothing"
-        ],
-        "correctAnswer": 3,
-        "explanation": "The call combined two things: an explanation and personal contact that could serve as a reminder, and forgetting was the most common other reason for not returning a kit. A reminder-only call holds the contact constant and removes the explanation, so any remaining advantage of the full call can be credited to the explanation. Simpler printed instructions test whether understanding matters but leave the call's two components tied together.",
-        "skill": "research design: isolating the active component of an intervention"
-      },
-      {
-        "question": "Which comparison in Table 1 most directly supports a causal conclusion?",
-        "options": [
-          "No diploma versus college degree, within the Usual care arm",
-          "No diploma in the Mailed kit arm versus college degree in Usual care",
-          "Usual care versus Mailed kit, among members with no diploma",
-          "High school diploma versus college degree, within the Mailed kit arm"
+          "Members were assigned to arms at random only within education levels.",
+          "The printed instructions in the kit were the same in every arm.",
+          "The Mailed kit arm also spared members a trip to the clinic.",
+          "The outcome was measured over the same 6 months in every arm."
         ],
         "correctAnswer": 2,
-        "explanation": "Members were assigned to arms at random within each education group, so members with no diploma in the Usual care and Mailed kit arms differ on average only in the treatment, and the rise from 20% to 40% can be attributed to it. Education was not assigned, so differences between education groups within an arm may reflect income, health or anything else that accompanies schooling.",
-        "skill": "research design: random assignment versus measured variables"
+        "explanation": "The Mailed kit arm removed the fee and the clinic visit together, so the cost in money cannot be separated from the cost in travel and time away from work. Random assignment within education levels keeps the arms comparable, and identical instructions and an equal 6-month window remove differences between the arms; none of these limits the conclusion.",
+        "skill": "research design: confounded treatment components"
       },
       {
-        "question": "Which conclusion goes beyond what this study can show?",
+        "question": "From the Usual care arm to the Mailed kit arm, the difference in completion between college graduates and members with no diploma:",
         "options": [
-          "Removing the fee and clinic visit raised kit completion at every education level.",
-          "Adding the call would narrow education differences in deaths from colon cancer.",
-          "Education differences in kit completion persisted when the kit was free.",
-          "Adding the call left only small education differences in kit completion."
+          "narrowed in percentage points (30 to 20) and as a ratio (2.5 to 1.5).",
+          "narrowed in percentage points (30 to 20) but widened as a ratio (1.5 to 2.5).",
+          "held steady in percentage points (20) but narrowed as a ratio (2.5 to 1.5).",
+          "narrowed in percentage points (30 to 10) and as a ratio (2.5 to 2.0)."
         ],
-        "correctAnswer": 1,
-        "explanation": "The only outcome measured was whether a completed kit was returned within 6 months. Whether equal screening leads to equal follow-up testing, treatment and survival was not examined, so a claim about deaths goes beyond the data. The other three statements can each be read from Table 1, for example the 4-point spread (58% to 62%) in the Mailed kit plus call arm.",
-        "skill": "research design: health behaviors versus health outcomes"
+        "correctAnswer": 0,
+        "explanation": "In Usual care the rates were 50% and 20%, a difference of 30 points and a ratio of 2.5; in the Mailed kit arm they were 60% and 40%, a difference of 20 points and a ratio of 1.5. Both measures narrowed because completion doubled among members with no diploma while rising by only one fifth among graduates.",
+        "skill": "data interpretation: absolute and relative disparities"
       }
     ]
   }
