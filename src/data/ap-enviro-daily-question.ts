@@ -3,6 +3,7 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 const TOPIC_SLUGS = [
   'apes-ecosystem-structure',
@@ -43,7 +44,9 @@ export interface EnviroDailyQuestion {
 
 export async function getDailyQuestions(): Promise<EnviroDailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'ap')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

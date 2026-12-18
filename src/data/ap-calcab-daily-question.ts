@@ -6,6 +6,7 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 /** Also the AB half of the AP Calculus BC rotation (ap-calcbc-daily-question.ts). */
 export const TOPIC_SLUGS = [
@@ -52,7 +53,9 @@ export interface CalcABDailyQuestion {
 
 export async function getDailyQuestions(): Promise<CalcABDailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'ap')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

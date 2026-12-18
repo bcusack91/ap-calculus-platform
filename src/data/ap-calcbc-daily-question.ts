@@ -6,6 +6,7 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 import { TOPIC_SLUGS as AB_TOPIC_SLUGS } from '@/data/ap-calcab-daily-question'
 
 /** BC-only topics (CED 6.11-6.14, 7.5, 7.9, 8.13, Units 9-10). */
@@ -64,7 +65,11 @@ export interface CalcBCDailyQuestion {
 
 export async function getDailyQuestions(): Promise<CalcBCDailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  // A BC class works through the AB material first, so pace over AB then BC-only
+  // (TOPIC_SLUGS interleaves the two, which is not teaching order).
+  const covered = pacedTopics([...AB_TOPIC_SLUGS, ...BC_TOPIC_SLUGS], 'ap')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

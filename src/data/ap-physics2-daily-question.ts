@@ -6,10 +6,9 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 const TOPIC_SLUGS = [
-  // Waves, Sound & Physical Optics (moved into Physics 2 in the 2024-25 CED)
-  'interference-diffraction',
   // Thermodynamics
   'temperature-and-heat',
   'kinetic-theory',
@@ -27,6 +26,8 @@ const TOPIC_SLUGS = [
   'electromagnetic-induction',
   // Optics
   'geometric-optics',
+  // Waves, Sound & Physical Optics (moved into Physics 2 in the 2024-25 CED)
+  'interference-diffraction',
   'wave-optics',
   // Modern Physics
   'quantum-mechanics',
@@ -55,7 +56,9 @@ export interface Physics2DailyQuestion {
 
 export async function getDailyQuestions(): Promise<Physics2DailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'ap')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

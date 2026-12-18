@@ -5,6 +5,7 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 const TOPIC_SLUGS = [
   'rational-irrational-numbers',
@@ -12,6 +13,9 @@ const TOPIC_SLUGS = [
   'comparing-real-numbers',
   'integer-exponents',
   'solving-linear-equations',
+  'unit-rates',
+  'proportional-relationships-grade8',
+  'slope-as-rate-of-change',
   'defining-functions',
   'linear-functions-grade8',
   'comparing-functions',
@@ -21,9 +25,6 @@ const TOPIC_SLUGS = [
   'scatter-plots',
   'two-way-tables',
   'line-of-best-fit',
-  'unit-rates',
-  'proportional-relationships-grade8',
-  'slope-as-rate-of-change',
 ]
 
 function dayOfYear(): number {
@@ -47,7 +48,9 @@ export interface Grade8MathDailyQuestion {
 
 export async function getDailyQuestions(): Promise<Grade8MathDailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'school')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

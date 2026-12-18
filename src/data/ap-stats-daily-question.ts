@@ -6,6 +6,7 @@
  */
 
 import { generateExitQuiz } from '@/data/exit-quizzes'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 const TOPIC_SLUGS = [
   'types-data-sampling',
@@ -14,10 +15,6 @@ const TOPIC_SLUGS = [
   'measures-of-center',
   'measures-of-spread',
   'normal-distributions',
-  'scatterplots-correlation',
-  'least-squares-regression',
-  'residuals-residual-plots',
-  'coefficient-determination',
   'sampling-methods',
   'bias-sampling-surveys',
   'observational-vs-experiments',
@@ -39,6 +36,10 @@ const TOPIC_SLUGS = [
   'type-errors',
   'paired-data',
   'chi-square-tests',
+  'scatterplots-correlation',
+  'least-squares-regression',
+  'residuals-residual-plots',
+  'coefficient-determination',
 ]
 
 function dayOfYear(): number {
@@ -62,7 +63,9 @@ export interface StatsDailyQuestion {
 
 export async function getDailyQuestions(): Promise<StatsDailyQuestion[]> {
   const day = dayOfYear()
-  const slug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'ap')
+  const slug = covered[day % covered.length]
   const pool = await generateExitQuiz(slug, 5)
   const q = pool[day % pool.length]
 

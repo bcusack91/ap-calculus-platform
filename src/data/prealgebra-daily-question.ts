@@ -5,6 +5,7 @@
  */
 
 import { generatePreAlgebraDiagnosticTest } from '@/data/prealgebra-diagnostic'
+import { pacedTopics } from '@/lib/daily-question-pacing'
 
 const TOPIC_SLUGS = [
   'adding-subtracting-integers',
@@ -50,7 +51,9 @@ export interface PreAlgebraDailyQuestion {
 
 export async function getDailyQuestions(): Promise<PreAlgebraDailyQuestion[]> {
   const day = dayOfYear()
-  const topicSlug = TOPIC_SLUGS[day % TOPIC_SLUGS.length]
+  // Only topics a class has probably covered by now (daily-question-pacing.ts).
+  const covered = pacedTopics(TOPIC_SLUGS, 'school')
+  const topicSlug = covered[day % covered.length]
   const form = (day % 10) + 1
   const diagnostic = generatePreAlgebraDiagnosticTest(form)
   const filtered = diagnostic.questions.filter((q) => q.topicSlug === topicSlug)
