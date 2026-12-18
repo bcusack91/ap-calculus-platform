@@ -40,16 +40,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-    "question": "A small enzyme contains four cysteines that form two specific disulfide bonds in its native state. It is fully reduced and unfolded in $8\\ \\text{M}$ urea, then reoxidized by air while still in urea, so that two intramolecular disulfides form at random. Finally the urea is removed by dialysis, with no thiol reagent present. About what fraction of the original activity is recovered?",
+    "question": "An enzyme contains six cysteines that form three specific disulfide bonds in its native state. It is fully reduced and unfolded in $8\\ \\text{M}$ urea, then reoxidized by air while still in urea, so that three disulfides form at random. The urea is then removed by dialysis from two samples: sample 1 with no thiol present, and sample 2 with a trace of β-mercaptoethanol. About what fraction of the original activity does each sample recover?",
     "options": [
-      "About 25%",
-      "About 50%",
-      "About 33%",
-      "Nearly 100%"
+      "Sample 1 about 7%; sample 2 nearly 100%",
+      "Sample 1 about 17%; sample 2 nearly 100%",
+      "Sample 1 about 7%; sample 2 about 7%",
+      "Sample 1 nearly 100%; sample 2 nearly 100%"
     ],
-    "correctAnswer": 2,
-    "explanation": "The first cysteine can pair with any of 3 partners, and the remaining two must then pair with each other, so there are 3 equally likely pairings and only 1 is native: about 33%. With no thiol present the wrong disulfides cannot reshuffle after the urea is gone. \"Nearly 100%\" applies the idea that sequence determines structure, which holds only when the disulfides form after the chain has folded.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Six cysteines can pair in $5 \\times 3 \\times 1 = 15$ ways and only one is native, so random oxidation gives about 7% active enzyme, and without a thiol the wrong disulfides are locked in. A trace of thiol lets disulfides break and re-form until the most stable, native set is reached, so activity returns almost fully. Counting $3! = 6$ pairings gives the 17% trap, and assuming the sequence alone refolds the protein ignores the covalently trapped mispairs.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -66,16 +66,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-    "question": "An octapeptide is digested separately with two proteases. Trypsin yields Gly-Tyr-Lys, Ala-Phe-Arg and Ser-Leu. Chymotrypsin yields Gly-Tyr, Lys-Ala-Phe and Arg-Ser-Leu. Which amino acid would the first cycle of Edman degradation release from the intact peptide, and what is the net charge of the intact peptide at pH 7?",
+    "question": "An octapeptide is digested separately with two proteases, and only the amino acid composition of each fragment is determined, not its sequence. Trypsin yields (Gly, Lys, Tyr), (Ala, Arg, Phe) and (Ser, Val). Chymotrypsin yields (Gly, Tyr), (Ala, Lys, Phe) and (Arg, Ser, Val). Assuming ideal cleavage specificity, which feature of the intact peptide can NOT be determined from these data?",
     "options": [
-      "Glycine, with net charge +2",
-      "Alanine, with net charge +2",
-      "Glycine, with net charge +3",
-      "Alanine, with net charge +3"
+      "The identity of the N-terminal residue",
+      "The identity of the C-terminal residue",
+      "The residue that follows the lysine",
+      "The residue that precedes the arginine"
     ],
-    "correctAnswer": 0,
-    "explanation": "Ser-Leu has no Lys or Arg, so it is the C-terminal tryptic piece, and the chymotryptic fragment Lys-Ala-Phe shows that Lys comes directly before Ala: the sequence is Gly-Tyr-Lys-Ala-Phe-Arg-Ser-Leu, with glycine at the N-terminus. At pH 7 the N-terminus, Lys and Arg are each +1 and the C-terminus is −1, for +2. A charge of +3 forgets the C-terminal carboxylate.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Trypsin fragments must end in Lys or Arg and chymotrypsin fragments in Tyr or Phe, unless they come from the C-terminus, and the overlaps then fix the order as Gly-Tyr-Lys-Ala-Phe-Arg followed by Ser and Val. Neither enzyme cuts between Ser and Val, so their order, and therefore the C-terminal residue, stays unknown. The N-terminus looks like the natural unknown, but the (Gly, Tyr) chymotrypsin fragment must end in Tyr, which puts Gly first.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -118,16 +118,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-    "question": "A designer wants an 11-residue peptide to lie flat on a membrane surface as an α-helix, with one face buried in the lipid and the opposite face exposed to water. Every position will be lysine except for five leucines. Which set of positions for the leucines best produces this amphipathic helix?",
+    "question": "An 11-residue peptide made of lysines, with leucines at positions 1, 4, 5, 8 and 11, lies flat on a membrane surface as an α-helix with its leucine face buried in the lipid. To lengthen the helix, residues 12 through 15 are added. Two of the four new positions must be leucine to extend the nonpolar face, and the other two must be lysine. Which two positions should be leucine?",
     "options": [
-      "1, 3, 5, 7, 9",
-      "1, 2, 3, 4, 5",
-      "1, 3, 6, 8, 11",
-      "1, 4, 5, 8, 11"
+      "13 and 15",
+      "14 and 15",
+      "12 and 13",
+      "12 and 15"
     ],
     "correctAnswer": 3,
-    "explanation": "An α-helix has 3.6 residues per turn, about 100° per residue, so residues spaced 3, 4 and 7 apart fall on the same face: positions 1, 4, 5, 8 and 11 all lie within an arc of about 120°. Alternating positions (1, 3, 5, 7, 9) put side chains on one face of a β-strand, but in a helix they are spread around the whole circumference.",
-    "difficulty": "medium"
+    "explanation": "An α-helix has 3.6 residues per turn, so each residue is rotated 100° from the last and positions on the same face as residue 1 fall near 1, 4.6, 8.2, 11.8 and 15.4. Position 12 sits 20° from residue 1 and position 15 sits 40° from it on the other side, both inside the leucine stripe, while 13 and 14 point toward the water. Copying the start of the pattern (1, then 4 and 5) onto residue 11 gives 14 and 15, but 14 lies about 140° away from residue 1.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -170,16 +170,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
-    "question": "A Lineweaver-Burk plot for an enzyme has a y-intercept of $0.020\\ \\text{s}/\\mu\\text{M}$ and an x-intercept of $-0.10\\ \\mu\\text{M}^{-1}$. Adding an inhibitor doubles the slope of the line but leaves the y-intercept unchanged. What is the initial velocity in the presence of the inhibitor when the substrate concentration is $20\\ \\mu\\text{M}$?",
+    "question": "A Lineweaver-Burk plot for an enzyme has a y-intercept of $0.020\\ \\text{s}/\\mu\\text{M}$ and an x-intercept of $-0.10\\ \\mu\\text{M}^{-1}$. Adding $5\\ \\mu\\text{M}$ of an inhibitor doubles the slope of the line but leaves the y-intercept unchanged. What initial velocity is expected at a substrate concentration of $10\\ \\mu\\text{M}$ when the inhibitor concentration is raised to $15\\ \\mu\\text{M}$?",
     "options": [
+      "$7\\ \\mu\\text{M/s}$",
+      "$10\\ \\mu\\text{M/s}$",
       "$17\\ \\mu\\text{M/s}$",
-      "$25\\ \\mu\\text{M/s}$",
-      "$33\\ \\mu\\text{M/s}$",
-      "$50\\ \\mu\\text{M/s}$"
+      "$25\\ \\mu\\text{M/s}$"
     ],
     "correctAnswer": 1,
-    "explanation": "The intercepts give $V_{\\text{max}} = 1/0.020 = 50\\ \\mu\\text{M/s}$ and $K_m = 1/0.10 = 10\\ \\mu\\text{M}$. The slope is $K_m/V_{\\text{max}}$, so doubling it with $V_{\\text{max}}$ unchanged means the apparent $K_m$ is 20 µM, and $v = 50 \\times 20/(20 + 20) = 25\\ \\mu\\text{M/s}$. The 33 µM/s answer uses the uninhibited $K_m$ of 10 µM, and 17 µM/s wrongly halves $V_{\\text{max}}$ instead.",
-    "difficulty": "medium"
+    "explanation": "The intercepts give $V_{\\text{max}} = 50\\ \\mu\\text{M/s}$ and $K_m = 10\\ \\mu\\text{M}$, and an unchanged y-intercept means the inhibitor is competitive, multiplying $K_m$ by $1 + [I]/K_i$. A factor of 2 at $5\\ \\mu\\text{M}$ gives $K_i = 5\\ \\mu\\text{M}$, so at $15\\ \\mu\\text{M}$ the factor is 4, the apparent $K_m$ is $40\\ \\mu\\text{M}$, and $v = 50 \\times 10/(40 + 10) = 10\\ \\mu\\text{M/s}$. Tripling the factor itself to 6 gives about $7\\ \\mu\\text{M/s}$, and keeping the factor at 2 gives about $17\\ \\mu\\text{M/s}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -300,16 +300,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
-    "question": "A patient lacks the muscle isoform of glycogen phosphorylase; the liver isoform is normal. The patient performs forearm exercise while a blood-pressure cuff blocks arterial inflow, and venous blood from that arm is sampled. On another day, blood glucose is measured after an overnight fast. Which results are expected?",
+    "question": "Two patients have exercise cramps, and in both, venous lactate fails to rise during forearm exercise with arterial inflow blocked; fasting blood glucose is normal in both. One lacks the muscle isoform of glycogen phosphorylase and the other lacks the muscle isoform of phosphofructokinase-1. Which finding would identify the patient with the phosphorylase deficiency?",
     "options": [
-      "Lactate fails to rise; fasting glucose is low",
-      "Lactate fails to rise; fasting glucose is normal",
-      "Lactate rises excessively; fasting glucose is normal",
-      "Lactate rises excessively; fasting glucose is low"
+      "Muscle biopsy shows more glycogen than normal muscle",
+      "Exercise capacity improves during a glucose infusion",
+      "Blood glucose rises normally after a glucagon injection",
+      "Working muscle takes up fatty acids from the blood"
     ],
     "correctAnswer": 1,
-    "explanation": "With blood flow blocked, the working muscle can use only its own glycogen, and without phosphorylase it cannot feed glycolysis, so lactate does not rise. Fasting blood glucose depends on liver glycogen and gluconeogenesis, which are intact, and muscle never exports glucose because it lacks glucose 6-phosphatase. Expecting fasting hypoglycemia confuses the muscle and liver isoforms.",
-    "difficulty": "medium"
+    "explanation": "Blood glucose enters glycolysis as glucose 6-phosphate, below the phosphorylase step but above phosphofructokinase-1, so infused glucose can fuel muscle that lacks phosphorylase and cannot help muscle that lacks phosphofructokinase-1. Excess muscle glycogen is the tempting marker, but it builds up in both: one cannot break it down, and the other shunts accumulated glucose 6-phosphate into glycogen. The glucagon response depends on the liver isoforms, which are normal in both patients.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -378,16 +378,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
-    "question": "A tumor cell line has a complete deletion of the gene for glucose 6-phosphate dehydrogenase, yet it divides rapidly in glucose medium and makes nucleotides at a normal rate. Transketolase and transaldolase are normal. Which statement best describes the pentose phosphate pathway in these cells?",
+    "question": "A tumor cell line lacks glucose 6-phosphate dehydrogenase yet makes nucleotides at a normal rate; transketolase and transaldolase are normal. These cells and wild-type cells are incubated with glucose labeled with ¹⁴C at carbon 1. Compared with wild-type cells, how should the ¹⁴C content of nucleotide ribose and the release of ¹⁴CO₂ differ in the mutant cells?",
     "options": [
-      "Ribose 5-phosphate from 6-phosphogluconate; no NADPH is made",
-      "Ribose 5-phosphate from glycolytic intermediates; no NADPH is made",
-      "Ribose 5-phosphate from glycolytic intermediates; NADPH yield is normal",
-      "Ribose 5-phosphate from 6-phosphogluconate; NADPH yield is halved"
+      "Less ¹⁴C in ribose; less ¹⁴CO₂ released",
+      "Less ¹⁴C in ribose; more ¹⁴CO₂ released",
+      "More ¹⁴C in ribose; more ¹⁴CO₂ released",
+      "More ¹⁴C in ribose; less ¹⁴CO₂ released"
     ],
-    "correctAnswer": 1,
-    "explanation": "The nonoxidative branch is reversible, so transketolase and transaldolase can build ribose 5-phosphate from fructose 6-phosphate and glyceraldehyde 3-phosphate with no oxidative step. Both NADPH-producing reactions lie in the oxidative branch, which cannot start without the deleted enzyme, so the pathway makes no NADPH. Assuming ribose can come only from 6-phosphogluconate treats the pathway as a one-way sequence.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The oxidative branch removes C1 of glucose as CO₂, so ribose made that way in wild-type cells is unlabeled. Without the dehydrogenase, ribose 5-phosphate must come from fructose 6-phosphate and glyceraldehyde 3-phosphate through the reversible transketolase and transaldolase steps, which keep C1, so more label ends up in ribose and less leaves as CO₂. The trap is assuming that a pentose phosphate pathway block means less glucose carbon of any kind reaches ribose.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -417,16 +417,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-    "question": "Mice lacking acetyl-CoA carboxylase 2, the isoform attached to the outer mitochondrial membrane in muscle, are fed a high-carbohydrate diet. Compared with wild-type mice on the same diet, how does regulation of carnitine acyltransferase I in muscle differ, and how does the whole-body respiratory quotient (CO₂ produced per O₂ consumed) change?",
+    "question": "Mice lack acetyl-CoA carboxylase 2, the isoform attached to the outer mitochondrial membrane in muscle; the cytosolic isoform used for fatty acid synthesis in liver is normal. After a high-carbohydrate meal, when insulin is high, how do fatty acid entry into muscle mitochondria and muscle pyruvate dehydrogenase activity compare with those of wild-type mice?",
     "options": [
-      "Carnitine acyltransferase I is less inhibited; the quotient falls",
-      "Carnitine acyltransferase I is less inhibited; the quotient rises",
-      "Carnitine acyltransferase I is more inhibited; the quotient falls",
-      "Carnitine acyltransferase I is more inhibited; the quotient rises"
+      "Fatty acid entry is lower; pyruvate dehydrogenase is more active",
+      "Fatty acid entry is higher; pyruvate dehydrogenase is less active",
+      "Fatty acid entry is higher; pyruvate dehydrogenase is more active",
+      "Fatty acid entry is lower; pyruvate dehydrogenase is less active"
     ],
-    "correctAnswer": 0,
-    "explanation": "The carboxylase makes malonyl-CoA, the inhibitor of carnitine acyltransferase I. Without it malonyl-CoA is low, fatty acids enter mitochondria even in the fed state, and more fat is burned. Fat oxidation has a quotient near 0.7 compared with 1.0 for carbohydrate, so the quotient falls. Choosing a rise in the quotient gets the regulation right but reverses which fuel gives the lower ratio.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "In fed wild-type muscle this carboxylase makes malonyl-CoA, which inhibits carnitine acyltransferase I and keeps fatty acids out of the mitochondria. Without it, fatty acids keep entering and being oxidized, and the resulting acetyl-CoA and NADH inhibit pyruvate dehydrogenase, so less glucose carbon is oxidized. The trap is treating the enzyme only as a step in fat synthesis and expecting its loss to leave fuel choice unchanged or to favor glucose use.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -456,55 +456,55 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-    "question": "A statin lowers plasma LDL by about 40% in most patients. In a patient homozygous for a null mutation in the LDL receptor gene, the same dose inhibits hepatic HMG-CoA reductase equally well but lowers plasma LDL very little. Which statement best explains the difference?",
+    "question": "A statin lowers plasma LDL by about 40% in most patients. In a patient homozygous for a null mutation in the LDL receptor gene, the same dose inhibits hepatic HMG-CoA reductase equally well but lowers plasma LDL very little. Which other treatment would still be expected to lower this patient's plasma LDL substantially?",
     "options": [
-      "LDL falls mainly because less newly made cholesterol is exported",
-      "LDL falls mainly because statins block cholesterol uptake in the gut",
-      "LDL falls mainly because statins move cholesterol from LDL to HDL",
-      "LDL falls mainly because low cell cholesterol induces LDL receptors"
+      "A drug that blocks assembly of VLDL particles in the liver",
+      "A resin that binds bile acids within the intestinal lumen",
+      "A second drug that inhibits hepatic cholesterol synthesis",
+      "A drug that slows breakdown of the LDL receptor protein"
     ],
-    "correctAnswer": 3,
-    "explanation": "When hepatocyte cholesterol falls, the cell raises transcription of the LDL receptor gene and clears more LDL from plasma; this is the main way statins lower LDL. A patient with no functional receptor gene cannot respond. The direct explanation, that less cholesterol is made and so less is exported, is tempting but is ruled out by the data: synthesis is inhibited equally in this patient, yet LDL barely changes.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The statin result shows that LDL falls mainly because cholesterol-depleted liver cells make more LDL receptors, which this patient cannot do. LDL is formed in plasma from VLDL, so blocking VLDL assembly cuts LDL production and needs no receptor. The bile acid resin is tempting because it acts in the gut, but it also works by draining liver cholesterol and inducing receptors, and the other two choices depend on the receptor just as directly.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-    "question": "Hepatocytes synthesize palmitate in medium containing H¹⁴CO₃⁻ and unlabeled glucose. Removing bicarbonate from the medium stops palmitate synthesis, confirming that it is required. When newly made palmitate is isolated from the labeled cells, where is the ¹⁴C found?",
+    "question": "Purified fatty acid synthase is supplied with NADPH, unlabeled acetyl-CoA, and malonyl-CoA labeled with ¹⁴C only at C2, the methylene carbon between the free carboxyl group and the thioester carbonyl. Palmitate is isolated, and its carbons are numbered from the carboxyl carbon as C1. Which carbons of the palmitate contain ¹⁴C?",
     "options": [
-      "In every even-numbered carbon",
-      "In every odd-numbered carbon",
-      "In none of the carbons",
-      "In carbons 15 and 16 only"
+      "All even-numbered carbons, C2 through C16",
+      "Odd-numbered carbons C1 through C13 only",
+      "Even-numbered carbons C2 through C14 only",
+      "None, because the label is lost as CO₂"
     ],
     "correctAnswer": 2,
-    "explanation": "Acetyl-CoA carboxylase adds the labeled CO₂ to acetyl-CoA to form malonyl-CoA, but that same carbon is released as CO₂ when malonyl units condense with the growing chain. The carboxylation serves only to make each condensation favorable, so every carbon of palmitate comes from acetyl groups and none is labeled. Expecting label in alternate carbons assumes all three carbons of malonyl-CoA are kept.",
-    "difficulty": "medium"
+    "explanation": "Each malonyl unit loses its free carboxyl as CO₂ and adds two carbons: its thioester carbonyl becomes an odd-numbered carbon and its methylene becomes the even-numbered carbon next to it. Seven malonyl units build C1 through C14, so the label is at C2, C4 and so on up to C14, while C15 and C16 come from the unlabeled acetyl primer. Including C16 forgets the primer, and choosing no label confuses the methylene carbon with the carboxyl carbon that leaves as CO₂.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-    "question": "A toddler with a deficiency of medium-chain acyl-CoA dehydrogenase becomes lethargic after a 14-hour fast during a viral illness. Insulin is appropriately low and glucagon is high. Which set of blood findings is expected at presentation?",
+    "question": "A toddler becomes lethargic after a 14-hour fast and has low blood glucose with almost no ketones. Two explanations are considered: a defect in mitochondrial β-oxidation, or inappropriately high insulin secretion. Which pair of findings at presentation would support the β-oxidation defect over excess insulin?",
     "options": [
-      "Low glucose, high ketones, high free fatty acids",
-      "Low glucose, low ketones, high free fatty acids",
-      "Normal glucose, low ketones, low free fatty acids",
-      "High glucose, high ketones, high free fatty acids"
+      "Low free fatty acids; glucagon then raises blood glucose sharply",
+      "High free fatty acids; glucagon then barely raises blood glucose",
+      "High free fatty acids; glucagon then raises blood glucose sharply",
+      "Low free fatty acids; glucagon then barely raises blood glucose"
     ],
     "correctAnswer": 1,
-    "explanation": "The hormonal response is normal, so adipose tissue releases fatty acids, but the liver cannot finish β-oxidation and makes little acetyl-CoA, hence few ketones. Gluconeogenesis also fails because it depends on ATP, NADH and acetyl-CoA (the activator of pyruvate carboxylase) from β-oxidation, while tissues without ketones burn more glucose. Low glucose with high ketones is the normal fasting pattern, which this defect prevents.",
-    "difficulty": "medium"
+    "explanation": "With a β-oxidation defect, insulin is appropriately low, so adipose lipolysis runs and free fatty acids are high even though they cannot be turned into ketones; liver glycogen has already been used up, so glucagon has nothing to release. Excess insulin suppresses lipolysis and preserves glycogen, giving low fatty acids and a sharp glucose response to glucagon. Low ketones are the trap: they occur in both conditions and decide nothing.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-    "question": "Isolated adipocytes are incubated with insulin in a medium that contains ¹⁴C-labeled glycerol and albumin-bound fatty acids, with no glucose or other carbon source. After an hour very little triacylglycerol has been made and almost none is labeled. Adding unlabeled glucose restores rapid triacylglycerol synthesis. What explains these results?",
+    "question": "Isolated adipocytes are stimulated with epinephrine. In medium containing glucose they release about 1.5 mol of fatty acid per mol of glycerol; in medium without glucose the ratio rises to nearly 3, while glycerol release is unchanged. Which explanation best accounts for both ratios?",
     "options": [
-      "Adipocytes lack fatty acyl-CoA synthetase and need glucose to activate fatty acids",
-      "Insulin signaling requires glucose entry before lipoprotein lipase is activated",
-      "Glucose supplies the NADPH needed to reduce fatty acids before esterification",
-      "Adipocytes lack glycerol kinase and need glycolysis for glycerol 3-phosphate"
+      "Glycerol is recycled by glycerol kinase, which glucose inhibits",
+      "Glucose is made into fatty acids that add to those released",
+      "Without glucose, lipases stop after removing two fatty acids",
+      "Glycerol is not reused; glucose supplies backbone to re-esterify"
     ],
     "correctAnswer": 3,
-    "explanation": "Triacylglycerol is built on glycerol 3-phosphate. Adipocytes have very little glycerol kinase, so free glycerol cannot be used and is not incorporated; they make the backbone by reducing dihydroxyacetone phosphate from glycolysis, which is why glucose rescues synthesis. The NADPH answer confuses esterification of ready-made fatty acids with fatty acid synthesis, which is not needed here.",
-    "difficulty": "medium"
+    "explanation": "Adipocytes lack glycerol kinase, so every glycerol freed by lipolysis leaves the cell and glycerol release measures lipolysis itself, which is unchanged. With glucose, glycolysis supplies glycerol 3-phosphate and about half of the freed fatty acids are re-esterified, giving 1.5 instead of 3; without glucose there is no backbone, so all three fatty acids escape. If glucose were adding newly made fatty acids, the ratio would be higher with glucose, not lower.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -547,16 +547,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biochemistry-bioenergetics-mcat",
-    "question": "Mitochondria from two tissues are given succinate, ADP and phosphate. Oligomycin lowers O₂ consumption by 80% in liver mitochondria but by only 10% in mitochondria from tissue T. In both preparations cyanide abolishes O₂ consumption completely. What best explains the result in tissue T?",
+    "question": "Mitochondria from two tissues are given succinate, ADP and phosphate. Oligomycin lowers O₂ consumption by 80% in liver mitochondria but by only 10% in mitochondria from tissue T. Two explanations are proposed for tissue T: protons leak back through an uncoupling protein, or its ATP synthase cannot bind oligomycin. Which additional result with tissue T mitochondria would support the proton leak?",
     "options": [
-      "Electrons bypass Complex IV and reduce oxygen directly",
-      "ATP is made mainly by substrate-level phosphorylation",
-      "Protons re-enter the matrix through an uncoupling protein",
-      "ADP enters the matrix faster through its translocase"
+      "Omitting ADP from the medium barely slows O₂ consumption",
+      "Omitting ADP from the medium slows O₂ consumption by 80%",
+      "Cyanide stops O₂ consumption as completely as in liver",
+      "A chemical uncoupler raises O₂ consumption about fivefold"
     ],
-    "correctAnswer": 2,
-    "explanation": "Oligomycin blocks proton flow through ATP synthase; in coupled mitochondria the gradient then builds up and stalls electron transport. If respiration continues, protons must be returning to the matrix by another route, as through the uncoupling protein of brown fat. A bypass of Complex IV is ruled out because cyanide, which inhibits Complex IV, still stops all O₂ consumption.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "If protons return through a leak, electron transport does not depend on ATP synthase turnover, so removing ADP changes little. A coupled preparation with an oligomycin-resistant synthase would still slow sharply without ADP and would speed up greatly when a chemical uncoupler is added. The cyanide result is tempting because it looks informative, but it only shows that O₂ is consumed at Complex IV, which is true under both explanations.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -664,16 +664,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-cell-structure-mcat",
-    "question": "Fibroblasts from a patient accumulate undigested material in lysosomes and secrete many different acid hydrolases into the culture medium. The secreted enzymes are fully active when assayed at pH 5, but normal fibroblasts cannot take them up. When the patient's cells are grown in medium conditioned by normal fibroblasts, they take up hydrolases from the medium and the stored material is cleared. The patient's cells most likely lack a functional:",
+    "question": "Fibroblasts from patients P and Q both accumulate undigested material in lysosomes and secrete acid hydrolases into the medium. Medium conditioned by normal fibroblasts clears the stored material from P cells but not from Q cells. Each patient has a single defect, either in the Golgi enzyme that adds the mannose 6-phosphate sorting tag or in the receptor that binds that tag. What is expected when each patient's cells are grown in medium conditioned by the other's cells?",
     "options": [
-      "receptor that sorts tagged hydrolases in the trans Golgi",
-      "Golgi enzyme that adds the sorting tag to hydrolases",
-      "proton pump that acidifies the lumen of the lysosome",
-      "particle that directs nascent hydrolases into the ER"
+      "P medium clears Q cells; Q medium does not clear P cells",
+      "Q medium clears P cells; P medium does not clear Q cells",
+      "Each medium clears the storage in the other patient's cells",
+      "Neither medium clears storage in the other patient's cells"
     ],
     "correctAnswer": 1,
-    "explanation": "The patient's cells can capture normal hydrolases and deliver them to working lysosomes, so the receptor and the acidic lysosome are intact. Their own enzymes are active but are not recognized by normal cells, so they must lack the mannose 6-phosphate tag added in the Golgi. A missing receptor is tempting because it also causes secretion, but then enzymes supplied from outside could not be taken up and routed either.",
-    "difficulty": "medium"
+    "explanation": "P cells take up normal tagged hydrolases, so their receptor works and their defect is in tagging; Q cells cannot take up tagged enzyme, so they lack the receptor. Q cells still tag their hydrolases and secrete them, so Q medium supplies usable enzyme to P cells, while P's untagged enzymes help no one and Q cells cannot import anything. The trap is assuming that enzymes secreted by any diseased cell must be defective, which gives \"neither\".",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-cell-structure-mcat",
@@ -690,42 +690,42 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-cell-structure-mcat",
-    "question": "Sealed vesicles made from intestinal brush-border membrane contain the Na⁺-glucose cotransporter but no Na⁺/K⁺ pump and no ATP. When the vesicles are placed in medium containing NaCl and labeled glucose, glucose inside the vesicles rises above the medium concentration within one minute, then falls back to equal it. Which change would eliminate the transient overshoot without changing the final glucose level?",
+    "question": "Sealed vesicles made from intestinal brush-border membrane contain the Na⁺-glucose cotransporter, which moves 2 Na⁺ with each uncharged glucose, but no pumps and no ATP. When the vesicles are placed in NaCl medium with labeled glucose, glucose inside transiently rises above the medium concentration. An ionophore that makes membranes permeable to K⁺ only is available. Which condition produces the largest overshoot?",
     "options": [
-      "Loading the vesicles with the same NaCl level as the medium",
-      "Adding ouabain to the medium before the vesicles are added",
-      "Doubling the labeled glucose concentration in the medium",
-      "Adding ATP to the medium at the time glucose is added"
-    ],
-    "correctAnswer": 0,
-    "explanation": "The overshoot is driven by the inward Na⁺ gradient, and it fades because nothing in the vesicle restores that gradient. With equal Na⁺ on both sides from the start, glucose simply equilibrates to the same final level with no overshoot. Ouabain and ATP are tempting because the process is called active transport, but the cotransporter itself uses no ATP and the vesicles contain no pump.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-cell-structure-mcat",
-    "question": "A secretory protein with a cleavable N-terminal signal sequence is engineered to contain a 22-residue hydrophobic stop-transfer segment at its midpoint. Its mRNA is translated in vitro in the presence of ER-derived microsomes. The intact microsomes are then treated with a protease that cannot cross membranes. Which result is expected?",
-    "options": [
-      "The full-length protein is protected from the protease",
-      "The entire protein is digested into small fragments",
-      "Only the N-terminal half is protected from the protease",
-      "Only the C-terminal half is protected from the protease"
-    ],
-    "correctAnswer": 2,
-    "explanation": "The signal sequence starts translocation, so the N-terminal half is threaded into the lumen until the hydrophobic segment halts transfer and anchors in the membrane. The C-terminal half is then made on the cytosolic side, which is the outside of a microsome and exposed to protease. Full protection would be correct for the original secretory protein, which misses the effect of the added stop-transfer segment.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-cell-structure-mcat",
-    "question": "A diploid cell in G1 (DNA content 2C) is placed in medium containing a drug that prevents actin filament assembly but has no effect on microtubules or on progression through the cell cycle. The cell is examined after two full cell cycle times have passed and it has returned to G1. What is observed?",
-    "options": [
-      "Four cells, each with one nucleus and 2C of DNA",
-      "One cell with one nucleus containing 8C of DNA",
-      "Two cells, each with two nuclei and 4C of DNA",
-      "One cell with four nuclei and 8C of DNA in total"
+      "Ionophore present, with K⁺ added to the medium only",
+      "Ionophore present, with equal K⁺ on the two sides",
+      "Ionophore absent, with NaCl loaded inside the vesicles",
+      "Ionophore present, with K⁺ loaded inside the vesicles only"
     ],
     "correctAnswer": 3,
-    "explanation": "Replication and the microtubule spindle are unaffected, so chromosomes segregate and nuclei re-form in each cycle, but without actin there is no contractile ring and no cytokinesis. Two rounds give 1, then 2, then 4 diploid nuclei in one cell, for 8C in total. A single 8C nucleus would result from a spindle poison, not from a block of actin.",
-    "difficulty": "medium"
+    "explanation": "Each transport cycle carries net positive charge inward, so uptake is driven by the Na⁺ concentration gradient and by the membrane potential together. K⁺ leaving through the ionophore makes the vesicle interior negative, which adds to the driving force and raises the peak. K⁺ in the medium only makes the interior positive and opposes Na⁺ entry, and preloading NaCl removes the gradient entirely. The trap is treating the cotransporter as if only concentrations mattered.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-cell-structure-mcat",
+    "question": "An engineered 400-residue secretory protein has a cleavable N-terminal signal sequence, a hydrophobic stop-transfer segment at residues 200 to 222, and N-linked glycosylation sequences at residues 100 and 300. Its mRNA is translated in vitro with ER-derived microsomes, and the intact microsomes are then treated with a protease that cannot cross membranes. What is recovered afterward?",
+    "options": [
+      "A fragment of about half length that carries one glycan",
+      "A fragment of about half length that carries no glycan",
+      "The full-length protein, which carries two glycans",
+      "No fragment, since the whole protein is digested"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The signal sequence starts translocation, so the N-terminal half enters the microsome lumen, where residue 100 is glycosylated. The stop-transfer segment halts translocation and the C-terminal half stays outside, where residue 300 never meets the glycosylating enzyme and the protease digests it. Choosing the unglycosylated fragment reverses the topology: the microsome interior corresponds to the ER lumen, the protected side.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-cell-structure-mcat",
+    "question": "A diploid cell in G1 (2C DNA content) is treated with drug A, which blocks only actin filament assembly. An identical cell is treated with drug B, which blocks spindle microtubule assembly; after a delay, cells in drug B exit mitosis without separating sister chromatids and re-form a single nucleus. Neither drug stops DNA replication or cell cycle progression. After two cycle times both cells are again in G1. Which measurement would NOT distinguish the two cells?",
+    "options": [
+      "Number of nuclei per cell",
+      "DNA content of each nucleus",
+      "Total DNA content per cell",
+      "Chromosome count per nucleus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Drug A allows nuclear division but not cytokinesis, giving one cell with four nuclei of 2C each. Drug B allows neither chromosome separation nor division, giving one cell with a single 8C nucleus. Both cells contain 8C in total, so total DNA per cell is identical, while nuclei per cell, DNA per nucleus and chromosomes per nucleus all differ. The trap is assuming that different mechanisms must give different DNA totals.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-cell-structure-mcat",
@@ -781,16 +781,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-cell-structure-mcat",
-    "question": "LDL dissociates from its receptor only in the acidic endosome, after which the receptor recycles to the cell surface and the LDL is delivered to lysosomes for digestion. Cultured liver cells are treated for several hours with a weak base that accumulates in endosomes and lysosomes and raises their pH to 7. Compared with untreated cells, treated cells will show:",
+    "question": "LDL dissociates from its receptor only in the acidic endosome; the receptor then recycles to the surface, and the LDL is digested in lysosomes, releasing free cholesterol into the cytosol. A fall in free cholesterol increases transcription of the LDL receptor gene. Cultured liver cells are treated for several hours with a weak base that raises endosomal and lysosomal pH to 7. Compared with untreated cells, the treated cells will show:",
     "options": [
-      "more surface LDL receptors and less cholesterol synthesis",
-      "more surface LDL receptors and more cholesterol synthesis",
-      "fewer surface LDL receptors and less cholesterol synthesis",
-      "fewer surface LDL receptors and more cholesterol synthesis"
+      "more receptor mRNA, more surface receptors, faster LDL uptake",
+      "less receptor mRNA, fewer surface receptors, slower LDL uptake",
+      "more receptor mRNA, fewer surface receptors, slower LDL uptake",
+      "less receptor mRNA, more surface receptors, faster LDL uptake"
     ],
-    "correctAnswer": 3,
-    "explanation": "At neutral pH the receptor cannot release LDL, so receptors stay trapped inside with their cargo and the surface pool shrinks. Lysosomal hydrolases also fail at pH 7, so little free cholesterol is released, and the cell responds to the shortage by making more of its own. Predicting less synthesis assumes that LDL taken into the cell still delivers usable cholesterol.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "At pH 7 LDL stays bound, so receptors are trapped inside instead of recycling, and surface receptors and uptake fall. The LDL that did enter is not digested, so free cholesterol falls and receptor transcription rises, yet the new receptors are trapped in turn after one trip. Two traps: assuming more mRNA must mean more surface receptor, and assuming LDL piled up inside the cell counts as available cholesterol.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-cell-cycle-mcat",
@@ -807,16 +807,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-cell-cycle-mcat",
-    "question": "A boy with Klinefelter syndrome (47,XXY) has red-green color blindness, an X-linked recessive trait. His father has normal color vision, and his mother is a heterozygous carrier with normal vision. Assuming no crossing over between the color vision gene and the centromere, the nondisjunction event that produced this boy occurred in:",
+    "question": "A boy with Klinefelter syndrome (47,XXY) has red-green color blindness, an X-linked recessive trait. His father has normal color vision, and his mother is a carrier with normal vision. A DNA marker beside the X centromere shows that the boy carries both of his mother's two different marker alleles and no paternal X allele. The color vision gene lies far from the centromere. Which sequence of events produced the egg?",
     "options": [
-      "maternal meiosis I",
-      "maternal meiosis II",
-      "paternal meiosis I",
-      "paternal meiosis II"
+      "A crossover between gene and centromere, then nondisjunction in meiosis II",
+      "No crossover between gene and centromere, then nondisjunction in meiosis I",
+      "No crossover between gene and centromere, then nondisjunction in meiosis II",
+      "A crossover between gene and centromere, then nondisjunction in meiosis I"
     ],
-    "correctAnswer": 1,
-    "explanation": "To be color blind with two X chromosomes, the boy needs two copies of the mutant allele, and the father's only X is normal, so both X chromosomes came from the mother. Two identical copies of her mutant X are sister chromatids that failed to separate in meiosis II. Maternal meiosis I nondisjunction would deliver both homologs, one normal and one mutant, and the boy would have normal vision.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Two different maternal centromere alleles mean both homologs entered the egg, which is nondisjunction in meiosis I. For that egg to be homozygous for the color-blindness allele, a crossover between the gene and the centromere must first have placed the allele on one chromatid of each homolog. The shortcut \"homozygous for the mother's recessive allele means meiosis II\" fails here, because a meiosis II error would give only one centromere marker allele.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-cell-cycle-mcat",
@@ -924,29 +924,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "In a dideoxy sequencing reaction, a primer is extended along a single-stranded template. After electrophoresis, the six shortest extension products, listed from fastest-migrating to slowest-migrating, end in ddG, ddA, ddT, ddC, ddC and ddA. What is the sequence of the corresponding region of the template strand?",
+    "question": "In a dideoxy sequencing reaction, a primer is extended along a single-stranded template. The six shortest extension products, listed from slowest-migrating to fastest-migrating on the gel, end in ddA, ddC, ddC, ddT, ddA and ddG. The template used is the strand of a gene that RNA polymerase transcribes. What is the sequence of the mRNA for this region?",
     "options": [
-      "5′-GATCCA-3′",
-      "5′-TGGATC-3′",
-      "5′-CTAGGT-3′",
-      "5′-ACCTAG-3′"
+      "5′-UGGAUC-3′",
+      "5′-ACCUAG-3′",
+      "5′-CUAGGU-3′",
+      "5′-GAUCCA-3′"
     ],
-    "correctAnswer": 1,
-    "explanation": "The fastest fragment is the shortest, so reading from fast to slow gives the new strand 5′ to 3′: 5′-GATCCA-3′. The template is complementary and antiparallel, 3′-CTAGGT-5′, which written 5′ to 3′ is 5′-TGGATC-3′. The most common mistake is to report the newly made strand itself, or to write the complement without reversing its polarity.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The fastest fragment is the shortest, so the new strand reads 5′-GATCCA-3′ from the primer outward, the reverse of the listed order. That strand is complementary to the template, and so is the mRNA, so the mRNA has the same sequence with U for T. The answer 5′-UGGAUC-3′ is the template itself written as RNA, the result of taking one complement too many, and 5′-ACCUAG-3′ reads the gel in the wrong direction.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "A researcher wants to amplify a double-stranded DNA segment by PCR. One strand of the segment reads 5′-ATGCCA...(300 bases)...GGTTAC-3′. Six-base primers are used here for simplicity, and each primer is written 5′ to 3′. Which pair of primers would amplify the entire segment exponentially?",
+    "question": "One strand of a 312 bp DNA segment reads 5′-ATGCCA...(300 bases)...GGTTAC-3′. A student runs 20 PCR cycles on 100 copies of the isolated duplex segment, using the six-base primers (short for simplicity) 5′-ATGCCA-3′ and 5′-GGTTAC-3′. Assuming every primer that can be extended is extended in every cycle, about how many newly made strands spanning the whole segment are present at the end?",
     "options": [
-      "5′-ATGCCA-3′ and 5′-GTAACC-3′",
-      "5′-ATGCCA-3′ and 5′-GGTTAC-3′",
-      "5′-TACGGT-3′ and 5′-CCAATG-3′",
-      "5′-TGGCAT-3′ and 5′-GGTTAC-3′"
+      "About 2,000, all copies of one strand",
+      "About 4,000, half copies of each strand",
+      "About 10⁸, half copies of each strand",
+      "None, since neither primer can anneal"
     ],
     "correctAnswer": 0,
-    "explanation": "One primer must match the 5′ end of the given strand so it can anneal to the complementary strand and extend inward: 5′-ATGCCA-3′. The other must anneal to the 3′ end of the given strand, so it is the reverse complement of GGTTAC, which is 5′-GTAACC-3′. Using GGTTAC as written gives two primers that both bind the same strand, so no exponential product forms.",
-    "difficulty": "medium"
+    "explanation": "Both primers are identical to the written strand, so both pair only with the complementary strand. The first pairs at that strand's 3′ end and is extended across the segment; the second pairs at its 5′ end with no template ahead of it. The new strands are copies of the written strand and bind neither primer, so only the 100 original complementary strands serve as templates: 100 per cycle for 20 cycles. The 10⁸ answer assumes any two end sequences give exponential growth; the second primer needed to be 5′-GTAACC-3′.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
@@ -976,16 +976,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "A gene has three exons of 200, 150 and 150 bp. Primers at the start of exon 1 and the end of exon 3 give a 2,000 bp product from genomic DNA of both liver and brain. The same primers used on cDNA give a 500 bp product from liver and a 350 bp product from brain. Exon 2 lies entirely within the coding region. Compared with the liver protein, the brain protein most likely:",
+    "question": "A gene has three exons of 300, 100 and 200 bp. The start codon begins exon 1 and the normal stop codon ends exon 3. Primers at the start of exon 1 and the end of exon 3 give a 600 bp product from liver cDNA and a 500 bp product from brain cDNA. Antibody N binds a sequence encoded in exon 1; antibody C binds a sequence encoded at the end of exon 3. Both detect the liver protein. Which Western blot result is most likely for brain?",
     "options": [
-      "lacks 50 internal residues but has the same C-terminus",
-      "has the same N-terminus but a frameshifted C-terminus",
-      "is identical, since both tissues carry the same gene",
-      "has 50 extra residues encoded by a retained intron"
+      "Antibody C only, at a smaller size",
+      "Antibody N only, at a smaller size",
+      "Both antibodies, at a smaller size",
+      "Both antibodies, at the same size"
     ],
-    "correctAnswer": 0,
-    "explanation": "The liver product equals all three exons, so the brain product, 150 bp shorter with both primer sites present, has skipped exon 2. Because 150 is a multiple of 3, the reading frame continues unchanged into exon 3, and the protein simply lacks 50 amino acids. A frameshift is the tempting choice, but it would require the skipped length not to be divisible by 3.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Brain mRNA lacks the 100 bp exon 2, and 100 is not a multiple of 3, so exon 3 is read in the wrong frame. The exon 1 sequence is still made, but the exon 3 sequence is replaced by unrelated residues and a stop codon is soon reached, giving a shorter protein that only antibody N detects. The trap is assuming that a skipped exon simply removes its own residues, which is true only when its length is divisible by 3.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
@@ -1002,42 +1002,42 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "In a mutant bacterial strain, mass spectrometry shows valine in place of isoleucine at about 5% of isoleucine positions across the whole proteome, equally for all three isoleucine codons. No other substitutions are found, and the DNA and mRNA sequences are normal. The most likely defect is in:",
+    "question": "In a mutant bacterial strain, valine is found in place of isoleucine at about 5% of isoleucine positions across the proteome, equally for all three isoleucine codons. No other substitutions occur, and DNA and mRNA sequences are normal. Ribosomes purified from the mutant translate accurately when supplied with charged tRNAs from wild-type cells. Which change would be expected to lower the error rate in the mutant?",
     "options": [
-      "the decoding site of the small ribosomal subunit",
-      "the editing site of isoleucyl-tRNA synthetase",
-      "the amino acid binding site of valyl-tRNA synthetase",
-      "the nucleotide selection site of RNA polymerase"
-    ],
-    "correctAnswer": 1,
-    "explanation": "The ribosome checks only codon-anticodon pairing, so a single specific amino acid swap at every codon for one amino acid points to tRNA carrying the wrong cargo. Valine is slightly smaller than isoleucine and fits the isoleucine enzyme, which normally removes it at an editing site. A ribosomal decoding defect is tempting, but it would produce many different substitutions that depend on codon similarity.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "Upstream DNA from a gene was fused to a reporter and tested in two cell types (activity in arbitrary units; +1 is the transcription start).\n\n| Construct | Liver | Kidney |\n|---|---|---|\n| Full, −1000 to +1 | 100 | 5 |\n| Lacking −1000 to −800 | 10 | 5 |\n| Lacking −500 to −300 | 100 | 60 |\n\nWhich interpretation is best supported?",
-    "options": [
-      "−1000 to −800 binds a repressor in liver; −500 to −300 binds an activator in kidney",
-      "−1000 to −800 binds an activator in kidney; −500 to −300 binds a repressor in liver",
-      "−1000 to −800 binds an activator in liver; −500 to −300 binds a repressor in kidney",
-      "−1000 to −800 holds the core promoter; −500 to −300 binds an activator in kidney"
-    ],
-    "correctAnswer": 2,
-    "explanation": "Removing the distal region cuts liver expression tenfold and does nothing in kidney, so it is an enhancer bound by an activator that works in liver. Removing the proximal region raises kidney expression and does nothing in liver, so it is a silencer bound by a repressor found in kidney. The reversed answers come from reading a loss of activity after deletion as proof of a repressor.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-molecular-biology-mcat",
-    "question": "A 10 kb circular plasmid is cut with restriction enzymes and the fragments are sized on a gel. EcoRI alone gives one 10 kb band. BamHI alone gives 6 kb and 4 kb bands. Both enzymes together give 5 kb, 4 kb and 1 kb bands. A labeled probe that hybridizes only to the 1 kb fragment is used on a Southern blot of the BamHI-only digest. Which band or bands are detected?",
-    "options": [
-      "The 6 kb band only",
-      "The 4 kb band only",
-      "The 6 kb and 4 kb bands",
-      "The 10 kb band only"
+      "Raising the isoleucine concentration in the growth medium",
+      "Raising the valine concentration in the growth medium",
+      "Introducing ribosomes that check codon pairing more strictly",
+      "Introducing extra copies of the valyl-tRNA synthetase gene"
     ],
     "correctAnswer": 0,
-    "explanation": "In the double digest the 4 kb BamHI fragment survives intact while the 6 kb fragment is replaced by 5 kb and 1 kb pieces, so the single EcoRI site lies inside the 6 kb fragment. The 1 kb sequence is therefore part of the 6 kb BamHI band. Expecting both bands assumes that the probe spans a BamHI site, but the 1 kb piece lies entirely on one side of it.",
-    "difficulty": "medium"
+    "explanation": "The errors are specific to isoleucine sites, independent of codon, and absent when wild-type charged tRNAs are used, so valine is being attached to isoleucine tRNA by an isoleucyl-tRNA synthetase that fails to edit. More isoleucine outcompetes valine at that enzyme's active site. A stricter ribosome cannot help, because the codon and anticodon pair correctly; the mistake is in the amino acid the tRNA carries.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-molecular-biology-mcat",
+    "question": "Upstream DNA from a gene was fused to a reporter and tested in two cell types (activity in arbitrary units; +1 is the transcription start).\n\n| Construct | Liver | Kidney |\n|---|---|---|\n| Full, −1000 to +1 | 100 | 5 |\n| Lacking −1000 to −800 | 10 | 5 |\n| Lacking −500 to −300 | 100 | 60 |\n\nEither kidney lacks the factor that acts through −1000 to −800, or kidney has it but its effect is blocked through −500 to −300. Which experiment distinguishes these possibilities?",
+    "options": [
+      "A construct lacking both regions, tested in liver",
+      "A construct lacking −800 to −500, tested in kidney",
+      "A construct lacking both regions, tested in kidney",
+      "The full construct, tested in a third cell type"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Deleting −1000 to −800 has no effect in kidney only while the kidney repressor site at −500 to −300 is present, so that result cannot show whether the activator is there. Removing the repressor site first and then asking whether the far region still matters does: if activity drops from 60 when both are missing, kidney has the activator. The same double deletion in liver is tempting but tests nothing about kidney.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-molecular-biology-mcat",
+    "question": "A 10 kb circular plasmid gives one 10 kb band with EcoRI, bands of 6 kb and 4 kb with BamHI, and bands of 5 kb, 4 kb and 1 kb with both enzymes. A 2 kb DNA fragment with EcoRI ends, containing one BamHI site 0.5 kb from one end, is ligated into the EcoRI site. Which set of BamHI fragments could be produced by one of the resulting recombinant plasmids?",
+    "options": [
+      "6 kb, 4 kb and 2 kb",
+      "6.5 kb, 4 kb and 1.5 kb",
+      "7 kb, 4 kb and 1 kb",
+      "8 kb and 4 kb"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The double digest places the EcoRI site inside the 6 kb BamHI fragment, 1 kb from one end and 5 kb from the other. The insert enlarges that fragment to 8 kb and its own BamHI site splits it: 1 + 0.5 and 1.5 + 5 in one orientation (1.5 and 6.5 kb), or 1 + 1.5 and 0.5 + 5 in the other (2.5 and 5.5 kb). The set with 6 kb and 2 kb treats the insert as if BamHI released it whole, and 8 kb with 4 kb ignores the new BamHI site.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-molecular-biology-mcat",
@@ -1054,55 +1054,55 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-biology-microbiology-mcat",
-    "question": "Bacteria are infected with a lytic phage whose normal latent period is 25 minutes. Ten minutes after infection, a sample of the infected cells is broken open with chloroform, which does not harm free phage particles. The lysate contains far fewer infectious particles than the number of phages that originally adsorbed. What best explains this result?",
+    "question": "Phage are added to bacteria at 1 phage per 10 cells, and all adsorb at time zero. For this phage the first intracellular progeny are completed at 12 minutes and cells lyse at 25 minutes. At 10 minutes and again at 20 minutes, one sample is plated directly on a lawn of sensitive bacteria, and another is first treated with chloroform, which breaks open cells without harming phage. Relative to the number of input phage (1×), which plaque counts are expected at 10 and then 20 minutes?",
     "options": [
-      "Phage genomes and proteins are being made, but none are assembled yet",
-      "Phage genomes have integrated into the chromosome as stable prophages",
-      "Most phages are still attached outside and have not injected DNA yet",
-      "Host restriction enzymes have destroyed nearly all of the phage DNA"
-    ],
-    "correctAnswer": 0,
-    "explanation": "After injection the parental particle no longer exists as an infectious unit: its DNA is inside the cell and its coat is an empty shell outside. Until new genomes are packaged into new capsids, breaking the cell open releases only naked DNA and loose proteins. Phages that had not yet injected would still be intact and infectious, so that choice predicts no drop at all.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-microbiology-mcat",
-    "question": "Purified genomic RNA from three viruses is tested. RNA from virus A, introduced alone into host cells, yields progeny virus. RNA from virus B is translated into viral proteins by ribosomes in a cell-free system, but infection by intact B virions is blocked by a drug that terminates growing DNA chains, which has no effect on A or C. RNA from virus C is not translated and yields no progeny when introduced alone. Which assignment fits best?",
-    "options": [
-      "A is a retrovirus; B is positive-sense; C is negative-sense",
-      "A is positive-sense; B is negative-sense; C is a retrovirus",
-      "A is positive-sense; B is a retrovirus; C is negative-sense",
-      "A is negative-sense; B is positive-sense; C is a retrovirus"
-    ],
-    "correctAnswer": 2,
-    "explanation": "A genome that is infectious by itself must act directly as mRNA and encode its own replicase, which is a positive-sense RNA virus. B is also readable by ribosomes, but it must pass through a DNA copy, so it is a retrovirus. C cannot be translated and needs the polymerase packaged in its virion, which marks a negative-sense virus. Calling B negative-sense overlooks that its RNA is translated directly.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-biology-microbiology-mcat",
-    "question": "In interrupted-mating experiments, Hfr strain 1 transfers thr at 8 minutes, lac at 17 minutes and gal at 25 minutes. Hfr strain 2, in which the F factor is integrated at a different site and in the opposite orientation, transfers gal at 5 minutes and lac at 13 minutes. Assuming a constant rate of transfer, when does strain 2 transfer thr?",
-    "options": [
-      "16 minutes",
-      "21 minutes",
-      "30 minutes",
-      "22 minutes"
+      "Direct: near 0 then 1×. Chloroform: near 0 then far above 1×",
+      "Direct: 1× then far above 1×. Chloroform: near 0 then far above 1×",
+      "Direct: 1× then 1×. Chloroform: 1× then 1×",
+      "Direct: 1× then 1×. Chloroform: near 0 then far above 1×"
     ],
     "correctAnswer": 3,
-    "explanation": "Strain 1 shows that thr and lac are 9 minutes apart and lac and gal are 8 minutes apart, and these distances do not depend on where F is integrated. Strain 2 runs through the same genes in reverse, so thr enters 9 minutes after lac, at 13 + 9 = 22 minutes. The answer 21 minutes reuses the 8-minute lac to gal interval for the lac to thr step.",
-    "difficulty": "medium"
+    "explanation": "Until lysis at 25 minutes, each infected cell plated intact later bursts on the lawn and gives exactly one plaque, so direct counts equal the input at both times. Opening the cells at 10 minutes finds no finished particles, since the parental phage has been taken apart, while at 20 minutes it releases many completed progeny per cell. The trap is reading \"no infectious phage inside\" at 10 minutes as \"no plaques\", forgetting that the intact infected cell is itself a plaque-forming unit.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-microbiology-mcat",
-    "question": "Phage-sensitive bacteria are grown in two ways and then spread on agar coated with phage. Twenty separate small cultures, each started from a few cells, give resistant colony counts ranging from 0 to more than 300. Twenty samples of equal size drawn from a single large culture give counts between 12 and 20. Which conclusion do these data support?",
+    "question": "Purified genomic RNA from three viruses is tested. RNA from virus A, introduced alone into host cells, yields progeny virus. RNA from virus B is translated by ribosomes in a cell-free system but yields no progeny when introduced alone, and infection by intact B virions is blocked by a drug that terminates growing DNA chains. RNA from virus C is not translated and yields no progeny alone. Disrupted virions of each type are incubated with their own RNA and labeled nucleotides. Which virions incorporate label into nucleic acid?",
     "options": [
-      "Contact with phage induced resistance in a fixed fraction of the cells",
-      "Resistance mutations arose at random times before phage exposure",
-      "Resistance spread between cells by conjugation on the agar surface",
-      "Phage became lysogenic in some cultures and protected those cells"
+      "B virions using dNTPs and C virions using NTPs; A virions do not",
+      "A virions using NTPs and B virions using dNTPs; C virions do not",
+      "B virions using NTPs and C virions using dNTPs; A virions do not",
+      "A virions using NTPs and C virions using dNTPs; B virions do not"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A is a positive-sense RNA virus: its genome is an mRNA, so its polymerase is made after entry and need not be packaged. B is a retrovirus that must copy RNA into DNA before any gene expression, so the particle carries reverse transcriptase, which uses dNTPs. C is negative-sense, cannot be translated, and so must carry its own RNA-dependent RNA polymerase, which uses NTPs. The trap is giving A a packaged polymerase because it encodes one.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-microbiology-mcat",
+    "question": "The circular E. coli chromosome takes 100 minutes to transfer completely. Hfr strain 1 transfers thr at 8 minutes, lac at 17, gal at 25 and his at 60 minutes. Hfr strain 2, with the F factor integrated at a different site and in the opposite orientation, transfers gal at 5 minutes and lac at 13 minutes. Assuming a constant transfer rate and uninterrupted mating, when does strain 2 transfer his?",
+    "options": [
+      "30 minutes",
+      "40 minutes",
+      "70 minutes",
+      "65 minutes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On strain 1's map, strain 2 starts 5 minutes beyond gal, at position 30, and moves toward lower numbers: gal at 5, lac at 13, thr at 22, position 0 at 30 minutes. It then continues around the circle from 100 down to his at 60, another 40 minutes, for 70 in all. The 30-minute answer measures from position 30 to his in the wrong direction, and 40 adds the gal to his distance to gal's entry time, again the wrong way around.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-biology-microbiology-mcat",
+    "question": "Twenty small cultures of phage-sensitive bacteria, each started from a few cells and grown to the same final density, are spread on phage-coated agar. Resistant colony counts range from 0 to over 300; one culture gives 320 and another gives 5. Twenty equal samples from a single large culture of the same strain give 12 to 20 each. What most likely distinguishes the culture with 320 colonies from the one with 5?",
+    "options": [
+      "Its resistance mutation arose about sixty-four generations earlier",
+      "Its resistance mutation arose about six generations earlier",
+      "Its cells mutate to resistance at about sixty-four times the rate",
+      "Its cells were induced by phage about sixty-four times as often"
     ],
     "correctAnswer": 1,
-    "explanation": "If phage induced resistance at plating, every plate would be an equal trial and independent cultures would vary no more than samples of one culture. The huge spread among independent cultures means that mutations occurred during growth, early in some cultures (many resistant descendants) and late or never in others. The induced-resistance choice is the intuitive one, but it predicts the narrow range seen only in the single-culture samples.",
-    "difficulty": "medium"
+    "explanation": "The wide scatter among separate cultures, against the even counts from one culture, shows that resistance comes from random mutations during growth before the phage is met. A mutant clone doubles each generation, and 320 is 64 times 5, which is $2^6$, so the mutation arose about six generations earlier. The same strain has one mutation rate, and induction by phage would give every culture a similar count; confusing a 64-fold ratio with 64 generations is the arithmetic trap.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-biology-microbiology-mcat",
@@ -1197,16 +1197,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
-    "question": "In a dog breed, allele B (black pigment) is dominant to b (brown), and a second, unlinked gene controls pigment deposition: ee dogs are yellow regardless of their genotype at the B gene. A yellow dog is mated repeatedly to a brown dog, and the litters include black, brown and yellow puppies. Which description of the two parents is correct?",
+    "question": "In a dog breed, allele B (black pigment) is dominant to b (brown), and at an unlinked gene, ee dogs are yellow regardless of their B genotype. A yellow dog is mated repeatedly to a brown dog, and the litters include black, brown and yellow puppies. A black puppy from these litters is later mated to a yellow littermate chosen at random. What is the probability that their first puppy is brown?",
     "options": [
-      "Yellow is heterozygous at B; brown is heterozygous at E",
-      "Yellow is homozygous dominant at B; brown is heterozygous at E",
-      "Yellow is heterozygous at B; brown is homozygous dominant at E",
-      "Yellow is homozygous recessive at B; brown is heterozygous at E"
+      "$\\dfrac{1}{8}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{3}{16}$",
+      "$\\dfrac{3}{8}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "The brown parent is bb with at least one E. Yellow puppies need an e from each parent, so the brown parent is bbEe. Black puppies need a B, which can only come from the yellow parent, and brown puppies need a b from the yellow parent as well, so the yellow parent is Bbee. A BBee parent would make every pigmented puppy black, so no brown puppies could appear.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "The litters show the parents are Bb ee and bb Ee, so the black puppy is Bb Ee and a yellow littermate is ee with B genotype Bb or bb, each with probability $\\dfrac{1}{2}$. A brown puppy must be bb and carry E: the chance of bb is the average of $\\dfrac{1}{4}$ and $\\dfrac{1}{2}$, or $\\dfrac{3}{8}$, and the chance of E from Ee × ee is $\\dfrac{1}{2}$, giving $\\dfrac{3}{16}$. Assuming the yellow littermate must be Bb gives $\\dfrac{1}{8}$, and forgetting the E gene gives $\\dfrac{3}{8}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
@@ -1223,16 +1223,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
-    "question": "An autosomal recessive disorder affects 1 in 10,000 newborns in a population in Hardy-Weinberg equilibrium. A healthy man whose sister has the disorder (their parents are healthy) plans a child with a healthy woman who has no family history of it. What is the approximate probability that their first child is affected?",
+    "question": "A rare autosomal recessive disorder affects a man's sister; he and both of his parents are healthy. He plans a child with his healthy first cousin, the daughter of his father's sister. No one else in the family is affected. Assume that only one of the father's parents carried the allele and that the cousin's father is not a carrier. What is the probability that the couple's first child is affected?",
     "options": [
-      "$\\dfrac{1}{400}$",
-      "$\\dfrac{1}{300}$",
-      "$\\dfrac{1}{150}$",
-      "$\\dfrac{1}{600}$"
+      "$\\dfrac{1}{32}$",
+      "$\\dfrac{1}{24}$",
+      "$\\dfrac{1}{16}$",
+      "$\\dfrac{1}{48}$"
     ],
     "correctAnswer": 1,
-    "explanation": "The man's parents are both carriers, and since he is known to be healthy, his chance of being a carrier is $\\dfrac{2}{3}$. For the woman, q = 0.01, so her carrier chance is about 2pq, or $\\dfrac{1}{50}$. Two carriers have an affected child with probability $\\dfrac{1}{4}$, and the product of the three is $\\dfrac{1}{300}$. Using $\\dfrac{1}{2}$ for the man gives $\\dfrac{1}{400}$, which ignores the fact that he is known not to be affected.",
-    "difficulty": "medium"
+    "explanation": "The man is healthy with two carrier parents, so he is a carrier with probability $\\dfrac{2}{3}$. His father's allele came from one grandparent, so the father's sister carries it with probability $\\dfrac{1}{2}$ and her daughter with probability $\\dfrac{1}{4}$. The risk is $\\dfrac{2}{3} \\times \\dfrac{1}{4} \\times \\dfrac{1}{4} = \\dfrac{1}{24}$. Using $\\dfrac{1}{2}$ for the man, which ignores that he is known to be unaffected, gives $\\dfrac{1}{32}$.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
@@ -1249,16 +1249,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
-    "question": "A woman with blood type A, Rh negative, has two children with the same man: one is type O, Rh positive, and the other is type AB, Rh negative. Rh positive is dominant to Rh negative. Which description of the father's genotype is consistent with both children?",
+    "question": "A woman with blood type A, Rh negative, has two children with the same man: one is type O, Rh positive, and the other is type AB, Rh negative. Rh positive is dominant to Rh negative. Considering only the ABO and Rh antigens, what is the probability that the couple's next child could safely receive a transfusion of the mother's red blood cells?",
     "options": [
-      "Homozygous for type B and heterozygous for Rh",
-      "Heterozygous for type B and homozygous for Rh positive",
-      "Type AB at ABO and homozygous for Rh negative",
-      "Heterozygous for type B and heterozygous for Rh"
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{8}$",
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac{1}{2}$"
     ],
     "correctAnswer": 3,
-    "explanation": "The type O child needs an i allele from each parent, and the type AB child needs a B allele from the father, so he has one B allele and one i allele. The mother can give only the Rh negative allele, so the Rh positive child received a positive allele from him and the Rh negative child a negative one, which makes him heterozygous. A homozygous type B father fits the AB child but could never have a type O child.",
-    "difficulty": "medium"
+    "explanation": "The type O child shows both parents carry $i$, and the type AB child shows the father carries $I^{B}$, so the cross is $I^{A}i \\times I^{B}i$ and the next child is A, B, AB or O with probability $\\dfrac{1}{4}$ each. The mother's cells carry the A antigen and no Rh antigen, so they are safe for any recipient without anti-A antibodies: types A and AB, whatever the Rh type. Requiring the child to be Rh negative as well gives $\\dfrac{1}{4}$, but Rh-negative cells can go to Rh-positive recipients.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
@@ -1288,16 +1288,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
-    "question": "A man and a woman are both deaf, and each has an autosomal recessive form of deafness with complete penetrance. All ten of their children have normal hearing. One of these children has a child with a partner of identical genotype. Assuming independent assortment, what is the probability that this grandchild is deaf?",
+    "question": "A man and a woman are both deaf, each with a fully penetrant autosomal recessive form of deafness. All ten of their children have normal hearing. One of these children has a child with a partner of identical genotype, and this grandchild is deaf. Assuming independent assortment, what is the probability that the grandchild is homozygous recessive at more than one deafness gene?",
     "options": [
       "$\\dfrac{1}{16}$",
+      "$\\dfrac{1}{7}$",
       "$\\dfrac{1}{4}$",
-      "$\\dfrac{9}{16}$",
-      "$\\dfrac{7}{16}$"
+      "$\\dfrac{3}{7}$"
     ],
-    "correctAnswer": 3,
-    "explanation": "Hearing children from two recessively deaf parents mean the parents are homozygous for mutations in different genes (aaBB and AAbb), so each child is AaBb. In an AaBb × AaBb cross, hearing requires at least one normal allele of both genes, which is $\\dfrac{9}{16}$, leaving $\\dfrac{7}{16}$ deaf. The answer $\\dfrac{1}{16}$ counts only the double homozygote and forgets that being homozygous recessive at either gene alone causes deafness.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Hearing children from two deaf parents show that the parents are homozygous for mutations in different genes, so each child is a double heterozygote. From two double heterozygotes, $\\dfrac{7}{16}$ of offspring are deaf and $\\dfrac{1}{16}$ are homozygous recessive at both genes, so among deaf grandchildren the fraction is $\\dfrac{1}{7}$. Answering $\\dfrac{1}{16}$ ignores the given fact that the grandchild is deaf.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-mendelian-mcat",
@@ -1327,16 +1327,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
-    "question": "A phage gene is inactivated by insertion of a single base pair near the start of its coding region. Researchers screen for second mutations within the same gene that restore partial function while the original insertion remains. Which second mutation is most likely to be recovered?",
+    "question": "The start of a phage mRNA reads 5′-AUG CCU AAC UGG AUC CAG-3′, shown in codons and continuing in frame for 300 more codons. A mutant gene has one extra G inserted immediately after the AUG, and it makes no functional protein. Researchers seek a second mutation in the same gene that restores function while the insertion remains. Which second mutation is most likely to succeed?",
     "options": [
-      "Insertion of one base pair a few codons downstream",
-      "Deletion of one base pair a few codons downstream",
-      "Deletion of one base pair near the end of the gene",
-      "Substitution creating a stop codon just downstream"
+      "Deletion of one base from the original second codon",
+      "Deletion of one base from the original fifth codon",
+      "Insertion of two bases into the original fifth codon",
+      "Insertion of one base into the original second codon"
     ],
-    "correctAnswer": 1,
-    "explanation": "The insertion shifts the reading frame, and a nearby deletion of one base shifts it back, so only the few codons between the two changes are wrong and the protein may still work. A deletion near the end of the gene also restores the frame, which makes it tempting, but nearly the whole protein would be read in the wrong frame first and would probably meet an early stop codon.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "With the extra G the message reads AUG GCC UAA, so the shifted frame meets a stop codon at the third codon. A compensating change restores function only if it lies between the insertion and that stop, as a deletion in the original second codon does (giving AUG GCU AAC or AUG GCC AAC, then the normal frame). A deletion or two-base insertion in the fifth codon would restore the frame on paper, but the ribosome has already terminated upstream.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
@@ -1353,29 +1353,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
-    "question": "In E. coli, the parental DNA strand is methylated at GATC sites, while the newly made strand remains unmethylated for a few minutes after replication. Mismatch repair proteins excise the mismatched base from the unmethylated strand. If the methylase is greatly overproduced, so that new strands are methylated almost immediately, what happens to the spontaneous mutation rate?",
+    "question": "In E. coli, mismatch repair replaces the mismatched base on whichever strand lacks methyl groups at nearby GATC sites; a duplex methylated on both strands is not repaired. A plasmid duplex is built with a single mismatch, so that strand 1 carries sequence variant V1 and strand 2 carries variant V2. Both strands are fully methylated in vitro, and single plasmids are introduced into wild-type cells. What will the colonies grown from these cells contain?",
     "options": [
-      "It rises, because repair cannot identify the new strand",
-      "It falls, because methylated bases resist chemical damage",
-      "It falls, because mismatches are now repaired more rapidly",
-      "It is unchanged, because polymerase proofreading is unaffected"
+      "Half the colonies have only V1 and half only V2",
+      "Each colony has both V1 and V2 plasmids",
+      "Every colony has V1 plasmids and no V2 plasmids",
+      "No colonies, as the mismatch blocks replication"
     ],
-    "correctAnswer": 0,
-    "explanation": "A mismatch reveals that one of two bases is wrong but not which one, and the brief lack of methylation is what marks the new strand as the one holding the error. If both strands are methylated at once, the mark is gone and replication errors are left in place or corrected at random. Proofreading still works, but it is a separate, earlier check, and losing the second check raises the error rate.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "With both strands methylated the repair system has no strand to correct, so the mismatch survives until replication. Each strand is then copied faithfully, giving one V1 duplex and one V2 duplex in the same cell, and the colony inherits both. Half pure V1 and half pure V2 colonies is what random repair before replication would give, which requires an unmethylated duplex.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
-    "question": "A child with Down syndrome has 46 chromosomes. The mother is healthy but has 45 chromosomes, including one large chromosome formed by fusion of the long arms of chromosomes 14 and 21. The father's karyotype is normal. Which maternal gamete, fertilized by a normal sperm, produced this child?",
+    "question": "A healthy woman has 45 chromosomes, including one formed by fusion of the long arms of chromosomes 14 and 21, plus one free 14 and one free 21. Suppose each egg receives either one or two of these three chromosomes, with all six combinations equally likely, and that zygotes with any monosomy or with trisomy 14 do not survive. Her partner has a normal karyotype. Among her live-born children, what is expected?",
     "options": [
-      "One with a free 14 and two free copies of 21",
-      "One with the fusion chromosome and a free 21",
-      "One with the fusion chromosome and a free 14",
-      "One with the fusion chromosome and no free 14 or 21"
+      "One third have 46 chromosomes; none of these have Down syndrome",
+      "Two thirds have 46 chromosomes; none of these have Down syndrome",
+      "One third have 46 chromosomes; all of these have Down syndrome",
+      "Two thirds have 46 chromosomes; half of these have Down syndrome"
     ],
-    "correctAnswer": 1,
-    "explanation": "The egg must supply two doses of chromosome 21 in only 23 chromosomes: the fusion chromosome, which also provides the single dose of 14, plus a free 21. Adding the sperm's 14 and 21 gives 46 chromosomes with three copies of the long arm of 21. An egg with two free copies of 21 also gives trisomy 21, but the child would then have 47 chromosomes.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Three egg types survive: the fusion chromosome alone (a balanced child with 45), free 14 plus free 21 (a normal child with 46), and the fusion chromosome plus free 21 (46 chromosomes but three copies of 21 long arm, Down syndrome). So two of the three surviving classes have 46, and half of those are affected. The trap is equating 46 chromosomes with a normal karyotype; here the healthy carrier is the one with 45.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
@@ -1392,29 +1392,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
-    "question": "An enzyme is active only as a tetramer of four identical subunits. A missense allele produces a subunit that is made in normal amounts and assembles at random with normal subunits, but any tetramer containing at least one mutant subunit is inactive. Relative to a homozygous normal cell, what fraction of enzyme activity is expected in a heterozygote?",
+    "question": "An enzyme is active only as a tetramer of four identical subunits. Allele M produces a missense subunit, made in normal amounts, that assembles at random with normal subunits and inactivates any tetramer containing it. Allele N is a null allele that produces no subunit at all. What is the enzyme activity of an M heterozygote as a fraction of the activity of an N heterozygote?",
     "options": [
       "$\\dfrac{1}{16}$",
       "$\\dfrac{1}{2}$",
-      "$\\dfrac{1}{4}$",
-      "$\\dfrac{15}{16}$"
+      "$\\dfrac{1}{8}$",
+      "$\\dfrac{1}{4}$"
     ],
-    "correctAnswer": 0,
-    "explanation": "Half of the subunits in a heterozygote are normal, and a tetramer works only if all four positions happen to be filled by normal subunits: $\\left(\\dfrac{1}{2}\\right)^{4} = \\dfrac{1}{16}$. This is why such an allele is dominant even though it destroys function. The answer $\\dfrac{1}{2}$ would be right for a null allele that makes no subunit at all.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "In the M heterozygote half of the subunits are normal, so a tetramer is entirely normal with probability $\\left(\\dfrac{1}{2}\\right)^4 = \\dfrac{1}{16}$ of the usual number of tetramers. The N heterozygote makes half the usual number of subunits, all normal, so it has $\\dfrac{1}{2}$ of normal activity. The ratio is $\\dfrac{1}{16} \\div \\dfrac{1}{2} = \\dfrac{1}{8}$. Stopping at $\\dfrac{1}{16}$ compares with a normal homozygote, not with the null heterozygote.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
-    "question": "A woman is heterozygous for two forms of the X-linked enzyme G6PD, A and B, which separate on a gel. Samples of her normal tissue contain both forms, but single-cell clones grown from that tissue contain only A or only B. Each of her ten independent uterine tumors contains a single form: six have only A and four have only B. All tumor cells have two intact X chromosomes. What do the tumor data indicate?",
+    "question": "A woman is heterozygous for two forms of the X-linked enzyme G6PD, A and B. Samples of her normal uterine tissue contain both forms, but each of her ten independent uterine tumors contains only one: six have only A and four have only B. The researchers conclude that each tumor grew from a single cell. Which additional finding is most needed to rule out an origin from many neighboring cells?",
     "options": [
-      "Each tumor grew from many cells of the normal tissue",
-      "The A form of the enzyme promotes tumor cell growth",
-      "X inactivation is reversed when cells become tumors",
-      "Each tumor grew from one cell after X inactivation"
+      "Tumor cells show a higher total G6PD activity than normal cells",
+      "Normal tissue samples far smaller than a tumor contain both forms",
+      "Her blood cells, like her uterine tissue, contain both enzyme forms",
+      "Tumors in a woman homozygous for the A form contain only form A"
     ],
-    "correctAnswer": 3,
-    "explanation": "Each cell expresses only one X, and all of its descendants keep the same choice, so normal tissue is a mixture of A cells and B cells. A tumor with only one form must descend from a single founder cell. Tumors of both kinds occur, so neither form is driving growth, and a tumor founded by many cells or one with a reactivated X would show both forms.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "X inactivation is inherited by a cell's descendants, so normal tissue could consist of large patches that all express the same form. A tumor arising from many neighboring cells inside one patch would then also show a single form. Showing that even very small pieces of normal tissue contain both forms rules that out. The other findings do not address how finely the A and B cells are intermixed.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-molecular-mcat",
@@ -1444,16 +1444,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
-    "question": "An X-linked recessive form of color blindness affects 10% of the men in a large, randomly mating population with equal numbers of men and women. Of all the color-blind people in this population, what fraction is female?",
+    "question": "An X-linked recessive form of color blindness affects 10% of the men in a large, randomly mating population. A woman with normal color vision whose father was color-blind has a child with a man chosen at random from this population. What is the probability that the child is color-blind?",
     "options": [
-      "$\\dfrac{1}{10}$",
-      "$\\dfrac{1}{11}$",
-      "$\\dfrac{1}{100}$",
-      "$\\dfrac{1}{2}$"
+      "$\\dfrac{11}{40}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{40}$"
     ],
-    "correctAnswer": 1,
-    "explanation": "Men have one X, so the allele frequency q equals the male frequency, 0.10, and affected women occur at q² = 0.01. Per 100 men and 100 women there are 10 affected men and 1 affected woman, so 1 of every 11 affected people is female. The answer $\\dfrac{1}{100}$ is the fraction of women who are affected, and $\\dfrac{1}{10}$ compares affected women with affected men only.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "The woman received her father's only X, so she is a carrier. A son (probability $\\dfrac{1}{2}$) is color-blind with probability $\\dfrac{1}{2}$, contributing $\\dfrac{1}{4}$. A daughter is color-blind only if the father is color-blind (0.1) and she also receives the mother's mutant X, contributing $\\dfrac{1}{2} \\times \\dfrac{1}{10} \\times \\dfrac{1}{2} = \\dfrac{1}{40}$. The total is $\\dfrac{11}{40}$; stopping at $\\dfrac{1}{4}$ leaves out affected daughters.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
@@ -1470,29 +1470,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
-    "question": "In a large, randomly mating population, a recessive allele that is lethal before reproductive age has a frequency of 0.2 among newborns. Heterozygotes have normal fitness. Ignoring new mutation, what is the allele's frequency among the newborns of the next generation?",
+    "question": "In a large, randomly mating population, a recessive allele that is lethal before reproductive age has a frequency of 0.20 among newborns. Heterozygotes have normal fitness, and new mutation is negligible. After how many generations will the allele's frequency among newborns first fall to 0.10?",
     "options": [
-      "0.167",
-      "0.160",
-      "0.040",
-      "0.100"
+      "2 generations",
+      "5 generations",
+      "3 generations",
+      "8 generations"
     ],
-    "correctAnswer": 0,
-    "explanation": "Newborn genotypes are 0.64, 0.32 and 0.04, and the 0.04 die. Among the surviving 0.96, the allele frequency is half of 0.32 divided by 0.96, which is 0.16 / 0.96 = 1/6, about 0.167. The answer 0.160 subtracts the lost homozygotes but forgets to divide by the smaller surviving population.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Removing the homozygotes leaves the allele only in carriers, and the new frequency is $\\dfrac{q}{1+q}$: from $\\dfrac{1}{5}$ to $\\dfrac{1}{6}$, then $\\dfrac{1}{7}$, $\\dfrac{1}{8}$, $\\dfrac{1}{9}$ and $\\dfrac{1}{10}$, which takes 5 generations. Selection slows as the allele becomes rare, because fewer copies are in homozygotes. Extending the first drop of about 0.033 in a straight line gives 3 generations, the tempting wrong answer.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
-    "question": "One hundred laboratory lines of fruit flies are each founded with 8 males and 8 females, all heterozygous for two neutral alleles of an eye-color gene. Each line is continued with 16 randomly chosen breeding adults per generation. After 60 generations, which outcome is most likely?",
+    "question": "One hundred laboratory lines of fruit flies are each founded with 4 males heterozygous for a neutral autosomal allele A and 12 females that lack it. Each line is continued with 16 randomly chosen breeding adults per generation for 500 generations, with no migration between lines and no new mutation. Which outcome is most likely at the end?",
     "options": [
-      "Most lines stay near 0.5, and the mean of all lines stays near 0.5",
-      "Most lines fix the same allele, and the mean of all lines nears 1.0",
-      "Many lines fix either allele, and the mean of all lines stays near 0.5",
-      "Many lines fix either allele, and the mean of all lines falls to 0.1"
+      "About 25 lines fixed for A; the rest have lost A",
+      "About 50 lines fixed for A; the rest have lost A",
+      "No lines fixed; A stays near its starting frequency",
+      "About 12 lines fixed for A; the rest have lost A"
     ],
-    "correctAnswer": 2,
-    "explanation": "With only 16 breeders, sampling error shifts allele frequencies every generation, and many lines wander all the way to loss or fixation. Drift has no preferred direction, so about as many lines fix one allele as the other, and the average across lines stays at the starting value. Expecting every line to stay near 0.5 applies the Hardy-Weinberg result to populations far too small for it.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "Each line starts with 4 copies of A among 32 alleles, a frequency of $\\dfrac{1}{8}$. In populations this small, drift fixes or loses a neutral allele well within 500 generations, and the chance of fixation equals the starting frequency, so about 12 or 13 of 100 lines fix A. The answer 25 counts carrier flies (4 of 16) in place of allele copies, and 50 assumes a neutral allele has an even chance whatever its frequency.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
@@ -1535,29 +1535,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
-    "question": "In a population in Hardy-Weinberg equilibrium, the ABO allele frequencies are 0.3 for $I^{A}$, 0.1 for $I^{B}$ and 0.6 for $i$. A randomly chosen person with type A blood has a child with a person with type O blood. What is the probability that the child has type O blood?",
+    "question": "In a population in Hardy-Weinberg equilibrium, the ABO allele frequencies are 0.3 for $I^{A}$, 0.1 for $I^{B}$ and 0.6 for $i$. A randomly chosen person with type A blood and a partner with type O blood have a first child with type A blood. What is the probability that their second child has type O blood?",
     "options": [
-      "$\\dfrac{1}{2}$",
-      "$\\dfrac{1}{5}$",
       "$\\dfrac{2}{5}$",
-      "$\\dfrac{3}{10}$"
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{4}$"
     ],
-    "correctAnswer": 2,
-    "explanation": "Type A people are either homozygous (0.3² = 0.09) or heterozygous with i (2 × 0.3 × 0.6 = 0.36), so 0.36 / 0.45 = $\\dfrac{4}{5}$ of them carry i. A carrier passes i to half of the children, giving $\\dfrac{4}{5} \\times \\dfrac{1}{2} = \\dfrac{2}{5}$. The answer $\\dfrac{1}{2}$ assumes that every type A person is heterozygous.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "Among type A people, $I^{A}I^{A}$ is 0.09 and $I^{A}i$ is 0.36, so the heterozygote starts at $\\dfrac{4}{5}$. A type A child is certain from the homozygote and has probability $\\dfrac{1}{2}$ from the heterozygote, so the weights become 0.2 and 0.4 and the heterozygote probability falls to $\\dfrac{2}{3}$. The second child is type O with probability $\\dfrac{2}{3} \\times \\dfrac{1}{2} = \\dfrac{1}{3}$. The answer $\\dfrac{2}{5}$ ignores what the first child reveals.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
-    "question": "At one locus in an insect, the relative fitnesses are 1.0 for AA, 0.6 for Aa and 1.0 for aa. Two large, isolated, randomly mating populations begin with allele A at frequencies of 0.7 and 0.3, respectively. Ignoring mutation and drift, what is expected after many generations?",
+    "question": "Two forms of a chromosome, A and a, occur in an insect; relative fitnesses are 1.0 for AA, 0.6 for Aa and 1.0 for aa. A population of 3,000 in which A has frequency 0.7 merges permanently with a population of 1,000 in which A has frequency 0.3, and mating is random afterward. Ignoring mutation and drift, what is expected after many generations?",
     "options": [
-      "Each fixes the allele that was initially more common",
-      "Both converge on an allele frequency of 0.5 for A",
-      "Both remain at their starting allele frequencies",
-      "Each fixes the allele that was initially less common"
+      "a is fixed, since selection favors whichever form is rarer",
+      "Both persist at 0.5, since the two homozygotes are equally fit",
+      "Both persist at 0.6 and 0.4, since homozygote fitnesses match",
+      "A is fixed, since selection favors whichever form is commoner"
     ],
-    "correctAnswer": 0,
-    "explanation": "Selection removes heterozygotes, and each heterozygote lost takes one copy of each allele. The rarer allele has a larger share of its copies in heterozygotes, so it loses proportionally more each generation and declines until it is gone. Convergence on 0.5 is what happens in the opposite case, when heterozygotes are the fittest genotype.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "The merged frequency of A is (2,100 + 300) / 4,000 = 0.6. When heterozygotes are the least fit, the rarer form is found in heterozygotes more often and so has the lower average fitness (here 0.76 for a against 0.84 for A), and it declines until it is lost. A frequency of 0.5 is an equilibrium but an unstable one, which is the trap in the answer that both persist.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-genetics-evolution-mcat",
@@ -1587,29 +1587,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-nervous-mcat",
-    "question": "A toxin strips the myelin from a short stretch of a motor axon. The newly exposed internodal membrane contains voltage-gated K⁺ channels but very few Na⁺ channels. Action potentials reach the damaged stretch normally but die out inside it. Which drug action would be most likely to restore conduction through the damaged stretch?",
+    "question": "A toxin strips the myelin from a short stretch of a motor axon. The exposed membrane has many voltage-gated K⁺ channels but very few Na⁺ channels, and action potentials die out inside the stretch. A drug that partly blocks voltage-gated K⁺ channels is applied to the whole axon. Spikes still repolarize, but more slowly. What is the most likely effect on conduction through the damaged stretch and on the highest firing rate the healthy axon can sustain?",
     "options": [
-      "Blocking voltage-gated K⁺ channels along the axon",
-      "Blocking voltage-gated Na⁺ channels at the nodes",
-      "Opening extra K⁺ leak channels along the axon",
-      "Inhibiting the Na⁺/K⁺ ATPase along the axon"
+      "Conduction is restored; highest firing rate rises",
+      "Conduction is restored; highest firing rate falls",
+      "Conduction still fails; highest firing rate falls",
+      "Conduction still fails; highest firing rate rises"
     ],
-    "correctAnswer": 0,
-    "explanation": "Conduction fails because depolarizing current leaks out through the bare internode before it can bring the next node to threshold. Blocking the exposed K⁺ channels raises membrane resistance and prolongs each spike, so more charge reaches the next node. Opening more K⁺ channels does the opposite, and blocking Na⁺ channels removes the only source of inward current.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "With fewer open K⁺ channels, less of the depolarizing current leaks out of the bare stretch, and the broader spike at the last healthy node supplies more charge, so the signal can reach the next node at threshold. The same broadening lengthens the refractory period, which lowers the maximum firing rate. The trap is to treat K⁺ channel block as purely harmful to conduction, or to assume that anything that helps conduction also speeds firing.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-nervous-mcat",
-    "question": "A developing neuron expresses a transporter that loads Cl⁻ into the cell, giving a Cl⁻ equilibrium potential of $-50\\ \\text{mV}$. Its resting potential is $-65\\ \\text{mV}$ and its threshold is $-55\\ \\text{mV}$. GABA now binds an ionotropic receptor that is a Cl⁻ channel. What happens when the channel opens?",
+    "question": "An immature neuron has an intracellular Cl⁻ concentration of $30\\ \\text{mM}$, and a mature neuron has $5\\ \\text{mM}$. Extracellular Cl⁻ is $150\\ \\text{mM}$ for both, both rest at $-65\\ \\text{mV}$, and a tenfold concentration ratio corresponds to about $60\\ \\text{mV}$. GABA opens a Cl⁻ channel on each cell. In which direction does Cl⁻ move in each cell, and how does the membrane potential change?",
     "options": [
-      "Cl⁻ enters the cell and the membrane hyperpolarizes",
-      "Cl⁻ enters the cell and the membrane depolarizes",
-      "Cl⁻ leaves the cell and the membrane hyperpolarizes",
-      "Cl⁻ leaves the cell and the membrane depolarizes"
+      "Immature: enters, hyperpolarizes; mature: enters, hyperpolarizes",
+      "Immature: enters, hyperpolarizes; mature: exits, depolarizes",
+      "Immature: exits, depolarizes; mature: exits, depolarizes",
+      "Immature: exits, depolarizes; mature: enters, hyperpolarizes"
     ],
     "correctAnswer": 3,
-    "explanation": "An open channel drives the membrane toward that ion's equilibrium potential, here from $-65\\ \\text{mV}$ toward $-50\\ \\text{mV}$. Moving in the positive direction with a negative ion requires Cl⁻ to leave the cell, so GABA depolarizes this neuron and can even bring it past threshold. The trap is to assume that GABA and Cl⁻ always mean influx and hyperpolarization, which holds only when the Cl⁻ equilibrium potential lies below rest.",
-    "difficulty": "medium"
+    "explanation": "For an anion the equilibrium potential is negative when the outside concentration is higher: about $-60\\log 5 \\approx -42\\ \\text{mV}$ for the immature cell and $-60\\log 30 \\approx -89\\ \\text{mV}$ for the mature cell. The membrane moves toward that value, so at $-65\\ \\text{mV}$ the immature cell loses Cl⁻ and depolarizes while the mature cell gains Cl⁻ and hyperpolarizes. The trap is to follow the concentration gradient alone and conclude that Cl⁻ enters both cells.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-nervous-mcat",
@@ -1678,16 +1678,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-nervous-mcat",
-    "question": "An experimenter stimulates a long axon at both of its ends at the same instant, so that two action potentials travel toward each other. A recording electrode sits just past the midpoint. What happens when the two action potentials meet, and why?",
+    "question": "A stimulating electrode at an axon's terminals evokes a spike that is recorded at the cell body 2 ms later. The neuron also fires spontaneously from the cell body, and its absolute refractory period is 1 ms. When the terminal stimulus is given 1 ms after a spontaneous spike leaves the cell body, no evoked spike reaches the cell body. Given 5 ms after a spontaneous spike, it arrives normally. What best explains the missing spike?",
     "options": [
-      "Both stop, as each runs into refractory membrane",
-      "Both pass through, as spikes are all or none",
-      "They add, as depolarizations sum at the midpoint",
-      "One continues, as axons conduct toward terminals"
+      "The two spikes met in mid-axon, each halted by refractory membrane",
+      "The terminals were still refractory when the stimulus was delivered",
+      "The cell body was still refractory when the evoked spike arrived",
+      "Axons conduct poorly from the terminals back toward the cell body"
     ],
     "correctAnswer": 0,
-    "explanation": "Each action potential leaves a trail of membrane with inactivated Na⁺ channels. At the meeting point, the membrane ahead of each spike has just been fired by the other, so neither can advance and both die. Axon membrane can conduct in either direction, and one-way travel in the body arises only because spikes normally start at one end.",
-    "difficulty": "medium"
+    "explanation": "At 1 ms the spontaneous spike is only halfway down the axon, so the terminals have not yet fired and are not refractory. The evoked spike would reach the cell body 3 ms after the spontaneous one, well past the 1 ms refractory period there. The only remaining explanation is a collision: each spike runs into membrane the other has just left refractory. The 5 ms control shows backward conduction itself is normal.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-nervous-mcat",
@@ -1769,16 +1769,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-cardio-resp-mcat",
-    "question": "A drug that enters red blood cells and fully inhibits carbonic anhydrase is given to a resting subject whose metabolic rate does not change. As blood passes through systemic capillaries, which of the following is reduced compared with the untreated state?",
+    "question": "A drug that enters red blood cells and fully inhibits carbonic anhydrase is given to a resting subject. Metabolic rate is unchanged, so at steady state the same amount of CO₂ per minute is still carried from the tissues to the lungs. In blood passing through systemic capillaries, how do Cl⁻ entry into red cells and the amount of CO₂ carried bound to hemoglobin compare with the untreated state?",
     "options": [
-      "The partial pressure of CO₂ in venous blood",
-      "The movement of Cl⁻ into red blood cells",
-      "The share of CO₂ carried dissolved in plasma",
-      "The amount of CO₂ bound to hemoglobin itself"
+      "Cl⁻ entry falls; hemoglobin-bound CO₂ rises",
+      "Cl⁻ entry falls; hemoglobin-bound CO₂ falls",
+      "Cl⁻ entry rises; hemoglobin-bound CO₂ rises",
+      "Cl⁻ entry rises; hemoglobin-bound CO₂ falls"
     ],
-    "correctAnswer": 1,
-    "explanation": "Normally CO₂ is converted quickly to HCO₃⁻ inside red cells, and HCO₃⁻ leaves in exchange for Cl⁻. With the enzyme blocked, little HCO₃⁻ forms during capillary transit, so less Cl⁻ enters. The CO₂ that is not converted stays as dissolved gas or binds hemoglobin, so venous PCO₂ and the other two forms rise rather than fall.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Without the enzyme, little HCO₃⁻ forms inside red cells during capillary transit, so less HCO₃⁻ leaves in exchange for Cl⁻. The same CO₂ load must then travel by the other two routes, so tissue and venous PCO₂ rise, and both dissolved CO₂ and CO₂ bound to hemoglobin increase. The trap is to assume every form of CO₂ transport falls together.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-cardio-resp-mcat",
@@ -1821,16 +1821,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-cardio-resp-mcat",
-    "question": "A stab wound opens the right pleural space to the atmosphere, and air enters until pressures equalize. The airways are not blocked. What happens to the right lung and to the right side of the chest wall, compared with their positions at the end of a normal quiet breath out?",
+    "question": "A disease destroys elastic fibers in the lungs without changing the chest wall or the respiratory muscles. Consider the end of a quiet breath out, when the muscles are relaxed and the airways are open. Compared with a healthy person, how do the lung volume at this point and the pressure in the pleural space differ?",
     "options": [
-      "Lung expands outward; chest wall springs outward",
-      "Lung collapses inward; chest wall is pulled inward",
-      "Lung expands outward; chest wall is pulled inward",
-      "Lung collapses inward; chest wall springs outward"
+      "Larger volume; pressure further below atmospheric",
+      "Larger volume; pressure closer to atmospheric",
+      "Smaller volume; pressure closer to atmospheric",
+      "Smaller volume; pressure further below atmospheric"
     ],
-    "correctAnswer": 3,
-    "explanation": "At rest the lung's inward elastic recoil and the chest wall's outward recoil pull against each other across the pleural space, which keeps its pressure below atmospheric. Once air breaks that coupling, each structure follows its own recoil: the lung shrinks and the chest wall moves out. Saying both move inward treats the chest wall as if it shared the lung's recoil direction.",
-    "difficulty": "medium"
+    "correctAnswer": 1,
+    "explanation": "The resting volume is where the inward recoil of the lungs balances the outward recoil of the chest wall. Weaker lung recoil lets the chest wall spring further out, so the balance is reached at a larger volume. Pleural pressure is below atmospheric by an amount equal to the lung recoil, which is now smaller, so it lies closer to atmospheric. The trap is to link a bigger chest with stronger suction in the pleural space.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-endocrine-mcat",
@@ -1899,29 +1899,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-endocrine-mcat",
-    "question": "Two patients have high blood pressure, low plasma K⁺ and high plasma aldosterone. Patient 1 has high plasma renin, and patient 2 has very low plasma renin. Which pairing of causes best fits these findings?",
+    "question": "Two patients have high blood pressure, low plasma K⁺ and high plasma aldosterone. Patient 1 has high plasma renin, and patient 2 has very low plasma renin. Each is given a drug that blocks the conversion of angiotensin I to angiotensin II. In which patient does aldosterone fall substantially, and what happens to that patient's plasma renin?",
     "options": [
-      "Patient 1: adrenal cortex tumor; patient 2: narrowed renal artery",
-      "Patient 1: adrenal cortex tumor; patient 2: adrenal medulla tumor",
-      "Patient 1: narrowed renal artery; patient 2: adrenal medulla tumor",
-      "Patient 1: narrowed renal artery; patient 2: adrenal cortex tumor"
+      "Patient 1; renin rises even higher",
+      "Patient 1; renin falls toward normal",
+      "Patient 2; renin rises toward normal",
+      "Patient 2; renin stays very low"
     ],
-    "correctAnswer": 3,
-    "explanation": "A narrowed renal artery lowers pressure at the kidney, which releases renin and drives aldosterone up through angiotensin II. A tumor of the adrenal cortex makes aldosterone on its own, and the resulting high blood pressure and volume suppress renin. The adrenal medulla secretes catecholamines, not aldosterone, so it cannot explain either patient.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "In patient 1 the aldosterone is driven by renin and angiotensin II, so blocking the conversion lowers aldosterone. Blood pressure and angiotensin II then fall, which removes the restraint on the kidney and pushes renin even higher. In patient 2 the adrenal cortex secretes aldosterone on its own, with renin suppressed by the high pressure, so the drug changes little. The trap is to expect renin to fall when the pathway is blocked downstream of it.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-endocrine-mcat",
-    "question": "Permeabilized liver cells are loaded with a GTP analog that G proteins bind normally but cannot hydrolyze. The cells receive a 10-second pulse of glucagon, which is then washed away completely. What happens to glycogen phosphorylase activity over the next several minutes?",
+    "question": "Permeabilized liver cells are loaded with a GTP analog that G proteins bind normally but cannot hydrolyze. After a 10-second pulse of glucagon that is then washed away completely, glycogen phosphorylase activity stays high for many minutes. Which agent, added after the washout, would most quickly return phosphorylase activity toward baseline?",
     "options": [
-      "It stays high, as the Gα subunit cannot shut itself off",
-      "It returns to baseline, as glucagon has left its receptor",
-      "It never rises, as GTP hydrolysis powers adenylate cyclase",
-      "It stays high, as the receptor is locked in its bound form"
+      "A competitive blocker of the glucagon receptor",
+      "An inhibitor of cAMP phosphodiesterase",
+      "A direct inhibitor of protein kinase A",
+      "An inhibitor of protein phosphatase 1"
     ],
-    "correctAnswer": 0,
-    "explanation": "The receptor's only job is to make Gα swap GDP for GTP. Gα then activates adenylate cyclase until it hydrolyzes its GTP, and with the analog that never happens, so cAMP, protein kinase A and phosphorylase stay active after the hormone is gone. GTP hydrolysis is the off switch, not an energy source for the cyclase.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "The G protein α subunit cannot hydrolyze the analog, so it keeps adenylate cyclase active and cAMP high even with the receptor empty. Only a block downstream of the stuck G protein, such as inhibiting protein kinase A, lets phosphatases switch phosphorylase off. A receptor blocker acts upstream of the fault, and inhibiting phosphodiesterase or the phosphatase would keep activity high.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-endocrine-mcat",
@@ -2003,42 +2003,42 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-digestive-renal-mcat",
-    "question": "A hiker who is dehydrated, with high plasma ADH, is given a drug that blocks NaCl transport out of the thick ascending limb of the loop of Henle. Over the next hours, what happens to the osmolarity of the urine, and why?",
+    "question": "A drug that blocks NaCl transport out of the thick ascending limb of the loop of Henle is given to two subjects. One is dehydrated, with high plasma ADH. The other has just drunk a large volume of water, and ADH is nearly absent. Plasma osmolarity is about 300 mOsm/L. Ignoring minor effects of later tubule segments, which urine osmolarities are expected?",
     "options": [
-      "It stays very high, as ADH still inserts aquaporins",
-      "It rises further, as more NaCl reaches the final urine",
-      "It falls far below plasma, as ducts lose aquaporins",
-      "It nears plasma, as the medullary gradient fades"
+      "Dehydrated: near 300; water-loaded: near 50",
+      "Dehydrated: near 300; water-loaded: near 300",
+      "Dehydrated: near 1200; water-loaded: near 50",
+      "Dehydrated: near 1200; water-loaded: near 300"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Salt transport out of the water-impermeable ascending limb does two jobs: it builds the medullary gradient needed to concentrate urine, and it dilutes the tubular fluid below plasma. With it blocked, the dehydrated subject has no gradient to draw water out, and the water-loaded subject has no dilute fluid to excrete, so both make urine near plasma osmolarity. The trap is to recall only the concentrating role and expect very dilute urine without ADH.",
+    "difficulty": "hard"
+  },
+  {
+    "subtopicSlug": "mcat-organ-systems-digestive-renal-mcat",
+    "question": "A freely filtered drug has a plasma concentration of $0.1\\ \\text{mg/mL}$. Urine flows at $2\\ \\text{mL/min}$ and contains the drug at $10\\ \\text{mg/mL}$, and the glomerular filtration rate is $125\\ \\text{mL/min}$. The drug is not reabsorbed, and any carrier that handles it is already saturated. If the plasma concentration is doubled, what is the new excretion rate?",
+    "options": [
+      "$40\\ \\text{mg/min}$",
+      "$27.5\\ \\text{mg/min}$",
+      "$25\\ \\text{mg/min}$",
+      "$32.5\\ \\text{mg/min}$"
     ],
     "correctAnswer": 3,
-    "explanation": "The ascending limb's salt transport builds the concentrated medullary interstitium. Without it the gradient washes out, so even with ADH making the collecting duct permeable, there is nothing to draw water out, and urine ends up near plasma osmolarity. ADH only opens the path for water, and the gradient supplies the driving force.",
-    "difficulty": "medium"
+    "explanation": "Excretion is $2 \\times 10 = 20\\ \\text{mg/min}$ and filtration is $125 \\times 0.1 = 12.5\\ \\text{mg/min}$, so $7.5\\ \\text{mg/min}$ is secreted by a saturated carrier. Doubling the plasma level doubles filtration to $25\\ \\text{mg/min}$ but leaves secretion at $7.5\\ \\text{mg/min}$, for a total of $32.5\\ \\text{mg/min}$. The trap is to double the whole excretion rate to $40\\ \\text{mg/min}$, which ignores the transport maximum.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-digestive-renal-mcat",
-    "question": "A freely filtered drug has a plasma concentration of $0.1\\ \\text{mg/mL}$. Urine is produced at $2\\ \\text{mL/min}$ and contains the drug at $10\\ \\text{mg/mL}$. The glomerular filtration rate, measured with inulin, is $125\\ \\text{mL/min}$. What is the net tubular handling of the drug?",
+    "question": "A child vomits stomach contents repeatedly for two days and takes in little fluid, so extracellular volume is clearly reduced. Blood is drawn before any treatment, after respiratory compensation has occurred. Compared with normal, which set of values is expected?",
     "options": [
-      "Net reabsorption of $7.5\\ \\text{mg/min}$",
-      "Net secretion of $20\\ \\text{mg/min}$",
-      "Net secretion of $7.5\\ \\text{mg/min}$",
-      "Net reabsorption of $12.5\\ \\text{mg/min}$"
-    ],
-    "correctAnswer": 2,
-    "explanation": "The filtered load is $125 \\times 0.1 = 12.5\\ \\text{mg/min}$, and the excretion rate is $2 \\times 10 = 20\\ \\text{mg/min}$. More leaves in the urine than was filtered, so the tubules add the difference, $20 - 12.5 = 7.5\\ \\text{mg/min}$. Answering $20\\ \\text{mg/min}$ forgets that most of the excreted drug arrived by filtration.",
-    "difficulty": "medium"
-  },
-  {
-    "subtopicSlug": "mcat-organ-systems-digestive-renal-mcat",
-    "question": "A child vomits stomach contents repeatedly for two days and takes in little fluid. Before any treatment, an arterial blood sample is drawn. Compared with normal, which set of values is expected once respiratory compensation has occurred?",
-    "options": [
-      "High HCO₃⁻, high pH, high PCO₂",
-      "High HCO₃⁻, high pH, low PCO₂",
-      "Low HCO₃⁻, low pH, low PCO₂",
-      "Low HCO₃⁻, low pH, high PCO₂"
+      "High PCO₂, high aldosterone, low plasma K⁺",
+      "Low PCO₂, high aldosterone, low plasma K⁺",
+      "High PCO₂, low aldosterone, high plasma K⁺",
+      "Low PCO₂, high aldosterone, high plasma K⁺"
     ],
     "correctAnswer": 0,
-    "explanation": "Each H⁺ secreted into the stomach leaves one HCO₃⁻ in the blood, so losing gastric acid raises plasma HCO₃⁻ and pH. The lungs compensate by slowing ventilation, which retains CO₂ and raises PCO₂, pulling pH back toward normal without fully correcting it. Low PCO₂ would push pH even higher, so it cannot be the compensation.",
-    "difficulty": "medium"
+    "explanation": "Losing gastric acid raises plasma HCO₃⁻ and pH, and slower breathing retains CO₂ in compensation, so PCO₂ is high. Low volume activates renin and angiotensin, raising aldosterone, which reabsorbs Na⁺ while increasing K⁺ loss in urine, so plasma K⁺ falls. The trap is to assume compensation always means blowing off CO₂.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-digestive-renal-mcat",
@@ -2107,16 +2107,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
-    "question": "A virus encodes a protein that keeps MHC class I molecules trapped in the endoplasmic reticulum of infected cells, so almost none reach the surface. How does this change the infected cell's interactions with cytotoxic T cells and natural killer cells?",
+    "question": "A virus makes one protein that traps MHC class I molecules in the endoplasmic reticulum and a second, decoy protein that sits on the cell surface and engages the inhibitory receptors of natural killer (NK) cells. A mutant virus lacks only the decoy gene. Compared with the original virus, how fast is the mutant cleared in normal mice and in mice that lack NK cells?",
     "options": [
-      "More visible to cytotoxic T cells; ignored by NK cells",
-      "Hidden from cytotoxic T cells; also ignored by NK cells",
-      "More visible to cytotoxic T cells; attacked by NK cells",
-      "Hidden from cytotoxic T cells; now attacked by NK cells"
+      "Faster in normal mice; no faster in NK-deficient mice",
+      "Faster in normal mice; faster in NK-deficient mice",
+      "No faster in normal mice; faster in NK-deficient mice",
+      "No faster in normal mice; no faster in NK-deficient mice"
     ],
-    "correctAnswer": 3,
-    "explanation": "Cytotoxic T cells recognize viral peptides only when they are displayed on MHC class I, so a cell without surface MHC I is invisible to them. Natural killer cells are held back by MHC I on healthy cells, and they kill cells that lack it. Stopping at the escape from T cells misses this backup check by the innate system.",
-    "difficulty": "medium"
+    "correctAnswer": 0,
+    "explanation": "Cells without surface MHC class I are hidden from cytotoxic T cells but are attacked by NK cells, which kill cells that fail to deliver an inhibitory signal. The decoy supplies that signal, so losing it exposes the mutant to NK cells in normal mice. In mice without NK cells the decoy has nothing to block, and both viruses stay hidden from cytotoxic T cells, so clearance is the same.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
@@ -2172,29 +2172,29 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
-    "question": "In a muscle, each thick filament is $1.6\\ \\mu\\text{m}$ long and each thin filament extends $1.0\\ \\mu\\text{m}$ from its Z line. A fiber is stretched in steps beyond its resting length and stimulated at each step, and Ca²⁺ release is normal throughout. At what sarcomere length does active force first reach zero?",
+    "question": "In a muscle, each thick filament is $1.6\\ \\mu\\text{m}$ long, with a central $0.2\\ \\mu\\text{m}$ zone that has no myosin heads. Each thin filament extends $1.0\\ \\mu\\text{m}$ from its Z line. Active force is proportional to the number of myosin heads that overlap thin filaments. A fiber is stretched to a sarcomere length of $2.9\\ \\mu\\text{m}$ and stimulated. About what fraction of its maximum active force does it produce?",
     "options": [
-      "$3.6\\ \\mu\\text{m}$",
-      "$2.6\\ \\mu\\text{m}$",
-      "$3.2\\ \\mu\\text{m}$",
-      "$2.0\\ \\mu\\text{m}$"
+      "$50\\%$",
+      "$44\\%$",
+      "$76\\%$",
+      "$25\\%$"
     ],
     "correctAnswer": 0,
-    "explanation": "Active force needs overlap between thick and thin filaments. Overlap disappears when the two thin filaments, $1.0\\ \\mu\\text{m}$ from each Z line, just clear the ends of the central thick filament: $1.0 + 1.6 + 1.0 = 3.6\\ \\mu\\text{m}$. Adding only one thin filament to the thick filament gives $2.6\\ \\mu\\text{m}$, a length at which overlap is still extensive.",
-    "difficulty": "medium"
+    "explanation": "Force reaches zero when overlap ends, at $1.6 + 2(1.0) = 3.6\\ \\mu\\text{m}$, and is maximal once every head is covered, at $2(1.0) + 0.2 = 2.2\\ \\mu\\text{m}$. Force falls linearly between these lengths, so at $2.9\\ \\mu\\text{m}$ it is $\\dfrac{3.6 - 2.9}{3.6 - 2.2} = 50\\%$. Dividing the remaining overlap by the full thick filament length, $\\dfrac{0.7}{1.6}$, gives $44\\%$ and ignores the zone without heads.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
-    "question": "A drug that blocks the Ca²⁺ pump of the sarcoplasmic reticulum is applied to a rested skeletal muscle fiber, and one action potential is triggered immediately afterward. How does this first twitch compare with a normal twitch?",
+    "question": "A drug that completely blocks the Ca²⁺ pump of the sarcoplasmic reticulum is applied to a rested skeletal muscle fiber. The fiber is then stimulated once every ten seconds for several minutes, and Ca²⁺ slowly leaves the cytosol across the cell membrane between stimuli. Compared with normal twitches, how do the first twitch and the much later twitches differ?",
     "options": [
-      "No force develops, as the reticulum cannot release Ca²⁺",
-      "Force lasts far longer, as Ca²⁺ stays bound to troponin",
-      "Force is normal, as Ca²⁺ leaves through the cell membrane",
-      "Force ends sooner, as cytosolic Ca²⁺ is quickly used up"
+      "First lasts longer; later ones are stronger",
+      "First is normal; later ones last longer",
+      "First lasts longer; later ones are weaker",
+      "First is weaker; later ones are weaker"
     ],
-    "correctAnswer": 1,
-    "explanation": "The reticulum of a rested fiber is already full, and release happens through channels, not the pump, so the twitch begins normally. Relaxation requires the pump to return Ca²⁺ to the reticulum, so with the pump blocked Ca²⁺ stays in the cytosol and force persists. The no-force answer mixes up the release channel with the reuptake pump.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "Release from the reticulum does not need the pump, so the first twitch develops normally, but Ca²⁺ stays in the cytosol and on troponin longer, so relaxation is slow. Because released Ca²⁺ is never returned to the store and instead leaves the cell, the reticulum empties and later twitches shrink. The trap is to assume a pump block stops release at once.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
@@ -2211,16 +2211,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-immune-musculoskeletal-mcat",
-    "question": "A patient's skeletal muscle lacks glycogen phosphorylase, while the liver enzyme is normal. A cuff blocks blood flow to the forearm while the patient squeezes a grip device as hard as possible for one minute. Compared with a healthy person, what is found in blood leaving the forearm afterward, and how does the muscle perform?",
+    "question": "Patient X lacks muscle glycogen phosphorylase, and patient Y lacks muscle phosphofructokinase-1. In both, hard forearm exercise with blood flow blocked by a cuff produces early fatigue and almost no rise in lactate. Liver enzymes are normal in both. Which further test would be expected to give different results in the two patients?",
     "options": [
-      "Lactate rises steeply; the muscle fatigues early",
-      "Lactate barely rises; the muscle fatigues early",
-      "Lactate barely rises; endurance is normal",
-      "Lactate rises steeply; endurance is prolonged"
+      "Whether a muscle biopsy shows abundant stored glycogen",
+      "Whether glucose infused before exercise extends endurance",
+      "Whether blood glucose rises after a glucagon injection",
+      "Whether lactate rises when the cuff exercise is repeated"
     ],
     "correctAnswer": 1,
-    "explanation": "With blood flow blocked, the muscle has no O₂ and no blood glucose, so a healthy muscle relies on its own glycogen and makes lactate by anaerobic glycolysis. This patient cannot break down muscle glycogen, so glycolysis has no fuel: little lactate appears and ATP runs short quickly. Linking early fatigue with high lactate misses that lactate here is a marker of the pathway that is missing.",
-    "difficulty": "medium"
+    "explanation": "Blood glucose enters glycolysis as glucose 6-phosphate, below the phosphorylase step but above phosphofructokinase-1. Extra glucose can therefore fuel patient X's muscle but not patient Y's. Both muscles keep their glycogen, both livers respond to glucagon, and neither muscle makes lactate under the cuff, so those tests do not separate them.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-reproductive-mcat",
@@ -2237,16 +2237,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-reproductive-mcat",
-    "question": "A woman with regular 28-day cycles is given, on days 11 through 14, a drug that completely blocks estrogen receptors in the hypothalamus and anterior pituitary. Her dominant follicle is mature and plasma estradiol has been at its peak. What is the most likely effect in this cycle?",
+    "question": "A drug blocks estrogen receptors only in the hypothalamus and anterior pituitary. A woman with regular 28-day cycles takes it on days 3 through 7 of one cycle. Months later she takes it on days 11 through 14 of another cycle, when her dominant follicle is mature and estradiol is at its peak. What is the most likely effect of each course while the drug is present?",
     "options": [
-      "No LH surge occurs, and ovulation fails",
-      "LH surges early, and ovulation comes sooner",
-      "FSH falls to zero, and the follicle regresses",
-      "Progesterone rises early, and menses is delayed"
+      "Early course: FSH rises; late course: LH surge fails",
+      "Early course: FSH falls; late course: LH surge fails",
+      "Early course: FSH rises; late course: LH surge comes early",
+      "Early course: FSH falls; late course: LH surge comes early"
     ],
     "correctAnswer": 0,
-    "explanation": "Late in the follicular phase, sustained high estradiol switches from negative to positive feedback, and that signal through estrogen receptors triggers the LH surge. Blocking the receptors at this point removes the trigger, so there is no surge and no ovulation. Predicting an early surge applies the negative feedback rule that holds in the early follicular phase to the one window where it reverses.",
-    "difficulty": "medium"
+    "explanation": "Early in the follicular phase, estrogen exerts negative feedback, so blocking its receptors releases the brake and FSH rises. Late in the follicular phase, sustained high estradiol exerts positive feedback that triggers the LH surge, so the same block prevents the surge. The trap is to apply one direction of feedback to both parts of the cycle.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-reproductive-mcat",
@@ -2393,16 +2393,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-embryology-mcat",
-    "question": "In a newborn who is breathing normally, the ductus arteriosus fails to close. Pulmonary vascular resistance has dropped as expected after the first breaths. In which direction does blood flow through the open duct, and what is the main consequence?",
+    "question": "In an infant, the ductus arteriosus stays open. It joins the aorta beyond the branches that supply the head and arms. For years blood flows through it in one direction, and the extra load thickens the walls of the lung arteries until pulmonary artery pressure exceeds aortic pressure. Once this has happened, where is the O₂ saturation of arterial blood below normal?",
     "options": [
-      "Pulmonary artery to aorta; the body receives O₂-poor blood",
-      "Aorta to pulmonary artery; the lungs receive excess flow",
-      "Aorta to pulmonary artery; the lungs receive too little flow",
-      "Pulmonary artery to aorta; the lungs receive excess flow"
+      "In the arms and head, but not in the legs",
+      "In the legs, arms and head to the same degree",
+      "In no region, since the lungs get extra flow",
+      "In the legs, but not in the arms or head"
     ],
-    "correctAnswer": 1,
-    "explanation": "Before birth, the collapsed lungs have high resistance, so blood flows from the pulmonary artery through the duct into the aorta. After birth, pulmonary pressure falls below aortic pressure, so flow through an open duct reverses and sends already oxygenated blood back to the lungs. Choosing pulmonary artery to aorta keeps the fetal direction after the pressures have changed.",
-    "difficulty": "medium"
+    "correctAnswer": 3,
+    "explanation": "After birth, aortic pressure exceeds pulmonary pressure, so flow first runs from the aorta to the pulmonary artery and all systemic blood is oxygenated. When pulmonary pressure rises above aortic pressure, flow reverses and O₂-poor blood enters the aorta, but only beyond the branches to the head and arms. The trap is to keep the original flow direction after the pressures have reversed.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-embryology-mcat",
@@ -2419,16 +2419,16 @@ export const hardBioBiochemQuestions: McatBankQuestion[] = [
   },
   {
     "subtopicSlug": "mcat-organ-systems-embryology-mcat",
-    "question": "In a chick wing bud, a patch of posterior tissue secretes a protein. Wings normally form digits in the order 2, 3, 4 from anterior to posterior. Grafting a second patch to the anterior edge gives digits 4, 3, 2, 2, 3, 4. A bead soaked in a low dose of the protein, placed anteriorly, adds only an extra digit 2. What do the results suggest?",
+    "question": "In a chick wing bud, a patch of posterior tissue secretes a protein, and digits form in the order 2, 3, 4 from anterior to posterior. Grafting a second patch to the anterior edge gives digits 4, 3, 2, 2, 3, 4. A bead with a low dose of the protein, placed anteriorly, adds only an extra digit 2. If the posterior patch is removed and a high-dose bead is placed at the anterior edge, which digits form, from anterior to posterior?",
     "options": [
-      "Digit identity is fixed before the limb bud forms",
-      "The protein acts only on cells that touch its source",
-      "Anterior cells cannot respond to the secreted protein",
-      "Cells choose digit identity by local protein level"
+      "2, 3, 4",
+      "4, 3, 2, 2, 3, 4",
+      "4, 3, 2",
+      "2, 2, 2"
     ],
-    "correctAnswer": 3,
-    "explanation": "Digits nearest either source become digit 4 and those farthest become digit 2, a mirror pattern that tracks distance from the source. A low dose yields only the low-level fate, digit 2, which shows that concentration, not mere presence, sets identity. The contact-only idea fails because cells several positions away from the graft still change fate.",
-    "difficulty": "medium"
+    "correctAnswer": 2,
+    "explanation": "The results show that cells read the local concentration of the protein: high levels near the source give digit 4 and low levels far away give digit 2. With the only source now at the anterior edge, the gradient is reversed, so the pattern is 4, 3, 2 from anterior to posterior. The mirror pattern needs two sources, and the normal order needs a posterior source.",
+    "difficulty": "hard"
   },
   {
     "subtopicSlug": "mcat-organ-systems-embryology-mcat",
