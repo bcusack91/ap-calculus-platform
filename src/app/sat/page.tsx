@@ -8,6 +8,7 @@ import BluebookPromptCard from '@/components/BluebookPromptCard'
 import { GuideLinks } from '@/components/SatGuideParts'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -148,6 +149,7 @@ export default function SATLandingPage() {
         accentTo="pink"
         leadWord='Ace the'
       />
+      <CourseTryQuestion course="sat" />
       <CourseToolGrid courseSlug="sat-prep" heading={landingToolsHeading('sat')} details={toolDetails(features)} />
 
 

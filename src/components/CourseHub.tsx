@@ -20,6 +20,7 @@ import { courseHubPaths } from '@/data/course-metadata'
 import CourseToolGrid from '@/components/CourseToolGrid'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { courseLanding, landingToolsHeading } from '@/lib/course-landing'
 import { toolDetails } from '@/lib/course-nav'
 
@@ -433,6 +434,7 @@ export function CourseHub(props: CourseHubProps) {
       )}
 
       {/* The course's tools as Learn / Practice / Test / Track (src/lib/course-nav.ts). */}
+      <CourseTryQuestion course={props.courseSlug} />
       <CourseToolGrid
         courseSlug={props.courseSlug}
         heading={landingToolsHeading(courseLanding(props.courseSlug)?.key ?? '')}

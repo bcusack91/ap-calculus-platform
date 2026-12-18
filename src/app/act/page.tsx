@@ -7,6 +7,7 @@ import CourseHero from '@/components/CourseHero'
 import ActScoreLogCard from '@/components/act/ActScoreLogCard'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -148,6 +149,7 @@ export default function ACTLandingPage() {
         accentTo="orange"
         leadWord='Ace the'
       />
+      <CourseTryQuestion course="act" />
       <CourseToolGrid courseSlug="act-prep" heading={landingToolsHeading('act')} details={toolDetails(features)} />
 
 

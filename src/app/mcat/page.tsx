@@ -8,6 +8,7 @@ import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import { courseLandingMetadata } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
 export const metadata: Metadata = courseLandingMetadata('mcat')
@@ -45,6 +46,7 @@ export default function MCATLandingPage() {
       />
 
       {/* Everything else, in four groups (src/lib/mcat-nav.ts) */}
+      <CourseTryQuestion course="mcat" />
       <McatToolGroups />
 
       <div className="container pb-12">

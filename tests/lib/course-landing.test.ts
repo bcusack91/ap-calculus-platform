@@ -10,7 +10,7 @@ import {
   landingToolsHeading,
   relatedLandings,
 } from '@/lib/course-landing'
-import { coursePracticeTestMap, courseFlashcardMap, courseUnitTestsMap } from '@/data/course-feature-config'
+import { coursePracticeTestMap, courseFlashcardMap, courseUnitTestsMap, courseDailyQuestionMap } from '@/data/course-feature-config'
 import { courseNavGroups, toolDetails, toolKind } from '@/lib/course-nav'
 
 const all = Object.values(COURSE_LANDINGS)
@@ -70,6 +70,21 @@ describe('course landing registry', () => {
       expect(src, c.key).not.toMatch(/features\.map\(|units\.map\(|What(&apos;|')s Covered/)
       const hrefs = courseNavGroups(c.toolKey).flatMap((g) => g.items.map((i) => i.href))
       expect(new Set(hrefs).size, c.key).toBe(hrefs.length)
+    }
+  })
+
+  it('puts today\'s question on every landing page whose course has one', () => {
+    const hub = fs.readFileSync(path.join(process.cwd(), 'src/components/CourseHub.tsx'), 'utf8')
+    expect(hub).toContain('<CourseTryQuestion course={props.courseSlug} />')
+    for (const c of all) {
+      const src = fs.readFileSync(path.join(appDir, c.key, 'page.tsx'), 'utf8')
+      const onPage = src.includes(`<CourseTryQuestion course="${c.key}" />`) || /<CourseHub\b/.test(src)
+      expect(onPage, c.key).toBe(true)
+    }
+    // Each feed the block reads exists as an API route.
+    for (const c of all) {
+      const daily = courseDailyQuestionMap[c.toolKey]
+      if (daily) expect(fs.existsSync(path.join(appDir, 'api', daily.href, 'route.ts')), daily.href).toBe(true)
     }
   })
 

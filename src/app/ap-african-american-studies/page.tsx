@@ -7,6 +7,7 @@ import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -146,6 +147,7 @@ export default function ApAfricanAmericanStudiesHub() {
         accentFrom="amber"
         accentTo="yellow"
       />
+      <CourseTryQuestion course="ap-african-american-studies" />
       <CourseToolGrid courseSlug="ap-african-american-studies" heading={landingToolsHeading('ap-african-american-studies')} details={toolDetails(features)} />
 
 

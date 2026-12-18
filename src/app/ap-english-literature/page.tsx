@@ -7,6 +7,7 @@ import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -146,6 +147,7 @@ export default function ApEnglishLiteratureHub() {
         accentFrom="rose"
         accentTo="pink"
       />
+      <CourseTryQuestion course="ap-english-literature" />
       <CourseToolGrid courseSlug="ap-english-literature" heading={landingToolsHeading('ap-english-literature')} details={toolDetails(features)} />
 
 

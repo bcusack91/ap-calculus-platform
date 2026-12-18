@@ -6,6 +6,7 @@ import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -95,6 +96,7 @@ export default function PsatHubPage() {
         accentFrom="indigo"
         accentTo="blue"
       />
+      <CourseTryQuestion course="psat" />
       <CourseToolGrid courseSlug="psat" heading={landingToolsHeading('psat')} details={toolDetails(features)} />
 
       <section className="container pb-16">

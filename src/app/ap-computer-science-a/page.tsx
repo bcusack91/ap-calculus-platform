@@ -7,6 +7,7 @@ import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -146,6 +147,7 @@ export default function ApComputerScienceAHub() {
         accentFrom="amber"
         accentTo="orange"
       />
+      <CourseTryQuestion course="ap-computer-science-a" />
       <CourseToolGrid courseSlug="ap-computer-science-a" heading={landingToolsHeading('ap-computer-science-a')} details={toolDetails(features)} />
 
 

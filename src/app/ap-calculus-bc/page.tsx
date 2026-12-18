@@ -10,6 +10,7 @@ import { variantCountFor } from '@/lib/unit-tests/engine'
 import { apCalcBCFRQs } from '@/data/ap-calc-bc-frq/questions'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -154,6 +155,7 @@ export default function APCalculusBCHub() {
         accentFrom="emerald"
         accentTo="teal"
       />
+      <CourseTryQuestion course="ap-calculus-bc" />
       <CourseToolGrid courseSlug="ap-calculus-bc" heading={landingToolsHeading('ap-calculus-bc')} details={toolDetails(features)} />
 
 

@@ -7,6 +7,7 @@ import CourseHero from '@/components/CourseHero'
 import { apDiagnosticStats } from '@/lib/ap-diagnostic-courses'
 import { courseLandingMetadata, landingToolsHeading } from '@/lib/course-landing'
 import CourseLessonList from '@/components/CourseLessonList'
+import CourseTryQuestion from '@/components/CourseTryQuestion'
 import { toolDetails } from '@/lib/course-nav'
 import CourseLandingGuide from '@/components/CourseLandingGuide'
 
@@ -146,6 +147,7 @@ export default function APPsychologyHub() {
         accentFrom="pink"
         accentTo="rose"
       />
+      <CourseTryQuestion course="ap-psychology" />
       <CourseToolGrid courseSlug="ap-psychology" heading={landingToolsHeading('ap-psychology')} details={toolDetails(features)} />
 
 

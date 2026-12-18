@@ -32,6 +32,14 @@ const GROUP_ICON: Record<CourseNavGroupId, LucideIcon> = {
   track: TrendingUp,
 }
 
+/** One tint per group, so the four read as different kinds of work at a glance. */
+const GROUP_TINT: Record<CourseNavGroupId, string> = {
+  learn: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300',
+  practice: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300',
+  test: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300',
+  track: 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-300',
+}
+
 export default function CourseToolGrid({
   courseSlug,
   heading = 'Find your way around',
@@ -61,8 +69,8 @@ export default function CourseToolGrid({
                 className="flex flex-col rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800"
               >
                 <div className="mb-1 flex items-center gap-2">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-subtle text-accent-hover dark:bg-accent-light/20 dark:text-accent-muted">
-                    <Icon className="h-4 w-4" aria-hidden />
+                  <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${GROUP_TINT[group.id]}`}>
+                    <Icon className="h-5 w-5" aria-hidden />
                   </span>
                   <h3 id={`course-nav-${group.id}-title`} className="text-base font-bold text-gray-900 dark:text-white">
                     {group.title}
